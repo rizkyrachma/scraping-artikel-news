@@ -59104,5 +59104,3585 @@
       "tone": "Netral",
       "metode": "AI"
     }
+  },
+  "912fad40a76a7cc77b3f721502c5a5f71a134a39e51b1b61ee34cf5c726b670b": {
+    "ts": 1795983328.8980749,
+    "url": "https://mediaindonesia.com/nusantara/961802/pajak-makanan-dan-minuman-batam-lampaui-target-realisasi-capai-10957-persen",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "penerimaan pajak daerah sektor mamin eceran, bukan kinerja industri manufaktur"
+    }
+  },
+  "2c3fcca15d46a047ecbe6f20ae673822b05ac8ad0da27c293f498eb2519fe996": {
+    "ts": 1795983328.8981016,
+    "url": "https://megapolitan.kompas.com/read/2026/11/29/22234261/mengapa-book-cafe-makin-dilirik-ada-peluang-bisnis-dari-kebiasaan-baru",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "ritel, kafe, dan konsumsi publik di luar industri pengolahan"
+    }
+  },
+  "42b37ca218e324d8d56b39884af12e229db81d9d9796ea1e7760b03d4f80ee19": {
+    "ts": 1795983328.8981152,
+    "url": "https://tirto.id/samsung-galaxy-z-fold8-optimalkan-multitasking-pakai-dukungan-ai-iekn",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "sektor non-IA swasta/umum berupa produk gawai/elektronika tanpa kebijakan Kemenperin"
+    }
+  },
+  "7393386d79e56e601016e242504f9e2e8b1ae18aedc8cfca5abd7f6209ea2244": {
+    "ts": 1795983337.6261315,
+    "url": "https://sumaterapulih.kontan.co.id/news/kemenperin-percepat-pemulihan-industri-kecil-di-sumatera-ada-3020",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "relevan",
+      "sub_sektor": "Industri Umum",
+      "alasan": "Berita kebijakan dan program resmi Kemenperin terkait pemulihan sektor industri."
+    }
+  },
+  "595c0ca6c10d925fcecaca994a8cf0d913d6026bcca76085b08bc26c6d6aabce": {
+    "ts": 1795983409.9230068,
+    "url": "https://jogja.akurat.co/lifestyle/910677/lestarikan-kuliner-tradisional-sagon-pt-twc-tanam-200-pohon-kelapa-di-prambanan",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "kegiatan penanaman pohon oleh BUMN pariwisata yang tidak terkait langsung dengan industri pengolahan agro."
+    }
+  },
+  "dc158ee1cf36dfde054f179971b5bfb541803e9da1e19ee0edbcbfdecf5e32f2": {
+    "ts": 1795983409.9230287,
+    "url": "https://lifestyle.sindonews.com/newsread/1777727/156/susu-kelapa-jadi-pilihan-barista-untuk-meracik-kopi-hingga-minuman-kekinian-1795975890",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "tips kuliner dan tren konsumsi kafe/minuman."
+    }
+  },
+  "e40d82c9617f8e2aa5a90695a4608a8a699caf894d63081456e40b16c1bab90c": {
+    "ts": 1795983409.923057,
+    "url": "https://bacagratis.id/buku/syut-kelapa-hanyut?tab=baca",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "cerita anak atau ilustrasi fiksi tentang kelapa."
+    }
+  },
+  "684397f72c454760cb520d21c567c28d1f488fe95a0b71d1fa28ff4c53103ead": {
+    "ts": 1795983409.9230773,
+    "url": "https://gapki.id/news/2026/11/29/gapki-skema-cegah-jual-beli-kebun-plasma",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "status": "review",
+      "sub_sektor": "Sawit/CPO",
+      "alasan": "Berita mengenai tata kelola kebun plasma dan kemitraan sawit berkelanjutan."
+    }
+  },
+  "f8b9fc3811158767416e1456650f51b1b7de4cb49a2bfaed072053dbb531c669": {
+    "ts": 1795983409.9230917,
+    "url": "https://inp.polri.go.id/artikel/police-went-to-have-a-direct-conversation-with-boat-taxi-and-motorized-pedicab-drivers-on-thousand-islands",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 5,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "berita kriminalitas atau kegiatan kepolisian."
+    }
+  },
+  "683b785e981616fa6cd283f4e2857db6050a398b7e6be763b544edc54b8cfda9": {
+    "ts": 1795983511.5112214,
+    "url": "https://palpos.disway.id/kuliner/read/725548/cumi-goreng-tepung-hidangan-seafood-renyah-yang-semakin-digemari-masyarakat",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "tips kuliner dan edukasi konsumen"
+    }
+  },
+  "39b74f1ccaf8cedbe42299d7ded234cbd5c66b615b5b5aba4fb0347b39a32834": {
+    "ts": 1795983511.5112395,
+    "url": "https://palpos.disway.id/amp/725548/cumi-goreng-tepung-hidangan-seafood-renyah-yang-semakin-digemari-masyarakat",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "tips kuliner dan edukasi konsumen"
+    }
+  },
+  "9f41ed0cf5d3e12e29cee38ac0ec5c8324b49f668113696d6000521a7018ee2c": {
+    "ts": 1795983511.5112526,
+    "url": "https://kaltimpost.jawapos.com/balikpapan/2611290046/harga-tepung-melonjak-pengusaha-mie-balikpapan-tahan-harga",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "harga pasar eceran atau keluhan bahan baku UMKM/industri rumah tangga"
+    }
+  },
+  "ef9a4b709a1d03ab553c6ec38aaa928df912b1e190175653bdb10dd5efc7721c": {
+    "ts": 1795983511.5112643,
+    "url": "https://solopos.espos.id/harga-tepung-tapioka-naik-2-kali-lipat-perajin-rambak-wonogiri-bertahan-2271009/amp",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "harga pasar eceran atau keluhan bahan baku perajin kecil"
+    }
+  },
+  "7b137c8ebd098db6260ef8aa03a934ed51cbd245fc50ed3e80810ca8ea2a77a5": {
+    "ts": 1795983553.204971,
+    "url": "https://masoemuniversity.ac.id/artikel/mengubah-sorgum-singkong-dan-sagu-menjadi-produk-pangan-premium-berdaya-saing-ekspor-strategi-hilirisasi-yang-diajarkan-di-jurusan-teknologi-pangan",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "review",
+      "sub_sektor": "Mamin",
+      "alasan": "Riset kampus atau edukasi mengenai hilirisasi pangan lokal (sorgum, singkong, sagu)."
+    }
+  },
+  "13a75c82d249d520328733d792e0285a742fc90ef00c957f4cdb91a2aa359df6": {
+    "ts": 1795983553.2049932,
+    "url": "https://riautribune.com/news/detail/35637/wali-kota-pekanbaru-dan-pj-gubernur-singgah-di-kedai-kopi-hokky-mie-sagu-dan-kopi-hitam-jadi-sajian-istimewa",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "ritel dan konsumsi"
+    }
+  },
+  "db5a71e88e79988b36d81c198f6ecb2dfd685ee4ccd9c94ef3611e5aee434c48": {
+    "ts": 1795983553.2050076,
+    "url": "https://riautribune.com/amp/detail/35637/wako-agung-dan-plt-gubri-sf-hariyanto-singgah-di-kedai-kopi-hokky-panam",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "ritel dan konsumsi"
+    }
+  },
+  "eb6fd6aa50ffed3624b10740f1206b45ebaa82110d626fed8cbb98104b7f8bd3": {
+    "ts": 1795983573.3318682,
+    "url": "https://gorontalo.antaranews.com/berita/438755/pemkab-gorontalo-utara-salurkan-bantuan-bibit-rumput-laut-tahap-dua",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "review",
+      "sub_sektor": "Rumput Laut/Hasil Laut",
+      "alasan": "Program pemerintah daerah tentang penyaluran bantuan bibit hulu rumput laut."
+    }
+  },
+  "20f2b35b7f331099ae001e55e2b6ed81a34a523a8dde7d0d0eb8b98abad43d18": {
+    "ts": 1795983573.331889,
+    "url": "https://idntimes.com/food/diet/6-jenis-rumput-laut-yang-bisa-dimakan-ada-nori-sampai-wakame-c1c2-01-5fz5v-stxrkq",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "tips produk/how-to dan edukasi konsumen"
+    }
+  },
+  "5e289fe10c421aeedb56a4c9cd1c8578708e6052b8402e8d3389b80bf5a45546": {
+    "ts": 1795983573.3319025,
+    "url": "https://money.kompas.com/read/2026/11/29/101000226/dari-sawit-hingga-nikel-ini-peta-industri-unggulan-daerah-menurut-bi",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "sektor non-IA swasta/umum tanpa kebijakan Kemenperin"
+    }
+  },
+  "196a239aa2ef06a2d32b0a95502fab3b53e24fd43c7880b14363c9fa5e07bd4e": {
+    "ts": 1795983573.331916,
+    "url": "https://jendelakaltara.co/2026/11/mesin-gantung-dan-sapras-budidaya-lainnya-diserahkan-pokdakan-tanjung-indah-sampaikan-terima-kasih-kepada-nasir-dan-gubernur-kaltara",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "budidaya hulu murni tanpa kaitan industri pengolahan atau kebijakan nasional"
+    }
+  },
+  "de6da7ce206505e4550d58eb938b34ac4cd80c0973abaed7218eb2bec092e08b": {
+    "ts": 1795983573.3319294,
+    "url": "https://jendelakaltara.co/2026/11/dari-liang-bunyu-hingga-nunukan-barat-nasir-kembali-serahkan-bantuan-kali-ini-untuk-pokdakan-tanjung-indah",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 5,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "aktivitas politik/anggota DPRD daerah"
+    }
+  },
+  "5cc82be4685785e8f59eeeb1f7ff8b999fe7f9f1d79aed05887495779592da8f": {
+    "ts": 1795983573.3319414,
+    "url": "https://cwibc.co.id/bi-hilirisasi-ekonomi-daerah",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 6,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "headline umkm"
+    }
+  },
+  "502308ac4efd91c0fb47fee3ce03f0c0c5fe7bcfd2a955f90d705550cee9254f": {
+    "ts": 1795983573.331953,
+    "url": "https://kabarnunukan.com/bantuan-rumput-laut-sebatik-barat-nunukan-pokdakan-imbaul-taka",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 7,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "budidaya hulu murni tanpa kaitan industri pengolahan"
+    }
+  },
+  "a3d71d3b1318c2b63f6dc0da0495dc713dea7f5817bbb078811833e23401b653": {
+    "ts": 1795983573.3319652,
+    "url": "https://fokusborneo.com/politik/2026/11/29/sehari-dua-kelompok-terima-bantuan-nasir-lanjutkan-penyerahan-sapras-ke-pokdakan-tanjung-indah",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 8,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "budidaya hulu murni tanpa kaitan industri pengolahan"
+    }
+  },
+  "5adcd00d0888b9eab7ebb2494dc0234708b2337034355cba56b365cf987fc9b8": {
+    "ts": 1795983573.3319778,
+    "url": "https://gosulsel.com/11/2026/laz-hadji-kalla-dorong-warga-desa-berinovasi-olah-limbah-batu-bara-jadi-batako",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 9,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "CSR, zakat, hibah, atau pembinaan oleh lembaga amal"
+    }
+  },
+  "259bcf8ab60d8c42bca260470e54912b25abf669b300e67c2a4a6db37082f595": {
+    "ts": 1795983585.0101433,
+    "url": "https://masoemuniversity.ac.id/artikel/dari-laboratorium-ke-meja-makan-modern-mengupas-tuntas-peran-strategis-ahli-teknologi-pangan-dalam-mengembangkan-pangan-berbasis-sel-dan-protein-alternatif",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "review",
+      "sub_sektor": "Mamin",
+      "alasan": "Riset kampus atau inovasi teknologi pangan dan produk olahan."
+    }
+  },
+  "4af773feeb4465f1072937c0dc16bbbcc87f3ea75b3922629d023bf2c6f4a92b": {
+    "ts": 1795983585.0101635,
+    "url": "https://liputan6.com/hot/read/8344725/cara-menjaga-teras-rumah-tetap-bersih-saat-musim-hujan",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "tips produk/how-to dan edukasi konsumen"
+    }
+  },
+  "8f63661d81dd5ffab9de2bbaa5301e2701bc86aba51c178cbf06d3c667e2ede6": {
+    "ts": 1795983662.9728427,
+    "url": "https://localguidesconnect.com/t/tas-anti-air-dan-biskuit-malkist-hijau-penyelamat-tenaga-tim-di-pedalaman/593482",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "tips produk/how-to dan pengalaman pribadi"
+    }
+  },
+  "0716dc2960e6810216339ab236f76a5c4bef0f2bce972f25ad135a3f7cdff396": {
+    "ts": 1795983662.972863,
+    "url": "https://masoemuniversity.ac.id/berita/manajemen-alergen-dalam-pergantian-produk-verifikasi-pembersihan-sebelum-produksi-berikutnya",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "review",
+      "sub_sektor": "Mamin",
+      "alasan": "Riset/edukasi teknis terkait proses pengolahan dan keamanan di industri pangan/mamin."
+    }
+  },
+  "67aa7643734dba8d8ebf37a817e8e415fd14b74362d7b442b550ab50df3103cc": {
+    "ts": 1795983662.972876,
+    "url": "https://masoemuniversity.ac.id/artikel/penelusuran-lot-bahan-baku-hingga-produk-jadi-menguji-efektivitas-sistem-ketertelusuran-internal",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "artikel edukasi/panduan umum ketertelusuran industri pangan dari kampus"
+    }
+  },
+  "c134290b6baf80b24c2a6c12054cbbb22c778121100f5e9af9d2d1ea2e9baa74": {
+    "ts": 1795983768.3974717,
+    "url": "https://data.goodstats.id/statistic/daftar-umk-umsk-provinsi-riau-2027-umsk-tembus-rp496-juta-sjeYN",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "pelatihan, sertifikasi profesi, karier, atau kompetensi individu"
+    }
+  },
+  "447dc0c6df1df15a64e205c313c912e87dc4826deb89e0bfe78f2e90acf4fbc7": {
+    "ts": 1795983781.5959923,
+    "url": "https://chess-results.com/tnr1541438.aspx?lan=21",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "lomba atau turnamen olahraga umum, bukan berita industri"
+    }
+  },
+  "b53971fbfe5cfcc09b583d896b5c4128c705f4c93ee872ff741afe1788034dc3": {
+    "ts": 1795983815.2739487,
+    "url": "https://metrotvnews.com/read/kj2Cm7er-mengangkat-nilai-tambah-nilam-banda-aceh-targetkan-jadi-kota-parfum-2028",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "relevan",
+      "sub_sektor": "Lainnya",
+      "alasan": "Berita mengangkat hilirisasi dan nilai tambah minyak atsiri (nilam) untuk industri parfum."
+    }
+  },
+  "fdab49ce7f4d16e7c5da78c3e465c59093c843488bd9bee2ef447a0828377d3a": {
+    "ts": 1795983815.2739663,
+    "url": "https://daerah.sindonews.com/read/1777447/174/banda-aceh-targetkan-jadi-kota-parfum-di-2028-1795907467/11",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "relevan",
+      "sub_sektor": "Lainnya",
+      "alasan": "Berita membahas pengembangan industri parfum dari nilam agar tidak dijual sebagai bahan mentah."
+    }
+  },
+  "d88c73c48b565a154e92a4f73142fff08a06550f03b3cb48396df471221ef7d4": {
+    "ts": 1795983815.273978,
+    "url": "https://cwibc.co.id/buat-target-dana-ipo-modal-kerja",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "pendanaan korporasi"
+    }
+  },
+  "3ea01e77b8e8130c73881b5460dc6d382a14de178475cb100ac2ee89fbe1961d": {
+    "ts": 1795983815.2739887,
+    "url": "https://rimang.id/segmen/ngo",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "halaman promosi"
+    }
+  },
+  "9a650f9fb980077e61da2046b2dd71115d52b611bbc6562c94f4b996ec6f4d94": {
+    "ts": 1795983815.2740002,
+    "url": "https://masoemuniversity.ac.id/artikel/gak-lagi-jual-bahan-mentah-begini-cara-lulusan-agribisnis-sulap-rempah-nusantara-jadi-cuan-berlipat-ganda",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 5,
+      "status": "review",
+      "sub_sektor": "Lainnya",
+      "alasan": "Artikel edukasi/profil wirausaha terkait pengolahan rempah nusantara."
+    }
+  },
+  "426641f912d0a76bccc76391b005dfe565846aa32fb3dcd1b0729ee3445c0928": {
+    "ts": 1795983815.2740119,
+    "url": "https://masoemuniversity.ac.id/artikel/dari-limbah-kulit-buah-menjadi-bahan-pengawet-alami-bernilai-tinggi-riset-inovatif-mahasiswa-teknologi-pangan-yang-menarik-perhatian-industri-global",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 6,
+      "status": "review",
+      "sub_sektor": "Lainnya",
+      "alasan": "Riset mahasiswa atau inovasi pengolahan limbah buah menjadi pengawet alami."
+    }
+  },
+  "10e41b346749997c825a4d30ab629d741a9d8aa5f993a32adfd71d06c3678207": {
+    "ts": 1795983838.3394296,
+    "url": "https://gridoto.com/read/224434944/cara-mudah-rawat-karet-sunroof-agar-tidak-getas-dan-rembes-air",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "tips produk/how-to dan edukasi konsumen otomotif"
+    }
+  },
+  "8512ce4015f1aacdf1690c534e2de0543a495552c56b7f8b9ea1d6ef54757133": {
+    "ts": 1795983838.339449,
+    "url": "https://gridoto.com/read/224435506/musim-hujan-tiba-perhatikan-kondisi-karet-boot-rack-steer-dari-bolong",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "tips produk/how-to dan edukasi konsumen otomotif"
+    }
+  },
+  "c692a709b6d67b55dd7d677f9c57c43bf03d3ed8bede22a243188e461d7c48ab": {
+    "ts": 1795983838.3394618,
+    "url": "https://food.detik.com/tempat-makan/d-8775240/harus-blusukan-ke-gang-ini-5-tempat-makan-hidden-gem-di-bandung",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "tips kuliner dan ulasan tempat makan"
+    }
+  },
+  "81172bd3937251ef93fbb86188f922eacb07e07f5dc128aa7fa5ef7edf6a5b4c": {
+    "ts": 1795983864.344958,
+    "url": "https://inilah.com/skandal-pengaturan-cukai-pt-djarum-pakar-pajak-bisa-gerus-fiskal",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "kriminal/penindakan hukum"
+    }
+  },
+  "25e5bd349f0da2f64e84b9059423b4fcc7db80109a53ece397fcf2f1792ab914": {
+    "ts": 1795983909.201566,
+    "url": "https://batamtv.com/rokok-manchester-tanpa-pita-cukai-kembali-marak-di-batam-bea-cukai-tegaskan-siap-tindak-pelanggar",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "kriminal/penindakan hukum"
+    }
+  },
+  "aba23f4325258ff7be1f14c817446c9587f7ad4e7bb7f9986e00983058a45b86": {
+    "ts": 1795983955.9133003,
+    "url": "https://agricom.id/2026/2315/kakao/prancis-dukung-sekolah-kakao-nusantara-di-instiper-siapkan-sdm-dan-perkuat-industri-kakao-indonesia",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "relevan",
+      "sub_sektor": "Kakao",
+      "alasan": "Berita kerja sama internasional untuk pengembangan SDM dan penguatan industri kakao nasional."
+    }
+  },
+  "9e057aaf13de5876082973d4abcb9b31617f2c727c8d322ca0edfa8b88d99b01": {
+    "ts": 1795983955.9133198,
+    "url": "https://masoemuniversity.ac.id/artikel/harga-kopi-dan-kakao-lokal-lagi-tembus-rekor-dunia-ini-peluang-emas-lulusan-agribisnis-kuasai-pasar-ekspor",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "review",
+      "sub_sektor": "Kakao",
+      "alasan": "Artikel peluang pasar ekspor dan agribisnis komoditas kopi dan kakao."
+    }
+  },
+  "3982c7f634f8c55ca7e2ccbb754b888e116e87bf9202afdbacb79b8e5ea69257": {
+    "ts": 1795983955.9133332,
+    "url": "https://agricom.id/2026/2310/berita/transformasi-pertanian-modern-mentan-amran-berbuah-hasil-produksi-meningkat-petani-semakin-untung",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "review",
+      "sub_sektor": "Lainnya",
+      "alasan": "Program modernisasi pertanian dan peningkatan produksi pangan oleh Kementerian Pertanian."
+    }
+  },
+  "4f96da5f74f8b4ff6007001641664152c5e6cf18c322170c10e542644d0d65d5": {
+    "ts": 1795983955.9133463,
+    "url": "https://bumisultra.com/news/read/13347-inovasi-teknologi-perkebunan-kakao-menuju-desa-mandiri",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "status": "review",
+      "sub_sektor": "Kakao",
+      "alasan": "Riset kampus, inovasi, atau pengabdian masyarakat mengenai hilirisasi dan nilai tambah kakao."
+    }
+  },
+  "73eed9c2b3d9cd5cd28d1d99b70879cbf505b893d066f132d477f0b071ed08dc": {
+    "ts": 1795983955.9133584,
+    "url": "https://nusabali.com/berita/237644/pusat-gelontor-550000-bibit-kopi-dan-kakao-sasar-38-kelompok-tani-di-tabanan",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 5,
+      "status": "review",
+      "sub_sektor": "Kakao",
+      "alasan": "Program bantuan bibit hulu dari pemerintah pusat untuk pengembangan komoditas kopi dan kakao."
+    }
+  },
+  "74b938a92b7fc33d4dacb0195cf621c34a1cf5c75c931fa3dbeea3978bdfb029": {
+    "ts": 1795984011.7000446,
+    "url": "https://pontianakpost.jawapos.com/nasional/2611290069/mawar-bung-karno-dan-kisah-misionaris-indonesia-di-rusia",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "bukan sektor agro, membahas budaya dan tradisi bunga mawar di luar konteks industri"
+    }
+  },
+  "d0a0bcea255cbbae446123ebdb7a30755dbdbf91db521aafdebca390da369ef1": {
+    "ts": 1795984011.7000659,
+    "url": "https://paudpedia.kemendikdasmen.go.id/pijarbundapaud/beranda-inspirasi/sebatang-cokelat-sejuta-kasih-sayang-bunda-paud-kecamatan-mlonggo-hadirkan-kebahagiaan-bagi-anak-paud-al-falah-desa-suwawal",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "kegiatan anak PAUD dan pembagian cokelat, tidak ada kaitan dengan industri atau hilirisasi kakao"
+    }
+  },
+  "40af8c7ea9395032fb470a896291cd156d9a96767909b5b78d698d52541da42d": {
+    "ts": 1795984048.966839,
+    "url": "https://taburapos.co/2026/11/29/pemkab-manokwari-dan-api-bangun-kesepahaman-tentang-perda-nomor-5-tahun-2025",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "peraturan daerah tentang minuman beralkohol dan agama/sosial di luar sektor industri agro"
+    }
+  },
+  "78bfebf73d12aa52c0e0a8a76a383514ed33bd164962dd97f8882cf47e740c63": {
+    "ts": 1795984048.966858,
+    "url": "https://inpost.id/bubarkan-remaja-yang-nongkrong-hingga-dini-hari",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "kriminal/penindakan ketertiban umum oleh kepolisian"
+    }
+  },
+  "2d6bf9bc8b04268a37b1432af1642fdb1f447e8aa72675d6aeae5b1bec3ba54b": {
+    "ts": 1795984074.2125213,
+    "url": "https://news.harianjogja.com/r-1280787/oecd-usul-ppn-12-dan-cukai-rokok-naik-ini-respons-suahasil",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "relevan",
+      "sub_sektor": "Hasil Tembakau",
+      "alasan": "Berita mengenai kebijakan cukai hasil tembakau dan dampaknya terhadap industri."
+    }
+  },
+  "cbac82f396a970627aecf3d22e9abf7b0da9b117da9af9366575baa9645e0e22": {
+    "ts": 1795984074.2125401,
+    "url": "https://pelitanusantara.com/cukai-mbdk-semester-ii-2027-target-rp17-triliun",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "relevan",
+      "sub_sektor": "Mamin",
+      "alasan": "Kebijakan pemerintah terkait cukai MBDK yang berdampak langsung pada lini produksi industri makanan dan minuman."
+    }
+  },
+  "70be79710ef106e123aed002f57cef202fd5e3a56ea974dff1a074f3a797be02": {
+    "ts": 1795984092.3656268,
+    "url": "https://uinjkt.ac.id/id/seminar-pengembangan-epidemiologi-fikes-uin-jakarta-angkat-temuan-penelitian-perilaku-merokok-mahasiswa-serta-regulasi-pengendaliannya",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "edukasi kesehatan/opini keagamaan/riset medis"
+    }
+  },
+  "c65e234f5396598483dd6d5e52c0804c346bd5b16c6185e1b93a1bcb06b92083": {
+    "ts": 1795984143.3541641,
+    "url": "https://masoemuniversity.ac.id/artikel/pengolahan-konsentrat-teh-mengendalikan-kekeruhan-dan-pembentukan-endapan-saat-pengenceran",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "relevan",
+      "sub_sektor": "Mamin",
+      "alasan": "Berita mengenai proses pengolahan konsentrat teh untuk skala industri minuman."
+    }
+  },
+  "9558820a712e1b1b43ecadb619a3704ffa92166d59b50e243ca80a3c5015d6e3": {
+    "ts": 1795984180.6254308,
+    "url": "https://money.kompas.com/read/2026/11/29/212000626/indonesia-masih-impor-80-persen-susu-1.100-sapi-perah-didatangkan-dari",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "relevan",
+      "sub_sektor": "Susu",
+      "alasan": "Berita terkait pasokan bahan baku sapi perah untuk mendukung industri pengolahan susu nasional."
+    }
+  },
+  "0f5f981c1cf11069e181a3e293356b3743a658df08fa14ecb1977b3a98f3cad4": {
+    "ts": 1795984180.6254516,
+    "url": "https://batampos.jawapos.com/ekbis/2611290017/indonesia-perkuat-produksi-susu-lewat-impor-sapi",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "relevan",
+      "sub_sektor": "Susu",
+      "alasan": "Berita terkait upaya peningkatan produksi susu nasional untuk mengurangi ketergantungan impor."
+    }
+  },
+  "8eb6a94acca69d4c5b9ae571b2c71454e9dc4350b455e33a875206a86f6018e6": {
+    "ts": 1795984180.625465,
+    "url": "https://inews.id/news/nasional/1100-sapi-perah-australia-tiba-di-indonesia-tingkatkan-produksi-susu-nasional",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "relevan",
+      "sub_sektor": "Susu",
+      "alasan": "Berita kedatangan sapi perah impor guna memperkuat rantai pasok bahan baku industri susu dalam negeri."
+    }
+  },
+  "72d687e06c331a97d27dccb2a5a9548e885e3c074edad86802e254530c99129f": {
+    "ts": 1795984180.6254797,
+    "url": "https://radarbonang.jawapos.com/nasional/2611290013/80-persen-kebutuhan-susu-dalam-negeri-masih-impor-ribuan-sapi-perah-australia-mulai-didatangkan",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "status": "relevan",
+      "sub_sektor": "Susu",
+      "alasan": "Berita mengenai rasio impor susu dan upaya penambahan populasi sapi perah untuk industri pengolahan."
+    }
+  },
+  "2d6113cc2d5e9c27e2c4ffe00614cd5e89a77f7f7b606467e1918b54d47f5bb3": {
+    "ts": 1795984180.6255078,
+    "url": "https://jawapos.com/ekonomi/2611290155/kembangkan-produksi-susu-nasional-indonesia-datangkan-1100-sapi-perah-dari-australia?page=all",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 5,
+      "status": "relevan",
+      "sub_sektor": "Susu",
+      "alasan": "Berita pengembangan produksi susu nasional melalui pasokan sapi perah untuk kebutuhan industri."
+    }
+  },
+  "9e1871d2eb2619fdf32ffe121f6ee5158a3b020b0e37cd579f29cb4c0e7b7afa": {
+    "ts": 1795984180.6255257,
+    "url": "https://radarsampit.jawapos.com/nasional/2611290010/genjot-produksi-susu-nasional-ri-boyong-1100-sapi-australia",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 6,
+      "status": "relevan",
+      "sub_sektor": "Susu",
+      "alasan": "Berita terkait upaya menggenjot pasokan dan produksi susu nasional secara berkelanjutan."
+    }
+  },
+  "a6c17005be4cd0b8298bbac1e9cc88153bd2eca022cd689b0d35fae382e1990f": {
+    "ts": 1795984209.0589988,
+    "url": "https://metrotvnews.com/read/kELCy7Yj-begini-cara-industri-amdk-jaga-daya-saing",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "relevan",
+      "sub_sektor": "Mamin",
+      "alasan": "Berita membahas strategi industri AMDK dalam menjaga daya saing dan mutu produk."
+    }
+  },
+  "b60b7304a75c0fca8b35bb1bdd2962c5b74dab41f4b666a34271f23b5de44d45": {
+    "ts": 1795984209.0590189,
+    "url": "https://rm.id/baca-berita/ekonomi-bisnis/336561/53-tahun-jaga-mutu-air-minum-aqua-raih-anugerah-hidup-sehat-2026",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "penghargaan/award merek"
+    }
+  },
+  "a6aeca8e80c829e8361901da06fa95fe3079bb9cf2d99b977ce8c1f00cacf862": {
+    "ts": 1795984209.059033,
+    "url": "https://dialeksis.com/Dunia/bakteri-koliform-ditemukan-dalam-air-kemasan-bisleri-india-perketat-pengawasan",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "sumber tidak relevan atau spam"
+    }
+  },
+  "647494ef86f4f2ecc158e8729c1e3f9fffc715380b53fe1b76a35faedadfc216": {
+    "ts": 1795984209.0590456,
+    "url": "https://pelitanusantara.com/aqua-raih-anugerah-hidup-sehat-2026-sorotan-pada-mutu-amdk",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "penghargaan/award merek"
+    }
+  },
+  "d03c11a885b96f738eed1b12df13bac183ae5418bb89f6e002017396f524e422": {
+    "ts": 1795984209.0590575,
+    "url": "https://mediaindonesia.com/humaniora/961794/badan-pom-tekankan-pentingnya-jaminan-mutu-pangan",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 5,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "sektor non-IA swasta/umum tanpa kebijakan Kemenperin"
+    }
+  },
+  "b0d2353cd53225c5144a40b19284dd6ee3852d758b16631abc766c338babc470": {
+    "ts": 1795984209.0590684,
+    "url": "https://rctiplus.com/news/detail/ekonomi/5527598/53-tahun-jaga-kualitas-air-minum--aqua-raih-anugerah-hidup-sehat-2026",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 6,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "penghargaan/award merek"
+    }
+  },
+  "8e46bc1b9bbf9dd47f7154baaa21d0f52b5c77e0b6141a98c71ea08819a7a164": {
+    "ts": 1795984209.05908,
+    "url": "https://narasi.tv/video/narasi-explains/paradoks-air-minum-kemasan-membeli-dahaga-memupuk-bencana",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 7,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "tips produk/how-to dan edukasi konsumen"
+    }
+  },
+  "adfae3c48033823174462a1c5bac38a606a21c3404dd3272d40c26a17632c99d": {
+    "ts": 1795984209.0590906,
+    "url": "https://amdkadvisory.com/arnest",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 8,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "halaman promosi/jualan/profil perusahaan atau mesin"
+    }
+  },
+  "069fcfeefbb53b47fb1e1bea91970be1a4606c324e96fd3fce257d07548d66d2": {
+    "ts": 1795984222.709351,
+    "url": "https://megapolitan.antaranews.com/berita/565791/bpom-sebut-kepercayaan-pada-merek-dibangun-lewat-mutu",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "penghargaan/award merek"
+    }
+  },
+  "83138931edabe32e69c3072ee84d234d5b7b9b936999ada01c135265299040ca": {
+    "ts": 1795984222.7093704,
+    "url": "https://cnbcindonesia.com/news/20261129120918-4-789459/bakteri-bahaya-ditemukan-di-air-minum-kemasan-terkenal-bisa-kanker",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "edukasi kesehatan/opini keagamaan/riset medis"
+    }
+  },
+  "57a0eb0a368199561ee583ae739dd68bd2b14a9c0c1d4b2bda07251d0ada0fba": {
+    "ts": 1795984279.7700408,
+    "url": "https://papuatengah.antaranews.com/berita/93811/ypmak-kembangkan-potensi-kopi-di-pegunungan-mimika-pada-tahun-depan",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "program pemberdayaan masyarakat hulu oleh yayasan kemitraan."
+    }
+  },
+  "40c6683e5626fd05959ead869c7b92f04eb37e60230fc6c323005412933c0e05": {
+    "ts": 1795984279.7700603,
+    "url": "https://cnbcindonesia.com/news/20261123090230-8-787454/video-pr-ri-bikin-petani-kopi-sejahtera-daya-saing-meningkat",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "keluhan produktivitas petani kopi hulu."
+    }
+  },
+  "e207072c6a92ab8103d9eff6d60eb28ee9e482158c943ae92c079043c3b4d75a": {
+    "ts": 1795984279.7700734,
+    "url": "https://makassar.antaranews.com/berita/645323/industri-kopi-makassar-buka-peluang-usaha-dan-lapangan-kerja-anak-muda",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "pengembangan ekonomi kreatif dan peluang kerja kedai kopi/kafe."
+    }
+  },
+  "c7ce0f5516ff56ccf9b81b33aebcce1c611bbf37a4806b2dff2fd58848636efc": {
+    "ts": 1795984279.7700853,
+    "url": "https://jambiindependent.disway.id/metronews/read/721625/perkuat-ekonomi-petani-bupati-anwar-sadat-dorong-standardisasi-kopi-liberika-tungkal-komposit",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "kegiatan FGD pemda terkait standardisasi pertanian kopi hulu."
+    }
+  },
+  "8b726cd47f2fcd9d808c0d971f5a8f593c41378c8bf0bda7bbe5c8255b5674ae": {
+    "ts": 1795984279.7700968,
+    "url": "https://sulteng.antaranews.com/berita/402651/kemenkum-sulteng-perkuat-pengawasan-kopi-arabika-dombu-sigi-jaga-kualitas",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 5,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "pengawasan indikasi geografis hukum wilayah hulu."
+    }
+  },
+  "7a284b8adce2ca379659447617b28999de709c90761e85377f681bd043d190cf": {
+    "ts": 1795984279.770108,
+    "url": "https://radartarakan.jawapos.com/bulungan/2611290020/belajar-dari-temanggung-bulungan-bidik-kopi-tembus-pasar-ekspor",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 6,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "studi tiru pemda ke daerah lain untuk pengembangan hulu."
+    }
+  },
+  "f16036e4173750c12ec1760cf9942d2da0329e8d112d6b3d7666bc23662796a6": {
+    "ts": 1795984279.7701192,
+    "url": "https://detik.com/bali/kuliner/d-8775607/seniman-coffee-renon-tempat-ngopi-artistik-dan-nyaman-di-denpasar",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 7,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "ulasan kedai kopi dan tempat nongkrong ritel."
+    }
+  },
+  "0a20b6a9e26ab581c66b3ac80a49ff3844698f663a2ef7ed82eb2e24bd32c60b": {
+    "ts": 1795984279.77013,
+    "url": "https://kotabogor.go.id/berita-detail/4795",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 8,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "kegiatan jalan sehat dan olahraga umum."
+    }
+  },
+  "7284d8dca79145bb003db45bbc4845eec8c49fcaaf7de94fec67a9996b4bf030": {
+    "ts": 1795984279.770141,
+    "url": "https://metrotvnews.com/play/b3JC9ddg-metro-community-belajar-meracik-kopi-di-5758-coffee-lab-bandung",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 9,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "pelatihan kejuruan meracik kopi untuk barista/umum."
+    }
+  },
+  "1c2f46238df256a9a0941d73bbe0d5aae8c8424ae4bbd8d589c6336f14ac6cff": {
+    "ts": 1795984279.7701523,
+    "url": "https://metrotvnews.com/read/kewCWBBW-jaga-mutu-dan-reputasi-kemenkum-awasi-indikasi-geografis-kopi-dombu-sigi",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 10,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "pengawasan indikasi geografis hukum wilayah hulu."
+    }
+  },
+  "93d8823f23ac2224d0134fb1fd447ce3ac93ae75895c2faf84ecb056bdb710c7": {
+    "ts": 1795984279.770164,
+    "url": "https://bogor.viva.co.id/kabar-bogor/8281-ratusan-warga-kebon-kopi-gunungsindur-demo-tolak-relokasi-lapangan-merah-mediasi-dengan-perusahaan-dijadwalkan",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 11,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "berita demonstrasi warga dan penolakan relokasi."
+    }
+  },
+  "f533099bd929c2852cb5b3be55bc4fc654fb45e759d0b5c56ee619af096dfe8c": {
+    "ts": 1795984279.7701762,
+    "url": "https://palopopos.fajar.co.id/2026/11/29/merawat-kebersamaan-lewat-secangkir-kopi-pertemuan-hangat-tokoh-nasional-dan-pimpinan-media-sulsel",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 12,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "pertemuan silaturahmi tokoh dan pimpinan media."
+    }
+  },
+  "9597cf8e73728ef8d4ff36a00c1b404d966e71f9cbb664bd38b201a9a1c9277e": {
+    "ts": 1795984279.7701874,
+    "url": "https://rakyatsulsel.fajar.co.id/2026/11/29/event-festival-kopi-makassar-momentum-kemenkum-sulsel-sebarkan-informasi-layanan-hukum",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 13,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "pameran festival kopi dan layanan hukum umum."
+    }
+  },
+  "9c20270ed0f139541bcb2aeca750556ff2949350595341c05d0650cf9eb51a35": {
+    "ts": 1795984279.7701974,
+    "url": "https://rakyatsulsel.fajar.co.id/2026/11/29/kanwil-kemenkum-sulsel-buka-booth-layanan-ki-di-festival-kopi-makassar-22-warga-berkonsultasi",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 15,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "pameran festival kopi dan layanan kekayaan intelektual."
+    }
+  },
+  "08471eef89600cef7675c02ab3fd6a9131fde0ef1333f12b1637478bf81a7cc6": {
+    "ts": 1795984279.7702086,
+    "url": "https://economy.okezone.com/read/2026/11/29/320/3256935/pemasok-alat-kesehatan-dan-petani-kopi-hadapi-masalah-pembiayaan",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 16,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "kendala pembiayaan sektor riil dan fintech."
+    }
+  },
+  "abfb84ef2e4ff905d18cd1c40b9ef99c9785c697115d36763993e24f0462d48a": {
+    "ts": 1795984279.7702198,
+    "url": "https://masoemuniversity.ac.id/artikel/teknologi-dekafeinasi-kopi-membandingkan-prinsip-pemisahan-kafein-dari-biji-kopi",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 17,
+      "status": "review",
+      "sub_sektor": "Mamin",
+      "alasan": "Riset kampus terkait teknologi pengolahan/hilirisasi komoditas agro."
+    }
+  },
+  "5e7536f03d6f2e5227e4adc2dede597eef46f1d132b0c19d58591b227cb6bc0b": {
+    "ts": 1795984279.7702305,
+    "url": "https://humas.acehtengahkab.go.id/peremajaan-kopi-gayo-bupati-haili-yoga-salurkan-4-juta-bibit-kopi-arabika-gayo-3-untuk-247-kelompok-tani-di-aceh-tengah",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 18,
+      "status": "review",
+      "sub_sektor": "Mamin",
+      "alasan": "Program pemerintah daerah tentang peremajaan dan hilirisasi perkebunan kopi."
+    }
+  },
+  "81a3ebb0587c06351e5fcad643e683985253600343085a16edcb4a81c544355e": {
+    "ts": 1795984279.770241,
+    "url": "https://paudpedia.kemendikdasmen.go.id/pijarbundapaud/beranda-inspirasi/sosialisasi-inovasi-kopi-bunda",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 19,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "sosialisasi inovasi program pendidikan anak usia dini (PAUD)."
+    }
+  },
+  "03413dbb27d1a2ef3f3eba63bb105df7ed0684333723d1d4627dedf62c31f03b": {
+    "ts": 1795984279.7702508,
+    "url": "https://kotabogor.go.id/berita-detail/4796",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 20,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "kegiatan olahraga dan fun walk warga."
+    }
+  },
+  "d1fe5289ff3200b0a5781feeddd47440ed5751bb72a06658a6b0d3b32538989b": {
+    "ts": 1795984279.770261,
+    "url": "https://masoemuniversity.ac.id/artikel/rahasia-kedai-kopi-lokal-bisa-ekspansi-ke-luar-negeri-ternyata-lulusan-teknologi-pangan-yang-jaga-konsistensi-rasanya",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 21,
+      "status": "review",
+      "sub_sektor": "Mamin",
+      "alasan": "Riset atau artikel pendidikan tinggi mengenai teknologi pangan dan hilirisasi produk kopi."
+    }
+  },
+  "5925f9ce8a73dac4d644a6bf8e3bec8764de215a3b67587270dd93a14b0aaa99": {
+    "ts": 1795984279.7702718,
+    "url": "https://bapperida.temanggungkab.go.id/frontend/d_berita/33509",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 22,
+      "status": "review",
+      "sub_sektor": "Mamin",
+      "alasan": "Partisipasi dan program pemerintah daerah terkait pengembangan komoditas kopi lokal."
+    }
+  },
+  "c8d61bc0625ac2ad065563cbe401469693d211c4a439f4b4d539a4cb1e510083": {
+    "ts": 1795984322.1996398,
+    "url": "https://portalberau.online/2026/11/29/koperasi-sawit-swadaya-kutim-didorong-bangun-pabrik-cpo-petani-bidik-nilai-tambah",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "relevan",
+      "sub_sektor": "Sawit/CPO",
+      "alasan": "Berita mendorong koperasi petani sawit membangun pabrik CPO untuk meningkatkan nilai tambah industri pengolahan."
+    }
+  },
+  "8caaf20ee08b716c3bd6083b2eb727219cf6a8cfd923e8b8fdc971b18ca2dff6": {
+    "ts": 1795984401.5967777,
+    "url": "https://money.kompas.com/read/2026/11/29/124800026/amran-tegaskan-tak-ada-uang-negara-mengalir-ke-bisnis-sawit-haji-isam",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "politik praktis"
+    }
+  },
+  "1181eed1743a04fb8f82b3df26522b874e4c845bd1165a2f0c0d096fb3edc45c": {
+    "ts": 1795984401.5967977,
+    "url": "https://money.kompas.com/read/2026/11/29/152600326/amran--haji-isam-tak-punya-lahan-sawit-di-merauke",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "kewajiban lahan/HGU"
+    }
+  },
+  "013bbae929470b79c01bd28e571f97686a0c91289c53986ee8398b5d1ed4a62e": {
+    "ts": 1795984401.5968113,
+    "url": "https://cnnindonesia.com/ekonomi/20261129121050-92-1432866/amran-bantah-kebun-sawit-haji-isam-dapat-bantuan-apbn",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "politik praktis"
+    }
+  },
+  "f0a93176824b8fe5365ada4de71c3c6e3cd4368d6b3a9737dafc433020b588a8": {
+    "ts": 1795984401.5968235,
+    "url": "https://radartarakan.jawapos.com/malinau/2611290006/rencana-sawit-19942-hektare-punan-long-adiu-satu-satunya-desa-yang-menyatakan-penolakan",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 5,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "kewajiban lahan/HGU"
+    }
+  },
+  "1c17bc52789c4fa4407ea95bbed3704d1d635196b35ecd4fd6969d7ce43df137": {
+    "ts": 1795984401.5968354,
+    "url": "https://radarsampit.jawapos.com/metropolis/2611290007/rimbun-sentil-perusahaan-sawit-di-kotim-plasma-dan-csr-dinilai-setengah-hati",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 6,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "kewajiban lahan/HGU"
+    }
+  },
+  "ef18dd83778f2906178c8e6742e278b7727ee12c10fa150bc913e955db760833": {
+    "ts": 1795984401.5968468,
+    "url": "https://kumparan.com/kumparanbisnis/amran-bicara-soal-haji-isam-hingga-cetak-sawah-di-merauke-28fUq5vXpgF",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 7,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "politik praktis"
+    }
+  },
+  "3bc15e49f37a54dd4b5c9dfaf658f6705e66c699c70535a6b37fdeff162335c9": {
+    "ts": 1795984401.5968587,
+    "url": "https://haisawit.co.id/news/detail/direktur-eksekutif-gapki-mukti-sardjono-dorong-satu-data-dan-satu-lembaga-sawit",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 8,
+      "status": "relevan",
+      "sub_sektor": "Sawit/CPO",
+      "alasan": "Pernyataan GAPKI mengenai dorongan satu data dan tata kelola industri sawit nasional."
+    }
+  },
+  "21fbeac55236df5a279721548f0d4d34fdc02cdc5fd3fa62e7c44d4b7dab93bb": {
+    "ts": 1795984401.5968697,
+    "url": "https://tv.kontan.co.id/video/GsbhAUQRBPU",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 10,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "politik praktis"
+    }
+  },
+  "2248031fb6f7f16334c51ae28ed43df574078c168c992dd59a98ee1e24d64398": {
+    "ts": 1795984401.5968816,
+    "url": "https://suarausu.or.id/inovasi-kemasan-dari-limbah-sawit-bawa-tim-usu-raih-medali-pimnas",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 11,
+      "status": "review",
+      "sub_sektor": "Sawit/CPO",
+      "alasan": "Riset kampus dan inovasi mahasiswa terkait pemanfaatan limbah sawit untuk kemasan."
+    }
+  },
+  "a615ae851c73303f8c8b5ba2e5d1f0fa8433ab0dd6c8a59fe04853ac71f25a22": {
+    "ts": 1795984401.5968935,
+    "url": "https://gapki.id/news/2026/11/29/joko-supriyono-kemitraan-petani-perusahaan-kepercayaan",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 12,
+      "status": "review",
+      "sub_sektor": "Sawit/CPO",
+      "alasan": "Pembahasan kemitraan petani dan perusahaan serta dinamika kebun plasma sawit."
+    }
+  },
+  "ec006eb1905f84041b8b2a5f4a2c240fc4b5b1cbb8890dc3431a7766e49206b0": {
+    "ts": 1795984421.996313,
+    "url": "https://digilib.ulm.ac.id/archive/digital/detailed.php?code=49591",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "review",
+      "sub_sektor": "Sawit/CPO",
+      "alasan": "Riset kampus terkait inovasi dan perancangan pabrik pengolahan limbah POME sawit."
+    }
+  },
+  "4dcff8dfeda6a103a66b20090c8fb9428d4024209aed0dd57ca45a12aaa29f57": {
+    "ts": 1795984421.9963365,
+    "url": "https://kaltimtoday.co/utak-atik-citra-hijau-limbah-cair-sawit",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "review",
+      "sub_sektor": "Sawit/CPO",
+      "alasan": "Artikel tentang pengelolaan limbah cair sawit (POME), energi, dan isu lingkungan dari pabrik sawit."
+    }
+  },
+  "cf2542a66ff8d5c99d20d67aa80a17a76b88a611801322a276ac4208090a8d46": {
+    "ts": 1795984501.784914,
+    "url": "https://nasional.kompas.com/read/2026/11/29/11422021/dpr-dorong-peningkatan-produksi-jagung-untuk-penuhi-kebutuhan-industri-pakan",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "relevan",
+      "sub_sektor": "Mamin",
+      "alasan": "DPR menyoroti ketersediaan bahan baku jagung untuk industri pakan ternak nasional."
+    }
+  },
+  "27052f3b8f7086c0282709fd67928fdc9302fb819da9ebfd9ddb4365bf51b207": {
+    "ts": 1795984501.7849336,
+    "url": "https://inews.id/regional/lampung/anggota-komisi-vii-bambang-soekartono-soroti-krisis-pasokan-jagung-pakan-ternak",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "relevan",
+      "sub_sektor": "Mamin",
+      "alasan": "Sorotan pasokan bahan baku jagung untuk industri pakan ternak nasional."
+    }
+  },
+  "5339d7d528757ecb8f944696cf30cf049712048d027c0509ad9736b0568c01b0": {
+    "ts": 1795984501.7849467,
+    "url": "https://kumparan.com/kumparannews/bambang-haryo-soroti-pasokan-jagung-untuk-kebutuhan-pakan-unggas-28fP36qMWD9",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "relevan",
+      "sub_sektor": "Mamin",
+      "alasan": "Pembahasan ketersediaan bahan baku jagung bagi industri pakan ternak nasional."
+    }
+  },
+  "520368eb2f07049fe48a3fa0307abeb16f822609a364fdf8113b701cc5a75aed": {
+    "ts": 1795984501.7849586,
+    "url": "https://daerah.sindonews.com/read/1777555/174/bambang-haryo-soroti-pasokan-jagung-untuk-kebutuhan-pakan-unggas-1795932691",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "status": "relevan",
+      "sub_sektor": "Mamin",
+      "alasan": "Sorotan ketersediaan bahan baku jagung untuk industri pakan ternak."
+    }
+  },
+  "c23d4b181057780abaf4f8f633a26fe8e83c903eeabcdd123fa956d4682b9873": {
+    "ts": 1795984501.78497,
+    "url": "https://jatim.antaranews.com/amp/berita/1125047/nacc-datangkan-1100-sapi-perah-ke-probolinggo",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 5,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "peternakan hulu murni impor sapi perah tanpa kaitan industri pengolahan"
+    }
+  },
+  "2a394fd21a997345366e13b7f470e4b351358ccb8548ddfe606468f07e369f70": {
+    "ts": 1795984501.7849824,
+    "url": "https://mojokerto.disway.id/amp/10578/68-mahasiswa-dari-27-negara-belajar-inovasi-peternakan-mandiri-di-desa-suco-jember",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 6,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "kegiatan mahasiswa internasional dan pengembangan pertanian terpadu di desa"
+    }
+  },
+  "4d006bdb28fc30ef1213294cf2b5c22afb8a0e79f7983494ffccda5bbe2b2c19": {
+    "ts": 1795984501.784994,
+    "url": "https://rekrutmencpns.id/formasi/jurusan/s-1-nutrisi-dan-teknologi-pakan-ternak",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 7,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "pelatihan, sertifikasi profesi, karier, atau kompetensi individu"
+    }
+  },
+  "6b61e098598f3e444d38f8716513f97b32823a7dc6cd317fa4812d9d4c75c830": {
+    "ts": 1795984501.785005,
+    "url": "https://rekrutmencpns.id/formasi/jurusan/s-1-produksi-dan-teknologi-pakan-ternak",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 8,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "pelatihan, sertifikasi profesi, karier, atau kompetensi individu"
+    }
+  },
+  "d59969fdf1c7149c9798c3ea14d43ecf5042c627eecd94af799d50591cc3c2cf": {
+    "ts": 1795984501.7850168,
+    "url": "https://rbtv.disway.id/amp/120067/peluang-usaha-budidaya-ulat-maggot-untuk-pakan-ternak-modal-kecil-hasilnya-cukup-lumayan",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 9,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "tips produk, how-to, atau peluang usaha budidaya hulu"
+    }
+  },
+  "779a228b6004f68e98a6572abfd00efeb46829ac5cfc69816733e00b315c0f54": {
+    "ts": 1795984501.785028,
+    "url": "https://terpusat.com/d/per-500-gram-pollard-gandum-cap-angsa-pakan-ternak-sapi-kambing-domba-ayam-itik",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 10,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "halaman promosi, jualan, atau e-commerce produk eceran"
+    }
+  },
+  "ecbc40d8cfeb6c40048d5968973ecdba3ddb99596474b3ab82a90557f7766ade": {
+    "ts": 1795984501.7850397,
+    "url": "https://azzia.id/books/sorgum-sebagai-sumber-pakan-ternak:-karakteristik,-budidaya,-dan-pemanfaatannya",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 11,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "tips produk, how-to, atau publikasi buku panduan budidaya"
+    }
+  },
+  "fc156d88df72f1b5936494c28a4dce7c6eb363a8c83abeafe4772f81898968d0": {
+    "ts": 1795984501.7850509,
+    "url": "https://tv.sinpo.id/detail/pakan-ternak-dari-limbah-pertanian-di-zimbabwe",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 12,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "aktivitas petani hulu murni dalam mengolah limbah pertanian"
+    }
+  },
+  "5be6a1dbdb27eeb633a98380a77d6d91b9028ec53ff6acbbdb327a8133ba0bcd": {
+    "ts": 1795984501.7850616,
+    "url": "https://terpusat.com/d/pollard-gandum-cap-angsa-50kg-pakan-ternak-unggas-ruminansia-kualitas-protein-ti",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 13,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "halaman promosi, jualan, atau e-commerce produk eceran"
+    }
+  },
+  "5589c8f6e26b0aab65d37cdac093117b6d17fdf951686088d2c9113494d4046b": {
+    "ts": 1795984501.785073,
+    "url": "https://unej.ac.id/blog/2026/11/29/68-mahasiswa-dari-27-negara-turun-ke-desa-suco-unej-dorong-inovasi-peternakan-mandiri",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 14,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "kegiatan mahasiswa dan kolaborasi pengembangan desa"
+    }
+  },
+  "72850c390db22bba3f2c5e2e771ca9c7158b467dcb5898077b1e7d80d66fdf1a": {
+    "ts": 1795984516.5117054,
+    "url": "https://money.kompas.com/read/2026/11/29/101000226/dari-sawit-hingga-nikel-ini-peta-industri-unggulan-daerah-menurut-bi?page=all",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "relevan",
+      "sub_sektor": "Sawit/CPO",
+      "alasan": "Berita membahas peta industri unggulan daerah termasuk sawit sebagai komoditas sektor agro."
+    }
+  },
+  "71f569efd84e66dd670832998b387ab0097a6e0f5ba15587a04ad168e315c592": {
+    "ts": 1795984546.1263626,
+    "url": "https://centralbatam.co.id/program-b50-konsumsi-sawit-domestik",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "relevan",
+      "sub_sektor": "Biodiesel/B50",
+      "alasan": "Berita mengenai kebijakan B50 yang berdampak langsung pada pasokan dan konsumsi industri kelapa sawit nasional."
+    }
+  },
+  "8798090c11ffd4e2ecee99437a58e878632274494e36d6e030565c19b886e190": {
+    "ts": 1795984731.9628944,
+    "url": "https://kakinews.id/penyidikan-cukai-djarum-membesar-kerugian-negara-triliunan-rupiah-dan-isu-saham-bca-haji-isam-mengemuka",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "review",
+      "sub_sektor": "Hasil Tembakau",
+      "alasan": "Berita terkait penyidikan cukai hasil tembakau yang melibatkan perusahaan industri rokok besar, memerlukan peninjauan manual."
+    }
+  },
+  "304172d6f18ec7f362a3ff2b4802921711c766499aec20adf49c1c2387a991b5": {
+    "ts": 1795984744.7206714,
+    "url": "https://sawitbaik.id/news/13285/instiper-dorong-kolaborasi-lintas-sektor-untuk-perkuat-ekosistem-kakao-nasional",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "review",
+      "sub_sektor": "Kakao",
+      "alasan": "Berita tentang kolaborasi lintas sektor dan penguatan ekosistem kakao nasional."
+    }
+  },
+  "4c9430bf041d445b44cc9c047f42b2adb78c67a833a7f89f25095ce0ceec2a2b": {
+    "ts": 1795984744.7206945,
+    "url": "https://sawitbaik.id/news/13286/prancis-perkuat-kerja-sama-dengan-indonesia-lewat-sekolah-kakao-nusantara",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "relevan",
+      "sub_sektor": "Kakao",
+      "alasan": "Kerja sama internasional dan pelatihan untuk peningkatan daya saing industri kakao."
+    }
+  },
+  "ff2d911d6d02980eceb7cf152c0303a2d2cd34f90d4e1c930956ff40726e9910": {
+    "ts": 1795984744.720708,
+    "url": "https://sawitbaik.id/news/13287/bappenas-soroti-produktivitas-petani--sekolah-kakao-nusantara-diharapkan-jadi-solusi",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "status": "review",
+      "sub_sektor": "Kakao",
+      "alasan": "Sorotan Bappenas terhadap produktivitas petani dan solusi pengembangan industri kakao."
+    }
+  },
+  "f4fc23390ddccdd30f2c97717236474ae0006deb7423372cf011d471a46b3679": {
+    "ts": 1795984744.7207212,
+    "url": "https://infosawit.com/2026/11/29/bappenas-sekolah-kakao-nusantara-perkuat-produktivitas-petani-dan-daya-saing-industri-kakao-nasional",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 5,
+      "status": "relevan",
+      "sub_sektor": "Kakao",
+      "alasan": "Pernyataan Bappenas mengenai penguatan produktivitas dan daya saing industri kakao nasional."
+    }
+  },
+  "ca231fb1f5c5c7099e04ba4b21cf67b5971d839661998a8d3ad5943ac8b10a08": {
+    "ts": 1795984813.2397149,
+    "url": "https://demokratis.co.id/nacc-kirim-1100-sapi-perah-ke-probolinggo-dukung-industri-susu",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "relevan",
+      "sub_sektor": "Susu",
+      "alasan": "Berita terkait pasokan bahan baku sapi perah untuk mendukung industri pengolahan susu nasional."
+    }
+  },
+  "8a0947b85db003858f11ced19e4862941c3acf815388a0917a27c2338bc34206": {
+    "ts": 1795984813.239733,
+    "url": "https://pelitanusantara.com/indonesia-datangkan-1-100-sapi-perah-dari-australia-untuk-genjot-produksi-susu-nasional",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "relevan",
+      "sub_sektor": "Susu",
+      "alasan": "Berita terkait upaya pemerintah dan industri dalam mendatangkan sapi perah untuk menggenjot produksi susu nasional."
+    }
+  },
+  "99542f72285c6be7537cffeace9157b095b81b6eab27552e6550e8fa035d5cc1": {
+    "ts": 1795984856.2144494,
+    "url": "https://mediawarta.com/28/11/2026/industri-kopi-kian-berkembang-munafri-barista-dan-anak-muda-jadi-penggerak-ekonomi-kreatif",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "ritel dan konsumsi: gerai kopi, kafe, atau warung kopi eceran"
+    }
+  },
+  "d5159902ec25182121f16d11f34702d5507a27d4e79bbd376ec30dc3b7fb704e": {
+    "ts": 1795984856.214468,
+    "url": "https://pluz.id/2026/11/29/munafri-arifuddin-ingin-industri-kopi-makassar-jadi-ladang-kreativitas-dan-bisnis-anak-muda",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 5,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "ritel dan konsumsi: gerai kopi, kafe, atau warung kopi eceran"
+    }
+  },
+  "2c84f5d68ea8c661dcdf31e379bd0bc1a3c086922b91a11e22cf2ce08b4ed354": {
+    "ts": 1795984856.2144816,
+    "url": "https://linisiar.id/industri-kopi-makassar-tumbuh-pesat-barista-muda-jadi-penggerak-ekonomi",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 6,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "ritel dan konsumsi: gerai kopi, kafe, atau warung kopi eceran"
+    }
+  },
+  "07f46bdcdfce89c3544047209689b0a3eaefa4cb311a44e4fbce1ee6ce925944": {
+    "ts": 1795984856.214494,
+    "url": "https://lutimterkini.com/munafri-dorong-anak-muda-makassar-garap-bisnis-kopi",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 7,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "ritel dan konsumsi: gerai kopi, kafe, atau warung kopi eceran"
+    }
+  },
+  "5eba6e400765b97f4effa84b79669042f6c4c82399c9c361db166234646efbdc": {
+    "ts": 1795984912.229826,
+    "url": "https://sawitsetara.co/artikel/Berita/menghapus-stigma-sawit-dalam-kawasan-hutan-untuk-melindungi-masa-depan-petani-sawit",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "review",
+      "sub_sektor": "Sawit/CPO",
+      "alasan": "Berita mengenai persoalan kawasan hutan dan perlindungan petani sawit masuk dalam kategori review terkait tata kelola hulu sawit."
+    }
+  },
+  "dc0c18dad963cfff3b636aabfc267a43208695285a56352894918b00295463a1": {
+    "ts": 1795984997.9633653,
+    "url": "https://idntimes.com/news/indonesia/dpr-soroti-pasokan-jagung-02-5kbmp-m6lzhk",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "status": "relevan",
+      "sub_sektor": "Mamin",
+      "alasan": "Membahas pasokan bahan baku jagung untuk mendukung kebutuhan industri pakan ternak nasional."
+    }
+  },
+  "32f45e621d172a85ff9a10ba0f3bd120383a87ebdca266348d11f3b497b9cdf4": {
+    "ts": 1795984997.9633844,
+    "url": "https://sudutpandang.id/bambang-haryo-dorong-optimalisasi-produksi-jagung-untuk-penuhi-kebutuhan-industri-pakan",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 5,
+      "status": "relevan",
+      "sub_sektor": "Mamin",
+      "alasan": "Mendorong optimalisasi produksi jagung nasional untuk memenuhi pasokan industri pakan."
+    }
+  },
+  "33b219236ab96c389a0c733c1e833e3b8289739888a07fead696f2000eab7805": {
+    "ts": 1795984997.96341,
+    "url": "https://inews.id/playlists/anggota-komisi-vii-bambang-soekartono-soroti-krisis-pasokan-jagung-pakan-ternak",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 7,
+      "status": "relevan",
+      "sub_sektor": "Mamin",
+      "alasan": "Menyoroti krisis pasokan bahan baku jagung bagi kebutuhan industri pakan ternak nasional."
+    }
+  },
+  "3d7542494ffef5351343ea607baa1b4f8749d506433877cd9d510988cdfb3e2d": {
+    "ts": 1795985265.4256053,
+    "url": "https://gapki.id/news/2026/11/29/gapki-skema-cegah-jual-beli-kebun-plasma",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "label": "BUKAN_HILIR",
+      "alasan": "Berita berfokus pada hulu perkebunan kelapa sawit dan manajemen kebun plasma tingkat petani."
+    }
+  },
+  "b9441c79e0117389bdbc2bb73643f4160ffabdb624d928ce7aa8a5f220c4b1c6": {
+    "ts": 1795985265.4256332,
+    "url": "https://masoemuniversity.ac.id/artikel/mengubah-sorgum-singkong-dan-sagu-menjadi-produk-pangan-premium-berdaya-saing-ekspor-strategi-hilirisasi-yang-diajarkan-di-jurusan-teknologi-pangan",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "label": "BUKAN_HILIR",
+      "alasan": "Merupakan artikel edukasi/kampus mengenai strategi hilirisasi pangan secara umum tanpa keterkaitan langsung dengan industri manufaktur menengah-besar."
+    }
+  },
+  "6a57eba136357f258ab653e947ecbe8dac26bb49fc71b17787b4f49ccea26e2b": {
+    "ts": 1795985265.4256542,
+    "url": "https://gorontalo.antaranews.com/berita/438755/pemkab-gorontalo-utara-salurkan-bantuan-bibit-rumput-laut-tahap-dua",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "label": "BUKAN_HILIR",
+      "alasan": "Berita ini membahas bantuan bibit hulu perikanan budidaya untuk kelompok tani."
+    }
+  },
+  "885561ae9c83da39c64055c2b07fceac4450104d77d0b33c5cee20a2afc3e09d": {
+    "ts": 1795985265.425675,
+    "url": "https://masoemuniversity.ac.id/artikel/dari-laboratorium-ke-meja-makan-modern-mengupas-tuntas-peran-strategis-ahli-teknologi-pangan-dalam-mengembangkan-pangan-berbasis-sel-dan-protein-alternatif",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 5,
+      "label": "BUKAN_HILIR",
+      "alasan": "Merupakan artikel opini atau materi edukasi kampus terkait teknologi pangan dan protein alternatif."
+    }
+  },
+  "d80fdb79ecd4d86eebb7d07082e0b589a18e0c12d09218f91c41f97c63916697": {
+    "ts": 1795985265.4256942,
+    "url": "https://masoemuniversity.ac.id/berita/manajemen-alergen-dalam-pergantian-produk-verifikasi-pembersihan-sebelum-produksi-berikutnya",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 6,
+      "label": "BUKAN_HILIR",
+      "alasan": "Merupakan artikel panduan teknis/akademis mengenai manajemen alergen pergantian produk di industri."
+    }
+  },
+  "8e367e77b2ae2658b106dbf6f3eab60000818f3a1d5987191fa49aa67f9e3a36": {
+    "ts": 1795985265.425713,
+    "url": "https://metrotvnews.com/read/kj2Cm7er-mengangkat-nilai-tambah-nilam-banda-aceh-targetkan-jadi-kota-parfum-2028",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 7,
+      "label": "HILIR",
+      "alasan": "Berfokus pada pengembangan industri pengolahan minyak nilam menjadi produk parfum bernilai tambah di daerah."
+    }
+  },
+  "7c64970789ac4786be138c1efe80c7f49213b68a0eb30cef72f85cba7eaaa0e0": {
+    "ts": 1795985265.42573,
+    "url": "https://daerah.sindonews.com/read/1777447/174/banda-aceh-targetkan-jadi-kota-parfum-di-2028-1795907467/11",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 8,
+      "label": "HILIR",
+      "alasan": "Membahas hilirisasi bahan baku nilam agar diolah menjadi produk bernilai tambah di daerah asalnya."
+    }
+  },
+  "80a69dfba91a148463ac73a9dd26f9bd75c8dcc1a2e72db7cb85b5f184bb89d7": {
+    "ts": 1795985265.4257507,
+    "url": "https://masoemuniversity.ac.id/artikel/gak-lagi-jual-bahan-mentah-begini-cara-lulusan-agribisnis-sulap-rempah-nusantara-jadi-cuan-berlipat-ganda",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 9,
+      "label": "BUKAN_HILIR",
+      "alasan": "Merupakan artikel motivasi/edukasi lulusan agribisnis mengenai pengolahan rempah."
+    }
+  },
+  "99db5978e88ce903b608a5544efebfc38cb8e93807c9c08403d1de78ce0e0ae7": {
+    "ts": 1795985265.4257684,
+    "url": "https://masoemuniversity.ac.id/artikel/dari-limbah-kulit-buah-menjadi-bahan-pengawet-alami-bernilai-tinggi-riset-inovatif-mahasiswa-teknologi-pangan-yang-menarik-perhatian-industri-global",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 10,
+      "label": "BUKAN_HILIR",
+      "alasan": "Merupakan berita riset inovasi mahasiswa tingkat kampus mengenai pemanfaatan limbah."
+    }
+  },
+  "073f62bf1632e46e9f84aa69542df283f2f86dd259fa4befb454f78f233fef5e": {
+    "ts": 1795985265.425787,
+    "url": "https://agricom.id/2026/2315/kakao/prancis-dukung-sekolah-kakao-nusantara-di-instiper-siapkan-sdm-dan-perkuat-industri-kakao-indonesia",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 11,
+      "label": "HILIR",
+      "alasan": "Membahas kerja sama internasional penguatan SDM dan industri pengolahan kakao melalui Sekolah Kakao Nusantara."
+    }
+  },
+  "bee7092dea117eb389d5fc077594ea469b22deea841fbcab749cd87823da53b5": {
+    "ts": 1795985265.4258044,
+    "url": "https://masoemuniversity.ac.id/artikel/harga-kopi-dan-kakao-lokal-lagi-tembus-rekor-dunia-ini-peluang-emas-lulusan-agribisnis-kuasai-pasar-ekspor",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 12,
+      "label": "BUKAN_HILIR",
+      "alasan": "Merupakan artikel edukasi/opini bagi lulusan agribisnis terkait tren harga komoditas perkebunan."
+    }
+  },
+  "f7c5f29f284f09f2b6c280d740c1238ae4867dd0ae86c60effefc4766cd63568": {
+    "ts": 1795985265.4258218,
+    "url": "https://agricom.id/2026/2310/berita/transformasi-pertanian-modern-mentan-amran-berbuah-hasil-produksi-meningkat-petani-semakin-untung",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 13,
+      "label": "BUKAN_HILIR",
+      "alasan": "Berfokus pada modernisasi pertanian hulu dan peningkatan produktivitas gabah kering panen oleh Kementerian Pertanian."
+    }
+  },
+  "2c6868c8a72c04e5ed87ece7a0c5f873329912c6f67079897ed403d02d2010ec": {
+    "ts": 1795985265.4258382,
+    "url": "https://bumisultra.com/news/read/13347-inovasi-teknologi-perkebunan-kakao-menuju-desa-mandiri",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 14,
+      "label": "BUKAN_HILIR",
+      "alasan": "Meskipun menyebut hilirisasi, artikel ini adalah opini/wacana umum mengenai pembangunan perkebunan kakao dan inovasi teknologi hulu."
+    }
+  },
+  "1352e624f8044ed660d42ff8746db414f09feed443bbff222c5b21e552957845": {
+    "ts": 1795985265.4258544,
+    "url": "https://nusabali.com/berita/237644/pusat-gelontor-550000-bibit-kopi-dan-kakao-sasar-38-kelompok-tani-di-tabanan",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 15,
+      "label": "BUKAN_HILIR",
+      "alasan": "Berita ini membahas penyaluran bibit tanaman hulu perkebunan untuk kelompok tani."
+    }
+  },
+  "53fa04f15edc0b7db6996a8cdf99902c554f8a725348d8cdeb894462368841a7": {
+    "ts": 1795985265.4258704,
+    "url": "https://news.harianjogja.com/r-1280787/oecd-usul-ppn-12-dan-cukai-rokok-naik-ini-respons-suahasil",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 16,
+      "label": "HILIR",
+      "alasan": "Membahas kebijakan fiskal pemerintah (cukai rokok) yang berdampak langsung pada sektor industri hasil tembakau."
+    }
+  },
+  "83491a5b37d4748647e1a814905fef5f883847615dbbc429291c6f8813a56847": {
+    "ts": 1795985268.5732336,
+    "url": "https://pelitanusantara.com/cukai-mbdk-semester-ii-2027-target-rp17-triliun",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 17,
+      "label": "HILIR",
+      "alasan": "Berita membahas dampak cukai MBDK terhadap lini produksi industri makanan dan minuman."
+    }
+  },
+  "3b802fea5a776a918d4d5c72eb8fb2d23fa8cfedbaeb3b61df7568abcbf69139": {
+    "ts": 1795985268.5732594,
+    "url": "https://masoemuniversity.ac.id/artikel/pengolahan-konsentrat-teh-mengendalikan-kekeruhan-dan-pembentukan-endapan-saat-pengenceran",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 18,
+      "label": "HILIR",
+      "alasan": "Membahas proses pengolahan konsentrat teh untuk skala industri minuman."
+    }
+  },
+  "bcf9935b4accea49534aea5b6c4c52cde40c7bd5e9b1d45ed971b4ef496ae33d": {
+    "ts": 1795985268.5732806,
+    "url": "https://money.kompas.com/read/2026/11/29/212000626/indonesia-masih-impor-80-persen-susu-1.100-sapi-perah-didatangkan-dari",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 19,
+      "label": "HILIR",
+      "alasan": "Meskipun terkait impor sapi, konteks utamanya adalah untuk penguatan produksi susu industri pengolahan dalam negeri."
+    }
+  },
+  "cb8e89a574d125b6c437ed5269180adc4e37e39c2b469fe6775be468539d2cf3": {
+    "ts": 1795985268.5732992,
+    "url": "https://batampos.jawapos.com/ekbis/2611290017/indonesia-perkuat-produksi-susu-lewat-impor-sapi",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 20,
+      "label": "HILIR",
+      "alasan": "Berfokus pada pemenuhan pasokan bahan baku industri pengolahan susu nasional."
+    }
+  },
+  "c7308f6925a4e45c2aa838f7f342862746bc8b4397017b4e418b291591316a89": {
+    "ts": 1795985268.5733182,
+    "url": "https://inews.id/news/nasional/1100-sapi-perah-australia-tiba-di-indonesia-tingkatkan-produksi-susu-nasional",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 21,
+      "label": "HILIR",
+      "alasan": "Membahas kedatangan sapi perah untuk mendukung pasokan bahan baku industri susu nasional."
+    }
+  },
+  "1b5095eefe9d26905f7562f81961e6da2ed3311e12183b8c6f59ff303ff7359b": {
+    "ts": 1795985268.5733366,
+    "url": "https://radarbonang.jawapos.com/nasional/2611290013/80-persen-kebutuhan-susu-dalam-negeri-masih-impor-ribuan-sapi-perah-australia-mulai-didatangkan",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 22,
+      "label": "HILIR",
+      "alasan": "Membahas pemenuhan bahan baku industri pengolahan susu dalam negeri."
+    }
+  },
+  "ebfb5b71a67caa62cfeb2c1393470618810519f59cb9558e16f926a947e9807d": {
+    "ts": 1795985268.5733755,
+    "url": "https://jawapos.com/ekonomi/2611290155/kembangkan-produksi-susu-nasional-indonesia-datangkan-1100-sapi-perah-dari-australia?page=all",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 23,
+      "label": "HILIR",
+      "alasan": "Fokus pada peningkatan produksi susu nasional untuk pasokan industri pengolahan."
+    }
+  },
+  "df94b1ee7571f574723a0913c783d6f2059014cb9e60d579d24ca0bc2c0a9540": {
+    "ts": 1795985268.5734131,
+    "url": "https://radarsampit.jawapos.com/nasional/2611290010/genjot-produksi-susu-nasional-ri-boyong-1100-sapi-australia",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 24,
+      "label": "HILIR",
+      "alasan": "Membahas impor sapi perah untuk mendukung pasokan bahan baku industri susu dalam negeri."
+    }
+  },
+  "0bef40fb9d187cd2a4a8d98ada562e3dd6da60ccf768b74745d8b46d9297daa1": {
+    "ts": 1795985268.5734327,
+    "url": "https://metrotvnews.com/read/kELCy7Yj-begini-cara-industri-amdk-jaga-daya-saing",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 25,
+      "label": "HILIR",
+      "alasan": "Secara spesifik membahas strategi dan teknologi produksi industri AMDK untuk menjaga daya saing."
+    }
+  },
+  "c829f48bf263a6d5a1ae3158fa0c0009482003c545586bad0a0288c2e4258789": {
+    "ts": 1795985268.5734513,
+    "url": "https://masoemuniversity.ac.id/artikel/teknologi-dekafeinasi-kopi-membandingkan-prinsip-pemisahan-kafein-dari-biji-kopi",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 26,
+      "label": "HILIR",
+      "alasan": "Membahas teknologi pengolahan/dekafeinasi kopi di tingkat industri."
+    }
+  },
+  "7d2595a9be30a75cc1157ddd7cffd7da478e8eed248adfc13761163f93b2ee1c": {
+    "ts": 1795985268.5734704,
+    "url": "https://humas.acehtengahkab.go.id/peremajaan-kopi-gayo-bupati-haili-yoga-salurkan-4-juta-bibit-kopi-arabika-gayo-3-untuk-247-kelompok-tani-di-aceh-tengah",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 27,
+      "label": "BUKAN_HILIR",
+      "alasan": "Berita berkaitan dengan hulu pertanian/perkebunan berupa penyaluran bibit kopi kepada petani."
+    }
+  },
+  "641f14ae32b5263a206194797766210302060050e9b212a3da7f55862fc1a487": {
+    "ts": 1795985268.5734897,
+    "url": "https://masoemuniversity.ac.id/artikel/rahasia-kedai-kopi-lokal-bisa-ekspansi-ke-luar-negeri-ternyata-lulusan-teknologi-pangan-yang-jaga-konsistensi-rasanya",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 28,
+      "label": "HILIR",
+      "alasan": "Membahas hilirisasi dan standar kualitas produk olahan kopi lokal untuk ekspansi."
+    }
+  },
+  "f7dd5fad0764346f5ae04094928564394e5ce1325d5b381299f3556881334955": {
+    "ts": 1795985268.5735068,
+    "url": "https://bapperida.temanggungkab.go.id/frontend/d_berita/33509",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 29,
+      "label": "BUKAN_HILIR",
+      "alasan": "Merupakan liputan festival dan promosi komoditas daerah tingkat kabupaten."
+    }
+  },
+  "1a9375a8c7d9493f68ed49c1db57c7b68c76c7c5e14d072523bc075a4e95f3c7": {
+    "ts": 1795985268.573524,
+    "url": "https://portalberau.online/2026/11/29/koperasi-sawit-swadaya-kutim-didorong-bangun-pabrik-cpo-petani-bidik-nilai-tambah",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 30,
+      "label": "HILIR",
+      "alasan": "Mendorong koperasi petani sawit untuk membangun pabrik pengolahan CPO (hilirisasi)."
+    }
+  },
+  "9abff7bd3d25f02818c4d273eabe6c9b7358ca7854fbff40272b97ce62279e87": {
+    "ts": 1795985268.5735402,
+    "url": "https://haisawit.co.id/news/detail/direktur-eksekutif-gapki-mukti-sardjono-dorong-satu-data-dan-satu-lembaga-sawit",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 31,
+      "label": "HILIR",
+      "alasan": "Memuat pernyataan resmi asosiasi industri GAPKI terkait tata kelola dan regulasi industri sawit."
+    }
+  },
+  "14a3ee74de53ae8feda64fdad0bbedcea15a004253af62bee9e77bb35fcbc01f": {
+    "ts": 1795985271.9300907,
+    "url": "https://gapki.id/news/2026/11/29/joko-supriyono-kemitraan-petani-perusahaan-kepercayaan",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 33,
+      "label": "BUKAN_HILIR",
+      "alasan": "Berita membahas kemitraan hulu perkebunan sawit dan petani serta dinamika kebun plasma."
+    }
+  },
+  "94d8714354722ce6122ba8bbd779261d45a1753f7a348cc72b00b6dea9dd06bc": {
+    "ts": 1795985271.9301357,
+    "url": "https://digilib.ulm.ac.id/archive/digital/detailed.php?code=49591",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 34,
+      "label": "BUKAN_HILIR",
+      "alasan": "Merupakan arsip pra-rancangan pabrik akademis/tugas akhir mahasiswa universitas."
+    }
+  },
+  "38c91d48462a17f02513802a72a9715e37b340ce6cdd6cd70beed6d8c6556770": {
+    "ts": 1795985271.930162,
+    "url": "https://kaltimtoday.co/utak-atik-citra-hijau-limbah-cair-sawit",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 35,
+      "label": "HILIR",
+      "alasan": "Membahas pengolahan limbah cair sawit (POME) menjadi biogas dan listrik oleh perusahaan industri."
+    }
+  },
+  "73225a4cf465ea471896011ed974e5f28745a8768f23b3970b358ed874703de2": {
+    "ts": 1795985271.9301822,
+    "url": "https://nasional.kompas.com/read/2026/11/29/11422021/dpr-dorong-peningkatan-produksi-jagung-untuk-penuhi-kebutuhan-industri-pakan",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 36,
+      "label": "HILIR",
+      "alasan": "Membahas pasokan bahan baku jagung untuk kebutuhan industri pakan ternak nasional serta kunjungan ke pabrik pakan."
+    }
+  },
+  "988cf844efd12da0619ac9a48d04fad6a380c5e8b7b49d98c79a8aaed8cab2fd": {
+    "ts": 1795985271.9302027,
+    "url": "https://inews.id/playlists/anggota-komisi-vii-bambang-soekartono-soroti-krisis-pasokan-jagung-pakan-ternak",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 37,
+      "label": "HILIR",
+      "alasan": "Membahas kesiapan pasokan bahan baku jagung untuk memenuhi kebutuhan industri pakan ternak nasional."
+    }
+  },
+  "706ea8f25f4759df99c553fbe0ab93f3cf78622745c9ba3e242852b0c3eefa66": {
+    "ts": 1795985271.930222,
+    "url": "https://kumparan.com/kumparannews/bambang-haryo-soroti-pasokan-jagung-untuk-kebutuhan-pakan-unggas-28fP36qMWD9",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 38,
+      "label": "HILIR",
+      "alasan": "Membahas ketersediaan bahan baku jagung untuk memenuhi kebutuhan industri pakan ternak nasional."
+    }
+  },
+  "70a9f8b8b10e52b596e1348cd15180e7e8f5648d750ca02fbfbd218a6a17d845": {
+    "ts": 1795985271.930242,
+    "url": "https://daerah.sindonews.com/read/1777555/174/bambang-haryo-soroti-pasokan-jagung-untuk-kebutuhan-pakan-unggas-1795932691",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 39,
+      "label": "HILIR",
+      "alasan": "Membahas ketersediaan bahan baku jagung untuk memenuhi kebutuhan industri pakan ternak nasional."
+    }
+  },
+  "99f59da27f15ebbe83f6c7d504093cffb692f4d82ec073ffadb242fa25ca7fd4": {
+    "ts": 1795985271.9302692,
+    "url": "https://money.kompas.com/read/2026/11/29/101000226/dari-sawit-hingga-nikel-ini-peta-industri-unggulan-daerah-menurut-bi?page=all",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 40,
+      "label": "BUKAN_HILIR",
+      "alasan": "Berita makro ekonomi umum mengenai peta industri unggulan daerah oleh Bank Indonesia secara luas."
+    }
+  },
+  "fe3d6db58a4175088ca2426671008fb366b0a04e270bfd539ef6a13a8e90c776": {
+    "ts": 1795985271.9302924,
+    "url": "https://centralbatam.co.id/program-b50-konsumsi-sawit-domestik",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 41,
+      "label": "HILIR",
+      "alasan": "Membahas kebijakan program biodiesel B50 yang berdampak besar terhadap konsumsi dan industri sawit domestik."
+    }
+  },
+  "e38ed34f1d21cca8376b6123aea2cbb1d34072f5466be5d968d15c5bf9778be5": {
+    "ts": 1795985271.9303114,
+    "url": "https://kakinews.id/penyidikan-cukai-djarum-membesar-kerugian-negara-triliunan-rupiah-dan-isu-saham-bca-haji-isam-mengemuka",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 42,
+      "label": "HILIR",
+      "alasan": "Membahas penyidikan kasus cukai hasil tembakau yang melibatkan perusahaan rokok besar PT Djarum."
+    }
+  },
+  "3a163d0a664103883fb9f83bd31cd7faaa18f6e2dc0d082576632850741b3d17": {
+    "ts": 1795985271.9303303,
+    "url": "https://sawitbaik.id/news/13285/instiper-dorong-kolaborasi-lintas-sektor-untuk-perkuat-ekosistem-kakao-nasional",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 43,
+      "label": "BUKAN_HILIR",
+      "alasan": "Lebih berfokus pada pendidikan hulu pertanian, peningkatan produksi, dan sekolah petani kakao."
+    }
+  },
+  "e634ffaf68ef33891ddd5e3cfb7143d847dfbe6265030b31d0a71a636365df9c": {
+    "ts": 1795985271.9303474,
+    "url": "https://sawitbaik.id/news/13286/prancis-perkuat-kerja-sama-dengan-indonesia-lewat-sekolah-kakao-nusantara",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 44,
+      "label": "BUKAN_HILIR",
+      "alasan": "Membahas kerja sama internasional terkait pendidikan dan pelatihan petani melalui Sekolah Kakao Nusantara."
+    }
+  },
+  "cf5112092a29e669a2af7e7f0a32cd3218243189dab369da5b43044af62f4d25": {
+    "ts": 1795985271.9303644,
+    "url": "https://sawitbaik.id/news/13287/bappenas-soroti-produktivitas-petani--sekolah-kakao-nusantara-diharapkan-jadi-solusi",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 45,
+      "label": "BUKAN_HILIR",
+      "alasan": "Menyoroti produktivitas petani dan perkebunan kakao hulu."
+    }
+  },
+  "182482e6ebb0565b3780a17bce3c7ce74fbb2794268357ff4d2b98311c30891a": {
+    "ts": 1795985271.930383,
+    "url": "https://infosawit.com/2026/11/29/bappenas-sekolah-kakao-nusantara-perkuat-produktivitas-petani-dan-daya-saing-industri-kakao-nasional",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 46,
+      "label": "BUKAN_HILIR",
+      "alasan": "Membahas penguatan kapasitas petani dan produktivitas perkebunan kakao hulu."
+    }
+  },
+  "9d594e5c334f091ee8fd6f4154747fb5348399e749f57aad20795982c1ed8ce2": {
+    "ts": 1795985271.930414,
+    "url": "https://demokratis.co.id/nacc-kirim-1100-sapi-perah-ke-probolinggo-dukung-industri-susu",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 47,
+      "label": "HILIR",
+      "alasan": "Membahas impor sapi perah untuk mendukung pasokan bahan baku bagi industri persusuan nasional."
+    }
+  },
+  "ad4711d6467d09742902a04dbbbf552fe91d6c1ba5b4a0a184921cfcd7591455": {
+    "ts": 1795985273.9022052,
+    "url": "https://pelitanusantara.com/indonesia-datangkan-1-100-sapi-perah-dari-australia-untuk-genjot-produksi-susu-nasional",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 48,
+      "label": "HILIR",
+      "alasan": "Berita terkait pasokan bahan baku sapi perah untuk industri pengolahan susu nasional."
+    }
+  },
+  "01077580252f58471a6c00292f409a5274c7ceeaa9f1d76874f04b17d9c17e25": {
+    "ts": 1795985273.9022315,
+    "url": "https://sawitsetara.co/artikel/Berita/menghapus-stigma-sawit-dalam-kawasan-hutan-untuk-melindungi-masa-depan-petani-sawit",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 49,
+      "label": "BUKAN_HILIR",
+      "alasan": "Fokus berita adalah hulu perkebunan sawit, kawasan hutan, dan petani sawit."
+    }
+  },
+  "9aa2219b7a88eee68c63de88de5671e3feeb6bfc74995572148d5b02b13109da": {
+    "ts": 1795985273.902251,
+    "url": "https://idntimes.com/news/indonesia/dpr-soroti-pasokan-jagung-02-5kbmp-m6lzhk",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 50,
+      "label": "HILIR",
+      "alasan": "M membahas pasokan bahan baku jagung yang krusial untuk industri pakan ternak nasional."
+    }
+  },
+  "a13f12bc5ba3536512e3996e29f7fe0e21ab58418486fa47702d0071f30f0589": {
+    "ts": 1795985273.9022708,
+    "url": "https://sudutpandang.id/bambang-haryo-dorong-optimalisasi-produksi-jagung-untuk-penuhi-kebutuhan-industri-pakan",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 51,
+      "label": "HILIR",
+      "alasan": "Fokus pada pemenuhan pasokan bahan baku jagung untuk kebutuhan industri pakan ternak."
+    }
+  },
+  "242ff774750015f5c52adca5a06a6901560f4d21aacc0c39b3ee272a13d86976": {
+    "ts": 1795985277.4832711,
+    "url": "https://metrotvnews.com/read/kj2Cm7er-mengangkat-nilai-tambah-nilam-banda-aceh-targetkan-jadi-kota-parfum-2028",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 7,
+      "label": "HILIR",
+      "alasan": "Artikel membahas hilirisasi komoditas nilam menjadi produk olahan bernilai tambah berupa parfum di Banda Aceh."
+    }
+  },
+  "d5d69c49b10faeac585f68985486aae44d22111828ef0ea71abd94e410623bb5": {
+    "ts": 1795985277.4832973,
+    "url": "https://daerah.sindonews.com/read/1777447/174/banda-aceh-targetkan-jadi-kota-parfum-di-2028-1795907467/11",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 8,
+      "label": "HILIR",
+      "alasan": "Fokus berita adalah pengembangan industri pengolahan parfum dari bahan baku nilam di daerah asal."
+    }
+  },
+  "91e709fc88003079083bde83200486af081376952e951f66a086fa98bc9deda0": {
+    "ts": 1795985277.4833186,
+    "url": "https://agricom.id/2026/2315/kakao/prancis-dukung-sekolah-kakao-nusantara-di-instiper-siapkan-sdm-dan-perkuat-industri-kakao-indonesia",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 11,
+      "label": "HILIR",
+      "alasan": "Membahas penguatan SDM dan industri pengolahan kakao melalui kerja sama internasional dan institusi pendidikan."
+    }
+  },
+  "238235010fc252c8ebca211bd5322c6b7205d40cfe58bfd5fdd5916585c9f5d9": {
+    "ts": 1795985277.4833379,
+    "url": "https://news.harianjogja.com/r-1280787/oecd-usul-ppn-12-dan-cukai-rokok-naik-ini-respons-suahasil",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 16,
+      "label": "HILIR",
+      "alasan": "Kebijakan fiskal dan cukai rokok berdampak langsung pada operasional dan kepatuhan industri hasil tembakau dalam negeri."
+    }
+  },
+  "30c560ad97aff8233245322f5cfcfdfd414bfb79cfb25ba64210f80d5794e73e": {
+    "ts": 1795985277.4833562,
+    "url": "https://pelitanusantara.com/cukai-mbdk-semester-ii-2027-target-rp17-triliun",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 17,
+      "label": "HILIR",
+      "alasan": "Penerapan cukai MBDK secara langsung mempengaruhi lini produksi, formulasi, dan administrasi industri makanan dan minuman."
+    }
+  },
+  "a1d1f27b6341650e9618649b86319a12b941b66329d882277d21478be9a9b2b5": {
+    "ts": 1795985277.4833746,
+    "url": "https://masoemuniversity.ac.id/artikel/pengolahan-konsentrat-teh-mengendalikan-kekeruhan-dan-pembentukan-endapan-saat-pengenceran",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 18,
+      "label": "BUKAN_HILIR",
+      "alasan": "Artikel ini merupakan artikel edukasi/teknis akademis dari universitas mengenai proses pengolahan konsentrat teh tanpa konteks industri manufaktur spesifik."
+    }
+  },
+  "47603a7054ce8aceaaec536a08c02d0531902c9526624dc18bb89011d49e900a": {
+    "ts": 1795985277.4833918,
+    "url": "https://money.kompas.com/read/2026/11/29/212000626/indonesia-masih-impor-80-persen-susu-1.100-sapi-perah-didatangkan-dari",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 19,
+      "label": "HILIR",
+      "alasan": "Penyediaan bahan baku sapi perah ditujukan langsung untuk mendukung operasional dan kapasitas produksi pabrik/industri pengolahan susu dalam negeri."
+    }
+  },
+  "f7d1eeeef23eb9c9096097629d55fff2e9844ad4c8f3c7ceb2e5aa77b1208dcc": {
+    "ts": 1795985277.4834251,
+    "url": "https://batampos.jawapos.com/ekbis/2611290017/indonesia-perkuat-produksi-susu-lewat-impor-sapi",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 20,
+      "label": "HILIR",
+      "alasan": "Membahas upaya strategis penambahan populasi sapi perah untuk memenuhi kebutuhan bahan baku industri pengolahan susu nasional."
+    }
+  },
+  "b9d23668e5a6fcbc5c5c4ec3a0f66032f237a9cfa11b80bacf205f15ab703289": {
+    "ts": 1795985277.483443,
+    "url": "https://inews.id/news/nasional/1100-sapi-perah-australia-tiba-di-indonesia-tingkatkan-produksi-susu-nasional",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 21,
+      "label": "HILIR",
+      "alasan": "Kedatangan sapi perah ditujukan untuk mempercepat pengembangan populasi dan pasokan bahan baku industri susu nasional."
+    }
+  },
+  "e7ce05659c00d1e61b4ddf495fcdae70680e3e22eb3c64e0265cf3957950360f": {
+    "ts": 1795985277.4834595,
+    "url": "https://radarbonang.jawapos.com/nasional/2611290013/80-persen-kebutuhan-susu-dalam-negeri-masih-impor-ribuan-sapi-perah-australia-mulai-didatangkan",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 22,
+      "label": "HILIR",
+      "alasan": "Fokus pada upaya memperkuat pasokan domestik dan pembangunan peternakan skala besar untuk industri pengolahan susu."
+    }
+  },
+  "d7507600d35024ac38d6f8d952199d8315680f8a06c4358081c98e5ed43fc7a5": {
+    "ts": 1795985277.4834962,
+    "url": "https://jawapos.com/ekonomi/2611290155/kembangkan-produksi-susu-nasional-indonesia-datangkan-1100-sapi-perah-dari-australia?page=all",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 23,
+      "label": "HILIR",
+      "alasan": "Mengulas penambahan populasi sapi perah untuk menciptakan kepastian pasokan bahan baku bagi industri susu nasional."
+    }
+  },
+  "711460f0e995f68154e1390f4eb86779baa4732c0bede9bdf89239d4327734b7": {
+    "ts": 1795985277.4835181,
+    "url": "https://radarsampit.jawapos.com/nasional/2611290010/genjot-produksi-susu-nasional-ri-boyong-1100-sapi-australia",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 24,
+      "label": "HILIR",
+      "alasan": "Impor ternak sapi perah dilakukan untuk menggenjot produksi dan pemenuhan bahan baku industri pengolahan susu dalam negeri."
+    }
+  },
+  "44bce725b2e73f33f5d021c3c7b1d6f8b3a9a9df65f47782e4de964b30a23504": {
+    "ts": 1795985277.4835367,
+    "url": "https://metrotvnews.com/read/kELCy7Yj-begini-cara-industri-amdk-jaga-daya-saing",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 25,
+      "label": "HILIR",
+      "alasan": "Secara langsung membahas strategi pelaku industri Air Minum Dalam Kemasan (AMDK) dalam menjaga daya saing dan mutu produksi."
+    }
+  },
+  "9b2323467aa5d4b84291b588071c60aeb7fe2ce615afa4e25aebe7d61c5ef786": {
+    "ts": 1795985277.4835541,
+    "url": "https://masoemuniversity.ac.id/artikel/teknologi-dekafeinasi-kopi-membandingkan-prinsip-pemisahan-kafein-dari-biji-kopi",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 26,
+      "label": "BUKAN_HILIR",
+      "alasan": "Artikel ini berisi penjelasan teknis dan edukatif dari institusi pendidikan mengenai teknologi dekafeinasi kopi tanpa ada subjek industri manufaktur nyata."
+    }
+  },
+  "07877e1e278112202979138f9fd95f3310331cabe9b6c09d0b17b7a210c2d2e2": {
+    "ts": 1795985277.4835715,
+    "url": "https://masoemuniversity.ac.id/artikel/rahasia-kedai-kopi-lokal-bisa-ekspansi-ke-luar-negeri-ternyata-lulusan-teknologi-pangan-yang-jaga-konsistensi-rasanya",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 28,
+      "label": "BUKAN_HILIR",
+      "alasan": "Artikel bersumber dari universitas yang membahas profil lulusan teknologi pangan dan kedai kopi skala ritel/UMKM, bukan industri manufaktur agro besar."
+    }
+  },
+  "066d6d5dcb3744f0aefe9dac8a2dff276370355da03134a12e1ccd4fa5ad9e8e": {
+    "ts": 1795985280.478483,
+    "url": "https://portalberau.online/2026/11/29/koperasi-sawit-swadaya-kutim-didorong-bangun-pabrik-cpo-petani-bidik-nilai-tambah",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 30,
+      "label": "HILIR",
+      "alasan": "Artikel membahas dorongan bagi koperasi untuk membangun pabrik pengolahan CPO guna memberikan nilai tambah pada industri hilir sawit."
+    }
+  },
+  "f88a8aaba510737aa52b496604c0db30be215df5fe7527e43c8ab2a4a92b337b": {
+    "ts": 1795985280.4785113,
+    "url": "https://haisawit.co.id/news/detail/direktur-eksekutif-gapki-mukti-sardjono-dorong-satu-data-dan-satu-lembaga-sawit",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 31,
+      "label": "HILIR",
+      "alasan": "Artikel membahas usulan asosiasi GAPKI terkait penataan data dan tata kelola industri hilir sawit dan CPO."
+    }
+  },
+  "bfc97f262cafd1a3b7089b472e812dcf230758cca187227ed48ba5e78ff0dbe4": {
+    "ts": 1795985280.4785306,
+    "url": "https://kaltimtoday.co/utak-atik-citra-hijau-limbah-cair-sawit",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 35,
+      "label": "HILIR",
+      "alasan": "Artikel mengulas operasional pabrik kelapa sawit dalam mengolah limbah cair POME menjadi energi listrik."
+    }
+  },
+  "4479305cab43e9f31e07f9de353437ff059f3da50a78250cc783ea51eed5db45": {
+    "ts": 1795985280.4785502,
+    "url": "https://nasional.kompas.com/read/2026/11/29/11422021/dpr-dorong-peningkatan-produksi-jagung-untuk-penuhi-kebutuhan-industri-pakan",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 36,
+      "label": "HILIR",
+      "alasan": "Artikel menyoroti ketersediaan bahan baku jagung untuk mendukung operasional pabrik industri pakan ternak."
+    }
+  },
+  "e339ce16b9e82b10537e9712b11632e01c8b99e8dff9548ecf292f5084370bc9": {
+    "ts": 1795985280.4785697,
+    "url": "https://inews.id/playlists/anggota-komisi-vii-bambang-soekartono-soroti-krisis-pasokan-jagung-pakan-ternak",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 37,
+      "label": "HILIR",
+      "alasan": "Artikel membahas pasokan bahan baku jagung bagi kebutuhan industri pakan ternak nasional."
+    }
+  },
+  "04c92103d5d050826ba0b58728ddea8dabc5eee24be84c81c6bd56b290d848ff": {
+    "ts": 1795985280.4785874,
+    "url": "https://kumparan.com/kumparannews/bambang-haryo-soroti-pasokan-jagung-untuk-kebutuhan-pakan-unggas-28fP36qMWD9",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 38,
+      "label": "HILIR",
+      "alasan": "Artikel membahas tantangan pasokan bahan baku jagung yang dihadapi oleh industri pakan ternak."
+    }
+  },
+  "3ebf1c38094a64b33f3143639d9072fd7ef77332363f0eeae152c5f0db00cc62": {
+    "ts": 1795985280.4786046,
+    "url": "https://daerah.sindonews.com/read/1777555/174/bambang-haryo-soroti-pasokan-jagung-untuk-kebutuhan-pakan-unggas-1795932691",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 39,
+      "label": "HILIR",
+      "alasan": "Artikel menyoroti ketersediaan jagung sebagai bahan baku utama bagi industri pakan unggas nasional."
+    }
+  },
+  "883dccaa9d0267e4a717ae56fb891d653c0b0378336d089dacb7822390dd796e": {
+    "ts": 1795985280.4786222,
+    "url": "https://centralbatam.co.id/program-b50-konsumsi-sawit-domestik",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 41,
+      "label": "HILIR",
+      "alasan": "Artikel membahas kebijakan hilirisasi biodiesel B50 yang berdampak langsung pada konsumsi industri sawit domestik."
+    }
+  },
+  "7272a1f53112143e4690e0a8c6990edd18526c5120fac8e8e221f261600032d1": {
+    "ts": 1795985280.4786391,
+    "url": "https://kakinews.id/penyidikan-cukai-djarum-membesar-kerugian-negara-triliunan-rupiah-dan-isu-saham-bca-haji-isam-mengemuka",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 42,
+      "label": "HILIR",
+      "alasan": "Artikel membahas penyidikan kasus cukai hasil tembakau yang melibatkan perusahaan pabrikan rokok besar (PT Djarum)."
+    }
+  },
+  "ea4c065cbc3ab6f428bc4193f6cdfe8b0941db0d6555945fd3d70a19a8911ee4": {
+    "ts": 1795985280.4786563,
+    "url": "https://demokratis.co.id/nacc-kirim-1100-sapi-perah-ke-probolinggo-dukung-industri-susu",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 47,
+      "label": "HILIR",
+      "alasan": "Artikel membahas impor sapi perah untuk memasok pabrik pengolahan dan mendukung industri persusuan nasional."
+    }
+  },
+  "53db9c1a3e07bb0086f57dc95b7a70071b4084d44f681a7972d88fdd6d639d54": {
+    "ts": 1795985280.4786727,
+    "url": "https://pelitanusantara.com/indonesia-datangkan-1-100-sapi-perah-dari-australia-untuk-genjot-produksi-susu-nasional",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 48,
+      "label": "HILIR",
+      "alasan": "Artikel membahas upaya pasokan sapi perah guna meningkatkan produksi susu olahan dalam negeri."
+    }
+  },
+  "0b0cfc110f928940c4cf285a488aae42c14bc585d375fe0010e75b1dd4a9f43f": {
+    "ts": 1795985280.4786887,
+    "url": "https://idntimes.com/news/indonesia/dpr-soroti-pasokan-jagung-02-5kbmp-m6lzhk",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 50,
+      "label": "HILIR",
+      "alasan": "Artikel menyoroti kebutuhan bahan baku jagung guna menunjang kapasitas produksi industri pakan ternak."
+    }
+  },
+  "e747ff1dcce13ab8b8ea7b393f711bbd93d10c1928f6d53eae91d2f58cc3f5fb": {
+    "ts": 1795985280.4787047,
+    "url": "https://sudutpandang.id/bambang-haryo-dorong-optimalisasi-produksi-jagung-untuk-penuhi-kebutuhan-industri-pakan",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 51,
+      "label": "HILIR",
+      "alasan": "Artikel membahas dorongan optimalisasi pasokan jagung untuk kelancaran operasional industri pakan ternak."
+    }
+  },
+  "36700f2830892bfffd77236c0ce6a7be1c30c3acada003b276b77a6922e36216": {
+    "ts": 1795985284.028064,
+    "url": "https://metrotvnews.com/read/kj2Cm7er-mengangkat-nilai-tambah-nilam-banda-aceh-targetkan-jadi-kota-parfum-2028",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 7,
+      "label": "HILIR",
+      "alasan": "Artikel membahas hilirisasi komoditas nilam menjadi produk akhir berupa parfum bernilai tambah di Banda Aceh."
+    }
+  },
+  "91d0b907df9d7a82ef5a5fe883fef02d8a975cf2907dc08edf3d92baea287085": {
+    "ts": 1795985284.0280876,
+    "url": "https://daerah.sindonews.com/read/1777447/174/banda-aceh-targetkan-jadi-kota-parfum-di-2028-1795907467/11",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 8,
+      "label": "HILIR",
+      "alasan": "Fokus berita adalah pengembangan industri pengolahan parfum dari bahan baku nilam di daerah asal."
+    }
+  },
+  "1b6e458c982ec9594c2f74c99ca4e63092e847ed6ac88348b8c4c4dd1174871f": {
+    "ts": 1795985284.0281084,
+    "url": "https://agricom.id/2026/2315/kakao/prancis-dukung-sekolah-kakao-nusantara-di-instiper-siapkan-sdm-dan-perkuat-industri-kakao-indonesia",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 11,
+      "label": "HILIR",
+      "alasan": "Membahas dukungan penguatan SDM dan industri pengolahan kakao melalui kerja sama internasional dan institusi pendidikan."
+    }
+  },
+  "f46193c94b01e9ed007b4f9fa45cacfbe90a2616e2ac9b28e55b0973a028fc04": {
+    "ts": 1795985284.028127,
+    "url": "https://news.harianjogja.com/r-1280787/oecd-usul-ppn-12-dan-cukai-rokok-naik-ini-respons-suahasil",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 16,
+      "label": "HILIR",
+      "alasan": "Membahas kebijakan fiskal nasional seperti kenaikan PPN dan cukai rokok yang berdampak langsung pada sektor industri hasil tembakau."
+    }
+  },
+  "e6187bdc5ef33d1833064019e4bf027cc7c5b13bf4e8cd20e284883a92b07e59": {
+    "ts": 1795985284.0281444,
+    "url": "https://pelitanusantara.com/cukai-mbdk-semester-ii-2027-target-rp17-triliun",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 17,
+      "label": "HILIR",
+      "alasan": "Artikel mengulas langsung kesiapan lini produksi industri makanan dan minuman dalam menghadapi penerapan cukai MBDK."
+    }
+  },
+  "067c4134003398a82ec74a89559255c2b92e73ede251ada6854c1e84a41bced9": {
+    "ts": 1795985284.028161,
+    "url": "https://money.kompas.com/read/2026/11/29/212000626/indonesia-masih-impor-80-persen-susu-1.100-sapi-perah-didatangkan-dari",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 19,
+      "label": "BUKAN_HILIR",
+      "alasan": "Artikel ini berfokus pada aktivitas hulu berupa impor hewan ternak (sapi perah) dan pengembangan peternakan sapi di tingkat primer."
+    }
+  },
+  "15108a9dceb33305d5b6f92f4fd9c5147dc3371d4b3a8a6a72b2126bcfb55245": {
+    "ts": 1795985284.0281758,
+    "url": "https://batampos.jawapos.com/ekbis/2611290017/indonesia-perkuat-produksi-susu-lewat-impor-sapi",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 20,
+      "label": "BUKAN_HILIR",
+      "alasan": "Berita ini membahas impor sapi perah dan peningkatan populasi di sektor peternakan hulu."
+    }
+  },
+  "eb210697d01dcefdda840955059eefb6d69c174c924835240ec78a3919f01c05": {
+    "ts": 1795985284.028192,
+    "url": "https://inews.id/news/nasional/1100-sapi-perah-australia-tiba-di-indonesia-tingkatkan-produksi-susu-nasional",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 21,
+      "label": "BUKAN_HILIR",
+      "alasan": "Subjek utama adalah pengiriman dan kedatangan sapi perah hidup dari luar negeri untuk keperluan hulu peternakan."
+    }
+  },
+  "bdd76258bb6da2b38770004e307905ab9a9253640ec34eceed8235a2df01ec5a": {
+    "ts": 1795985284.0282092,
+    "url": "https://radarbonang.jawapos.com/nasional/2611290013/80-persen-kebutuhan-susu-dalam-negeri-masih-impor-ribuan-sapi-perah-australia-mulai-didatangkan",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 22,
+      "label": "BUKAN_HILIR",
+      "alasan": "Fokus artikel adalah pembangunan peternakan sapi perah dan pengadaan hulu untuk pasokan susu segar."
+    }
+  },
+  "f52d5d7c7ac1ad42fb7fde20bcce76fa4bd04c4f6308d5345174c38785baec95": {
+    "ts": 1795985284.0282443,
+    "url": "https://jawapos.com/ekonomi/2611290155/kembangkan-produksi-susu-nasional-indonesia-datangkan-1100-sapi-perah-dari-australia?page=all",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 23,
+      "label": "BUKAN_HILIR",
+      "alasan": "Membahas penambahan populasi hewan ternak sapi perah yang merupakan ranah hulu pertanian dan peternakan."
+    }
+  },
+  "591266b80bd408b3d92f73173e2ce7dd3c4f30cf758369d42eb111c4a4eedc7f": {
+    "ts": 1795985284.0282662,
+    "url": "https://radarsampit.jawapos.com/nasional/2611290010/genjot-produksi-susu-nasional-ri-boyong-1100-sapi-australia",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 24,
+      "label": "BUKAN_HILIR",
+      "alasan": "Topik berita adalah impor dan pengiriman sapi perah hidup sebagai upaya pemenuhan bahan baku di sektor hulu."
+    }
+  },
+  "b3cbd8bd138f49371e565c84bf7a8a077c00d1255c4e1dc40007e165c12b81ae": {
+    "ts": 1795985284.0282826,
+    "url": "https://metrotvnews.com/read/kELCy7Yj-begini-cara-industri-amdk-jaga-daya-saing",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 25,
+      "label": "HILIR",
+      "alasan": "Secara eksplisit membahas strategi industri manufaktur Air Minum Dalam Kemasan (AMDK) dalam menjaga mutu dan daya saing."
+    }
+  },
+  "5b62d02d3b08c988e4308cf357d5036a6c6e0bb621dea443aa3dd9e73b660b78": {
+    "ts": 1795985284.0282998,
+    "url": "https://portalberau.online/2026/11/29/koperasi-sawit-swadaya-kutim-didorong-bangun-pabrik-cpo-petani-bidik-nilai-tambah",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 30,
+      "label": "BUKAN_HILIR",
+      "alasan": "Meskipun mendorong pabrik CPO, fokus utama artikel adalah pemberdayaan koperasi petani sawit swadaya di tingkat hulu perkebunan."
+    }
+  },
+  "99788f2be49485743b8ccab643fe9327391850331b48288a1ed518535560cbd1": {
+    "ts": 1795985284.028316,
+    "url": "https://haisawit.co.id/news/detail/direktur-eksekutif-gapki-mukti-sardjono-dorong-satu-data-dan-satu-lembaga-sawit",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 31,
+      "label": "HILIR",
+      "alasan": "Memuat pernyataan resmi GAPKI terkait tata kelola dan regulasi industri pengolahan kelapa sawit nasional."
+    }
+  },
+  "809b8058fe4dc3d1bbdd756a707f78e2725636078d0126d28983c62d801fd8b5": {
+    "ts": 1795985284.0283308,
+    "url": "https://kaltimtoday.co/utak-atik-citra-hijau-limbah-cair-sawit",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 35,
+      "label": "HILIR",
+      "alasan": "Membahas pengolahan limbah cair pabrik kelapa sawit (POME) menjadi energi biogas oleh perusahaan industri sawit."
+    }
+  },
+  "8a44f76ccb1abc98ee476aeeec06deb0d60d569da0f51324a043e1de6700d99b": {
+    "ts": 1795985286.8933012,
+    "url": "https://nasional.kompas.com/read/2026/11/29/11422021/dpr-dorong-peningkatan-produksi-jagung-untuk-penuhi-kebutuhan-industri-pakan",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 36,
+      "label": "HILIR",
+      "alasan": "Meskipun membahas pasokan jagung, konteks utamanya adalah kunjungan kerja ke pabrik PT Charoen Pokphand Feedmill Indonesia untuk memenuhi kebutuhan industri pakan ternak."
+    }
+  },
+  "7933811107604440dae2921a3f03bf6b01885e1a65bb6361a0ef2c368fe1c26d": {
+    "ts": 1795985286.893326,
+    "url": "https://inews.id/playlists/anggota-komisi-vii-bambang-soekartono-soroti-krisis-pasokan-jagung-pakan-ternak",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 37,
+      "label": "HILIR",
+      "alasan": "Fokus berita adalah ketersediaan bahan baku jagung untuk mendukung operasional dan pasokan industri pakan ternak nasional."
+    }
+  },
+  "564e33844016bab5f614bc00382e5423e72b0e8b50ab07898212960f83ac8ac6": {
+    "ts": 1795985286.8933444,
+    "url": "https://kumparan.com/kumparannews/bambang-haryo-soroti-pasokan-jagung-untuk-kebutuhan-pakan-unggas-28fP36qMWD9",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 38,
+      "label": "HILIR",
+      "alasan": "Artikel membahas pemenuhan bahan baku jagung yang krusial bagi keberlangsungan operasional industri pakan ternak."
+    }
+  },
+  "5b8c0b99683071e2f550a61e4a07e5cb400112493660af3c7b91ed95e23ef975": {
+    "ts": 1795985286.8933623,
+    "url": "https://daerah.sindonews.com/read/1777555/174/bambang-haryo-soroti-pasokan-jagung-untuk-kebutuhan-pakan-unggas-1795932691",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 39,
+      "label": "HILIR",
+      "alasan": "Membahas ketersediaan bahan baku jagung yang berkaitan langsung dengan kebutuhan operasional industri pakan ternak."
+    }
+  },
+  "1447c1a48ce2a41f400f5bf22d83a4cf6f5078ab0070718f6a20ad0ed5cefa18": {
+    "ts": 1795985286.8933792,
+    "url": "https://centralbatam.co.id/program-b50-konsumsi-sawit-domestik",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 41,
+      "label": "HILIR",
+      "alasan": "Kebijakan B50 berkaitan langsung dengan hilirisasi industri kelapa sawit domestik dan peningkatan konsumsi minyak sawit dalam negeri."
+    }
+  },
+  "ea31270d945d1c5c7001ed01164c6e4bbf9a4254b220e1ea9079f02c0940e73a": {
+    "ts": 1795985286.8934083,
+    "url": "https://kakinews.id/penyidikan-cukai-djarum-membesar-kerugian-negara-triliunan-rupiah-dan-isu-saham-bca-haji-isam-mengemuka",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 42,
+      "label": "HILIR",
+      "alasan": "Berita ini membahas penyidikan dugaan korupsi cukai dan penggeledahan kantor pabrik PT Djarum sebagai pelaku industri hasil tembakau besar."
+    }
+  },
+  "192451303d219e717c4db8917d6e7884661f13c30572b681279e6ea9d157cacf": {
+    "ts": 1795985286.8934243,
+    "url": "https://demokratis.co.id/nacc-kirim-1100-sapi-perah-ke-probolinggo-dukung-industri-susu",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 47,
+      "label": "HILIR",
+      "alasan": "Meskipun melibatkan impor sapi, pengiriman ditujukan kepada importir dan industri pengolahan susu untuk mendukung industri persusuan nasional."
+    }
+  },
+  "374ee7a122b3dcb2bdf346ae1aede435312c56c9ca88cf308bdfd2e2fa360597": {
+    "ts": 1795985286.8934407,
+    "url": "https://pelitanusantara.com/indonesia-datangkan-1-100-sapi-perah-dari-australia-untuk-genjot-produksi-susu-nasional",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 48,
+      "label": "HILIR",
+      "alasan": "Artikel membahas strategi peningkatan populasi sapi perah untuk mendukung ketahanan pasokan bahan baku bagi industri pengolahan susu nasional."
+    }
+  },
+  "ddaf2cde0011a122e8c7221ea4d11ca665d86d00887904dd02cfe146c4b1c0e8": {
+    "ts": 1795985286.893457,
+    "url": "https://idntimes.com/news/indonesia/dpr-soroti-pasokan-jagung-02-5kbmp-m6lzhk",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 50,
+      "label": "HILIR",
+      "alasan": "Berfokus pada kebutuhan jagung yang berdampak langsung pada kelangsungan produksi industri pakan unggas."
+    }
+  },
+  "3024032669a1851b3c999606fed3dfcb5083476ec7537ebe03b2a9d2f04d8baa": {
+    "ts": 1795985286.893473,
+    "url": "https://sudutpandang.id/bambang-haryo-dorong-optimalisasi-produksi-jagung-untuk-penuhi-kebutuhan-industri-pakan",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 51,
+      "label": "HILIR",
+      "alasan": "Mendorong optimalisasi produksi jagung demi mencukupi kebutuhan bahan baku utama industri pakan ternak."
+    }
+  },
+  "225d38f6f640a3eea5148adf48e017b270c7df50a37a8ad08397e137afdae28f": {
+    "ts": 1795985290.2002335,
+    "url": "https://metrotvnews.com/read/kj2Cm7er-mengangkat-nilai-tambah-nilam-banda-aceh-targetkan-jadi-kota-parfum-2028",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 7,
+      "label": "HILIR",
+      "alasan": "Artikel membahas hilirisasi komoditas nilam menjadi produk olahan bernilai tambah berupa parfum dan penetapan Kota Parfum."
+    }
+  },
+  "5a191463e7aa7a66cc1550e72e75dd1ecf08e3df41b76a41a69cfe7de5b04e57": {
+    "ts": 1795985290.2002575,
+    "url": "https://daerah.sindonews.com/read/1777447/174/banda-aceh-targetkan-jadi-kota-parfum-di-2028-1795907467/11",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 8,
+      "label": "HILIR",
+      "alasan": "Artikel berfokus pada pengolahan bahan baku nilam menjadi produk akhir bernilai tambah tinggi di industri dalam negeri."
+    }
+  },
+  "0a962ac08ea07051133971a3fa48770c211a4d4116910b5f7632ab49dbfca691": {
+    "ts": 1795985290.2002776,
+    "url": "https://agricom.id/2026/2315/kakao/prancis-dukung-sekolah-kakao-nusantara-di-instiper-siapkan-sdm-dan-perkuat-industri-kakao-indonesia",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 11,
+      "label": "HILIR",
+      "alasan": "Artikel membahas penguatan SDM dan kerja sama internasional untuk mendukung pengembangan industri hilir kakao di Indonesia."
+    }
+  },
+  "044c24afc03e9a58da18ae7239e8833aee20b21c513b653063a9a0946e27ea5c": {
+    "ts": 1795985290.200295,
+    "url": "https://news.harianjogja.com/r-1280787/oecd-usul-ppn-12-dan-cukai-rokok-naik-ini-respons-suahasil",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 16,
+      "label": "HILIR",
+      "alasan": "Artikel membahas kebijakan fiskal negara termasuk cukai rokok yang berdampak langsung pada operasional industri hasil tembakau."
+    }
+  },
+  "e8ffc8483b7893ee31381f845fd50b73d1c62425593978ab40f4c3dd12c6191b": {
+    "ts": 1795985290.2003124,
+    "url": "https://pelitanusantara.com/cukai-mbdk-semester-ii-2027-target-rp17-triliun",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 17,
+      "label": "HILIR",
+      "alasan": "Artikel secara spesifik membahas dampak penerapan cukai MBDK terhadap lini produksi dan formulasi industri makanan dan minuman."
+    }
+  },
+  "cb914da13064ae7f847ab614dd0f5df92c904b1fad6a90efe1dc274f644a3d76": {
+    "ts": 1795985290.2003293,
+    "url": "https://metrotvnews.com/read/kELCy7Yj-begini-cara-industri-amdk-jaga-daya-saing",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 25,
+      "label": "HILIR",
+      "alasan": "Artikel membahas strategi pelaku industri Air Minum Dalam Kemasan (AMDK) dalam memperbarui teknologi dan proses produksi."
+    }
+  },
+  "00bdaebc08f6ee659317dd721503b55fcdeaf66a2a76e457a2a84d0749eace79": {
+    "ts": 1795985290.200346,
+    "url": "https://haisawit.co.id/news/detail/direktur-eksekutif-gapki-mukti-sardjono-dorong-satu-data-dan-satu-lembaga-sawit",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 31,
+      "label": "HILIR",
+      "alasan": "Artikel memuat pandangan asosiasi industri sawit (GAPKI) mengenai tata kelola dan sertifikasi hilir industri sawit."
+    }
+  },
+  "e6d9c460348f6ba93662246c5529de65638b1b95883e4d49631b018fa545ba6c": {
+    "ts": 1795985290.2003617,
+    "url": "https://kaltimtoday.co/utak-atik-citra-hijau-limbah-cair-sawit",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 35,
+      "label": "HILIR",
+      "alasan": "Artikel membahas pengolahan limbah cair pabrik kelapa sawit (POME) menjadi energi listrik oleh perusahaan pengolahan."
+    }
+  },
+  "4422fc767f0a7b7b7f2accc17da93aede7b1d81fa8aa478f405caaa13e21c8cc": {
+    "ts": 1795985290.200378,
+    "url": "https://nasional.kompas.com/read/2026/11/29/11422021/dpr-dorong-peningkatan-produksi-jagung-untuk-penuhi-kebutuhan-industri-pakan",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 36,
+      "label": "HILIR",
+      "alasan": "Artikel menyoroti ketersediaan bahan baku jagung untuk pabrik pengolahan industri pakan ternak nasional."
+    }
+  },
+  "52cc992823d97448b114edc5d1ed91a3aa94111e41ada62ce1031cfb12c78877": {
+    "ts": 1795985290.2004073,
+    "url": "https://inews.id/playlists/anggota-komisi-vii-bambang-soekartono-soroti-krisis-pasokan-jagung-pakan-ternak",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 37,
+      "label": "HILIR",
+      "alasan": "Artikel membahas pasokan bahan baku jagung yang krusial bagi operasional pabrik industri pakan ternak."
+    }
+  },
+  "4af2df452c0bf1dec46647a86e55cbfeb43618250904819e62564571dd629ede": {
+    "ts": 1795985290.2004244,
+    "url": "https://kumparan.com/kumparannews/bambang-haryo-soroti-pasokan-jagung-untuk-kebutuhan-pakan-unggas-28fP36qMWD9",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 38,
+      "label": "HILIR",
+      "alasan": "Artikel berfokus pada masalah pasokan bahan baku jagung untuk kelangsungan produksi industri pakan ternak."
+    }
+  },
+  "bd1bf994fd52519c9a7a1cd36066e6ea680c73502e7950e7c94a60a600101c08": {
+    "ts": 1795985290.2004416,
+    "url": "https://daerah.sindonews.com/read/1777555/174/bambang-haryo-soroti-pasokan-jagung-untuk-kebutuhan-pakan-unggas-1795932691",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 39,
+      "label": "HILIR",
+      "alasan": "Artikel menyoroti ketersediaan bahan baku bagi pabrik industri pakan ternak dalam memenuhi kebutuhan nasional."
+    }
+  },
+  "06bdaeeaf3bc09d6bb7dd90c9e9ef20f82ca6c477a2d9b56b37786dad35d0a09": {
+    "ts": 1795985290.2004573,
+    "url": "https://centralbatam.co.id/program-b50-konsumsi-sawit-domestik",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 41,
+      "label": "HILIR",
+      "alasan": "Artikel membahas dampak kebijakan energi biodiesel (B50) terhadap konsumsi domestik dan struktur industri sawit."
+    }
+  },
+  "dc843ef188f9bc7c73ce953f9630522c7b94e92dc3e944620e2d3b66176d0dcf": {
+    "ts": 1795985290.2004719,
+    "url": "https://kakinews.id/penyidikan-cukai-djarum-membesar-kerugian-negara-triliunan-rupiah-dan-isu-saham-bca-haji-isam-mengemuka",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 42,
+      "label": "HILIR",
+      "alasan": "Artikel membahas proses hukum terkait tata kelola dan cukai yang melibatkan perusahaan besar industri hasil tembakau."
+    }
+  },
+  "85db4b04453504e6aa219888e365af12e85f06abbfa5afe49ca807a873d247ba": {
+    "ts": 1795985290.2004876,
+    "url": "https://demokratis.co.id/nacc-kirim-1100-sapi-perah-ke-probolinggo-dukung-industri-susu",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 47,
+      "label": "HILIR",
+      "alasan": "Artikel membahas impor sapi perah untuk memasok kebutuhan bahan baku pabrik pengolahan industri susu nasional."
+    }
+  },
+  "342260fb43631c6f25f363a072184cec8b9bada2627f394f5e6687f761582bc4": {
+    "ts": 1795985292.131103,
+    "url": "https://pelitanusantara.com/indonesia-datangkan-1-100-sapi-perah-dari-australia-untuk-genjot-produksi-susu-nasional",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 48,
+      "label": "BUKAN_HILIR",
+      "alasan": "Artikel ini membahas impor sapi perah hidup dari Australia untuk pengadaan di hulu, bukan aktivitas pengolahan pabrik manufaktur susu."
+    }
+  },
+  "61628c490661f4a4e787768b675df20efa41b08725656862dcc8442d96bb249d": {
+    "ts": 1795985292.1311274,
+    "url": "https://idntimes.com/news/indonesia/dpr-soroti-pasokan-jagung-02-5kbmp-m6lzhk",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 50,
+      "label": "HILIR",
+      "alasan": "Artikel membahas ketersediaan pasokan bahan baku jagung yang berkaitan langsung dengan kebutuhan operasional industri pakan ternak nasional."
+    }
+  },
+  "6941e60c5d7c5419e28ae329d43159168b2d0d5c2457cc5a7a83231c850bc29d": {
+    "ts": 1795985292.1311462,
+    "url": "https://sudutpandang.id/bambang-haryo-dorong-optimalisasi-produksi-jagung-untuk-penuhi-kebutuhan-industri-pakan",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 51,
+      "label": "HILIR",
+      "alasan": "Artikel menyoroti dorongan optimalisasi produksi jagung nasional untuk memenuhi pasokan bahan baku bagi industri pakan ternak."
+    }
+  },
+  "85e0e4ed3de83aa362b3d6a5e018de3d7aaf2e24f06d76f193827a119e4a1568": {
+    "ts": 1795985295.5909474,
+    "url": "https://metrotvnews.com/read/kj2Cm7er-mengangkat-nilai-tambah-nilam-banda-aceh-targetkan-jadi-kota-parfum-2028",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 7,
+      "label": "HILIR",
+      "alasan": "Artikel membahas hilirisasi komoditas nilam menjadi produk olahan bernilai tambah berupa parfum oleh pemerintah daerah."
+    }
+  },
+  "5937a7ba23e186bc0c6e4ce329439c122cc18525bb29a3c13002960b46542486": {
+    "ts": 1795985295.5909724,
+    "url": "https://daerah.sindonews.com/read/1777447/174/banda-aceh-targetkan-jadi-kota-parfum-di-2028-1795907467/11",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 8,
+      "label": "HILIR",
+      "alasan": "Fokus berita adalah pengolahan bahan baku nilam di dalam negeri menjadi produk jadi industri parfum agar tidak diekspor mentah."
+    }
+  },
+  "fd8cca8f97bc74bdff0997755c84798a0bc12876801529adf89c88a4446cc0c8": {
+    "ts": 1795985295.5909953,
+    "url": "https://agricom.id/2026/2315/kakao/prancis-dukung-sekolah-kakao-nusantara-di-instiper-siapkan-sdm-dan-perkuat-industri-kakao-indonesia",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 11,
+      "label": "HILIR",
+      "alasan": "Berisi dukungan internasional terhadap pengembangan SDM dan penguatan sektor industri pengolahan kakao di Indonesia."
+    }
+  },
+  "512d7e56e3f3a2c83930af6cfa5fcf01ec5aaf75e93f126f1f043d9de0b0de8b": {
+    "ts": 1795985295.5910149,
+    "url": "https://news.harianjogja.com/r-1280787/oecd-usul-ppn-12-dan-cukai-rokok-naik-ini-respons-suahasil",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 16,
+      "label": "HILIR",
+      "alasan": "Membahas usulan kebijakan fiskal dan cukai hasil tembakau yang berdampak langsung pada operasional industri manufaktur rokok."
+    }
+  },
+  "508105475a31c80f8ceb0cb3dfa880319320a8a9ae642bae99944ec98ff9f72a": {
+    "ts": 1795985295.5910327,
+    "url": "https://pelitanusantara.com/cukai-mbdk-semester-ii-2027-target-rp17-triliun",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 17,
+      "label": "HILIR",
+      "alasan": "Kebijakan cukai MBDK secara langsung menyasar lini produksi dan formulasi produk pada industri makanan dan minuman."
+    }
+  },
+  "f4ac661d1b9a4dc4def183196850976784c470ecd4d1a1709a39ba2560b0a0c8": {
+    "ts": 1795985295.5910494,
+    "url": "https://metrotvnews.com/read/kELCy7Yj-begini-cara-industri-amdk-jaga-daya-saing",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 25,
+      "label": "HILIR",
+      "alasan": "Secara eksplisit membahas strategi operasional, teknologi, dan standar kualitas di dalam pabrik industri Air Minum Dalam Kemasan."
+    }
+  },
+  "18d73e069f856a138c59d246c0f20d2a5021e1c2a7058c0e34cf47960a08c885": {
+    "ts": 1795985295.5910668,
+    "url": "https://haisawit.co.id/news/detail/direktur-eksekutif-gapki-mukti-sardjono-dorong-satu-data-dan-satu-lembaga-sawit",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 31,
+      "label": "HILIR",
+      "alasan": "Asosiasi industri GAPKI mendorong perbaikan tata kelola dan integrasi data yang berdampak langsung pada hilirisasi sawit."
+    }
+  },
+  "3ffb87f471019cbc35da986b899f167e598b4a107ef9d212123b101b804c1124": {
+    "ts": 1795985295.5910838,
+    "url": "https://kaltimtoday.co/utak-atik-citra-hijau-limbah-cair-sawit",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 35,
+      "label": "HILIR",
+      "alasan": "Membahas proses pengolahan limbah cair pabrik kelapa sawit (POME) menjadi biogas dan listrik oleh perusahaan sawit."
+    }
+  },
+  "a5fb91b26a79f5ee852e231a39c015b3b47b35d484734f7a23922a5e7fbf49ee": {
+    "ts": 1795985295.5911002,
+    "url": "https://nasional.kompas.com/read/2026/11/29/11422021/dpr-dorong-peningkatan-produksi-jagung-untuk-penuhi-kebutuhan-industri-pakan",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 36,
+      "label": "HILIR",
+      "alasan": "Menyoroti ketersediaan bahan baku jagung untuk kelangsungan operasional pabrik industri pakan ternak nasional."
+    }
+  },
+  "34a3f2b0e2d398882e54ad05f0f3d0f5801fc2f003ccf31b2eb8ceec3b7e0c8a": {
+    "ts": 1795985295.591118,
+    "url": "https://inews.id/playlists/anggota-komisi-vii-bambang-soekartono-soroti-krisis-pasokan-jagung-pakan-ternak",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 37,
+      "label": "HILIR",
+      "alasan": "Fokus pada pasokan bahan baku jagung yang krusial bagi kebutuhan produksi pabrik industri pakan ternak."
+    }
+  },
+  "128fe224ff0a5c6dee562de2af938b7cfceb3d340626e2c7083f5b7340b75c3d": {
+    "ts": 1795985295.591135,
+    "url": "https://kumparan.com/kumparannews/bambang-haryo-soroti-pasokan-jagung-untuk-kebutuhan-pakan-unggas-28fP36qMWD9",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 38,
+      "label": "HILIR",
+      "alasan": "Membahas kendala pasokan bahan baku jagung yang dihadapi oleh pabrik industri pakan ternak nasional."
+    }
+  },
+  "2cd44225b46ba200b6c96df2e7e84550afb5dc2918f910fd303ba193331cabb3": {
+    "ts": 1795985295.5911524,
+    "url": "https://daerah.sindonews.com/read/1777555/174/bambang-haryo-soroti-pasokan-jagung-untuk-kebutuhan-pakan-unggas-1795932691",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 39,
+      "label": "HILIR",
+      "alasan": "Menyoroti ketersediaan bahan baku jagung untuk memenuhi kapasitas produksi industri pakan unggas di dalam negeri."
+    }
+  },
+  "bd7d134c5a7d367e5fd787e43a51608e84ac1a94aff26b429a73c8199e612826": {
+    "ts": 1795985295.5911689,
+    "url": "https://centralbatam.co.id/program-b50-konsumsi-sawit-domestik",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 41,
+      "label": "HILIR",
+      "alasan": "Program biodiesel B50 merupakan kebijakan hilirisasi strategis yang mengubah struktur konsumsi industri sawit domestik."
+    }
+  },
+  "914a57ebdc8d240fd72c903927cbb6c209a6fd5e2bbbc6afcbf172619a1c7037": {
+    "ts": 1795985295.5911846,
+    "url": "https://kakinews.id/penyidikan-cukai-djarum-membesar-kerugian-negara-triliunan-rupiah-dan-isu-saham-bca-haji-isam-mengemuka",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 42,
+      "label": "HILIR",
+      "alasan": "Penyidikan cukai melibatkan perusahaan produsen rokok besar (PT Djarum) yang berkaitan langsung dengan industri hasil tembakau."
+    }
+  },
+  "db9273f3325d0c810e208b42b57dd9e3dc8cef984cd2117db5d6f5e0dc362c18": {
+    "ts": 1795985295.591201,
+    "url": "https://demokratis.co.id/nacc-kirim-1100-sapi-perah-ke-probolinggo-dukung-industri-susu",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 47,
+      "label": "HILIR",
+      "alasan": "Impor sapi perah ditujukan langsung untuk mendukung pasokan bahan baku bagi industri pengolahan susu nasional."
+    }
+  },
+  "ab203540a7e5c3cfba3d46ce45e194404b77422e04d49cec9d37719b0328065d": {
+    "ts": 1795985297.367238,
+    "url": "https://idntimes.com/news/indonesia/dpr-soroti-pasokan-jagung-02-5kbmp-m6lzhk",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 50,
+      "label": "HILIR",
+      "alasan": "Artikel membahas ketersediaan pasokan bahan baku jagung yang secara langsung ditujukan untuk memenuhi kebutuhan operasional industri pakan ternak nasional."
+    }
+  },
+  "b8b40fc5b5900ec0e8349d4433949f6ca61faa95ae32acd9cf0bd40a836dada0": {
+    "ts": 1795985297.3672626,
+    "url": "https://sudutpandang.id/bambang-haryo-dorong-optimalisasi-produksi-jagung-untuk-penuhi-kebutuhan-industri-pakan",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 51,
+      "label": "HILIR",
+      "alasan": "Artikel berfokus pada dorongan optimalisasi produksi jagung nasional guna menopang keberlangsungan dan kebutuhan bahan baku industri pakan ternak dalam negeri."
+    }
+  },
+  "b030d4678a909c924c140c9796363b4163f01cd386b66008df33f9bafb5a2a38": {
+    "ts": 1795985405.1061947,
+    "url": "https://agricom.id/2026/2315/kakao/prancis-dukung-sekolah-kakao-nusantara-di-instiper-siapkan-sdm-dan-perkuat-industri-kakao-indonesia",
+    "stage": "tone",
+    "prompt_version": "v2026-11-18-d",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "hubungan": "K3",
+      "arah": "tidak ada",
+      "alasan": "Berita membahas kerja sama internasional dan Sekolah Kakao Nusantara tanpa menyebut langsung Kemenperin, masuk kategori K3 dengan nada netral (Ne2).",
+      "dasar": "isi",
+      "keyakinan": "tinggi",
+      "asumsi_sementara": [],
+      "tone": "Netral",
+      "metode": "AI"
+    }
+  },
+  "624b7cdba8a5d1e374f669c267f6b137a0bcb83ef10b2ff365cdcec8a330906c": {
+    "ts": 1795985405.1129205,
+    "url": "https://kaltimtoday.co/utak-atik-citra-hijau-limbah-cair-sawit",
+    "stage": "tone",
+    "prompt_version": "v2026-11-18-d",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 8,
+      "hubungan": "K3",
+      "arah": "tidak ada",
+      "alasan": "Berita menyoroti pengelolaan limbah cair sawit (POME) oleh perusahaan swasta tanpa keterlibatan atau penyebutan Kemenperin, sehingga bernilai netral (Ne2 + A1).",
+      "dasar": "isi",
+      "keyakinan": "tinggi",
+      "asumsi_sementara": [],
+      "tone": "Netral",
+      "metode": "AI"
+    }
+  },
+  "5420ef7f4f99482784bab37828daa473af8da21475168680811e7bbee0b7d379": {
+    "ts": 1795985405.1154282,
+    "url": "https://pelitanusantara.com/cukai-mbdk-semester-ii-2027-target-rp17-triliun",
+    "stage": "tone",
+    "prompt_version": "v2026-11-18-d",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 5,
+      "hubungan": "K3",
+      "arah": "tidak ada",
+      "alasan": "Berita membahas kebijakan cukai MBDK yang berdampak pada industri tanpa menyerang atau melibatkan Kemenperin secara langsung, masuk K3 netral (Ne2).",
+      "dasar": "isi",
+      "keyakinan": "tinggi",
+      "asumsi_sementara": [],
+      "tone": "Netral",
+      "metode": "AI"
+    }
+  },
+  "8e0c45e904bacd34209ab7542323816388868cea20dc2ff5ec0e6cdc7a8a57c2": {
+    "ts": 1795985405.120759,
+    "url": "https://kakinews.id/penyidikan-cukai-djarum-membesar-kerugian-negara-triliunan-rupiah-dan-isu-saham-bca-haji-isam-mengemuka",
+    "stage": "tone",
+    "prompt_version": "v2026-11-18-d",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 14,
+      "hubungan": "K3",
+      "arah": "tidak ada",
+      "alasan": "Berita mengenai penyidikan korupsi cukai yang melibatkan KPK dan Bea Cukai (Kemenkeu) tanpa menyerang Kemenperin, sehingga dinilai netral (A3).",
+      "dasar": "isi",
+      "keyakinan": "tinggi",
+      "asumsi_sementara": [
+        "ASUMSI_A3_KEBIJAKAN_INSTANSI_LAIN_NON_KEMENPERIN",
+        "ASUMSI_A4_KATA_NEGATIF_BUKAN_PEMICU"
+      ],
+      "tone": "Netral",
+      "metode": "AI"
+    }
+  },
+  "0f7b36ff28d2ec6d3622f23893c5f7e235a8bef822d031332550d6756dd9fdf4": {
+    "ts": 1795985405.1241837,
+    "url": "https://metrotvnews.com/read/kELCy7Yj-begini-cara-industri-amdk-jaga-daya-saing",
+    "stage": "tone",
+    "prompt_version": "v2026-11-18-d",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 6,
+      "hubungan": "K4",
+      "arah": "tidak ada",
+      "alasan": "Berita membahas strategi industri AMDK dan peran BPOM dalam pengawasan mutu tanpa ada kaitan sama sekali dengan Kemenperin (A3), masuk K4 netral.",
+      "dasar": "isi",
+      "keyakinan": "tinggi",
+      "asumsi_sementara": [
+        "ASUMSI_K4_NETRAL",
+        "ASUMSI_A3_KEBIJAKAN_INSTANSI_LAIN_NON_KEMENPERIN"
+      ],
+      "tone": "Netral",
+      "metode": "AI"
+    }
+  },
+  "cc88e02ff7650cb2f160b78319a4860ca3e7c1378a99b1c543ac8baf069b085d": {
+    "ts": 1795985408.4106722,
+    "url": "https://news.harianjogja.com/r-1280787/oecd-usul-ppn-12-dan-cukai-rokok-naik-ini-respons-suahasil",
+    "stage": "tone",
+    "prompt_version": "v2026-11-18-d",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "hubungan": "K4",
+      "arah": "tidak ada",
+      "alasan": "Berita membahas rekomendasi kebijakan fiskal OECD dan respons Kementerian Keuangan tanpa menyebut Kemenperin, sehingga dinilai Netral (K4).",
+      "dasar": "isi",
+      "keyakinan": "tinggi",
+      "asumsi_sementara": [
+        "ASUMSI_K4_NETRAL",
+        "ASUMSI_A3_KEBIJAKAN_INSTANSI_LAIN_NON_KEMENPERIN"
+      ],
+      "tone": "Netral",
+      "metode": "AI"
+    }
+  },
+  "479c9aa941637d830b24c8f82cbfd87c3ce50d44ab258be4713c860dbb6273fe": {
+    "ts": 1795985409.3094633,
+    "url": "https://isu-cache.local/ada696baa6fcedaf8af1b3641e38807f07b81b23e1f8b1d29dc0d2455f657eef",
+    "stage": "combined_isu_tone",
+    "prompt_version": "v2026-11-18-d",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "tone": "Netral",
+      "hubungan": "K4",
+      "arah": "tidak ada",
+      "alasan": "Berita membahas target dan pengembangan industri parfum oleh Pemkot Banda Aceh tanpa menyebut Kemenperin.",
+      "outlier_ids": [],
+      "outlier_sigs": [],
+      "keyakinan": "tinggi",
+      "metode": "AI-isu",
+      "from_combined": true,
+      "isu": "Pemerintah Kota Banda Aceh Menargetkan Jadi Kota Parfum pada 2028 untuk Mengangkat Nilai Tambah Nilam"
+    }
+  },
+  "6a94d1554702b3fd2ff57e77230fb78b99913ffda25e69e4040006f42ee12fcb": {
+    "ts": 1795985409.3095295,
+    "url": "https://isu-cache.local/59e0fc2a07260fc88d7b7429f1a4d73958d890cdd6555bd384b52a4c23c17f78",
+    "stage": "combined_isu_tone",
+    "prompt_version": "v2026-11-18-d",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "tone": "Netral",
+      "hubungan": "K3",
+      "arah": "tidak ada",
+      "alasan": "Berita menyoroti isu pasokan bahan baku industri pakan ternak oleh DPR tanpa menyerang atau melibatkan Kemenperin secara langsung.",
+      "outlier_ids": [],
+      "outlier_sigs": [],
+      "keyakinan": "tinggi",
+      "metode": "AI-isu",
+      "from_combined": true,
+      "isu": "DPR RI Menyoroti Ketersediaan Bahan Baku Jagung untuk Memenuhi Kebutuhan Industri Pakan Ternak Nasional"
+    }
   }
 }

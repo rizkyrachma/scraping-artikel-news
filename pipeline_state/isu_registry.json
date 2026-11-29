@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 03:49:48",
+  "updated_at": "2026-11-30 03:50:13",
   "issues": [
     {
       "isu_id": "rilis_74a1d93a45",
@@ -5638,19 +5638,20 @@
       "isu": "Implementasi program biodiesel B50 pada 2027 diproyeksikan meningkatkan serapan sawit domestik namun berpotensi memangkas ekspor dan devisa negara.",
       "sumber_isu": "klaster",
       "tanggal_awal": "2026-11-24",
-      "tanggal_terakhir": "2026-11-27",
+      "tanggal_terakhir": "2026-11-29",
       "_norm_title": "implementasi program biodiesel b50 pada 2027 diproyeksikan meningkatkan serapan sawit domestik namun berpotensi memangkas ekspor dan devisa negara",
       "tone": "Netral",
       "tone_alasan": "Berita membahas dampak kebijakan biodiesel B50 terhadap industri sawit secara umum tanpa menyebut Kemenperin secara langsung dan tanpa serangan terhadap Kemenperin.",
       "tone_keyakinan": "tinggi",
       "evaluated_at": "2026-11-28 03:55:55",
       "member_count_at_eval": 4,
-      "member_count": 4,
+      "member_count": 5,
       "sample_titles": [
         "B50 Berpotensi Pangkas Ekspor Sawit 2027, Devisa Indonesia Terancam Susut Rp190 Triliun",
         "Mengintip Proyeksi Harga dan Pasokan Sawit Indonesia pada 2027",
         "Biodiesel B50 Berlaku 2027, Ekspor Sawit RI Terancam Turun dan Devisa Hilang Rp190 Triliun",
-        "Program B50 Tingkatkan Serapan Sawit Domestik pada 2027"
+        "Program B50 Tingkatkan Serapan Sawit Domestik pada 2027",
+        "Program B50 Dorong Konsumsi Sawit Domestik pada 2027"
       ],
       "sample_snippets": [
         "The Indonesia Times -Kebijakan biodiesel B50 yang diproyeksikan berlaku penuh pada 2027 berpotensi membawa perubahan besar terhadap perekonomian Indonesia. Selain memperkuat ketahanan energi dan mengurangi ketergantungan impor solar, peningkatan penggunaan minyak sawit untuk kebutuhan domestik diperkirakan menekan volume ekspor dan penerimaan devisa negara.\nTekanan tersebut muncul ketika industri sawit nasional juga menghadapi risiko penurunan produksi akibat faktor cuaca. Kondisi ini membuat pemerintah harus menjaga keseimbangan antara kebutuhan energi dalam negeri, kepentingan industri pengolahan, serta keberlanjutan ekspor komoditas unggulan Indonesia.\nCommodity Market Expert sekaligus Kepala Bagian Bursa dan Pengembangan Bisnis PT Kharisma Pemasaran Bersama Nusantara (KPBN), Andrial Saputra, memperkirakan volume ekspor sawit Indonesia pada 2027 turun 12,27 persen menjadi 29,73 juta ton dari 33,89 juta ton pada 2026.\nProyeksi tersebut disampaikan dalam forum Economic & Capital Market Outlook 2027 yang diselenggarakan Perkumpulan Analis Efek Indonesia (PAEI) bersama CSA Community di Jakarta, Selasa (24/11/2026).\n\"Implementasi penuh B50 akan meningkatkan penyerapan CPO untuk kebut",
@@ -5692,6 +5693,15 @@
           "media_name": "cwibc.co.id",
           "tanggal": "Fri, 27 Nov 2026 11:29:41 GMT",
           "skor": 0.4819
+        },
+        {
+          "id": "13",
+          "title": "Program B50 Dorong Konsumsi Sawit Domestik pada 2027",
+          "link": "https://centralbatam.co.id/program-b50-konsumsi-sawit-domestik",
+          "canonical_url": "https://centralbatam.co.id/program-b50-konsumsi-sawit-domestik",
+          "media_name": "CentralBatam",
+          "tanggal": "Sun, 29 Nov 2026 16:22:45 GMT",
+          "skor": 0.7588
         }
       ],
       "tone_hubungan": "K3",
@@ -7485,17 +7495,18 @@
       "isu": "GAPKI menyoroti persoalan tumpang tindih regulasi dari berbagai kementerian dan mendesak penerapan satu data sawit nasional.",
       "sumber_isu": "klaster",
       "tanggal_awal": "2026-11-27",
-      "tanggal_terakhir": "2026-11-27",
+      "tanggal_terakhir": "2026-11-29",
       "_norm_title": "gapki menyoroti persoalan tumpang tindih regulasi dari berbagai kementerian dan minta penerapan satu data sawit nasional",
       "tone": "Netral",
       "tone_alasan": "Sorotan dan desakan disampaikan oleh asosiasi GAPKI terhadap regulasi lintas kementerian secara umum tanpa menyerang Kemenperin secara khusus.",
       "tone_keyakinan": "tinggi",
       "evaluated_at": "2026-11-28 03:55:55",
       "member_count_at_eval": 2,
-      "member_count": 2,
+      "member_count": 3,
       "sample_titles": [
         "Diatur Lebih dari 31 Kementerian dan Lembaga hingga Sertifikasi Halal CPO, GAPKI Soroti Over-Regulation dan Desak Satu Data Sawit Seperti MPOB Malaysia",
-        "Direktur Eksekutif GAPKI: Sawit Butuh Satu Data, Satu Lembaga, dan Narasi Bersama"
+        "Direktur Eksekutif GAPKI: Sawit Butuh Satu Data, Satu Lembaga, dan Narasi Bersama",
+        "Direktur Eksekutif GAPKI Mukti Sardjono Dorong Satu Data dan Satu Lembaga Sawit"
       ],
       "sample_snippets": [
         "JAKARTA, SAWIT INDONESIA — Gabungan Pengusaha Kelapa Sawit Indonesia (GAPKI) menyoroti persoalan tumpang tindih regulasi (over-regulation) serta ketidaksinkronan data industri kelapa sawit nasional yang dinilai menghambat efektivitas tata kelola komoditas strategis tersebut. Berdasarkan pemetaan GAPKI, saat ini terdapat lebih dari 31 kementerian dan lembaga yang turut mengatur industri sawit, bahkan meluas hingga ketentuan sertifikasi halal untuk minyak sawit mentah (crude palm oil/CPO) oleh Kementerian Agama.\nDirektur Eksekutif GAPKI, Mukti Sardjono, menjelaskan bahwa banyaknya institusi yang memiliki kewenangan pengaturan membuat kepastian berusaha menjadi tantangan serius bagi pelaku industri. Ia menilai pengelolaan sawit nasional idealnya berada di bawah koordinasi satu lembaga khusus agar birokrasi lebih ramping dan terarah.\n“Kami sudah pernah tahun lalu kami memetakan ada lebih dari tiga puluh satu kementerian dan lembaga yang ngurusin sawit. Jadi jangan heran, dulu kan paling Pertanian, Kehutanan, ATR, Perindustrian. Sekarang, Kementerian Agama pun ikut-ikutan, ada sertifikasi halal untuk CPO. Nah, ini kan over-regulation,” ujar Mukti dalam acara Penguatan Narasi Kampanye Sa",
@@ -7519,6 +7530,15 @@
           "media_name": "Gabungan Pengusaha Kelapa Sawit Indonesia (GAPKI)",
           "tanggal": "Fri, 27 Nov 2026 01:00:00 GMT",
           "skor": 0.5893
+        },
+        {
+          "id": "7",
+          "title": "Direktur Eksekutif GAPKI Mukti Sardjono Dorong Satu Data dan Satu Lembaga Sawit",
+          "link": "https://haisawit.co.id/news/detail/direktur-eksekutif-gapki-mukti-sardjono-dorong-satu-data-dan-satu-lembaga-sawit",
+          "canonical_url": "https://haisawit.co.id/news/detail/direktur-eksekutif-gapki-mukti-sardjono-dorong-satu-data-dan-satu-lembaga-sawit",
+          "media_name": "HaiSawit",
+          "tanggal": "Sun, 29 Nov 2026 02:45:26 GMT",
+          "skor": 0.4932
         }
       ],
       "tone_hubungan": "K3",
@@ -8301,19 +8321,21 @@
       "isu": "Datangkan 1.100 Sapi Perah dari Australia, MAB Perkuat Pasokan Susu Nasional",
       "sumber_isu": "klaster",
       "tanggal_awal": "2026-11-28",
-      "tanggal_terakhir": "2026-11-28",
+      "tanggal_terakhir": "2026-11-29",
       "_norm_title": "datangkan 1 100 sapi perah dari australia mab perkuat pasokan susu nasional",
       "tone": "Netral",
       "tone_alasan": "Berita menyoroti langkah korporasi PT MAB mendatangkan sapi perah dari Australia tanpa ada kaitan atau penyebutan Kemenperin.",
       "tone_keyakinan": "tinggi",
       "evaluated_at": "2026-11-29 03:49:41",
       "member_count_at_eval": 1,
-      "member_count": 1,
+      "member_count": 2,
       "sample_titles": [
-        "Datangkan 1.100 Sapi Perah dari Australia, MAB Perkuat Pasokan Susu Nasional"
+        "Datangkan 1.100 Sapi Perah dari Australia, MAB Perkuat Pasokan Susu Nasional",
+        "NACC Kirim 1.100 Sapi Perah ke Probolinggo Dukung Industri Susu"
       ],
       "sample_snippets": [
-        "Datangkan 1.100 Sapi Perah dari Australia, MAB Perkuat Pasokan Susu Nasional\nPONTIANAK POST - PT Mulia Anugrah Bhumi (MAB) mulai memperkuat produksi susu segar dalam negeri melalui pengembangan peternakan sapi perah modern berskala besar di Kabupaten Pasuruan, Jawa Timur. Sebanyak 1.100 ekor sapi perah jenis Friesian Holstein (FH) didatangkan dari Australia sebagai tahap awal untuk mendukung upaya mengurangi ketergantungan Indonesia terhadap impor susu.\nDirektur Utama PT MAB Antok Hadi Priyono mengatakan, seluruh sapi tersebut telah tiba di Kabupaten Pasuruan sejak Kamis (26/11).\n\"1.100 ekor sapi perah jenis Friesian Holstein (FH) dari Australia yang kami datangkan sudah tiba di Kabupaten Pasuruan, Jawa Timur sejak Kamis (26/11),\" kata Antok dalam keterangannya di Jakarta, Sabtu.\nIa menjelaskan, kedatangan ribuan sapi perah tersebut menjadi bagian dari realisasi pembangunan peternakan modern berskala besar atau big farm yang dikembangkan perusahaan di Pasuruan."
+        "Datangkan 1.100 Sapi Perah dari Australia, MAB Perkuat Pasokan Susu Nasional\nPONTIANAK POST - PT Mulia Anugrah Bhumi (MAB) mulai memperkuat produksi susu segar dalam negeri melalui pengembangan peternakan sapi perah modern berskala besar di Kabupaten Pasuruan, Jawa Timur. Sebanyak 1.100 ekor sapi perah jenis Friesian Holstein (FH) didatangkan dari Australia sebagai tahap awal untuk mendukung upaya mengurangi ketergantungan Indonesia terhadap impor susu.\nDirektur Utama PT MAB Antok Hadi Priyono mengatakan, seluruh sapi tersebut telah tiba di Kabupaten Pasuruan sejak Kamis (26/11).\n\"1.100 ekor sapi perah jenis Friesian Holstein (FH) dari Australia yang kami datangkan sudah tiba di Kabupaten Pasuruan, Jawa Timur sejak Kamis (26/11),\" kata Antok dalam keterangannya di Jakarta, Sabtu.\nIa menjelaskan, kedatangan ribuan sapi perah tersebut menjadi bagian dari realisasi pembangunan peternakan modern berskala besar atau big farm yang dikembangkan perusahaan di Pasuruan.",
+        "NACC Kirim 1.100 Sapi Perah ke Probolinggo Dukung Industri Susu\nPenguatan populasi sapi perah nasional mendapat tambahan pasokan melalui pengiriman 1.100 ekor sapi dari Australia ke Pelabuhan Probolinggo, Jawa Timur. Langkah North Australian Cattle Company (NACC) tersebut menjadi bagian dari dukungan sektor swasta terhadap pengembangan industri persusuan Indonesia, dilansir dari Investor Daily.\nPengiriman itu ditujukan kepada salah satu importir sapi perah di Jawa Timur. Selain mendatangkan ternak bunting, perusahaan tersebut untuk pertama kalinya memasukkan sapi perah siap dikawinkan ke Indonesia.\nPengiriman sapi perah untuk mempercepat pertumbuhan populasi\nCountry Manager North Australian Cattle Company untuk Indonesia, Iqbal R. Siregar, menjelaskan bahwa pengadaan sapi siap dikawinkan menjadi pendekatan penting dalam mempercepat penambahan populasi ternak domestik.\nMelalui pengembangan reproduksi dan pembibitan di dalam negeri, populasi sapi perah diharapkan dapat bertumbuh secara berkelanjutan. Pendekatan tersebut juga diarahkan untuk memperkuat kemampuan Indonesia dalam memenuhi kebutuhan susu secara konsisten.\nIqbal menjelaskan bahwa strategi perusahaan tidak hanya berfokus p"
       ],
       "matched_articles": [
         {
@@ -8324,6 +8346,15 @@
           "media_name": "Pontianak Post",
           "tanggal": "Sat, 28 Nov 2026 15:44:38 GMT",
           "skor": 1.0
+        },
+        {
+          "id": "15",
+          "title": "NACC Kirim 1.100 Sapi Perah ke Probolinggo Dukung Industri Susu",
+          "link": "https://demokratis.co.id/nacc-kirim-1100-sapi-perah-ke-probolinggo-dukung-industri-susu",
+          "canonical_url": "https://demokratis.co.id/nacc-kirim-1100-sapi-perah-ke-probolinggo-dukung-industri-susu",
+          "media_name": "Demokratis.co.id",
+          "tanggal": "Sun, 29 Nov 2026 09:00:36 GMT",
+          "skor": 0.6137
         }
       ],
       "tone_hubungan": "K4",
@@ -8426,6 +8457,333 @@
           "skor": 1.0
         }
       ]
+    },
+    {
+      "isu_id": "klaster_2717cc871c",
+      "isu": "Pemerintah Kota Banda Aceh Menargetkan Jadi Kota Parfum pada 2028 untuk Mengangkat Nilai Tambah Nilam",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-11-29",
+      "tanggal_terakhir": "2026-11-29",
+      "_norm_title": "pemerintah kota banda aceh menargetkan jadi kota parfum pada 2028 untuk mengangkat nilai tambah nilam",
+      "tone": "Netral",
+      "tone_alasan": "Berita membahas target dan pengembangan industri parfum oleh Pemkot Banda Aceh tanpa menyebut Kemenperin.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-11-30 03:50:09",
+      "member_count_at_eval": 2,
+      "member_count": 2,
+      "sample_titles": [
+        "Banda Aceh Targetkan Jadi Kota Parfum di 2028",
+        "Mengangkat Nilai Tambah Nilam, Banda Aceh Targetkan Jadi Kota Parfum 2028"
+      ],
+      "sample_snippets": [
+        "Banda Aceh Targetkan Jadi Kota Parfum di 2028\nloading...\n            A\n            A\n            A\n        \n            Pengembangan industri parfum menurut Nilam menjadi salah satu upaya agar kekayaan alam Aceh tidak hanya dimanfaatkan sebagai bahan baku oleh industri negara lain. Nilam harus mampu diolah menjadi produk bernilai tambah di daerah asalnya.\n“Jangan sampai kita kehilangan nilam Aceh. Nanti yang menggunakan nilam ini justru dari negara lain atau daerah lain, sementara kita di Aceh tidak mengembangkannya,” katanya.\nPotensi nilam dikatakan Illiza juga hanya terbatas pada industri parfum. Nilam Aceh juga dapat dikembangkan menjadi berbagai produk turunan untuk kebutuhan medis, kosmetik, dan industri lainnya. Salah satu keunggulan Nilam Aceh yang memiliki kandungan patchouli alcohol 30 hingga 40 persen ini ini berfungsi sebagai pengikat aroma dalam produk wewangian.\nPemerintah Kota Banda Aceh tegas Illiza ingin mendorong hilirisasi agar manfaat ekonomi nilam tidak berhenti pada penjualan bahan mentah. Petani, pelaku pengolahan minyak atsiri, hingga pemilik merek parfum lokal diharapkan ikut memperoleh manfaat dari pengembangan industri tersebut.\nUntuk memperkuat industri p",
+        "Wali Kota Banda Aceh, Illiza Sa'aduddin Djamal, bersama Wakil Menteri Dalam Negeri, Bima Arya Sugiarto saat Road to Banda Aceh Kota Parfum Indonesia: Legacy of Patchouli di Jakarta, Sabtu, 28 November 2026. Dokumentasi/ istimewa.\nMengangkat Nilai Tambah Nilam, Banda Aceh Targetkan Jadi Kota Parfum 2028\nDeny Irwanto • 29 November 2026 10:19\n                        Jakarta: Pemerintah Kota Banda Aceh menargetkan peresmian identitas sebagai Kota Parfum di Indonesia pada 2028. Untuk mewujudkan rencana tersebut, sejumlah persiapan disiapkan mulai dari pembangunan laboratorium parfum pada 2027, perluasan budi daya tanaman atsiri, hingga pelatihan sumber daya manusia peracik wewangian.\nWali Kota Banda Aceh, Illiza Sa'aduddin Djamal, menyampaikan pengembangan identitas tersebut diarahkan untuk meningkatkan nilai tambah ekonomi bagi petani nilam sekaligus membuka peluang usaha baru bagi pelaku ekonomi kreatif lokal.\nInfrastruktur pendukung yang direncanakan meliputi pembangunan laboratorium parfum, Taman Atsiri, dan Tugu Parfum. Sementara penguatan kapasitas sumber daya manusia dilakukan melalui pelatihan peracik parfum bersama perguruan tinggi dan mitra internasional.\n\"Nilam merupakan komo"
+      ],
+      "matched_articles": [
+        {
+          "id": "2",
+          "title": "Banda Aceh Targetkan Jadi Kota Parfum di 2028",
+          "link": "https://daerah.sindonews.com/read/1777447/174/banda-aceh-targetkan-jadi-kota-parfum-di-2028-1795907467/11",
+          "canonical_url": "https://daerah.sindonews.com/read/1777447/174/banda-aceh-targetkan-jadi-kota-parfum-di-2028-1795907467/11",
+          "media_name": "SINDOnews Daerah",
+          "tanggal": "Sat, 28 Nov 2026 23:43:00 GMT",
+          "skor": 1.0
+        },
+        {
+          "id": "1",
+          "title": "Mengangkat Nilai Tambah Nilam, Banda Aceh Targetkan Jadi Kota Parfum 2028",
+          "link": "https://www.metrotvnews.com/read/kj2Cm7er-mengangkat-nilai-tambah-nilam-banda-aceh-targetkan-jadi-kota-parfum-2028",
+          "canonical_url": "https://metrotvnews.com/read/kj2Cm7er-mengangkat-nilai-tambah-nilam-banda-aceh-targetkan-jadi-kota-parfum-2028",
+          "media_name": "MetroTVNews.com",
+          "tanggal": "Sun, 29 Nov 2026 03:19:12 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K4",
+      "tone_arah": "tidak ada",
+      "tone_metode": "AI-isu"
+    },
+    {
+      "isu_id": "klaster_3eabc0c018",
+      "isu": "Cukai MBDK Semester II 2027, Target Rp1,7 Triliun",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-11-29",
+      "tanggal_terakhir": "2026-11-29",
+      "_norm_title": "cukai mbdk semester ii 2027 target rp 1_7 triliun",
+      "tone": "Netral",
+      "tone_alasan": "Berita membahas kebijakan cukai MBDK yang berdampak pada industri tanpa menyerang atau melibatkan Kemenperin secara langsung, masuk K3 netral (Ne2).",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-11-30 03:50:08",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Cukai MBDK Semester II 2027, Target Rp1,7 Triliun"
+      ],
+      "sample_snippets": [
+        "Pemerintah menargetkan cukai atas Minuman Berpemanis Dalam Kemasan (MBDK) berlaku mulai semester II 2027. Kebijakan ini dibidik menyumbang penerimaan negara Rp1,7 triliun dalam APBN 2027. Bagi industri makanan dan minuman, sinyal tersebut menandai perubahan yang perlu diantisipasi di lini produksi, mulai dari formulasi hingga administrasi produk.\nCukai merupakan pungutan negara atas barang tertentu. Dalam konteks MBDK, pengenaan cukai menyasar produk minuman berpemanis yang dikemas dan beredar di pasaran. Pemerintah menempatkan kebijakan ini sebagai salah satu langkah mengoptimalkan penerimaan negara melalui cukai pada produk minuman berpemanis.\nCakupan dan Pengecualian\nTidak semua minuman manis akan terkena kebijakan ini. Pemerintah menetapkan sejumlah pengecualian yang penting dipahami produsen dan pelaku usaha, terutama untuk memetakan portofolio produk.\n- Minuman yang diracik dan langsung disajikan untuk dikonsumsi di tempat, seperti es teh manis, es jeruk segar, dan minuman boba di kafe.\n- Produk industri rumahan nonpabrikasi.\n- Minuman untuk keperluan medis.\n- Madu.\n- Jus buah dan sayur murni tanpa tambahan pemanis.\nBagi pabrik, daftar pengecualian ini menjadi dasar untuk men"
+      ],
+      "matched_articles": [
+        {
+          "id": "5",
+          "title": "Cukai MBDK Semester II 2027, Target Rp1,7 Triliun",
+          "link": "https://pelitanusantara.com/cukai-mbdk-semester-ii-2027-target-rp17-triliun/",
+          "canonical_url": "https://pelitanusantara.com/cukai-mbdk-semester-ii-2027-target-rp17-triliun",
+          "media_name": "pelitanusantara.com",
+          "tanggal": "Sun, 29 Nov 2026 01:08:49 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K3",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_eaaeb19b25",
+      "isu": "OECD Usul PPN 12% dan Cukai Rokok Naik, Ini Respons Suahasil",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-11-29",
+      "tanggal_terakhir": "2026-11-29",
+      "_norm_title": "oecd usul ppn 12 dan cukai rokok naik ini respons suahasil",
+      "tone": "Netral",
+      "tone_alasan": "Berita membahas rekomendasi kebijakan fiskal OECD dan respons Kementerian Keuangan tanpa menyebut Kemenperin, sehingga dinilai Netral (K4).",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-11-30 03:50:08",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "OECD Usul PPN 12% dan Cukai Rokok Naik, Ini Respons Suahasil"
+      ],
+      "sample_snippets": [
+        "DPR dan Menteri PPPA Kawal Kasus Perundungan Siswi di Malang\nKomisi III DPR akan ke Malang pada 30 November untuk mengawal proses hukum kasus perundungan siswi SMA yang meninggal dunia.\nHarianjogja.com, JAKARTA—Menteri Keuangan Suahasil Nazara akan mengkaji sejumlah rekomendasi Organisasi Kerja Sama dan Pembangunan Ekonomi (OECD) terkait penguatan penerimaan negara. Usulan tersebut mencakup kenaikan tarif Pajak Pertambahan Nilai (PPN) menjadi 12%, peningkatan cukai rokok, serta penerapan cukai untuk minuman berpemanis dalam kemasan (MBDK) dan plastik.\nRekomendasi itu tertuang dalam laporan OECD Economic Surveys of Indonesia 2026. Lembaga tersebut menilai penguatan penerimaan negara diperlukan untuk mendukung pembiayaan belanja pemerintah sekaligus mengelola utang.\nSuahasil mengatakan telah mencermati berbagai masukan OECD yang disampaikan melalui survei dua tahunan tersebut. Ia juga menghadiri peluncuran resmi laporan bersama Sekretaris Jenderal OECD, Mathias Cormann, pada Kamis (26/11/2026).\nUsai menghadiri Pertemuan Tahunan Bank Indonesia (PTBI) 2026, Jumat (23/11/2026), Suahasil menyebut rekomendasi tersebut akan menjadi bahan evaluasi kebijakan pemerintah.\n\"Tentu dia melihat ko"
+      ],
+      "matched_articles": [
+        {
+          "id": "4",
+          "title": "OECD Usul PPN 12% dan Cukai Rokok Naik, Ini Respons Suahasil",
+          "link": "https://news.harianjogja.com/r-1280787/oecd-usul-ppn-12-dan-cukai-rokok-naik-ini-respons-suahasil",
+          "canonical_url": "https://news.harianjogja.com/r-1280787/oecd-usul-ppn-12-dan-cukai-rokok-naik-ini-respons-suahasil",
+          "media_name": "Harianjogja.com",
+          "tanggal": "Sun, 29 Nov 2026 16:47:02 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K4",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_4c4e0e98be",
+      "isu": "Penyidikan Cukai Djarum Membesar, Kerugian Negara Triliunan Rupiah dan Isu Saham BCA-Haji Isam Mengemuka",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-11-29",
+      "tanggal_terakhir": "2026-11-29",
+      "_norm_title": "penyidikan cukai djarum membesar kerugian negara triliunan rupiah dan isu saham bca haji isam mengemuka",
+      "tone": "Netral",
+      "tone_alasan": "Berita mengenai penyidikan korupsi cukai yang melibatkan KPK dan Bea Cukai (Kemenkeu) tanpa menyerang Kemenperin, sehingga dinilai netral (A3).",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-11-30 03:50:08",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Penyidikan Cukai Djarum Membesar, Kerugian Negara Triliunan Rupiah dan Isu Saham BCA-Haji Isam Mengemuka"
+      ],
+      "sample_snippets": [
+        "Jakarta, Kakinews.id – Penyidikan Komisi Pemberantasan Korupsi (KPK) terkait dugaan korupsi tata kelola dan penetapan tarif cukai hasil tembakau yang menyeret PT Djarum kian menjadi sorotan. Penggeledahan kantor pusat perusahaan di Kudus, Jawa Tengah, hingga enam perusahaan terafiliasi membuka babak baru pengusutan dugaan penyimpangan penerimaan negara dari sektor cukai.\nPerkara ini tidak lagi sekadar menyangkut dugaan penyimpangan administrasi cukai. KPK memperkirakan potensi kerugian negara dalam kasus tersebut mencapai triliunan rupiah. Besarnya angka itu memunculkan pertanyaan serius mengenai efektivitas pengawasan Direktorat Jenderal Bea dan Cukai serta kemungkinan adanya keterlibatan pihak-pihak yang memiliki pengaruh dalam tata kelola industri hasil tembakau.\nDi tengah bergulirnya penyidikan, muncul pula spekulasi mengenai kemungkinan pengambilalihan saham PT Bank Central Asia Tbk (BCA) oleh pengusaha Andi Syamsudin Arsyad alias Haji Isam.\nIsu tersebut mengemuka karena adanya keterkaitan kepemilikan dan hubungan bisnis dalam lingkaran keluarga Hartono, yang dikenal sebagai pemegang kendali BCA sekaligus pemilik kelompok usaha Djarum.\nNamun, hingga kini belum terdapat konfirm"
+      ],
+      "matched_articles": [
+        {
+          "id": "14",
+          "title": "Penyidikan Cukai Djarum Membesar, Kerugian Negara Triliunan Rupiah dan Isu Saham BCA-Haji Isam Mengemuka",
+          "link": "https://kakinews.id/penyidikan-cukai-djarum-membesar-kerugian-negara-triliunan-rupiah-dan-isu-saham-bca-haji-isam-mengemuka/",
+          "canonical_url": "https://kakinews.id/penyidikan-cukai-djarum-membesar-kerugian-negara-triliunan-rupiah-dan-isu-saham-bca-haji-isam-mengemuka",
+          "media_name": "Kaki News",
+          "tanggal": "Sun, 29 Nov 2026 07:12:40 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K3",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_4a62838f3e",
+      "isu": "DPR RI Menyoroti Ketersediaan Bahan Baku Jagung untuk Memenuhi Kebutuhan Industri Pakan Ternak Nasional",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-11-29",
+      "tanggal_terakhir": "2026-11-29",
+      "_norm_title": "dpr ri menyoroti ketersediaan bahan baku jagung untuk memenuhi kebutuhan industri pakan_ternak nasional",
+      "tone": "Netral",
+      "tone_alasan": "Berita menyoroti isu pasokan bahan baku industri pakan ternak oleh DPR tanpa menyerang atau melibatkan Kemenperin secara langsung.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-11-30 03:50:09",
+      "member_count_at_eval": 6,
+      "member_count": 6,
+      "sample_titles": [
+        "Anggota Komisi VII Bambang Soekartono Soroti Krisis Pasokan Jagung Pakan Ternak",
+        "Bambang Haryo Dorong Optimalisasi Produksi Jagung untuk Penuhi Kebutuhan Industri Pakan",
+        "Bambang Haryo Soroti Pasokan Jagung untuk Kebutuhan Pakan Unggas",
+        "DPR Dorong Peningkatan Produksi Jagung untuk Penuhi Kebutuhan Industri Pakan Ternak",
+        "Kebutuhan Pakan Unggas Naik, DPR Dorong Peningkatan Pasokan Jagung"
+      ],
+      "sample_snippets": [
+        "Anggota Komisi VII Bambang Soekartono Soroti Krisis Pasokan Jagung Pakan Ternak\nLAMPUNG SELATAN, iNews.id – Anggota Komisi VII DPR Bambang Haryo Soekartono menyoroti kesiapan pasokan bahan baku jagung untuk memenuhi kebutuhan industri pakan ternak nasional.\nPeningkatan kebutuhan pakan unggas seiring bertambahnya konsumsi daging dan telur ayam dalam pelaksanaan program Makan Bergizi Gratis (MBG) dinilai harus diimbangi dengan jaminan ketersediaan jagung di dalam negeri.\nBambang mengungkapkan, salah satu kendala utama yang dihadapi pelaku industri pakan ternak saat ini adalah kesulitan memperoleh bahan baku jagung, terutama ketika memasuki musim kemarau. Menurutnya, persoalan tersebut perlu menjadi perhatian serius pemerintah agar kelancaran produksi pakan tetap terjaga.\n\"Yang dikhawatirkan oleh manajemen adalah kesulitan bahan baku. Bahan baku atau jagung pada saat musim kemarau membuat mereka kesulitan untuk mendapatkan bahan baku. Di sini mungkin perlu adanya evaluasi kembali,\" ujar Bambang di sela-sela Kunjungan Kerja Spesifik Komisi VII DPR ke PT Charoen Pokphand Feedmill Indonesia, Kabupaten Lampung Selatan, Provinsi Lampung, Kamis (26/11/2026).\nIa menilai pemerintah perlu meng",
+        "LAMPUNG, SUDUTPANDANG.ID – Anggota Komisi VII DPR RI Bambang Haryo Soekartono mendorong pemerintah mengoptimalkan produksi jagung nasional untuk memenuhi kebutuhan industri pakan ternak. Langkah tersebut dinilai penting menyusul peningkatan kebutuhan pakan unggas seiring dengan bertambahnya konsumsi ayam dalam pelaksanaan program Makan Bergizi Gratis (MBG).\nBambang Haryo mengatakan, ketersediaan jagung sebagai bahan baku industri pakan ternak masih menghadapi sejumlah tantangan. Salah satunya adalah kesulitan memperoleh pasokan jagung, terutama saat musim kemarau.\nMenurut legislator dari Fraksi Partai Gerindra itu, persoalan tersebut perlu menjadi perhatian pemerintah agar kegiatan produksi industri pakan ternak tetap berjalan dan kebutuhan pasar dapat terpenuhi.\n“Yang dikhawatirkan oleh manajemen adalah kesulitan bahan baku. Bahan baku atau jagung pada saat musim kemarau membuat mereka kesulitan untuk mendapatkan bahan baku. Di sini mungkin perlu adanya evaluasi kembali,” ujar Bambang di sela-sela kunjungan kerja spesifik Komisi VII DPR RI ke PT Charoen Pokphand Feedmill Indonesia, Lampung Selatan, Lampung, Kamis (26/11/2026).\nBambang Haryo menjelaskan, peningkatan konsumsi ayam b"
+      ],
+      "matched_articles": [
+        {
+          "id": "10",
+          "title": "Anggota Komisi VII Bambang Soekartono Soroti Krisis Pasokan Jagung Pakan Ternak",
+          "link": "https://www.inews.id/playlists/anggota-komisi-vii-bambang-soekartono-soroti-krisis-pasokan-jagung-pakan-ternak",
+          "canonical_url": "https://inews.id/playlists/anggota-komisi-vii-bambang-soekartono-soroti-krisis-pasokan-jagung-pakan-ternak",
+          "media_name": "iNews.ID",
+          "tanggal": "Sun, 29 Nov 2026 06:10:00 GMT",
+          "skor": 0.6479
+        },
+        {
+          "id": "17",
+          "title": "Bambang Haryo Dorong Optimalisasi Produksi Jagung untuk Penuhi Kebutuhan Industri Pakan",
+          "link": "https://sudutpandang.id/bambang-haryo-dorong-optimalisasi-produksi-jagung-untuk-penuhi-kebutuhan-industri-pakan/",
+          "canonical_url": "https://sudutpandang.id/bambang-haryo-dorong-optimalisasi-produksi-jagung-untuk-penuhi-kebutuhan-industri-pakan",
+          "media_name": "Sudutpandang.id",
+          "tanggal": "Sun, 29 Nov 2026 04:40:18 GMT",
+          "skor": 0.7603
+        },
+        {
+          "id": "11",
+          "title": "Bambang Haryo Soroti Pasokan Jagung untuk Kebutuhan Pakan Unggas",
+          "link": "https://kumparan.com/kumparannews/bambang-haryo-soroti-pasokan-jagung-untuk-kebutuhan-pakan-unggas-28fP36qMWD9",
+          "canonical_url": "https://kumparan.com/kumparannews/bambang-haryo-soroti-pasokan-jagung-untuk-kebutuhan-pakan-unggas-28fP36qMWD9",
+          "media_name": "kumparan",
+          "tanggal": "Sun, 29 Nov 2026 07:05:00 GMT",
+          "skor": 1.0
+        },
+        {
+          "id": "12",
+          "title": "Bambang Haryo Soroti Pasokan Jagung untuk Kebutuhan Pakan Unggas",
+          "link": "https://daerah.sindonews.com/read/1777555/174/bambang-haryo-soroti-pasokan-jagung-untuk-kebutuhan-pakan-unggas-1795932691",
+          "canonical_url": "https://daerah.sindonews.com/read/1777555/174/bambang-haryo-soroti-pasokan-jagung-untuk-kebutuhan-pakan-unggas-1795932691",
+          "media_name": "SINDOnews Daerah",
+          "tanggal": "Sun, 29 Nov 2026 06:44:29 GMT",
+          "skor": 1.0
+        },
+        {
+          "id": "9",
+          "title": "DPR Dorong Peningkatan Produksi Jagung untuk Penuhi Kebutuhan Industri Pakan Ternak",
+          "link": "https://nasional.kompas.com/read/2026/11/29/11422021/dpr-dorong-peningkatan-produksi-jagung-untuk-penuhi-kebutuhan-industri-pakan",
+          "canonical_url": "https://nasional.kompas.com/read/2026/11/29/11422021/dpr-dorong-peningkatan-produksi-jagung-untuk-penuhi-kebutuhan-industri-pakan",
+          "media_name": "Kompas.com",
+          "tanggal": "Sun, 29 Nov 2026 04:42:00 GMT",
+          "skor": 0.9001
+        },
+        {
+          "id": "16",
+          "title": "Kebutuhan Pakan Unggas Naik, DPR Dorong Peningkatan Pasokan Jagung",
+          "link": "https://www.idntimes.com/news/indonesia/dpr-soroti-pasokan-jagung-02-5kbmp-m6lzhk",
+          "canonical_url": "https://idntimes.com/news/indonesia/dpr-soroti-pasokan-jagung-02-5kbmp-m6lzhk",
+          "media_name": "IDN Times",
+          "tanggal": "Sun, 29 Nov 2026 05:05:09 GMT",
+          "skor": 0.9001
+        }
+      ],
+      "tone_hubungan": "K3",
+      "tone_arah": "tidak ada",
+      "tone_metode": "AI-isu"
+    },
+    {
+      "isu_id": "klaster_521d9e58bf",
+      "isu": "Begini Cara Industri AMDK Jaga Daya Saing",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-11-29",
+      "tanggal_terakhir": "2026-11-29",
+      "_norm_title": "begini cara industri amdk jaga daya saing",
+      "tone": "Netral",
+      "tone_alasan": "Berita membahas strategi industri AMDK dan peran BPOM dalam pengawasan mutu tanpa ada kaitan sama sekali dengan Kemenperin (A3), masuk K4 netral.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-11-30 03:50:08",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Begini Cara Industri AMDK Jaga Daya Saing"
+      ],
+      "sample_snippets": [
+        "Ilustrasi. Foto: Magnific.\nBegini Cara Industri AMDK Jaga Daya Saing\nAde Hapsari Lestarini • 29 November 2026 16:13\n                        Jakarta: Konsistensi mutu dan keamanan produk menjadi salah satu faktor penting dalam menjaga daya saing industri Air Minum Dalam Kemasan (AMDK). Di tengah kebutuhan konsumen yang terus berkembang, pelaku industri dituntut memperbarui teknologi, proses produksi, dan standar pengendalian kualitas untuk mempertahankan kepercayaan pasar.\nBagi produk yang dikonsumsi setiap hari seperti air minum, kualitas bukan hanya berkaitan dengan pemenuhan regulasi, tetapi juga menjadi bagian dari upaya perusahaan menjaga reputasi dan keberlanjutan bisnis.\nKepala Badan Pengawas Obat dan Makanan (BPOM) Taruna Ikrar mengatakan pengawasan kualitas dan keamanan produk merupakan bagian dari upaya melindungi masyarakat sekaligus mendukung kesehatan publik.\n\"Tugas Badan POM, berdasarkan undang-undang kesehatan, undang-undang pangan maupun peraturan presiden adalah mengawal dan memberi jaminan kualitas, memberi jaminan khasiat, dan memberi jaminan keamanan dari semua produk yang sangat dibutuhkan untuk hidup sehat,\" ujar dia dalam ajang Anugerah Hidup Sehat 2026, dikut"
+      ],
+      "matched_articles": [
+        {
+          "id": "6",
+          "title": "Begini Cara Industri AMDK Jaga Daya Saing",
+          "link": "https://www.metrotvnews.com/read/kELCy7Yj-begini-cara-industri-amdk-jaga-daya-saing",
+          "canonical_url": "https://metrotvnews.com/read/kELCy7Yj-begini-cara-industri-amdk-jaga-daya-saing",
+          "media_name": "MetroTVNews.com",
+          "tanggal": "Sun, 29 Nov 2026 09:13:37 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K4",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_1405afea70",
+      "isu": "Prancis Dukung Sekolah Kakao Nusantara di Instiper, Siapkan SDM dan Perkuat Industri Kakao Indonesia",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-11-29",
+      "tanggal_terakhir": "2026-11-29",
+      "_norm_title": "prancis dukung sekolah kakao nusantara di instiper siapkan sdm dan perkuat industri kakao indonesia",
+      "tone": "Netral",
+      "tone_alasan": "Berita membahas kerja sama internasional dan Sekolah Kakao Nusantara tanpa menyebut langsung Kemenperin, masuk kategori K3 dengan nada netral (Ne2).",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-11-30 03:50:08",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Prancis Dukung Sekolah Kakao Nusantara di Instiper, Siapkan SDM dan Perkuat Industri Kakao Indonesia"
+      ],
+      "sample_snippets": [
+        "AGRICOM, YOGYAKARTA – Dukungan internasional terhadap pengembangan industri kakao Indonesia semakin terbuka. Pemerintah Prancis menyatakan komitmennya memperkuat kerja sama dengan Indonesia melalui pendidikan, inovasi, dan peningkatan kapasitas sumber daya manusia (SDM), salah satunya diwujudkan melalui peluncuran Sekolah Kakao Nusantara di Institut Pertanian Stiper (Instiper) Yogyakarta, Jumat (27/11/2026).\nDuta Besar Prancis untuk Indonesia, Timor-Leste, dan ASEAN, Fabien Penone, menegaskan bahwa inisiatif tersebut menjadi bagian dari penguatan kemitraan strategis kedua negara, khususnya dalam mendorong pembangunan sektor pertanian yang berkelanjutan dan berdaya saing.\nMenurut Fabien, peningkatan hubungan Indonesia dan Prancis menjadi kemitraan strategis komprehensif membuka peluang lebih luas bagi pengembangan kolaborasi di berbagai bidang. Kerja sama tersebut mencakup pertanian, perdagangan, investasi, inovasi, hingga pendidikan.\nDalam konteks industri kakao, Sekolah Kakao Nusantara dinilai memiliki peran penting karena pengembangan komoditas tidak cukup hanya mengandalkan peningkatan produksi. Diperlukan pula penguatan keterampilan pelaku usaha, penerapan praktik pertanian ber"
+      ],
+      "matched_articles": [
+        {
+          "id": "3",
+          "title": "Prancis Dukung Sekolah Kakao Nusantara di Instiper, Siapkan SDM dan Perkuat Industri Kakao Indonesia",
+          "link": "https://www.agricom.id/2026/2315/kakao/prancis-dukung-sekolah-kakao-nusantara-di-instiper-siapkan-sdm-dan-perkuat-industri-kakao-indonesia/",
+          "canonical_url": "https://agricom.id/2026/2315/kakao/prancis-dukung-sekolah-kakao-nusantara-di-instiper-siapkan-sdm-dan-perkuat-industri-kakao-indonesia",
+          "media_name": "Agricom.id",
+          "tanggal": "Sun, 29 Nov 2026 12:39:40 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K3",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_235f4ade7f",
+      "isu": "Utak-Atik \"Citra Hijau\" Limbah Cair Sawit",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-11-29",
+      "tanggal_terakhir": "2026-11-29",
+      "_norm_title": "utak atik citra hijau limbah cair sawit",
+      "tone": "Netral",
+      "tone_alasan": "Berita menyoroti pengelolaan limbah cair sawit (POME) oleh perusahaan swasta tanpa keterlibatan atau penyebutan Kemenperin, sehingga bernilai netral (Ne2 + A1).",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-11-30 03:50:08",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Utak-Atik \"Citra Hijau\" Limbah Cair Sawit"
+      ],
+      "sample_snippets": [
+        "Utak-Atik \"Citra Hijau\" Limbah Cair Sawit\nMULANYA, saya mengira listrik dari limbah sawit itu sudah sampai ke rumah-rumah warga.\nInformasi itu membuat saya mencari tahu soal PT Bumi Mas Agro (BMA), anak perusahaan MP Evans Group, sebuah perusahaan sawit di Kutai Timur yang mengolah limbah cair kelapa sawit atau palm oil mill effluent (POME) menjadi biogas. Gas yang dihasilkan ditangkap untuk kemudian digunakan membangkitkan listrik.\nBuat saya, ceritanya menarik betul. Limbah cair sawit diolah. Emisi ditekan. Listrik dihasilkan. Lalu manfaatnya sampai ke masyarakat. \"Indah\" sekali itu. Di tengah berbagai persoalan lingkungan yang membayangi industri sawit, cerita ini sebenarnya menawarkan sisi berbeda.\nNamun, setelah ditelusuri dan diverifikasi, listrik itu ternyata belum sampai ke rumah warga.\nSetidaknya hingga September 2026, saat penelusuran ini dilakukan, baru infrastrukturnya terpasang. Listrik yang direncanakan mengalir ke tujuh desa di Kutai Timur itu baru akan mulai disalurkan menjelang akhir tahun. Itu pun jika semuanya berjalan sesuai rencana.\nTemuan tersebut mengubah arah pencarian saya. Salah satu hal yang semula menjadi tulang punggung liputan ini rupanya belum terwujud"
+      ],
+      "matched_articles": [
+        {
+          "id": "8",
+          "title": "Utak-Atik \"Citra Hijau\" Limbah Cair Sawit",
+          "link": "https://kaltimtoday.co/utak-atik-citra-hijau-limbah-cair-sawit",
+          "canonical_url": "https://kaltimtoday.co/utak-atik-citra-hijau-limbah-cair-sawit",
+          "media_name": "Kaltimtoday.co",
+          "tanggal": "Sun, 29 Nov 2026 10:44:30 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K3",
+      "tone_arah": "tidak ada"
     }
   ]
 }

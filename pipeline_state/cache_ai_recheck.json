@@ -12113,5 +12113,690 @@
     "id": 42,
     "label": "HILIR",
     "alasan": "Artikel menyajikan simulasi perhitungan dan tanggapan GAPKI terkait tarif ekspor CPO yang berdampak pada eksportir."
+  },
+  "3d7542494ffef5351343ea607baa1b4f8749d506433877cd9d510988cdfb3e2d": {
+    "id": 2,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita berfokus pada hulu perkebunan kelapa sawit dan manajemen kebun plasma tingkat petani."
+  },
+  "b9441c79e0117389bdbc2bb73643f4160ffabdb624d928ce7aa8a5f220c4b1c6": {
+    "id": 3,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan artikel edukasi/kampus mengenai strategi hilirisasi pangan secara umum tanpa keterkaitan langsung dengan industri manufaktur menengah-besar."
+  },
+  "6a57eba136357f258ab653e947ecbe8dac26bb49fc71b17787b4f49ccea26e2b": {
+    "id": 4,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita ini membahas bantuan bibit hulu perikanan budidaya untuk kelompok tani."
+  },
+  "885561ae9c83da39c64055c2b07fceac4450104d77d0b33c5cee20a2afc3e09d": {
+    "id": 5,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan artikel opini atau materi edukasi kampus terkait teknologi pangan dan protein alternatif."
+  },
+  "d80fdb79ecd4d86eebb7d07082e0b589a18e0c12d09218f91c41f97c63916697": {
+    "id": 6,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan artikel panduan teknis/akademis mengenai manajemen alergen pergantian produk di industri."
+  },
+  "8e367e77b2ae2658b106dbf6f3eab60000818f3a1d5987191fa49aa67f9e3a36": {
+    "id": 7,
+    "label": "HILIR",
+    "alasan": "Berfokus pada pengembangan industri pengolahan minyak nilam menjadi produk parfum bernilai tambah di daerah."
+  },
+  "7c64970789ac4786be138c1efe80c7f49213b68a0eb30cef72f85cba7eaaa0e0": {
+    "id": 8,
+    "label": "HILIR",
+    "alasan": "Membahas hilirisasi bahan baku nilam agar diolah menjadi produk bernilai tambah di daerah asalnya."
+  },
+  "80a69dfba91a148463ac73a9dd26f9bd75c8dcc1a2e72db7cb85b5f184bb89d7": {
+    "id": 9,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan artikel motivasi/edukasi lulusan agribisnis mengenai pengolahan rempah."
+  },
+  "99db5978e88ce903b608a5544efebfc38cb8e93807c9c08403d1de78ce0e0ae7": {
+    "id": 10,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan berita riset inovasi mahasiswa tingkat kampus mengenai pemanfaatan limbah."
+  },
+  "073f62bf1632e46e9f84aa69542df283f2f86dd259fa4befb454f78f233fef5e": {
+    "id": 11,
+    "label": "HILIR",
+    "alasan": "Membahas kerja sama internasional penguatan SDM dan industri pengolahan kakao melalui Sekolah Kakao Nusantara."
+  },
+  "bee7092dea117eb389d5fc077594ea469b22deea841fbcab749cd87823da53b5": {
+    "id": 12,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan artikel edukasi/opini bagi lulusan agribisnis terkait tren harga komoditas perkebunan."
+  },
+  "f7c5f29f284f09f2b6c280d740c1238ae4867dd0ae86c60effefc4766cd63568": {
+    "id": 13,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berfokus pada modernisasi pertanian hulu dan peningkatan produktivitas gabah kering panen oleh Kementerian Pertanian."
+  },
+  "2c6868c8a72c04e5ed87ece7a0c5f873329912c6f67079897ed403d02d2010ec": {
+    "id": 14,
+    "label": "BUKAN_HILIR",
+    "alasan": "Meskipun menyebut hilirisasi, artikel ini adalah opini/wacana umum mengenai pembangunan perkebunan kakao dan inovasi teknologi hulu."
+  },
+  "1352e624f8044ed660d42ff8746db414f09feed443bbff222c5b21e552957845": {
+    "id": 15,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita ini membahas penyaluran bibit tanaman hulu perkebunan untuk kelompok tani."
+  },
+  "53fa04f15edc0b7db6996a8cdf99902c554f8a725348d8cdeb894462368841a7": {
+    "id": 16,
+    "label": "HILIR",
+    "alasan": "Membahas kebijakan fiskal pemerintah (cukai rokok) yang berdampak langsung pada sektor industri hasil tembakau."
+  },
+  "83491a5b37d4748647e1a814905fef5f883847615dbbc429291c6f8813a56847": {
+    "id": 17,
+    "label": "HILIR",
+    "alasan": "Berita membahas dampak cukai MBDK terhadap lini produksi industri makanan dan minuman."
+  },
+  "3b802fea5a776a918d4d5c72eb8fb2d23fa8cfedbaeb3b61df7568abcbf69139": {
+    "id": 18,
+    "label": "HILIR",
+    "alasan": "Membahas proses pengolahan konsentrat teh untuk skala industri minuman."
+  },
+  "bcf9935b4accea49534aea5b6c4c52cde40c7bd5e9b1d45ed971b4ef496ae33d": {
+    "id": 19,
+    "label": "HILIR",
+    "alasan": "Meskipun terkait impor sapi, konteks utamanya adalah untuk penguatan produksi susu industri pengolahan dalam negeri."
+  },
+  "cb8e89a574d125b6c437ed5269180adc4e37e39c2b469fe6775be468539d2cf3": {
+    "id": 20,
+    "label": "HILIR",
+    "alasan": "Berfokus pada pemenuhan pasokan bahan baku industri pengolahan susu nasional."
+  },
+  "c7308f6925a4e45c2aa838f7f342862746bc8b4397017b4e418b291591316a89": {
+    "id": 21,
+    "label": "HILIR",
+    "alasan": "Membahas kedatangan sapi perah untuk mendukung pasokan bahan baku industri susu nasional."
+  },
+  "1b5095eefe9d26905f7562f81961e6da2ed3311e12183b8c6f59ff303ff7359b": {
+    "id": 22,
+    "label": "HILIR",
+    "alasan": "Membahas pemenuhan bahan baku industri pengolahan susu dalam negeri."
+  },
+  "ebfb5b71a67caa62cfeb2c1393470618810519f59cb9558e16f926a947e9807d": {
+    "id": 23,
+    "label": "HILIR",
+    "alasan": "Fokus pada peningkatan produksi susu nasional untuk pasokan industri pengolahan."
+  },
+  "df94b1ee7571f574723a0913c783d6f2059014cb9e60d579d24ca0bc2c0a9540": {
+    "id": 24,
+    "label": "HILIR",
+    "alasan": "Membahas impor sapi perah untuk mendukung pasokan bahan baku industri susu dalam negeri."
+  },
+  "0bef40fb9d187cd2a4a8d98ada562e3dd6da60ccf768b74745d8b46d9297daa1": {
+    "id": 25,
+    "label": "HILIR",
+    "alasan": "Secara spesifik membahas strategi dan teknologi produksi industri AMDK untuk menjaga daya saing."
+  },
+  "c829f48bf263a6d5a1ae3158fa0c0009482003c545586bad0a0288c2e4258789": {
+    "id": 26,
+    "label": "HILIR",
+    "alasan": "Membahas teknologi pengolahan/dekafeinasi kopi di tingkat industri."
+  },
+  "7d2595a9be30a75cc1157ddd7cffd7da478e8eed248adfc13761163f93b2ee1c": {
+    "id": 27,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita berkaitan dengan hulu pertanian/perkebunan berupa penyaluran bibit kopi kepada petani."
+  },
+  "641f14ae32b5263a206194797766210302060050e9b212a3da7f55862fc1a487": {
+    "id": 28,
+    "label": "HILIR",
+    "alasan": "Membahas hilirisasi dan standar kualitas produk olahan kopi lokal untuk ekspansi."
+  },
+  "f7dd5fad0764346f5ae04094928564394e5ce1325d5b381299f3556881334955": {
+    "id": 29,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan liputan festival dan promosi komoditas daerah tingkat kabupaten."
+  },
+  "1a9375a8c7d9493f68ed49c1db57c7b68c76c7c5e14d072523bc075a4e95f3c7": {
+    "id": 30,
+    "label": "HILIR",
+    "alasan": "Mendorong koperasi petani sawit untuk membangun pabrik pengolahan CPO (hilirisasi)."
+  },
+  "9abff7bd3d25f02818c4d273eabe6c9b7358ca7854fbff40272b97ce62279e87": {
+    "id": 31,
+    "label": "HILIR",
+    "alasan": "Memuat pernyataan resmi asosiasi industri GAPKI terkait tata kelola dan regulasi industri sawit."
+  },
+  "14a3ee74de53ae8feda64fdad0bbedcea15a004253af62bee9e77bb35fcbc01f": {
+    "id": 33,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita membahas kemitraan hulu perkebunan sawit dan petani serta dinamika kebun plasma."
+  },
+  "94d8714354722ce6122ba8bbd779261d45a1753f7a348cc72b00b6dea9dd06bc": {
+    "id": 34,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan arsip pra-rancangan pabrik akademis/tugas akhir mahasiswa universitas."
+  },
+  "38c91d48462a17f02513802a72a9715e37b340ce6cdd6cd70beed6d8c6556770": {
+    "id": 35,
+    "label": "HILIR",
+    "alasan": "Membahas pengolahan limbah cair sawit (POME) menjadi biogas dan listrik oleh perusahaan industri."
+  },
+  "73225a4cf465ea471896011ed974e5f28745a8768f23b3970b358ed874703de2": {
+    "id": 36,
+    "label": "HILIR",
+    "alasan": "Membahas pasokan bahan baku jagung untuk kebutuhan industri pakan ternak nasional serta kunjungan ke pabrik pakan."
+  },
+  "988cf844efd12da0619ac9a48d04fad6a380c5e8b7b49d98c79a8aaed8cab2fd": {
+    "id": 37,
+    "label": "HILIR",
+    "alasan": "Membahas kesiapan pasokan bahan baku jagung untuk memenuhi kebutuhan industri pakan ternak nasional."
+  },
+  "706ea8f25f4759df99c553fbe0ab93f3cf78622745c9ba3e242852b0c3eefa66": {
+    "id": 38,
+    "label": "HILIR",
+    "alasan": "Membahas ketersediaan bahan baku jagung untuk memenuhi kebutuhan industri pakan ternak nasional."
+  },
+  "70a9f8b8b10e52b596e1348cd15180e7e8f5648d750ca02fbfbd218a6a17d845": {
+    "id": 39,
+    "label": "HILIR",
+    "alasan": "Membahas ketersediaan bahan baku jagung untuk memenuhi kebutuhan industri pakan ternak nasional."
+  },
+  "99f59da27f15ebbe83f6c7d504093cffb692f4d82ec073ffadb242fa25ca7fd4": {
+    "id": 40,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita makro ekonomi umum mengenai peta industri unggulan daerah oleh Bank Indonesia secara luas."
+  },
+  "fe3d6db58a4175088ca2426671008fb366b0a04e270bfd539ef6a13a8e90c776": {
+    "id": 41,
+    "label": "HILIR",
+    "alasan": "Membahas kebijakan program biodiesel B50 yang berdampak besar terhadap konsumsi dan industri sawit domestik."
+  },
+  "e38ed34f1d21cca8376b6123aea2cbb1d34072f5466be5d968d15c5bf9778be5": {
+    "id": 42,
+    "label": "HILIR",
+    "alasan": "Membahas penyidikan kasus cukai hasil tembakau yang melibatkan perusahaan rokok besar PT Djarum."
+  },
+  "3a163d0a664103883fb9f83bd31cd7faaa18f6e2dc0d082576632850741b3d17": {
+    "id": 43,
+    "label": "BUKAN_HILIR",
+    "alasan": "Lebih berfokus pada pendidikan hulu pertanian, peningkatan produksi, dan sekolah petani kakao."
+  },
+  "e634ffaf68ef33891ddd5e3cfb7143d847dfbe6265030b31d0a71a636365df9c": {
+    "id": 44,
+    "label": "BUKAN_HILIR",
+    "alasan": "Membahas kerja sama internasional terkait pendidikan dan pelatihan petani melalui Sekolah Kakao Nusantara."
+  },
+  "cf5112092a29e669a2af7e7f0a32cd3218243189dab369da5b43044af62f4d25": {
+    "id": 45,
+    "label": "BUKAN_HILIR",
+    "alasan": "Menyoroti produktivitas petani dan perkebunan kakao hulu."
+  },
+  "182482e6ebb0565b3780a17bce3c7ce74fbb2794268357ff4d2b98311c30891a": {
+    "id": 46,
+    "label": "BUKAN_HILIR",
+    "alasan": "Membahas penguatan kapasitas petani dan produktivitas perkebunan kakao hulu."
+  },
+  "9d594e5c334f091ee8fd6f4154747fb5348399e749f57aad20795982c1ed8ce2": {
+    "id": 47,
+    "label": "HILIR",
+    "alasan": "Membahas impor sapi perah untuk mendukung pasokan bahan baku bagi industri persusuan nasional."
+  },
+  "ad4711d6467d09742902a04dbbbf552fe91d6c1ba5b4a0a184921cfcd7591455": {
+    "id": 48,
+    "label": "HILIR",
+    "alasan": "Berita terkait pasokan bahan baku sapi perah untuk industri pengolahan susu nasional."
+  },
+  "01077580252f58471a6c00292f409a5274c7ceeaa9f1d76874f04b17d9c17e25": {
+    "id": 49,
+    "label": "BUKAN_HILIR",
+    "alasan": "Fokus berita adalah hulu perkebunan sawit, kawasan hutan, dan petani sawit."
+  },
+  "9aa2219b7a88eee68c63de88de5671e3feeb6bfc74995572148d5b02b13109da": {
+    "id": 50,
+    "label": "HILIR",
+    "alasan": "M membahas pasokan bahan baku jagung yang krusial untuk industri pakan ternak nasional."
+  },
+  "a13f12bc5ba3536512e3996e29f7fe0e21ab58418486fa47702d0071f30f0589": {
+    "id": 51,
+    "label": "HILIR",
+    "alasan": "Fokus pada pemenuhan pasokan bahan baku jagung untuk kebutuhan industri pakan ternak."
+  },
+  "242ff774750015f5c52adca5a06a6901560f4d21aacc0c39b3ee272a13d86976": {
+    "id": 7,
+    "label": "HILIR",
+    "alasan": "Artikel membahas hilirisasi komoditas nilam menjadi produk olahan bernilai tambah berupa parfum di Banda Aceh."
+  },
+  "d5d69c49b10faeac585f68985486aae44d22111828ef0ea71abd94e410623bb5": {
+    "id": 8,
+    "label": "HILIR",
+    "alasan": "Fokus berita adalah pengembangan industri pengolahan parfum dari bahan baku nilam di daerah asal."
+  },
+  "91e709fc88003079083bde83200486af081376952e951f66a086fa98bc9deda0": {
+    "id": 11,
+    "label": "HILIR",
+    "alasan": "Membahas penguatan SDM dan industri pengolahan kakao melalui kerja sama internasional dan institusi pendidikan."
+  },
+  "238235010fc252c8ebca211bd5322c6b7205d40cfe58bfd5fdd5916585c9f5d9": {
+    "id": 16,
+    "label": "HILIR",
+    "alasan": "Kebijakan fiskal dan cukai rokok berdampak langsung pada operasional dan kepatuhan industri hasil tembakau dalam negeri."
+  },
+  "30c560ad97aff8233245322f5cfcfdfd414bfb79cfb25ba64210f80d5794e73e": {
+    "id": 17,
+    "label": "HILIR",
+    "alasan": "Penerapan cukai MBDK secara langsung mempengaruhi lini produksi, formulasi, dan administrasi industri makanan dan minuman."
+  },
+  "a1d1f27b6341650e9618649b86319a12b941b66329d882277d21478be9a9b2b5": {
+    "id": 18,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel ini merupakan artikel edukasi/teknis akademis dari universitas mengenai proses pengolahan konsentrat teh tanpa konteks industri manufaktur spesifik."
+  },
+  "47603a7054ce8aceaaec536a08c02d0531902c9526624dc18bb89011d49e900a": {
+    "id": 19,
+    "label": "HILIR",
+    "alasan": "Penyediaan bahan baku sapi perah ditujukan langsung untuk mendukung operasional dan kapasitas produksi pabrik/industri pengolahan susu dalam negeri."
+  },
+  "f7d1eeeef23eb9c9096097629d55fff2e9844ad4c8f3c7ceb2e5aa77b1208dcc": {
+    "id": 20,
+    "label": "HILIR",
+    "alasan": "Membahas upaya strategis penambahan populasi sapi perah untuk memenuhi kebutuhan bahan baku industri pengolahan susu nasional."
+  },
+  "b9d23668e5a6fcbc5c5c4ec3a0f66032f237a9cfa11b80bacf205f15ab703289": {
+    "id": 21,
+    "label": "HILIR",
+    "alasan": "Kedatangan sapi perah ditujukan untuk mempercepat pengembangan populasi dan pasokan bahan baku industri susu nasional."
+  },
+  "e7ce05659c00d1e61b4ddf495fcdae70680e3e22eb3c64e0265cf3957950360f": {
+    "id": 22,
+    "label": "HILIR",
+    "alasan": "Fokus pada upaya memperkuat pasokan domestik dan pembangunan peternakan skala besar untuk industri pengolahan susu."
+  },
+  "d7507600d35024ac38d6f8d952199d8315680f8a06c4358081c98e5ed43fc7a5": {
+    "id": 23,
+    "label": "HILIR",
+    "alasan": "Mengulas penambahan populasi sapi perah untuk menciptakan kepastian pasokan bahan baku bagi industri susu nasional."
+  },
+  "711460f0e995f68154e1390f4eb86779baa4732c0bede9bdf89239d4327734b7": {
+    "id": 24,
+    "label": "HILIR",
+    "alasan": "Impor ternak sapi perah dilakukan untuk menggenjot produksi dan pemenuhan bahan baku industri pengolahan susu dalam negeri."
+  },
+  "44bce725b2e73f33f5d021c3c7b1d6f8b3a9a9df65f47782e4de964b30a23504": {
+    "id": 25,
+    "label": "HILIR",
+    "alasan": "Secara langsung membahas strategi pelaku industri Air Minum Dalam Kemasan (AMDK) dalam menjaga daya saing dan mutu produksi."
+  },
+  "9b2323467aa5d4b84291b588071c60aeb7fe2ce615afa4e25aebe7d61c5ef786": {
+    "id": 26,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel ini berisi penjelasan teknis dan edukatif dari institusi pendidikan mengenai teknologi dekafeinasi kopi tanpa ada subjek industri manufaktur nyata."
+  },
+  "07877e1e278112202979138f9fd95f3310331cabe9b6c09d0b17b7a210c2d2e2": {
+    "id": 28,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel bersumber dari universitas yang membahas profil lulusan teknologi pangan dan kedai kopi skala ritel/UMKM, bukan industri manufaktur agro besar."
+  },
+  "066d6d5dcb3744f0aefe9dac8a2dff276370355da03134a12e1ccd4fa5ad9e8e": {
+    "id": 30,
+    "label": "HILIR",
+    "alasan": "Artikel membahas dorongan bagi koperasi untuk membangun pabrik pengolahan CPO guna memberikan nilai tambah pada industri hilir sawit."
+  },
+  "f88a8aaba510737aa52b496604c0db30be215df5fe7527e43c8ab2a4a92b337b": {
+    "id": 31,
+    "label": "HILIR",
+    "alasan": "Artikel membahas usulan asosiasi GAPKI terkait penataan data dan tata kelola industri hilir sawit dan CPO."
+  },
+  "bfc97f262cafd1a3b7089b472e812dcf230758cca187227ed48ba5e78ff0dbe4": {
+    "id": 35,
+    "label": "HILIR",
+    "alasan": "Artikel mengulas operasional pabrik kelapa sawit dalam mengolah limbah cair POME menjadi energi listrik."
+  },
+  "4479305cab43e9f31e07f9de353437ff059f3da50a78250cc783ea51eed5db45": {
+    "id": 36,
+    "label": "HILIR",
+    "alasan": "Artikel menyoroti ketersediaan bahan baku jagung untuk mendukung operasional pabrik industri pakan ternak."
+  },
+  "e339ce16b9e82b10537e9712b11632e01c8b99e8dff9548ecf292f5084370bc9": {
+    "id": 37,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pasokan bahan baku jagung bagi kebutuhan industri pakan ternak nasional."
+  },
+  "04c92103d5d050826ba0b58728ddea8dabc5eee24be84c81c6bd56b290d848ff": {
+    "id": 38,
+    "label": "HILIR",
+    "alasan": "Artikel membahas tantangan pasokan bahan baku jagung yang dihadapi oleh industri pakan ternak."
+  },
+  "3ebf1c38094a64b33f3143639d9072fd7ef77332363f0eeae152c5f0db00cc62": {
+    "id": 39,
+    "label": "HILIR",
+    "alasan": "Artikel menyoroti ketersediaan jagung sebagai bahan baku utama bagi industri pakan unggas nasional."
+  },
+  "883dccaa9d0267e4a717ae56fb891d653c0b0378336d089dacb7822390dd796e": {
+    "id": 41,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kebijakan hilirisasi biodiesel B50 yang berdampak langsung pada konsumsi industri sawit domestik."
+  },
+  "7272a1f53112143e4690e0a8c6990edd18526c5120fac8e8e221f261600032d1": {
+    "id": 42,
+    "label": "HILIR",
+    "alasan": "Artikel membahas penyidikan kasus cukai hasil tembakau yang melibatkan perusahaan pabrikan rokok besar (PT Djarum)."
+  },
+  "ea4c065cbc3ab6f428bc4193f6cdfe8b0941db0d6555945fd3d70a19a8911ee4": {
+    "id": 47,
+    "label": "HILIR",
+    "alasan": "Artikel membahas impor sapi perah untuk memasok pabrik pengolahan dan mendukung industri persusuan nasional."
+  },
+  "53db9c1a3e07bb0086f57dc95b7a70071b4084d44f681a7972d88fdd6d639d54": {
+    "id": 48,
+    "label": "HILIR",
+    "alasan": "Artikel membahas upaya pasokan sapi perah guna meningkatkan produksi susu olahan dalam negeri."
+  },
+  "0b0cfc110f928940c4cf285a488aae42c14bc585d375fe0010e75b1dd4a9f43f": {
+    "id": 50,
+    "label": "HILIR",
+    "alasan": "Artikel menyoroti kebutuhan bahan baku jagung guna menunjang kapasitas produksi industri pakan ternak."
+  },
+  "e747ff1dcce13ab8b8ea7b393f711bbd93d10c1928f6d53eae91d2f58cc3f5fb": {
+    "id": 51,
+    "label": "HILIR",
+    "alasan": "Artikel membahas dorongan optimalisasi pasokan jagung untuk kelancaran operasional industri pakan ternak."
+  },
+  "36700f2830892bfffd77236c0ce6a7be1c30c3acada003b276b77a6922e36216": {
+    "id": 7,
+    "label": "HILIR",
+    "alasan": "Artikel membahas hilirisasi komoditas nilam menjadi produk akhir berupa parfum bernilai tambah di Banda Aceh."
+  },
+  "91d0b907df9d7a82ef5a5fe883fef02d8a975cf2907dc08edf3d92baea287085": {
+    "id": 8,
+    "label": "HILIR",
+    "alasan": "Fokus berita adalah pengembangan industri pengolahan parfum dari bahan baku nilam di daerah asal."
+  },
+  "1b6e458c982ec9594c2f74c99ca4e63092e847ed6ac88348b8c4c4dd1174871f": {
+    "id": 11,
+    "label": "HILIR",
+    "alasan": "Membahas dukungan penguatan SDM dan industri pengolahan kakao melalui kerja sama internasional dan institusi pendidikan."
+  },
+  "f46193c94b01e9ed007b4f9fa45cacfbe90a2616e2ac9b28e55b0973a028fc04": {
+    "id": 16,
+    "label": "HILIR",
+    "alasan": "Membahas kebijakan fiskal nasional seperti kenaikan PPN dan cukai rokok yang berdampak langsung pada sektor industri hasil tembakau."
+  },
+  "e6187bdc5ef33d1833064019e4bf027cc7c5b13bf4e8cd20e284883a92b07e59": {
+    "id": 17,
+    "label": "HILIR",
+    "alasan": "Artikel mengulas langsung kesiapan lini produksi industri makanan dan minuman dalam menghadapi penerapan cukai MBDK."
+  },
+  "067c4134003398a82ec74a89559255c2b92e73ede251ada6854c1e84a41bced9": {
+    "id": 19,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel ini berfokus pada aktivitas hulu berupa impor hewan ternak (sapi perah) dan pengembangan peternakan sapi di tingkat primer."
+  },
+  "15108a9dceb33305d5b6f92f4fd9c5147dc3371d4b3a8a6a72b2126bcfb55245": {
+    "id": 20,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita ini membahas impor sapi perah dan peningkatan populasi di sektor peternakan hulu."
+  },
+  "eb210697d01dcefdda840955059eefb6d69c174c924835240ec78a3919f01c05": {
+    "id": 21,
+    "label": "BUKAN_HILIR",
+    "alasan": "Subjek utama adalah pengiriman dan kedatangan sapi perah hidup dari luar negeri untuk keperluan hulu peternakan."
+  },
+  "bdd76258bb6da2b38770004e307905ab9a9253640ec34eceed8235a2df01ec5a": {
+    "id": 22,
+    "label": "BUKAN_HILIR",
+    "alasan": "Fokus artikel adalah pembangunan peternakan sapi perah dan pengadaan hulu untuk pasokan susu segar."
+  },
+  "f52d5d7c7ac1ad42fb7fde20bcce76fa4bd04c4f6308d5345174c38785baec95": {
+    "id": 23,
+    "label": "BUKAN_HILIR",
+    "alasan": "Membahas penambahan populasi hewan ternak sapi perah yang merupakan ranah hulu pertanian dan peternakan."
+  },
+  "591266b80bd408b3d92f73173e2ce7dd3c4f30cf758369d42eb111c4a4eedc7f": {
+    "id": 24,
+    "label": "BUKAN_HILIR",
+    "alasan": "Topik berita adalah impor dan pengiriman sapi perah hidup sebagai upaya pemenuhan bahan baku di sektor hulu."
+  },
+  "b3cbd8bd138f49371e565c84bf7a8a077c00d1255c4e1dc40007e165c12b81ae": {
+    "id": 25,
+    "label": "HILIR",
+    "alasan": "Secara eksplisit membahas strategi industri manufaktur Air Minum Dalam Kemasan (AMDK) dalam menjaga mutu dan daya saing."
+  },
+  "5b62d02d3b08c988e4308cf357d5036a6c6e0bb621dea443aa3dd9e73b660b78": {
+    "id": 30,
+    "label": "BUKAN_HILIR",
+    "alasan": "Meskipun mendorong pabrik CPO, fokus utama artikel adalah pemberdayaan koperasi petani sawit swadaya di tingkat hulu perkebunan."
+  },
+  "99788f2be49485743b8ccab643fe9327391850331b48288a1ed518535560cbd1": {
+    "id": 31,
+    "label": "HILIR",
+    "alasan": "Memuat pernyataan resmi GAPKI terkait tata kelola dan regulasi industri pengolahan kelapa sawit nasional."
+  },
+  "809b8058fe4dc3d1bbdd756a707f78e2725636078d0126d28983c62d801fd8b5": {
+    "id": 35,
+    "label": "HILIR",
+    "alasan": "Membahas pengolahan limbah cair pabrik kelapa sawit (POME) menjadi energi biogas oleh perusahaan industri sawit."
+  },
+  "8a44f76ccb1abc98ee476aeeec06deb0d60d569da0f51324a043e1de6700d99b": {
+    "id": 36,
+    "label": "HILIR",
+    "alasan": "Meskipun membahas pasokan jagung, konteks utamanya adalah kunjungan kerja ke pabrik PT Charoen Pokphand Feedmill Indonesia untuk memenuhi kebutuhan industri pakan ternak."
+  },
+  "7933811107604440dae2921a3f03bf6b01885e1a65bb6361a0ef2c368fe1c26d": {
+    "id": 37,
+    "label": "HILIR",
+    "alasan": "Fokus berita adalah ketersediaan bahan baku jagung untuk mendukung operasional dan pasokan industri pakan ternak nasional."
+  },
+  "564e33844016bab5f614bc00382e5423e72b0e8b50ab07898212960f83ac8ac6": {
+    "id": 38,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pemenuhan bahan baku jagung yang krusial bagi keberlangsungan operasional industri pakan ternak."
+  },
+  "5b8c0b99683071e2f550a61e4a07e5cb400112493660af3c7b91ed95e23ef975": {
+    "id": 39,
+    "label": "HILIR",
+    "alasan": "Membahas ketersediaan bahan baku jagung yang berkaitan langsung dengan kebutuhan operasional industri pakan ternak."
+  },
+  "1447c1a48ce2a41f400f5bf22d83a4cf6f5078ab0070718f6a20ad0ed5cefa18": {
+    "id": 41,
+    "label": "HILIR",
+    "alasan": "Kebijakan B50 berkaitan langsung dengan hilirisasi industri kelapa sawit domestik dan peningkatan konsumsi minyak sawit dalam negeri."
+  },
+  "ea31270d945d1c5c7001ed01164c6e4bbf9a4254b220e1ea9079f02c0940e73a": {
+    "id": 42,
+    "label": "HILIR",
+    "alasan": "Berita ini membahas penyidikan dugaan korupsi cukai dan penggeledahan kantor pabrik PT Djarum sebagai pelaku industri hasil tembakau besar."
+  },
+  "192451303d219e717c4db8917d6e7884661f13c30572b681279e6ea9d157cacf": {
+    "id": 47,
+    "label": "HILIR",
+    "alasan": "Meskipun melibatkan impor sapi, pengiriman ditujukan kepada importir dan industri pengolahan susu untuk mendukung industri persusuan nasional."
+  },
+  "374ee7a122b3dcb2bdf346ae1aede435312c56c9ca88cf308bdfd2e2fa360597": {
+    "id": 48,
+    "label": "HILIR",
+    "alasan": "Artikel membahas strategi peningkatan populasi sapi perah untuk mendukung ketahanan pasokan bahan baku bagi industri pengolahan susu nasional."
+  },
+  "ddaf2cde0011a122e8c7221ea4d11ca665d86d00887904dd02cfe146c4b1c0e8": {
+    "id": 50,
+    "label": "HILIR",
+    "alasan": "Berfokus pada kebutuhan jagung yang berdampak langsung pada kelangsungan produksi industri pakan unggas."
+  },
+  "3024032669a1851b3c999606fed3dfcb5083476ec7537ebe03b2a9d2f04d8baa": {
+    "id": 51,
+    "label": "HILIR",
+    "alasan": "Mendorong optimalisasi produksi jagung demi mencukupi kebutuhan bahan baku utama industri pakan ternak."
+  },
+  "225d38f6f640a3eea5148adf48e017b270c7df50a37a8ad08397e137afdae28f": {
+    "id": 7,
+    "label": "HILIR",
+    "alasan": "Artikel membahas hilirisasi komoditas nilam menjadi produk olahan bernilai tambah berupa parfum dan penetapan Kota Parfum."
+  },
+  "5a191463e7aa7a66cc1550e72e75dd1ecf08e3df41b76a41a69cfe7de5b04e57": {
+    "id": 8,
+    "label": "HILIR",
+    "alasan": "Artikel berfokus pada pengolahan bahan baku nilam menjadi produk akhir bernilai tambah tinggi di industri dalam negeri."
+  },
+  "0a962ac08ea07051133971a3fa48770c211a4d4116910b5f7632ab49dbfca691": {
+    "id": 11,
+    "label": "HILIR",
+    "alasan": "Artikel membahas penguatan SDM dan kerja sama internasional untuk mendukung pengembangan industri hilir kakao di Indonesia."
+  },
+  "044c24afc03e9a58da18ae7239e8833aee20b21c513b653063a9a0946e27ea5c": {
+    "id": 16,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kebijakan fiskal negara termasuk cukai rokok yang berdampak langsung pada operasional industri hasil tembakau."
+  },
+  "e8ffc8483b7893ee31381f845fd50b73d1c62425593978ab40f4c3dd12c6191b": {
+    "id": 17,
+    "label": "HILIR",
+    "alasan": "Artikel secara spesifik membahas dampak penerapan cukai MBDK terhadap lini produksi dan formulasi industri makanan dan minuman."
+  },
+  "cb914da13064ae7f847ab614dd0f5df92c904b1fad6a90efe1dc274f644a3d76": {
+    "id": 25,
+    "label": "HILIR",
+    "alasan": "Artikel membahas strategi pelaku industri Air Minum Dalam Kemasan (AMDK) dalam memperbarui teknologi dan proses produksi."
+  },
+  "00bdaebc08f6ee659317dd721503b55fcdeaf66a2a76e457a2a84d0749eace79": {
+    "id": 31,
+    "label": "HILIR",
+    "alasan": "Artikel memuat pandangan asosiasi industri sawit (GAPKI) mengenai tata kelola dan sertifikasi hilir industri sawit."
+  },
+  "e6d9c460348f6ba93662246c5529de65638b1b95883e4d49631b018fa545ba6c": {
+    "id": 35,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pengolahan limbah cair pabrik kelapa sawit (POME) menjadi energi listrik oleh perusahaan pengolahan."
+  },
+  "4422fc767f0a7b7b7f2accc17da93aede7b1d81fa8aa478f405caaa13e21c8cc": {
+    "id": 36,
+    "label": "HILIR",
+    "alasan": "Artikel menyoroti ketersediaan bahan baku jagung untuk pabrik pengolahan industri pakan ternak nasional."
+  },
+  "52cc992823d97448b114edc5d1ed91a3aa94111e41ada62ce1031cfb12c78877": {
+    "id": 37,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pasokan bahan baku jagung yang krusial bagi operasional pabrik industri pakan ternak."
+  },
+  "4af2df452c0bf1dec46647a86e55cbfeb43618250904819e62564571dd629ede": {
+    "id": 38,
+    "label": "HILIR",
+    "alasan": "Artikel berfokus pada masalah pasokan bahan baku jagung untuk kelangsungan produksi industri pakan ternak."
+  },
+  "bd1bf994fd52519c9a7a1cd36066e6ea680c73502e7950e7c94a60a600101c08": {
+    "id": 39,
+    "label": "HILIR",
+    "alasan": "Artikel menyoroti ketersediaan bahan baku bagi pabrik industri pakan ternak dalam memenuhi kebutuhan nasional."
+  },
+  "06bdaeeaf3bc09d6bb7dd90c9e9ef20f82ca6c477a2d9b56b37786dad35d0a09": {
+    "id": 41,
+    "label": "HILIR",
+    "alasan": "Artikel membahas dampak kebijakan energi biodiesel (B50) terhadap konsumsi domestik dan struktur industri sawit."
+  },
+  "dc843ef188f9bc7c73ce953f9630522c7b94e92dc3e944620e2d3b66176d0dcf": {
+    "id": 42,
+    "label": "HILIR",
+    "alasan": "Artikel membahas proses hukum terkait tata kelola dan cukai yang melibatkan perusahaan besar industri hasil tembakau."
+  },
+  "85db4b04453504e6aa219888e365af12e85f06abbfa5afe49ca807a873d247ba": {
+    "id": 47,
+    "label": "HILIR",
+    "alasan": "Artikel membahas impor sapi perah untuk memasok kebutuhan bahan baku pabrik pengolahan industri susu nasional."
+  },
+  "342260fb43631c6f25f363a072184cec8b9bada2627f394f5e6687f761582bc4": {
+    "id": 48,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel ini membahas impor sapi perah hidup dari Australia untuk pengadaan di hulu, bukan aktivitas pengolahan pabrik manufaktur susu."
+  },
+  "61628c490661f4a4e787768b675df20efa41b08725656862dcc8442d96bb249d": {
+    "id": 50,
+    "label": "HILIR",
+    "alasan": "Artikel membahas ketersediaan pasokan bahan baku jagung yang berkaitan langsung dengan kebutuhan operasional industri pakan ternak nasional."
+  },
+  "6941e60c5d7c5419e28ae329d43159168b2d0d5c2457cc5a7a83231c850bc29d": {
+    "id": 51,
+    "label": "HILIR",
+    "alasan": "Artikel menyoroti dorongan optimalisasi produksi jagung nasional untuk memenuhi pasokan bahan baku bagi industri pakan ternak."
+  },
+  "85e0e4ed3de83aa362b3d6a5e018de3d7aaf2e24f06d76f193827a119e4a1568": {
+    "id": 7,
+    "label": "HILIR",
+    "alasan": "Artikel membahas hilirisasi komoditas nilam menjadi produk olahan bernilai tambah berupa parfum oleh pemerintah daerah."
+  },
+  "5937a7ba23e186bc0c6e4ce329439c122cc18525bb29a3c13002960b46542486": {
+    "id": 8,
+    "label": "HILIR",
+    "alasan": "Fokus berita adalah pengolahan bahan baku nilam di dalam negeri menjadi produk jadi industri parfum agar tidak diekspor mentah."
+  },
+  "fd8cca8f97bc74bdff0997755c84798a0bc12876801529adf89c88a4446cc0c8": {
+    "id": 11,
+    "label": "HILIR",
+    "alasan": "Berisi dukungan internasional terhadap pengembangan SDM dan penguatan sektor industri pengolahan kakao di Indonesia."
+  },
+  "512d7e56e3f3a2c83930af6cfa5fcf01ec5aaf75e93f126f1f043d9de0b0de8b": {
+    "id": 16,
+    "label": "HILIR",
+    "alasan": "Membahas usulan kebijakan fiskal dan cukai hasil tembakau yang berdampak langsung pada operasional industri manufaktur rokok."
+  },
+  "508105475a31c80f8ceb0cb3dfa880319320a8a9ae642bae99944ec98ff9f72a": {
+    "id": 17,
+    "label": "HILIR",
+    "alasan": "Kebijakan cukai MBDK secara langsung menyasar lini produksi dan formulasi produk pada industri makanan dan minuman."
+  },
+  "f4ac661d1b9a4dc4def183196850976784c470ecd4d1a1709a39ba2560b0a0c8": {
+    "id": 25,
+    "label": "HILIR",
+    "alasan": "Secara eksplisit membahas strategi operasional, teknologi, dan standar kualitas di dalam pabrik industri Air Minum Dalam Kemasan."
+  },
+  "18d73e069f856a138c59d246c0f20d2a5021e1c2a7058c0e34cf47960a08c885": {
+    "id": 31,
+    "label": "HILIR",
+    "alasan": "Asosiasi industri GAPKI mendorong perbaikan tata kelola dan integrasi data yang berdampak langsung pada hilirisasi sawit."
+  },
+  "3ffb87f471019cbc35da986b899f167e598b4a107ef9d212123b101b804c1124": {
+    "id": 35,
+    "label": "HILIR",
+    "alasan": "Membahas proses pengolahan limbah cair pabrik kelapa sawit (POME) menjadi biogas dan listrik oleh perusahaan sawit."
+  },
+  "a5fb91b26a79f5ee852e231a39c015b3b47b35d484734f7a23922a5e7fbf49ee": {
+    "id": 36,
+    "label": "HILIR",
+    "alasan": "Menyoroti ketersediaan bahan baku jagung untuk kelangsungan operasional pabrik industri pakan ternak nasional."
+  },
+  "34a3f2b0e2d398882e54ad05f0f3d0f5801fc2f003ccf31b2eb8ceec3b7e0c8a": {
+    "id": 37,
+    "label": "HILIR",
+    "alasan": "Fokus pada pasokan bahan baku jagung yang krusial bagi kebutuhan produksi pabrik industri pakan ternak."
+  },
+  "128fe224ff0a5c6dee562de2af938b7cfceb3d340626e2c7083f5b7340b75c3d": {
+    "id": 38,
+    "label": "HILIR",
+    "alasan": "Membahas kendala pasokan bahan baku jagung yang dihadapi oleh pabrik industri pakan ternak nasional."
+  },
+  "2cd44225b46ba200b6c96df2e7e84550afb5dc2918f910fd303ba193331cabb3": {
+    "id": 39,
+    "label": "HILIR",
+    "alasan": "Menyoroti ketersediaan bahan baku jagung untuk memenuhi kapasitas produksi industri pakan unggas di dalam negeri."
+  },
+  "bd7d134c5a7d367e5fd787e43a51608e84ac1a94aff26b429a73c8199e612826": {
+    "id": 41,
+    "label": "HILIR",
+    "alasan": "Program biodiesel B50 merupakan kebijakan hilirisasi strategis yang mengubah struktur konsumsi industri sawit domestik."
+  },
+  "914a57ebdc8d240fd72c903927cbb6c209a6fd5e2bbbc6afcbf172619a1c7037": {
+    "id": 42,
+    "label": "HILIR",
+    "alasan": "Penyidikan cukai melibatkan perusahaan produsen rokok besar (PT Djarum) yang berkaitan langsung dengan industri hasil tembakau."
+  },
+  "db9273f3325d0c810e208b42b57dd9e3dc8cef984cd2117db5d6f5e0dc362c18": {
+    "id": 47,
+    "label": "HILIR",
+    "alasan": "Impor sapi perah ditujukan langsung untuk mendukung pasokan bahan baku bagi industri pengolahan susu nasional."
+  },
+  "ab203540a7e5c3cfba3d46ce45e194404b77422e04d49cec9d37719b0328065d": {
+    "id": 50,
+    "label": "HILIR",
+    "alasan": "Artikel membahas ketersediaan pasokan bahan baku jagung yang secara langsung ditujukan untuk memenuhi kebutuhan operasional industri pakan ternak nasional."
+  },
+  "b8b40fc5b5900ec0e8349d4433949f6ca61faa95ae32acd9cf0bd40a836dada0": {
+    "id": 51,
+    "label": "HILIR",
+    "alasan": "Artikel berfokus pada dorongan optimalisasi produksi jagung nasional guna menopang keberlangsungan dan kebutuhan bahan baku industri pakan ternak dalam negeri."
   }
 }
