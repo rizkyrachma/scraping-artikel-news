@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 04:01:35",
+  "updated_at": "2026-12-02 03:56:20",
   "issues": [
     {
       "isu_id": "rilis_74a1d93a45",
@@ -3274,17 +3274,18 @@
       "isu": "Perdagangan Tembus US$14,81 Miliar, Pemerintah Dorong Mamin Masuk Korea",
       "sumber_isu": "klaster",
       "tanggal_awal": "2026-11-22",
-      "tanggal_terakhir": "2026-11-23",
+      "tanggal_terakhir": "2026-12-01",
       "_norm_title": "perdagangan tembus usd 14_81 miliar pemerintah dorong mamin masuk korea",
       "tone": "Netral",
       "tone_alasan": "Berita mengulas kegiatan promosi ekspor makanan dan minuman oleh Kemendag di Korea Selatan tanpa melibatkan institusi Kemenperin.",
       "tone_keyakinan": "tinggi",
       "evaluated_at": "2026-11-23 03:52:22",
       "member_count_at_eval": 1,
-      "member_count": 2,
+      "member_count": 3,
       "sample_titles": [
         "Perdagangan Tembus US$14,81 Miliar, Pemerintah Dorong Mamin Masuk Korea",
-        "Paviliun Indonesia Catat Potensi Transaksi Rp197 Miliar di Seoul"
+        "Paviliun Indonesia Catat Potensi Transaksi Rp197 Miliar di Seoul",
+        "Surplus Perdagangan Nonmigas RI Tembus US$40 Miliar, Sawit Jadi Penopang Terbesar"
       ],
       "sample_snippets": [
         "Perdagangan Tembus US$14,81 Miliar, Pemerintah Dorong Mamin Masuk Korea\nPaviliun Indonesia di Seoul International Café Show 2026. Dok. Kemendag\nNilai perdagangan Indonesia dengan Korea Selatan mencapai US$14,81 miliar sepanjang Januari-September 2026. Dari jumlah itu, ekspor Indonesia tercatat sebesar US$7,82 miliar, sedangkan impor mencapai US$6,98 miliar.\nBesarnya nilai perdagangan tersebut membuka peluang bagi Indonesia untuk memperluas penetrasi produk unggulan ke pasar Korea Selatan. Salah satu sektor yang tengah didorong adalah industri makanan dan minuman (mamin), termasuk kopi, teh, cokelat, hingga bahan baku industri kafe.\nUpaya memperluas pasar tersebut salah satunya dilakukan melalui Paviliun Indonesia dalam Seoul International Café Show 2026 di COEX Seoul, Korea Selatan, pada 11-14 November 2026. Keikutsertaan Indonesia dalam pameran tersebut menghasilkan potensi transaksi sebesar US$10,96 juta atau sekitar Rp197,22 miliar.\nMelalui Indonesia Trade Promotion Center (ITPC) Busan, pemerintah memfasilitasi 10 eksportir Indonesia untuk memperkenalkan produk sekaligus menjajaki peluang kerja sama dengan calon mitra bisnis di Korea Selatan.\nKepala ITPC Busan, Husodo Kuncoro Ya",
@@ -3308,6 +3309,15 @@
           "media_name": "Lensa Hukum",
           "tanggal": "Mon, 23 Nov 2026 14:30:07 GMT",
           "skor": 0.4368
+        },
+        {
+          "id": "18",
+          "title": "Surplus Perdagangan Nonmigas RI Tembus US$40 Miliar, Sawit Jadi Penopang Terbesar",
+          "link": "https://wartaekonomi.co.id/read651636/surplus-perdagangan-nonmigas-ri-tembus-us40-miliar-sawit-jadi-penopang-terbesar",
+          "canonical_url": "https://wartaekonomi.co.id/read651636/surplus-perdagangan-nonmigas-ri-tembus-us40-miliar-sawit-jadi-penopang-terbesar",
+          "media_name": "Warta Ekonomi",
+          "tanggal": "Tue, 01 Dec 2026 06:57:00 GMT",
+          "skor": 0.5067
         }
       ],
       "tone_hubungan": "K3",
@@ -5713,19 +5723,22 @@
       "isu": "Perpres 99/2026 Ubah Peta Koordinasi Sawit, Bahlil Kendalikan Hilirisasi dan Biodiesel B50",
       "sumber_isu": "klaster",
       "tanggal_awal": "2026-11-24",
-      "tanggal_terakhir": "2026-11-24",
+      "tanggal_terakhir": "2026-12-01",
       "_norm_title": "perpres 99 2026 ubah peta koordinasi sawit bahlil kendalikan hilirisasi dan biodiesel b50",
       "tone": "Netral",
       "tone_alasan": "Berita menyebut Kementerian Perindustrian hanya sebagai bagian dari koordinasi instansi di bawah Perpres baru tanpa ada unsur serangan, sehingga masuk kategori K3, tidak ada, dan bernilai Netral (Ne2).",
       "tone_keyakinan": "tinggi",
       "evaluated_at": "2026-11-25 04:05:13",
       "member_count_at_eval": 1,
-      "member_count": 1,
+      "member_count": 3,
       "sample_titles": [
-        "Perpres 99/2026 Ubah Peta Koordinasi Sawit, Bahlil Kendalikan Hilirisasi dan Biodiesel B50"
+        "Perpres 99/2026 Ubah Peta Koordinasi Sawit, Bahlil Kendalikan Hilirisasi dan Biodiesel B50",
+        "Bahlil Percepat Listrik Desa, Legalisasi Sumur Rakyat dan Biodiesel B50 untuk Kesejahteraan",
+        "Lampaui Target 2026, Kementerian ESDM Pacu Proyek PLTS 100 GWp, Biodiesel B50, dan Bangunan Hijau untuk Gandakan Penurunan Emisi di 2030"
       ],
       "sample_snippets": [
-        "JAKARTA, InfoSAWIT – Pemerintah mulai menata ulang koordinasi kebijakan energi dan industri berbasis sumber daya alam melalui penerbitan Peraturan Presiden (Perpres) Nomor 99 Tahun 2026 tentang Kementerian Koordinator Bidang Hilirisasi dan Energi. Regulasi ini membawa perubahan penting bagi industri kelapa sawit nasional, terutama dalam memperkuat integrasi kebijakan hilirisasi, pengembangan biodiesel, investasi, hingga pengelolaan badan usaha milik negara (BUMN).\nPerpres yang ditetapkan Presiden Prabowo Subianto pada Senin (23/11/2026) tersebut menempatkan Menteri ESDM Bahlil Lahadalia sebagai pimpinan koordinasi sektor hilirisasi dan energi. Sejumlah kementerian dan lembaga strategis yang sebelumnya berada dalam koordinasi Kementerian Koordinator Bidang Perekonomian kini disatukan dalam koordinasi kementerian baru tersebut.\nEmpat instansi yang masuk dalam lingkup koordinasi itu meliputi Kementerian Energi dan Sumber Daya Mineral (ESDM), Kementerian Investasi dan Hilirisasi/BKPM, Kementerian Perindustrian, serta Badan Pengaturan (BP) BUMN.\nPerubahan kelembagaan ini berpotensi memengaruhi arah pengembangan industri sawit, mengingat sektor tersebut memiliki keterkaitan erat dengan e"
+        "JAKARTA, InfoSAWIT – Pemerintah mulai menata ulang koordinasi kebijakan energi dan industri berbasis sumber daya alam melalui penerbitan Peraturan Presiden (Perpres) Nomor 99 Tahun 2026 tentang Kementerian Koordinator Bidang Hilirisasi dan Energi. Regulasi ini membawa perubahan penting bagi industri kelapa sawit nasional, terutama dalam memperkuat integrasi kebijakan hilirisasi, pengembangan biodiesel, investasi, hingga pengelolaan badan usaha milik negara (BUMN).\nPerpres yang ditetapkan Presiden Prabowo Subianto pada Senin (23/11/2026) tersebut menempatkan Menteri ESDM Bahlil Lahadalia sebagai pimpinan koordinasi sektor hilirisasi dan energi. Sejumlah kementerian dan lembaga strategis yang sebelumnya berada dalam koordinasi Kementerian Koordinator Bidang Perekonomian kini disatukan dalam koordinasi kementerian baru tersebut.\nEmpat instansi yang masuk dalam lingkup koordinasi itu meliputi Kementerian Energi dan Sumber Daya Mineral (ESDM), Kementerian Investasi dan Hilirisasi/BKPM, Kementerian Perindustrian, serta Badan Pengaturan (BP) BUMN.\nPerubahan kelembagaan ini berpotensi memengaruhi arah pengembangan industri sawit, mengingat sektor tersebut memiliki keterkaitan erat dengan e",
+        "Menteri Koordinator Bidang Hilirisasi dan Transisi Energi sekaligus Menteri Energi dan Sumber Daya Mineral (ESDM) serta Ketua Umum Partai Golkar, Bahlil Lahadalia, menegaskan komitmen pemerintah mempercepat program strategis sektor energi untuk meningkatkan kesejahteraan masyarakat. Program tersebut mencakup perluasan akses listrik desa, legalisasi sumur minyak rakyat, serta penerapan mandatori biodiesel B50 guna memperkuat ketahanan energi dan mendukung pertumbuhan ekonomi nasional.\nHal tersebut disampaikan Bahlil dalam pidatonya pada puncak peringatan Hari Ulang Tahun (HUT) ke-62 Partai Golkar di Sentul International Convention Center (SICC), Kabupaten Bogor, Jawa Barat, Minggu (29/11/2026).\nBahlil menekankan bahwa pengelolaan sumber daya energi harus memberikan manfaat langsung kepada masyarakat. Karena itu, pemerintah menempatkan pemerataan akses energi dan pembenahan tata kelola sumber daya alam sebagai bagian dari agenda pembangunan nasional.\n“Kesejahteraan rakyat mendapat perhatian yang sangat serius. [Di antaranya] melalui listrik desa, melegalkan sumur-sumur minyak rakyat, program mandatori biodiesel B50, dan program lain yang dirasa memberikan manfaat langsung bagi rakyat"
       ],
       "matched_articles": [
         {
@@ -5736,6 +5749,24 @@
           "media_name": "InfoSAWIT",
           "tanggal": "Tue, 24 Nov 2026 07:18:00 GMT",
           "skor": 1.0
+        },
+        {
+          "id": "27",
+          "title": "Bahlil Percepat Listrik Desa, Legalisasi Sumur Rakyat dan Biodiesel B50 untuk Kesejahteraan",
+          "link": "https://dpppartaigolkarofficial.com/bahlil-percepat-listrik-desa-legalisasi-sumur-rakyat-dan-biodiesel-b50-untuk-kesejahteraan/",
+          "canonical_url": "https://dpppartaigolkarofficial.com/bahlil-percepat-listrik-desa-legalisasi-sumur-rakyat-dan-biodiesel-b50-untuk-kesejahteraan",
+          "media_name": "dpppartaigolkarofficial.com",
+          "tanggal": "Tue, 01 Dec 2026 05:07:09 GMT",
+          "skor": 0.4864
+        },
+        {
+          "id": "26",
+          "title": "Lampaui Target 2026, Kementerian ESDM Pacu Proyek PLTS 100 GWp, Biodiesel B50, dan Bangunan Hijau untuk Gandakan Penurunan Emisi di 2030",
+          "link": "https://sawitindonesia.com/lampaui-target-2026-kementerian-esdm-pacu-proyek-plts-100-gwp-biodiesel-b50-dan-bangunan-hijau-untuk-gandakan-penurunan-emisi-di-2030",
+          "canonical_url": "https://sawitindonesia.com/lampaui-target-2026-kementerian-esdm-pacu-proyek-plts-100-gwp-biodiesel-b50-dan-bangunan-hijau-untuk-gandakan-penurunan-emisi-di-2030",
+          "media_name": "Sawit Indonesia",
+          "tanggal": "Tue, 01 Dec 2026 02:10:02 GMT",
+          "skor": 0.5766
         }
       ],
       "tone_hubungan": "K3",
@@ -5746,14 +5777,14 @@
       "isu": "Emiten Hermanto Tanoko Melalui CLEO Memperluas Portofolio Produk dan Pasar AMDK untuk Kebut Penjualan Double Digit",
       "sumber_isu": "klaster",
       "tanggal_awal": "2026-11-24",
-      "tanggal_terakhir": "2026-11-27",
+      "tanggal_terakhir": "2026-12-01",
       "_norm_title": "emiten hermanto tanoko melalui cleo memperluas portofolio produk dan pasar amdk untuk kebut penjualan double digit",
       "tone": "Netral",
       "tone_alasan": "Berita membahas strategi ekspansi bisnis emiten swasta tanpa keterlibatan atau kaitan langsung dengan kebijakan Kemenperin.",
       "tone_keyakinan": "tinggi",
       "evaluated_at": "2026-11-26 04:06:05",
       "member_count_at_eval": 7,
-      "member_count": 8,
+      "member_count": 9,
       "sample_titles": [
         "CLEO Bidik Pasar Baru, Luncurkan SuperO2 Imut 180 ml! Penjualan Tembus Rp2,6 Triliun",
         "Gara-gara ini, Emiten Hermanto Tanoko Kebut Penjualan Double Digit",
@@ -5762,7 +5793,8 @@
         "Perluas Portofolio Produk, CLEO Bidik Pertumbuhan Pangsa Pasar",
         "Tanobel Perluas Pasar Air Mineral lewat SuperO2 Kemasan 180 Ml",
         "TANOBEL PERLUAS PORTOFOLIO MEREK AIR MINUM SELAIN CLEO",
-        "Menjaga Pertumbuhan Kinerja, CLEO Ekspansi Produk Air Mineral"
+        "Menjaga Pertumbuhan Kinerja, CLEO Ekspansi Produk Air Mineral",
+        "Tanobel Perluas Portofolio AMDK Lewat SuperO2 Kemasan 180 Ml"
       ],
       "sample_snippets": [
         "SuperO2 Imut|PT Sariguna Primatirta Tbk|CLEO|Air Minum Dalam Kemasan (AMDK)|kinerja perusahaan\nOleh: Corri\nFoto: istimewa\nSentimen: positive(Skor: 7)\nRingkasan, sentimen dan tag pada data ini merupakan klasifikasi isi berita yang dihasilkan AI, bukan saran atau rekomendasi investasi. Sumber: Pasardana.\nPasardana.id – PT Sariguna Primatirta Tbk (IDX: CLEO) semakin agresif memperluas pasar air minum dalam kemasan (AMDK) dengan meluncurkan SuperO2 Imut berukuran 180 ml.\nProduk anyar yang diperkenalkan pada pertengahan November 2026 ini menjadi bagian dari strategi Perseroan menggarap segmen air mineral sekaligus membuka sumber pertumbuhan baru di luar bisnis air murni.\nMelalui kemasan praktis dan ekonomis, SuperO2 Imut menyasar kebutuhan konsumsi berfrekuensi tinggi, mulai dari acara keluarga, pengajian, pertemuan hingga berbagai kegiatan komunal.\nProduk ini juga menawarkan diferensiasi melalui karakteristik lite water dengan kadar Total Dissolved Solids (TDS) rendah, sehingga memberikan sensasi air yang lebih ringan.\nDirektur Utama CLEO, Melisa Patricia, mengatakan industri AMDK nasional masih memiliki peluang pertumbuhan besar seiring perubahan kebutuhan dan preferensi konsumen.\n\"Pe",
@@ -5840,6 +5872,15 @@
           "media_name": "KONTAN",
           "tanggal": "Fri, 27 Nov 2026 01:43:39 GMT",
           "skor": 0.3789
+        },
+        {
+          "id": "13",
+          "title": "Tanobel Perluas Portofolio AMDK Lewat SuperO2 Kemasan 180 Ml",
+          "link": "https://markettrack.id/cleo-perluas-portofolio-amdk-supero2-imut-180-ml/",
+          "canonical_url": "https://markettrack.id/cleo-perluas-portofolio-amdk-supero2-imut-180-ml",
+          "media_name": "MarketTrack.ID",
+          "tanggal": "Tue, 01 Dec 2026 07:58:18 GMT",
+          "skor": 0.4647
         }
       ],
       "tone_hubungan": "K4",
@@ -7514,19 +7555,20 @@
       "isu": "GAPKI menyoroti persoalan tumpang tindih regulasi dari berbagai kementerian dan mendesak penerapan satu data sawit nasional.",
       "sumber_isu": "klaster",
       "tanggal_awal": "2026-11-27",
-      "tanggal_terakhir": "2026-11-30",
+      "tanggal_terakhir": "2026-12-01",
       "_norm_title": "gapki menyoroti persoalan tumpang tindih regulasi dari berbagai kementerian dan minta penerapan satu data sawit nasional",
       "tone": "Netral",
-      "tone_alasan": "Sorotan dan desakan disampaikan oleh asosiasi GAPKI terhadap regulasi lintas kementerian secara umum tanpa menyerang Kemenperin secara khusus.",
+      "tone_alasan": "Isu mengenai desakan GAPKI kepada pemerintah secara umum terkait tumpang tindih regulasi dan satu data sawit tanpa menyerang Kemenperin secara langsung.",
       "tone_keyakinan": "tinggi",
-      "evaluated_at": "2026-11-28 03:55:55",
-      "member_count_at_eval": 2,
-      "member_count": 4,
+      "evaluated_at": "2026-12-02 03:56:13",
+      "member_count_at_eval": 5,
+      "member_count": 5,
       "sample_titles": [
         "Diatur Lebih dari 31 Kementerian dan Lembaga hingga Sertifikasi Halal CPO, GAPKI Soroti Over-Regulation dan Desak Satu Data Sawit Seperti MPOB Malaysia",
         "Direktur Eksekutif GAPKI: Sawit Butuh Satu Data, Satu Lembaga, dan Narasi Bersama",
         "Direktur Eksekutif GAPKI Mukti Sardjono Dorong Satu Data dan Satu Lembaga Sawit",
-        "GAPKI Dorong Satu Data dan Lembaga Khusus untuk Industri Sawit"
+        "GAPKI Dorong Satu Data dan Lembaga Khusus untuk Industri Sawit",
+        "Lebih dari 31 Kementerian dan Lembaga Atur Sawit, Saling Tumpang Tindih"
       ],
       "sample_snippets": [
         "JAKARTA, SAWIT INDONESIA — Gabungan Pengusaha Kelapa Sawit Indonesia (GAPKI) menyoroti persoalan tumpang tindih regulasi (over-regulation) serta ketidaksinkronan data industri kelapa sawit nasional yang dinilai menghambat efektivitas tata kelola komoditas strategis tersebut. Berdasarkan pemetaan GAPKI, saat ini terdapat lebih dari 31 kementerian dan lembaga yang turut mengatur industri sawit, bahkan meluas hingga ketentuan sertifikasi halal untuk minyak sawit mentah (crude palm oil/CPO) oleh Kementerian Agama.\nDirektur Eksekutif GAPKI, Mukti Sardjono, menjelaskan bahwa banyaknya institusi yang memiliki kewenangan pengaturan membuat kepastian berusaha menjadi tantangan serius bagi pelaku industri. Ia menilai pengelolaan sawit nasional idealnya berada di bawah koordinasi satu lembaga khusus agar birokrasi lebih ramping dan terarah.\n“Kami sudah pernah tahun lalu kami memetakan ada lebih dari tiga puluh satu kementerian dan lembaga yang ngurusin sawit. Jadi jangan heran, dulu kan paling Pertanian, Kehutanan, ATR, Perindustrian. Sekarang, Kementerian Agama pun ikut-ikutan, ada sertifikasi halal untuk CPO. Nah, ini kan over-regulation,” ujar Mukti dalam acara Penguatan Narasi Kampanye Sa",
@@ -7568,6 +7610,15 @@
           "media_name": "sawitsetara.co",
           "tanggal": "Mon, 30 Nov 2026 05:32:17 GMT",
           "skor": 0.5585
+        },
+        {
+          "id": "20",
+          "title": "Lebih dari 31 Kementerian dan Lembaga Atur Sawit, Saling Tumpang Tindih",
+          "link": "https://lestari.kompas.com/read/2026/12/01/194636986/lebih-dari-31-kementerian-dan-lembaga-atur-sawit-saling-tumpang-tindih?page=all",
+          "canonical_url": "https://lestari.kompas.com/read/2026/12/01/194636986/lebih-dari-31-kementerian-dan-lembaga-atur-sawit-saling-tumpang-tindih?page=all",
+          "media_name": "Kompas.com",
+          "tanggal": "Tue, 01 Dec 2026 12:46:00 GMT",
+          "skor": 0.4749
         }
       ],
       "tone_hubungan": "K3",
@@ -8884,17 +8935,18 @@
       "isu": "Presiden Prabowo Subianto Membuka Peluang Peningkatan Mandatori Biodiesel Menjadi B70 untuk Swasembada BBM",
       "sumber_isu": "klaster",
       "tanggal_awal": "2026-11-30",
-      "tanggal_terakhir": "2026-11-30",
+      "tanggal_terakhir": "2026-12-01",
       "_norm_title": "presiden prabowo subianto membuka peluang peningkatan mandatori biodiesel menjadi b70 untuk swasembada bbm",
       "tone": "Netral",
       "tone_alasan": "Isu berkaitan dengan kebijakan energi nasional tanpa menyebut Kemenperin secara langsung dan tanpa serangan.",
       "tone_keyakinan": "tinggi",
       "evaluated_at": "2026-12-01 04:01:27",
       "member_count_at_eval": 2,
-      "member_count": 2,
+      "member_count": 3,
       "sample_titles": [
         "Prabowo Buka Peluang B70, Sawit Jadi Andalan Swasembada BBM",
-        "Swasembada! Prabowo Ingin BBM Solar Dicampur Minyak Sawit 70% (B70)"
+        "Swasembada! Prabowo Ingin BBM Solar Dicampur Minyak Sawit 70% (B70)",
+        "Pemerintah Bidik Mandatori B70, Ini Potensi Ekonomi dan Tantangannya"
       ],
       "sample_snippets": [
         "sawitsetara.co - JAKARTA — Presiden Prabowo Subianto membuka peluang peningkatan mandatori biodiesel dari B50 menjadi B70. Langkah tersebut menjadi bagian dari upaya pemerintah memperkuat swasembada bahan bakar minyak (BBM) dan mengurangi ketergantungan terhadap impor energi.\nPrabowo menyampaikan rencana tersebut saat perayaan HUT ke-62 Partai Golkar di Sentul International Convention Center (SICC), Bogor, Minggu malam (29/11/26). Menurut dia, penerapan B50 telah membuktikan kemampuan minyak kelapa sawit dalam menggantikan solar impor. Pemerintah pun mempertimbangkan peningkatan campuran biodiesel apabila diperlukan.\n\"Swasembada BBM kita sedang menuju. Kita sudah mencapai B50. Kalau perlu kita nanti B70 kalau perlu. Dengan B50 kita tidak impor solar lagi dari luar,\" ujar Prabowo.\nPeningkatan mandatori biodiesel tersebut berpotensi memperbesar pemanfaatan minyak sawit domestik. Namun, pemerintah masih perlu mengkaji kesiapan pasokan bahan baku, kapasitas produksi biodiesel, serta kebutuhan solar nasional sebelum menerapkan B70.\nB50 Diklaim Hentikan Impor Solar\nProgram B50 merupakan kebijakan pencampuran 50 persen biodiesel berbasis minyak sawit dengan 50 persen solar. Pemerintah mul",
@@ -8918,6 +8970,15 @@
           "media_name": "CNBC Indonesia",
           "tanggal": "Mon, 30 Nov 2026 05:30:03 GMT",
           "skor": 0.6457
+        },
+        {
+          "id": "21",
+          "title": "Pemerintah Bidik Mandatori B70, Ini Potensi Ekonomi dan Tantangannya",
+          "link": "https://datasatu.com/ekonomi/2821312/pemerintah-bidik-mandatori-b70-ini-potensi-ekonomi-dan-tantangannya",
+          "canonical_url": "https://datasatu.com/ekonomi/2821312/pemerintah-bidik-mandatori-b70-ini-potensi-ekonomi-dan-tantangannya",
+          "media_name": "Datasatu",
+          "tanggal": "Tue, 01 Dec 2026 11:30:00 GMT",
+          "skor": 0.3804
         }
       ],
       "tone_hubungan": "K3",
@@ -8929,19 +8990,21 @@
       "isu": "Prabowo Mau RI Kembangkan Biodiesel B70",
       "sumber_isu": "klaster",
       "tanggal_awal": "2026-11-30",
-      "tanggal_terakhir": "2026-11-30",
+      "tanggal_terakhir": "2026-12-01",
       "_norm_title": "prabowo mau ri kembangkan biodiesel b70",
       "tone": "Netral",
       "tone_alasan": "Berita mengenai kebijakan biodiesel dan pengawasan BBM menyangkut Presiden dan Kementerian ESDM tanpa keterlibatan Kemenperin, sehingga dinilai K4 Netral.",
       "tone_keyakinan": "tinggi",
       "evaluated_at": "2026-12-01 04:01:18",
       "member_count_at_eval": 1,
-      "member_count": 1,
+      "member_count": 2,
       "sample_titles": [
-        "Prabowo Mau RI Kembangkan Biodiesel B70"
+        "Prabowo Mau RI Kembangkan Biodiesel B70",
+        "Ambisi Prabowo Kebut Biodiesel B70"
       ],
       "sample_snippets": [
-        "Jakarta -\nPresiden Prabowo Subianto mengatakan saat ini Indonesia sedang menuju swasembada Bahan Bakar Minyak (BBM). Salah satu pemicunya adalah penerapan kebijakan mandatori biodiesel B50.\nMenurut Prabowo, implementasi biodiesel B50 ini telah membuat Indonesia tidak lagi impor solar. Atas dasar itu, Prabowo membuka peluang untuk meningkatkan penerapan biodiesel menjadi B70.\nBiodiesel sendiri adalah BBM jenis solar yang dicampur dengan olahan minyak kelapa sawit. Sejauh ini campuran minyak sawit yang digunakan sudah 50% atau B50, Prabowo hendak meningkatkan jadi 70% atau B70.\n\"Swasembada BBM, kita sedang menuju. Kita sudah mencapai B50. Kalau perlu kita nanti B70 kalau perlu. Dengan B50 kita tidak impor solar lagi dari luar,\" katanya dalam acara dalam pidatonya di HUT Golkar dikutip, Senin (30/11/2026).\nDi saat yang sama, Prabowo mengungkapkan saat ini penyaluran solar subisidi harus dilakukan secara hati-hati. Pasalnya kata Prabowo, masih ada orang kaya yang ingin menikmati solar subsidi.\nOleh karena itu, ia meminta Menteri ESDM Bahlil Lahadalia dan Direktur Utama Pertamina Simon Aloysius Mantiri memperketat penyaluran solar subsidi.\n\"Tapi sekarang solar yang subsidi harus kita ha"
+        "Jakarta -\nPresiden Prabowo Subianto mengatakan saat ini Indonesia sedang menuju swasembada Bahan Bakar Minyak (BBM). Salah satu pemicunya adalah penerapan kebijakan mandatori biodiesel B50.\nMenurut Prabowo, implementasi biodiesel B50 ini telah membuat Indonesia tidak lagi impor solar. Atas dasar itu, Prabowo membuka peluang untuk meningkatkan penerapan biodiesel menjadi B70.\nBiodiesel sendiri adalah BBM jenis solar yang dicampur dengan olahan minyak kelapa sawit. Sejauh ini campuran minyak sawit yang digunakan sudah 50% atau B50, Prabowo hendak meningkatkan jadi 70% atau B70.\n\"Swasembada BBM, kita sedang menuju. Kita sudah mencapai B50. Kalau perlu kita nanti B70 kalau perlu. Dengan B50 kita tidak impor solar lagi dari luar,\" katanya dalam acara dalam pidatonya di HUT Golkar dikutip, Senin (30/11/2026).\nDi saat yang sama, Prabowo mengungkapkan saat ini penyaluran solar subisidi harus dilakukan secara hati-hati. Pasalnya kata Prabowo, masih ada orang kaya yang ingin menikmati solar subsidi.\nOleh karena itu, ia meminta Menteri ESDM Bahlil Lahadalia dan Direktur Utama Pertamina Simon Aloysius Mantiri memperketat penyaluran solar subsidi.\n\"Tapi sekarang solar yang subsidi harus kita ha",
+        "Jakarta -\nPresiden Prabowo Subianto mempunyai ambisi untuk meningkatkan implementasi dari biodisel B50 menjadi B70. Adapun target tersebut didorong karena keberhasilan penerapan B50 yang diklaim telah membuat Indonesia tidak lagi mengimpor solar.\nBiodiesel sendiri adalah BBM jenis solar yang dicampur dengan olahan minyak kelapa sawit. Sejauh ini campuran minyak sawit yang digunakan sudah 50% atau B50, Prabowo hendak meningkatkan jadi 70% atau B70.\n\"Swasembada BBM, kita sedang menuju. Kita sudah mencapai B50. Kalau perlu kita nanti B70 kalau perlu. Dengan B50 kita tidak impor solar lagi dari luar,\" katanya dalam acara dalam pidatonya di HUT Golkar dikutip, Senin (30/11/2026).\nDi saat yang sama, Prabowo mengungkapkan saat ini penyaluran solar subisidi harus dilakukan secara hati-hati. Pasalnya kata Prabowo, masih ada orang kaya yang ingin menikmati solar subsidi.\nOleh karena itu, ia meminta Menteri ESDM Bahlil Lahadalia dan Direktur Utama Pertamina Simon Aloysius Mantiri memperketat penyaluran solar subsidi.\n\"Tapi sekarang solar yang subsidi harus kita hati-hati, karena orang kaya pun mau ambil solar yang bersubsidi, saudara-saudara sekalian. Jadi mohon Menteri ESDM sama Dirut Pertam"
       ],
       "matched_articles": [
         {
@@ -8952,6 +9015,15 @@
           "media_name": "detikFinance",
           "tanggal": "Mon, 30 Nov 2026 04:40:30 GMT",
           "skor": 1.0
+        },
+        {
+          "id": "23",
+          "title": "Ambisi Prabowo Kebut Biodiesel B70",
+          "link": "https://finance.detik.com/energi/d-8777217/ambisi-prabowo-kebut-biodiesel-b70",
+          "canonical_url": "https://finance.detik.com/energi/d-8777217/ambisi-prabowo-kebut-biodiesel-b70",
+          "media_name": "detikFinance",
+          "tanggal": "Tue, 01 Dec 2026 00:30:00 GMT",
+          "skor": 0.6692
         }
       ],
       "tone_hubungan": "K4",
@@ -9007,19 +9079,21 @@
       "isu": "ReforMiner Soroti Beban Distribusi Biodiesel B50",
       "sumber_isu": "klaster",
       "tanggal_awal": "2026-11-30",
-      "tanggal_terakhir": "2026-11-30",
+      "tanggal_terakhir": "2026-12-01",
       "_norm_title": "reforminer soroti beban distribusi biodiesel b50",
       "tone": "Netral",
       "tone_alasan": "Isu beban distribusi biodiesel dan Kementerian ESDM tidak melibatkan Kemenperin, dikategorikan Netral (A3/K4).",
       "tone_keyakinan": "tinggi",
       "evaluated_at": "2026-12-01 04:01:18",
       "member_count_at_eval": 1,
-      "member_count": 1,
+      "member_count": 2,
       "sample_titles": [
-        "ReforMiner Soroti Beban Distribusi Biodiesel B50"
+        "ReforMiner Soroti Beban Distribusi Biodiesel B50",
+        "DEN soroti tantangan peningkatan biodiesel di atas B50"
       ],
       "sample_snippets": [
-        "ReforMiner Soroti Beban Distribusi Biodiesel B50\nPenerapan mandatori biodiesel 50 persen (B50) mulai Juli 2026 menghadapi tantangan pembagian biaya di sepanjang rantai pasok. ReforMiner Institute menilai formula harga bahan bakar nabati belum sepenuhnya mengakomodasi biaya distribusi, penanganan, dan pemeliharaan fasilitas yang diperlukan badan usaha penyalur, dilansir dari Money. Direktur Eksekutif ReforMiner Institute Komaidi Notonegoro menyebut ketimpangan pembebanan biaya sebagai salah satu persoalan utama pelaksanaan program bahan bakar nabati.\nMenurut dia, sektor hilir berpotensi menanggung porsi pengeluaran terbesar. \"Dalam praktiknya, porsi biaya terbesar justru berpotensi ditanggung sektor hilir, terutama badan usaha penyalur bahan bakar,\" ujar Komaidi Notonegoro, Direktur Eksekutif ReforMiner Institute.\nPersoalan tersebut berkaitan dengan lokasi titik serah fatty acid methyl ester (FAME), komponen yang dicampurkan ke dalam solar. Lokasinya kerap berjauhan dari terminal bahan bakar minyak sehingga meningkatkan ongkos pengangkutan, khususnya untuk distribusi antarpulau.\nSelain persoalan jarak, FAME dan bioetanol memiliki karakteristik mudah menyerap air serta mengalami oksi"
+        "ReforMiner Soroti Beban Distribusi Biodiesel B50\nPenerapan mandatori biodiesel 50 persen (B50) mulai Juli 2026 menghadapi tantangan pembagian biaya di sepanjang rantai pasok. ReforMiner Institute menilai formula harga bahan bakar nabati belum sepenuhnya mengakomodasi biaya distribusi, penanganan, dan pemeliharaan fasilitas yang diperlukan badan usaha penyalur, dilansir dari Money. Direktur Eksekutif ReforMiner Institute Komaidi Notonegoro menyebut ketimpangan pembebanan biaya sebagai salah satu persoalan utama pelaksanaan program bahan bakar nabati.\nMenurut dia, sektor hilir berpotensi menanggung porsi pengeluaran terbesar. \"Dalam praktiknya, porsi biaya terbesar justru berpotensi ditanggung sektor hilir, terutama badan usaha penyalur bahan bakar,\" ujar Komaidi Notonegoro, Direktur Eksekutif ReforMiner Institute.\nPersoalan tersebut berkaitan dengan lokasi titik serah fatty acid methyl ester (FAME), komponen yang dicampurkan ke dalam solar. Lokasinya kerap berjauhan dari terminal bahan bakar minyak sehingga meningkatkan ongkos pengangkutan, khususnya untuk distribusi antarpulau.\nSelain persoalan jarak, FAME dan bioetanol memiliki karakteristik mudah menyerap air serta mengalami oksi",
+        "DEN soroti tantangan peningkatan biodiesel di atas B50\nProduk Biosolar B50. (ANTARA/HO-PT Pertamina Patra Niaga)\nAnggota DEN Unggul Priyanto mengatakan peningkatan kadar biodiesel setelah B50 perlu mempertimbangkan kemampuan mesin kendaraan dalam menggunakan bahan bakar dengan komposisi tersebut.\n“Biodiesel kita sudah mencapai B50. Ke depan ini kelihatannya agak sulit ya untuk meningkatkan, karena kan harus diakui bahwa B50 ini mesinnya tidak berubah,” katanya dalam Indonesia Energy Transition Dialogue di Jakarta, Selasa.\nMenurut dia, spesifikasi mesin kendaraan yang beredar saat ini menjadi salah satu hal yang perlu diperhatikan agar peningkatan campuran biodiesel tidak menimbulkan persoalan dalam penggunaannya.\nBaca juga: Prabowo minta kampus siapkan SDM dan riset dukung B60 hingga etanol\nDi sisi lain, Unggul menyebut pengembangan green diesel atau solar hijau dapat menjadi salah satu alternatif untuk meningkatkan pemanfaatan bahan baku nabati, termasuk minyak kelapa sawit mentah (CPO) maupun minyak jelantah.\nIa menyebut pengembangan bahan bakar nabati tersebut menjadi bagian dari upaya diversifikasi energi untuk memperkuat ketahanan energi nasional dan mengurangi ketergantungan "
       ],
       "matched_articles": [
         {
@@ -9030,6 +9104,15 @@
           "media_name": "cwibc.co.id",
           "tanggal": "Mon, 30 Nov 2026 07:06:10 GMT",
           "skor": 1.0
+        },
+        {
+          "id": "25",
+          "title": "DEN soroti tantangan peningkatan biodiesel di atas B50",
+          "link": "https://m.antaranews.com/amp/berita/5891863/den-soroti-tantangan-peningkatan-biodiesel-di-atas-b50",
+          "canonical_url": "https://m.antaranews.com/amp/berita/5891863/den-soroti-tantangan-peningkatan-biodiesel-di-atas-b50",
+          "media_name": "ANTARA News",
+          "tanggal": "Tue, 01 Dec 2026 14:38:47 GMT",
+          "skor": 0.65
         }
       ],
       "tone_hubungan": "K4",
@@ -9139,18 +9222,19 @@
       "isu": "Kemenperin Dorong Pasokan Gas Industri Masuk RUU Migas",
       "sumber_isu": "klaster",
       "tanggal_awal": "2026-11-30",
-      "tanggal_terakhir": "2026-11-30",
+      "tanggal_terakhir": "2026-12-01",
       "_norm_title": "kemenperin dorong pasokan gas industri masuk ruu migas",
       "tone": "Positif",
       "tone_alasan": "Kemenperin menjadi pelaku utama yang mengusulkan pasokan gas industri masuk dalam RUU Migas untuk kepentingan sektor industri.",
       "tone_keyakinan": "tinggi",
       "evaluated_at": "2026-12-01 04:01:27",
       "member_count_at_eval": 3,
-      "member_count": 3,
+      "member_count": 4,
       "sample_titles": [
         "Kemenperin Dorong Pasokan Gas Industri Masuk RUU Migas",
         "Kemenperin Dorong Pasokan Gas Masuk Revisi RUU Migas",
-        "Kemenperin Usul Gas Jadi Bahan Baku Industri Masuk RUU Migas"
+        "Kemenperin Usul Gas Jadi Bahan Baku Industri Masuk RUU Migas",
+        "RUU Migas Diusulkan Atur Gas Bumi Jadi Bahan Baku Industri"
       ],
       "sample_snippets": [
         "Kemenperin Dorong Pasokan Gas Industri Masuk RUU Migas\nKementerian Perindustrian (Kemenperin) mendorong agar kebutuhan pasokan gas bagi sektor industri diatur dalam revisi Rancangan Undang-Undang Minyak dan Gas Bumi (RUU Migas) yang tengah dibahas DPR RI. Usulan tersebut disampaikan kepada Kementerian ESDM untuk menjamin ketersediaan gas sebagai bahan baku industri, terutama pupuk dan sektor manufaktur lainnya, dilansir dari Money. Menteri Perindustrian Muhammad Sarmuji menyampaikan bahwa komunikasi mengenai usulan tersebut telah dilakukan dengan Kementerian ESDM.\nPembahasan itu diperlukan agar kebutuhan gas industri mendapat perhatian dalam penyusunan regulasi migas. \"Kami sudah mengusulkan ke (Kementerian ESDM), karena lead-nya kan kemarin di Kementerian ESDM. Kami sudah komunikasikan,\" ujar Menteri Perindustrian Muhammad Sarmuji dalam konferensi pers di kantornya, Senin (30/11/2026).\nMenurut Kemenperin, kepastian pasokan gas berkaitan langsung dengan upaya mendukung program strategis nasional (PSN) swasembada pangan. Industri pupuk membutuhkan gas bumi sebagai salah satu bahan baku utama dalam proses produksinya.\nNamun, kebutuhan tersebut tidak terbatas pada industri pupuk. Gas ",
@@ -9183,6 +9267,15 @@
           "media_name": "VIVA.co.id",
           "tanggal": "Mon, 30 Nov 2026 05:57:00 GMT",
           "skor": 0.7962
+        },
+        {
+          "id": "3",
+          "title": "RUU Migas Diusulkan Atur Gas Bumi Jadi Bahan Baku Industri",
+          "link": "https://beritanasional.com/detail/160278/ruu-migas-diusulkan-atur-gas-bumi-jadi-bahan-baku-industri",
+          "canonical_url": "https://beritanasional.com/detail/160278/ruu-migas-diusulkan-atur-gas-bumi-jadi-bahan-baku-industri",
+          "media_name": "Berita Nasional - Media Pencerah Bangsa",
+          "tanggal": "Tue, 01 Dec 2026 13:44:00 GMT",
+          "skor": 0.5744
         }
       ],
       "tone_hubungan": "K1",
@@ -9323,21 +9416,28 @@
     },
     {
       "isu_id": "klaster_dd7b5f828c",
-      "isu": "Kemenperin mencatat Indeks Kepercayaan Industri November 2026 turun ke 52,80 poin namun tetap berada di level ekspansi",
+      "isu": "Kementerian Perindustrian mencatat Indeks Kepercayaan Industri (IKI) November 2026 berada di level 52,80 dan tetap berada di zona ekspansi.",
       "sumber_isu": "klaster",
       "tanggal_awal": "2026-11-30",
-      "tanggal_terakhir": "2026-11-30",
-      "_norm_title": "kemenperin mencatat indeks kepercayaan industri november 2026 turun ke 52 80 poin namun tetap berada di level ekspansi",
+      "tanggal_terakhir": "2026-12-01",
+      "_norm_title": "kementerian perindustrian mencatat indeks kepercayaan industri iki november 2026 berada di level 52 80 dan tetap berada di zona ekspansi",
       "tone": "Positif",
-      "tone_alasan": "Kemenperin menjadi pelaku utama yang merilis data resmi kinerja industri dan menjelaskan faktor penopangnya tanpa adanya unsur serangan terhadap lembaga.",
+      "tone_alasan": "Kemenperin menjadi narasumber utama yang menyampaikan data resmi kinerja IKI manufaktur yang tetap ekspansif.",
       "tone_keyakinan": "tinggi",
-      "evaluated_at": "2026-12-01 04:01:27",
-      "member_count_at_eval": 3,
-      "member_count": 3,
+      "evaluated_at": "2026-12-02 03:56:13",
+      "member_count_at_eval": 10,
+      "member_count": 10,
       "sample_titles": [
         "Indeks Kepercayaan Industri Melambat, Ini Biang Keroknya",
         "Indeks Kepercayaan Industri Melambat ke 52,80, Sektor Minuman Tertekan",
-        "Indeks Kepercayaan Industri Turun, Ini Sebabnya"
+        "Indeks Kepercayaan Industri Turun, Ini Sebabnya",
+        "IKI November 2026 Bertahan Ekspansi Meski Manufaktur Melambat",
+        "IKI November 2026 Melambat ke Level 52,80",
+        "Industri Kertas dan Furnitur Pimpin Ekspansi IKI November 2026",
+        "Kemenperin Catat 18 Subsektor Manufaktur Ekspansi November 2026",
+        "Kemenperin Catat 18 Subsektor Manufaktur Ekspansi pada November",
+        "Kemenperin Catat 18 Subsektor Manufaktur Ekspansi pada November 2026",
+        "Kemenperin Catat Ekspansi Manufaktur Melambat pada November 2026"
       ],
       "sample_snippets": [
         "Jakarta -\nKementerian Perindustrian (Kemenperin) mencatat Indeks Kepercayaan Industri (IKI) pada November 2026 mencapai 52,80 poin. Angka tersebut turun dibandingkan bulan Oktober 2026 yang mencapai 53,77 poin, meski masih berada di level ekspansi.\nSekretaris Jenderal Kemenperin Eko S.A. Cahyanto mengatakan, salah satu faktor yang menopang kinerja industri pada November 2026 adalah persiapan menjelang Natal dan Tahun Baru (Nataru). Kondisi tersebut turut mempengaruhi pesanan baru dan aktivitas produksi industri manufaktur.\n\"Kalau ada pertanyaan mengenai dinamika dari angka ini, memang tidak setiap bulan sama ada dinamika naik dan turun. Tapi itu buat kami merupakan suatu hal yang biasa terjadi dan lebih banyak berkaitan dengan siklus dari aktivitas industri dari bulan ke bulan sepanjang tahun,\" ujar Eko dalam konferensi pers IKI di kantor Kemenperin, Jakarta Selatan, Senin (30/11/2026).\nSecara rinci, variabel pesanan baru mengalami perlambatan sebesar 1,58 poin menjadi 54,50 poin. Variabel produksi juga mengalami perlambatan sebesar 1,72 poin menjadi 53,66 poin.\nSebaliknya, variabel persediaan produk mengalami peningkatan sebesar 1,66 poin. Meski demikian, variabel tersebut masih b",
@@ -9370,6 +9470,69 @@
           "media_name": "MedanBisnisDaily.com",
           "tanggal": "Mon, 30 Nov 2026 14:15:00 GMT",
           "skor": 0.5819
+        },
+        {
+          "id": "39",
+          "title": "IKI November 2026 Bertahan Ekspansi Meski Manufaktur Melambat",
+          "link": "https://lensahukum.co.id/iki-november-2026-manufaktur-ekspansi",
+          "canonical_url": "https://lensahukum.co.id/iki-november-2026-manufaktur-ekspansi",
+          "media_name": "Lensa Hukum",
+          "tanggal": "Tue, 01 Dec 2026 00:45:24 GMT",
+          "skor": 0.5145
+        },
+        {
+          "id": "32",
+          "title": "IKI November 2026 Melambat ke Level 52,80",
+          "link": "https://cwibc.co.id/iki-november-melambat-level-5280",
+          "canonical_url": "https://cwibc.co.id/iki-november-melambat-level-5280",
+          "media_name": "cwibc.co.id",
+          "tanggal": "Tue, 01 Dec 2026 00:34:09 GMT",
+          "skor": 0.7451
+        },
+        {
+          "id": "35",
+          "title": "Industri Kertas dan Furnitur Pimpin Ekspansi IKI November 2026",
+          "link": "https://www.industry.co.id/read/160141/industri-kertas-dan-furnitur-pimpin-ekspansi-iki-november-2026",
+          "canonical_url": "https://industry.co.id/read/160141/industri-kertas-dan-furnitur-pimpin-ekspansi-iki-november-2026",
+          "media_name": "Industry.co.id",
+          "tanggal": "Tue, 01 Dec 2026 00:57:00 GMT",
+          "skor": 0.5639
+        },
+        {
+          "id": "29",
+          "title": "Kemenperin Catat 18 Subsektor Manufaktur Ekspansi November 2026",
+          "link": "https://cwibc.co.id/manufaktur-ekspansi-november-2026",
+          "canonical_url": "https://cwibc.co.id/manufaktur-ekspansi-november-2026",
+          "media_name": "cwibc.co.id",
+          "tanggal": "Tue, 01 Dec 2026 00:45:18 GMT",
+          "skor": 0.5864
+        },
+        {
+          "id": "31",
+          "title": "Kemenperin Catat 18 Subsektor Manufaktur Ekspansi pada November",
+          "link": "https://centralbatam.co.id/18-subsektor-manufaktur-ekspansi-november",
+          "canonical_url": "https://centralbatam.co.id/18-subsektor-manufaktur-ekspansi-november",
+          "media_name": "CentralBatam",
+          "tanggal": "Tue, 01 Dec 2026 00:46:25 GMT",
+          "skor": 0.3866
+        },
+        {
+          "id": "30",
+          "title": "Kemenperin Catat 18 Subsektor Manufaktur Ekspansi pada November 2026",
+          "link": "https://www.infotoday.id/manufaktur-ekspansi-november-2026",
+          "canonical_url": "https://infotoday.id/manufaktur-ekspansi-november-2026",
+          "media_name": "INFOTODAY.ID",
+          "tanggal": "Tue, 01 Dec 2026 00:44:38 GMT",
+          "skor": 0.5842
+        },
+        {
+          "id": "41",
+          "title": "Kemenperin Catat Ekspansi Manufaktur Melambat pada November 2026",
+          "link": "https://lensahukum.co.id/ekspansi-manufaktur-melambat",
+          "canonical_url": "https://lensahukum.co.id/ekspansi-manufaktur-melambat",
+          "media_name": "Lensa Hukum",
+          "tanggal": "Tue, 01 Dec 2026 07:39:23 GMT",
+          "skor": 0.6001
         }
       ],
       "tone_hubungan": "K1",
@@ -9414,14 +9577,14 @@
       "isu": "Kemenperin Mencatat Indeks Kepercayaan Industri November 2026 Berada di Level 52,8 dan Tetap Ekspansif",
       "sumber_isu": "klaster",
       "tanggal_awal": "2026-11-30",
-      "tanggal_terakhir": "2026-11-30",
+      "tanggal_terakhir": "2026-12-01",
       "_norm_title": "kemenperin mencatat indeks kepercayaan industri november 2026 berada di level 52 8 dan tetap ekspansif",
       "tone": "Positif",
       "tone_alasan": "Kemenperin menjadi narasumber dan pelaku utama yang memaparkan data IKI untuk menunjukkan ketahanan manufaktur.",
       "tone_keyakinan": "tinggi",
       "evaluated_at": "2026-12-01 04:01:27",
       "member_count_at_eval": 16,
-      "member_count": 16,
+      "member_count": 18,
       "sample_titles": [
         "Begini Kondisi Terbaru Manufaktur RI, IKI November Turun 0,97 Poin",
         "IKI November 2026 Capai Level 52,8, Ada 18 Subsektor Masih Ekspansi",
@@ -9584,6 +9747,24 @@
           "media_name": "Media Indonesia",
           "tanggal": "Mon, 30 Nov 2026 09:14:27 GMT",
           "skor": 0.6996
+        },
+        {
+          "id": "36",
+          "title": "Kemenperin Catat 18 Subsektor Manufaktur Tumbuh Ekspansif",
+          "link": "https://www.infotoday.id/kemenperin-subsektor-manufaktur-ekspansif",
+          "canonical_url": "https://infotoday.id/kemenperin-subsektor-manufaktur-ekspansif",
+          "media_name": "INFOTODAY.ID",
+          "tanggal": "Tue, 01 Dec 2026 00:28:39 GMT",
+          "skor": 0.3846
+        },
+        {
+          "id": "37",
+          "title": "Penyerapan Produk Lokal di Pasar Domestik, Merupakan Tantangan yang Dihadapi Pelaku Industri",
+          "link": "https://tubasmedia.com/penyerapan-produk-lokal-di-pasar-domestik-merupakan-tantangan-yang-dihadapi-pelaku-industri/",
+          "canonical_url": "https://tubasmedia.com/penyerapan-produk-lokal-di-pasar-domestik-merupakan-tantangan-yang-dihadapi-pelaku-industri",
+          "media_name": "Tubas Media",
+          "tanggal": "Tue, 01 Dec 2026 09:23:55 GMT",
+          "skor": 0.383
         }
       ],
       "tone_hubungan": "K1",
@@ -9727,17 +9908,18 @@
       "isu": "Menperin Dorong Pemberantasan Rokok Ilegal untuk Lindungi Industri",
       "sumber_isu": "klaster",
       "tanggal_awal": "2026-11-30",
-      "tanggal_terakhir": "2026-11-30",
+      "tanggal_terakhir": "2026-12-01",
       "_norm_title": "kemenperin dorong pemberantasan rokok ilegal untuk lindungi industri",
       "tone": "Positif",
       "tone_alasan": "Menperin menjadi narasumber utama yang mendorong pemberantasan rokok ilegal demi melindungi keberlangsungan industri hasil tembakau.",
       "tone_keyakinan": "tinggi",
       "evaluated_at": "2026-12-01 04:01:27",
       "member_count_at_eval": 2,
-      "member_count": 2,
+      "member_count": 3,
       "sample_titles": [
         "Menperin Dorong Pemberantasan Rokok Ilegal untuk Lindungi Industri",
-        "Menperin: Rokok Ilegal Hambat Pertumbuhan Industri Tembakau"
+        "Menperin: Rokok Ilegal Hambat Pertumbuhan Industri Tembakau",
+        "Muhammad Sarmuji Dorong Pemberantasan Rokok Ilegal demi Lindungi Industri Tembakau Nasional"
       ],
       "sample_snippets": [
         "Menperin Dorong Pemberantasan Rokok Ilegal untuk Lindungi Industri\nPemberantasan peredaran rokok ilegal dinilai menjadi salah satu faktor penting untuk menjaga kelangsungan industri hasil tembakau (IHT) nasional. Menteri Perindustrian (Menperin) Sarmuji menilai keberadaan produk tanpa pita cukai menciptakan ketimpangan persaingan karena produsen resmi harus memenuhi kewajiban pembayaran cukai.\nDalam keterangannya di Jakarta, Senin (30/11/2026), Sarmuji menyoroti tekanan yang dihadapi industri tembakau. Persoalan tersebut semakin kompleks akibat melemahnya produksi dan daya beli masyarakat serta rencana pembatasan kandungan tar dan nikotin berdasarkan Peraturan Pemerintah (PP) Nomor 28 Tahun 2024.\nDilansir dari Liputan6, Sarmuji menjelaskan bahwa perbedaan kewajiban antara produsen legal dan ilegal membuat pelaku usaha resmi berada dalam posisi yang kurang menguntungkan.\n“Kalau sepanjang rokok ilegal itu enggak diberantas, akan sangat sulit industri tembakau itu untuk berkembang. Karena yang satu legal membayar cukai dengan benar, artinya cukai yang benar itu mahal, satunya lagi kadang-kadang enggak pakai cukai,”\nUntuk mengatasi ketimpangan tersebut, ia mendorong pelaku usaha yang s",
@@ -9761,6 +9943,15 @@
           "media_name": "Liputan6.com",
           "tanggal": "Mon, 30 Nov 2026 13:10:08 GMT",
           "skor": 0.4762
+        },
+        {
+          "id": "12",
+          "title": "Muhammad Sarmuji Dorong Pemberantasan Rokok Ilegal demi Lindungi Industri Tembakau Nasional",
+          "link": "https://golkarpedia.com/muhammad-sarmuji-dorong-pemberantasan-rokok-ilegal-demi-lindungi-industri-tembakau-nasional/",
+          "canonical_url": "https://golkarpedia.com/muhammad-sarmuji-dorong-pemberantasan-rokok-ilegal-demi-lindungi-industri-tembakau-nasional",
+          "media_name": "Golkarpedia",
+          "tanggal": "Mon, 30 Nov 2026 17:05:08 GMT",
+          "skor": 0.8357
         }
       ],
       "tone_hubungan": "K1",
@@ -10288,6 +10479,670 @@
           "canonical_url": "https://banten.suara.com/read/2026/11/30/104703/biaya-operasional-terdampak-ump-2027-indah-kiat-pilih-efisiensi-ketimbang-pangkas-pekerja",
           "media_name": "Suarabanten.id",
           "tanggal": "Mon, 30 Nov 2026 03:47:03 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K4",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_80545a5613",
+      "isu": "Peredaran jutaan batang rokok ilegal asal China mengancam persaingan usaha di industri hasil tembakau dalam negeri.",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-01",
+      "tanggal_terakhir": "2026-12-01",
+      "_norm_title": "peredaran jutaan batang rokok ilegal asal china mengancam persaingan usaha di iht dalam negeri",
+      "tone": "Netral",
+      "tone_alasan": "Isu membahas rokok ilegal dan penindakan Bea Cukai tanpa menyebut Kemenperin secara langsung sehingga bernilai netral.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-02 03:56:13",
+      "member_count_at_eval": 2,
+      "member_count": 2,
+      "sample_titles": [
+        "12,72 Juta Batang Rokok Ilegal Asal China Terungkap, Industri Legal Tertekan",
+        "Rokok Ilegal Asal China Ancam Industri Hasil Tembakau Dalam Negeri"
+      ],
+      "sample_snippets": [
+        "Kanal24, Malang – Harga rokok ilegal yang jauh lebih murah dibandingkan produk legal menyimpan persoalan lebih besar daripada sekadar persaingan harga. Di balik selisih tersebut, terdapat praktik penghindaran cukai yang berpotensi mengurangi penerimaan negara sekaligus merugikan industri hasil tembakau yang menjalankan kewajiban pembayaran cukai.\nPersoalan ini kembali menjadi perhatian setelah Direktorat Jenderal Bea dan Cukai mengungkap penyimpanan 12,72 juta batang rokok ilegal asal China di empat lokasi di Jakarta dan Tangerang pada 24–25 November 2026. Barang bukti tersebut diperkirakan bernilai Rp31,7 miliar dengan potensi kerugian negara mencapai Rp25 miliar. Pengungkapan ini sekaligus membuka upaya penelusuran jaringan distribusi hingga pihak yang diduga mengendalikan bisnis tersebut.\nBaca Juga:\nKasus Siswi SMAN 7 Malang, Empat ABH Diproses Hukum dan Pemkot Soroti Pencegahan Kekerasan\nHarga Murah, Persaingan Usaha Tidak Seimbang\nCukai menjadi salah satu komponen yang memengaruhi harga jual rokok legal. Produsen harus memperhitungkan kewajiban tersebut dalam proses produksi dan distribusi. Sebaliknya, rokok ilegal yang beredar tanpa memenuhi kewajiban cukai dapat ditawarkan d",
+        "JAKARTA – Peredaran rokok ilegal asal China mengganggu persaingan usaha di industri hasil tembakau dalam negeri. Produk yang tidak memenuhi kewajiban pembayaran cukai dapat menciptakan persaingan tidak sehat dengan produsen rokok legal yang harus memenuhi ketentuan perpajakan dan cukai.\nDirektorat Jenderal Bea dan Cukai (DJBC) menilai pemberantasan rokok ilegal tidak hanya penting untuk mengamankan penerimaan negara, tetapi juga untuk melindungi pelaku industri hasil tembakau yang menjalankan usaha sesuai ketentuan.\nDirektur Jenderal Bea dan Cukai, Djaka Budhi Utama, mengatakan peredaran rokok ilegal berpotensi merugikan negara sekaligus mengganggu iklim persaingan usaha yang sehat di sektor industri hasil tembakau.\n\"Peredaran rokok ilegal berdampak langsung terhadap penerimaan negara yang dibutuhkan untuk membiayai berbagai program pembangunan. Penerimaan cukai memiliki peran vital dalam membiayai pembangunan nasional, sektor kesehatan, serta mendukung kesejahteraan masyarakat melalui Dana Bagi Hasil Cukai Hasil Tembakau (DBHCHT),\" ujar Djaka, Selasa(1/12/2026).\nPernyataan tersebut menyusul pengungkapan jaringan penyimpanan dan distribusi rokok ilegal asal China di Jakarta dan Tan"
+      ],
+      "matched_articles": [
+        {
+          "id": "11",
+          "title": "12,72 Juta Batang Rokok Ilegal Asal China Terungkap, Industri Legal Tertekan",
+          "link": "https://kanal24.co.id/12-juta-batang-rokok-ilegal-asal-china-terungkap-industri-legal-tertekan/",
+          "canonical_url": "https://kanal24.co.id/12-juta-batang-rokok-ilegal-asal-china-terungkap-industri-legal-tertekan",
+          "media_name": "kanal24.co.id",
+          "tanggal": "Tue, 01 Dec 2026 07:06:34 GMT",
+          "skor": 0.5892
+        },
+        {
+          "id": "10",
+          "title": "Rokok Ilegal Asal China Ancam Industri Hasil Tembakau Dalam Negeri",
+          "link": "https://economy.okezone.com/read/2026/12/01/320/3257266/rokok-ilegal-asal-china-ancam-industri-hasil-tembakau-dalam-negeri",
+          "canonical_url": "https://economy.okezone.com/read/2026/12/01/320/3257266/rokok-ilegal-asal-china-ancam-industri-hasil-tembakau-dalam-negeri",
+          "media_name": "economy.okezone.com",
+          "tanggal": "Tue, 01 Dec 2026 05:16:59 GMT",
+          "skor": 0.5892
+        }
+      ],
+      "tone_hubungan": "K3",
+      "tone_arah": "tidak ada",
+      "tone_metode": "AI-isu"
+    },
+    {
+      "isu_id": "klaster_d5dc4c344e",
+      "isu": "Bidik Pemanfaatan 10 Juta Ton Biomassa pada 2030, PLN EPI Bangun 27 Fasilitas Hub dan Perluas Portofolio Bioenergi Berbasis Sawit hingga POME",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-01",
+      "tanggal_terakhir": "2026-12-01",
+      "_norm_title": "bidik pemanfaatan 10 juta ton biomassa pada 2030 pln epi bangun 27 fasilitas hub dan perluas portofolio bioenergi berbasis sawit hingga pome",
+      "tone": "Netral",
+      "tone_alasan": "Berita membahas rencana pengembangan biomassa oleh PLN EPI tanpa menyebut Kemenperin, sehingga dinilai netral dan tidak berkaitan langsung dengan institusi.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-02 03:56:08",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Bidik Pemanfaatan 10 Juta Ton Biomassa pada 2030, PLN EPI Bangun 27 Fasilitas Hub dan Perluas Portofolio Bioenergi Berbasis Sawit hingga POME"
+      ],
+      "sample_snippets": [
+        "JAKARTA, SAWIT INDONESIA — PT PLN Energi Primer Indonesia (PLN EPI) menargetkan peningkatan pemanfaatan biomassa nasional hingga mencapai 10 juta ton pada tahun 2030. Langkah strategis tersebut ditempuh melalui pembangunan 27 fasilitas hub biomassa serta diversifikasi portofolio produk bioenergi guna memperkuat pasokan energi domestik bagi pembangkit listrik dan industri, sekaligus menekan ketergantungan pada energi impor.\nDirektur Biomassa PLN EPI, Hokkop Situngkir, mengungkapkan bahwa Indonesia menyimpan potensi biomassa yang sangat melimpah, yakni sekitar 83,4 juta ton, dengan sekitar 60,6 juta ton di antaranya belum dimanfaatkan secara optimal. Potensi bahan baku tersebut tersebar pada berbagai residu pertanian dan perkebunan domestik, mulai dari residu kelapa sawit, sekam padi, limbah kayu, tongkol jagung, hingga limbah perkebunan lainnya.\n\"Indonesia memiliki potensi biomassa yang sangat besar. Kita memiliki banyak sumber daya domestik yang bisa dikembangkan menjadi energi. Ini merupakan peluang untuk mengoptimalkan sumber daya dalam negeri bagi kebutuhan energi nasional,\" ujar Hokkop dalam keterangan tertulis di Jakarta, Senin (30/11/2026).\nDi sektor ketenagalistrikan, PLN te"
+      ],
+      "matched_articles": [
+        {
+          "id": "22",
+          "title": "Bidik Pemanfaatan 10 Juta Ton Biomassa pada 2030, PLN EPI Bangun 27 Fasilitas Hub dan Perluas Portofolio Bioenergi Berbasis Sawit hingga POME",
+          "link": "https://sawitindonesia.com/bidik-pemanfaatan-10-juta-ton-biomassa-pada-2030-pln-epi-bangun-27-fasilitas-hub-dan-perluas-portofolio-bioenergi-berbasis-sawit-hingga-pome",
+          "canonical_url": "https://sawitindonesia.com/bidik-pemanfaatan-10-juta-ton-biomassa-pada-2030-pln-epi-bangun-27-fasilitas-hub-dan-perluas-portofolio-bioenergi-berbasis-sawit-hingga-pome",
+          "media_name": "Sawit Indonesia",
+          "tanggal": "Tue, 01 Dec 2026 06:05:22 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K4",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_b691155f40",
+      "isu": "Ekspor CPO dan produk turunannya mencatat pertumbuhan positif sebesar 13,59 persen pada Januari hingga Oktober 2026 menurut BPS.",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-01",
+      "tanggal_terakhir": "2026-12-01",
+      "_norm_title": "ekspor cpo dan produk turunannya mencatat pertumbuhan positif sebesar 13 59 persen pada januari hingga oktober 2026 menurut bps",
+      "tone": "Netral",
+      "tone_alasan": "Berita membahas data ekspor CPO dari BPS tanpa melibatkan atau menyebut Kemenperin.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-02 03:56:13",
+      "member_count_at_eval": 2,
+      "member_count": 2,
+      "sample_titles": [
+        "Ekspor CPO dan Turunannya Meningkat 13,59 Persen hingga Oktober 2026",
+        "Ekspor CPO dan Turunannya sampai Oktober 15,39 Persen"
+      ],
+      "sample_snippets": [
+        "Ekspor minyak sawit mentah atau crude palm oil (CPO) dan produk turunannya mencatat pertumbuhan positif sepanjang Januari–Oktober 2026. Nilai ekspor komoditas tersebut meningkat 13,59 persen dibandingkan periode yang sama tahun sebelumnya, sekaligus menjadi salah satu penopang kinerja ekspor nonmigas Indonesia yang tumbuh 7,17 persen.\nDeputi Bidang Statistik Distribusi dan Jasa Badan Pusat Statistik (BPS), Ateng Hartono, menyampaikan bahwa nilai ekspor nonmigas Indonesia selama Januari–Oktober 2026 mencapai 239,02 miliar dolar AS. Sementara itu, total ekspor Indonesia, termasuk migas, tercatat sebesar 249,07 miliar dolar AS atau meningkat 6,56 persen dibandingkan periode yang sama pada 2025.\n“Peningkatan ekspor nonmigas utamanya pada lemak dan minyak hewani nabati atau HS15, nikel dan barang daripadanya HS75, serta bahan bakar mineral atau HS27,” ujar Ateng dalam penyampaian Berita Resmi Statistik di Jakarta, Selasa (1/12).\nAteng menyebut CPO dan produk turunannya sebagai salah satu dari tiga komoditas unggulan ekspor Indonesia yang mengalami pertumbuhan sepanjang Januari–Oktober 2026. Selain CPO dan turunannya yang tumbuh 13,59 persen, ekspor besi dan baja meningkat 6,29 persen, s",
+        "Ekspor crude palm oil (CPO) dan produk turunannya mengalami pertumbuhan dalam periode Januari sampai Oktober 2026. Adapun pertumbuhannya mencapai 13,59 persen secara year on year (yoy).\nDeputi Bidang Statistik Distribusi dan Jasa Badan Pusat Statistik (BPS), Ateng Hartono menyebut CPO dan produk turunannya sebagai salah satu dari tiga komoditas unggulan ekspor Indonesia yang mengalami pertumbuhan\n“Nilai ekspor CPO dan turunannya naik 13,59 persen secara kumulatif,” kata Ateng dalam keterangan tertulis, Selasa (1/12).\nSelain CPO dan turunannya yang tumbuh 13,59 persen, ekspor besi dan baja meningkat 6,29 persen sedangkan batu bara naik 6,68 persen secara kumulatif.\nSaat ini, ekspor CPO dan turunannya memang berapa tren positif di tengah penguatan ekspor nonmigas secara keseluruhan.\nPada Oktober 2026, total ekspor Indonesia mencapai 27,83 miliar dolar AS atau meningkat 15,08 persen dibandingkan Oktober 2025. Dari jumlah tersebut, ekspor nonmigas mencapai 26,75 miliar dolar AS atau tumbuh 14,61 persen secara tahunan.\nDari situ, sektor industri pengolahan menjadi pendorong utama peningkatan ekspor nonmigas secara kumulatif. Hal ini ditunjukan sepanjang Januari-Oktober 2026 nilai ekspor"
+      ],
+      "matched_articles": [
+        {
+          "id": "16",
+          "title": "Ekspor CPO dan Turunannya Meningkat 13,59 Persen hingga Oktober 2026",
+          "link": "https://news.majalahhortus.com/ekspor-cpo-dan-turunannya-meningkat-1359-persen-hingga-oktober-2026/",
+          "canonical_url": "https://news.majalahhortus.com/ekspor-cpo-dan-turunannya-meningkat-1359-persen-hingga-oktober-2026",
+          "media_name": "Majalah HORTUS Archipelago",
+          "tanggal": "Tue, 01 Dec 2026 01:37:24 GMT",
+          "skor": 0.7099
+        },
+        {
+          "id": "14",
+          "title": "Ekspor CPO dan Turunannya sampai Oktober 15,39 Persen",
+          "link": "https://kumparan.com/kumparanbisnis/ekspor-cpo-dan-turunannya-sampai-oktober-15-39-persen-28gF3F0xRBb",
+          "canonical_url": "https://kumparan.com/kumparanbisnis/ekspor-cpo-dan-turunannya-sampai-oktober-15-39-persen-28gF3F0xRBb",
+          "media_name": "kumparan",
+          "tanggal": "Tue, 01 Dec 2026 10:05:00 GMT",
+          "skor": 0.7099
+        }
+      ],
+      "tone_hubungan": "K4",
+      "tone_arah": "tidak ada",
+      "tone_metode": "AI-isu"
+    },
+    {
+      "isu_id": "klaster_7de90f29c2",
+      "isu": "Ekspor Tumbuh 15 Persen, Mebel Lokal Justru Tertekan",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-01",
+      "tanggal_terakhir": "2026-12-01",
+      "_norm_title": "ekspor tumbuh 15 persen mebel lokal justru tertekan",
+      "tone": "Netral",
+      "tone_alasan": "Berita membahas kondisi industri mebel lokal dan asosiasi daerah tanpa menyebut Kemenperin, sehingga dikategorikan Netral.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-02 03:56:08",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Ekspor Tumbuh 15 Persen, Mebel Lokal Justru Tertekan"
+      ],
+      "sample_snippets": [
+        "RADARSOLO.COM – Industri mebel di Kota Solo masih menghadapi tekanan di tengah lesunya daya beli masyarakat.\nPengusaha mebel lokal Solo Raya harus mengencangkan ikat pinggang demi mempertahankan usaha.\nDi sisi lain, pelaku usaha ekspor panen cuan hingga 15 persen, Selasa (1/12).\nPengurus Koperasi Mentari IKM Srikayu Solo Putri Puspitasari menjelaskan, tekanan pasar paling terasa sejak awal 2026.\nPenurunan tidak hanya dialami pelaku usaha mebel, tetapi juga sektor lain yang bergantung pada daya beli masyarakat.\n“Kalau teman-teman yang lokal itu turun drastis sekali. Bisa 50 persen selama dua tahun belakangan. Mungkin karena furniture bukan kebutuhan utama,” jelas Putri.\nPutri menambahkan, lemahnya daya beli membuat masyarakat lebih memprioritaskan bahan pokok penting (bapokting).\nAlhasil pembelian mebel yang sebelumnya meningkat jelang Lebaran, kini harus dihadapkan dengan penghitungan lebih cermat.\nPadahal, momentum Lebaran selama ini menjadi salah satu penopang penjualan.\nPelaku usaha biasanya mulai menambah stok dua hingga tiga bulan sebelumnya untuk memenuhi permintaan toko-toko di sejumlah daerah, seperti Ponorogo, Magetan, dan Magelang."
+      ],
+      "matched_articles": [
+        {
+          "id": "8",
+          "title": "Ekspor Tumbuh 15 Persen, Mebel Lokal Justru Tertekan",
+          "link": "https://radarsolo.jawapos.com/ekonomi/2612010045/ekspor-tumbuh-15-persen-mebel-lokal-justru-tertekan",
+          "canonical_url": "https://radarsolo.jawapos.com/ekonomi/2612010045/ekspor-tumbuh-15-persen-mebel-lokal-justru-tertekan",
+          "media_name": "Radar Solo",
+          "tanggal": "Tue, 01 Dec 2026 10:48:42 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K4",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_8c38c548c6",
+      "isu": "Bertahun-tahun Mangkrak, Pabrik Mini CPO Marga Sakti Dilirik Investor, Rp7 Miliar Disiapkan",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-01",
+      "tanggal_terakhir": "2026-12-01",
+      "_norm_title": "bertahun tahun mangkrak pabrik mini cpo marga sakti dilirik investor rp 7 miliar disiapkan",
+      "tone": "Netral",
+      "tone_alasan": "Berita mengulas investasi swasta untuk pabrik mini CPO milik BUMDes yang difasilitasi Kementerian Desa dan Pemda tanpa keterlibatan Kemenperin (K4), sehingga netral.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-02 03:56:08",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Bertahun-tahun Mangkrak, Pabrik Mini CPO Marga Sakti Dilirik Investor, Rp7 Miliar Disiapkan"
+      ],
+      "sample_snippets": [
+        "Bertahun-tahun Mangkrak, Pabrik Mini CPO Marga Sakti Dilirik Investor, Rp7 Miliar Disiapkan\nARGAMAKMUR, RADARUTARA.ID - Setelah bertahun-tahun belum beroperasi, Pabrik Mini Pengolahan Crude Palm Oil (CPO) dan minyak goreng milik Badan Usaha Milik Desa (BUMDes) Marga Sakti, Kecamatan Padang Jaya, Kabupaten Bengkulu Utara, akhirnya mendapat investor swasta.\nPerusahaan asal Provinsi Riau, PT Surya Berkah Riau, menyatakan kesiapan menggelontorkan investasi mencapai Rp7 miliar untuk menghidupkan kembali pabrik tersebut.\nPabrik yang dibangun melalui bantuan Kementerian Desa pada 2018 itu selama ini belum dapat difungsikan secara optimal.\nSejumlah kendala, mulai dari keterbatasan peralatan, modal operasional hingga tenaga ahli, membuat aset desa tersebut belum mampu memberikan kontribusi ekonomi bagi masyarakat.\nKini, harapan untuk mengoperasikan pabrik mulai terbuka setelah pihak investor dan BUMDes Marga Sakti menjalin nota kesepahaman atau Memorandum of Understanding (MoU).\nKesepakatan awal tersebut menjadi pintu masuk menuju kerja sama pengelolaan sekaligus pengoperasian pabrik.\nKepala Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu (DPMPTSP) Bengkulu Utara, Ir. Budi Sampurno, "
+      ],
+      "matched_articles": [
+        {
+          "id": "15",
+          "title": "Bertahun-tahun Mangkrak, Pabrik Mini CPO Marga Sakti Dilirik Investor, Rp7 Miliar Disiapkan",
+          "link": "https://radarutara.disway.id/berita-utama/read/685785/bertahun-tahun-mangkrak-pabrik-mini-cpo-marga-sakti-dilirik-investor-rp7-miliar-disiapkan",
+          "canonical_url": "https://radarutara.disway.id/berita-utama/read/685785/bertahun-tahun-mangkrak-pabrik-mini-cpo-marga-sakti-dilirik-investor-rp7-miliar-disiapkan",
+          "media_name": "Radarutara.id",
+          "tanggal": "Tue, 01 Dec 2026 00:15:00 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K4",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_3126e37ca2",
+      "isu": "Ekspor Minyak Sawit Indonesia Naik 5,91%, Nilainya Tembus US$ 22,95 Miliar",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-01",
+      "tanggal_terakhir": "2026-12-01",
+      "_norm_title": "ekspor minyak sawit indonesia naik 5 91 nilainya tembus usd 22_95 miliar",
+      "tone": "Netral",
+      "tone_alasan": "Berita membahas data ekspor sawit dari BPS dan Reuters tanpa menyertakan Kemenperin, sehingga dikategorikan Netral.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-02 03:56:08",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Ekspor Minyak Sawit Indonesia Naik 5,91%, Nilainya Tembus US$ 22,95 Miliar"
+      ],
+      "sample_snippets": [
+        "Ekspor Minyak Sawit Indonesia Naik 5,91%, Nilainya Tembus US$ 22,95 Miliar\nEkspor minyak sawit mentah atau crude palm oil (CPO) dan minyak sawit olahan Indonesia meningkat sepanjang Januari-Oktober 2026.\nKenaikan volume pengiriman tersebut diikuti pertumbuhan nilai ekspor yang lebih tinggi.\nMelansir Reuters mengacu pada data Badan Pusat Statistik (BPS) yang dirilis Selasa (1/12) menunjukkan, ekspor CPO dan minyak sawit olahan Indonesia mencapai 20,64 juta ton pada Januari-Oktober 2026. Volume tersebut meningkat 5,91% dibandingkan periode yang sama tahun lalu.\nDari sisi nilai, ekspor kedua produk minyak sawit tersebut mencapai US$ 22,95 miliar. Angka ini tumbuh 13,59% secara tahunan dibandingkan Januari-Oktober 2025.\nKhusus Oktober 2026, Indonesia mengekspor 1,64 juta ton CPO dan minyak sawit olahan dengan nilai mencapai US$ 1,88 miliar.\nPejabat BPS Ateng Hartono menyampaikan data tersebut pada Selasa (1/12).\nBPS menjelaskan, data ekspor tersebut hanya mencakup minyak sawit mentah dan olahan. Angka tersebut belum memasukkan minyak inti sawit atau palm kernel oil, produk oleokimia, serta biodiesel.\nDengan cakupan produk yang berbeda, data BPS juga dapat berbeda dari angka ekspor yang"
+      ],
+      "matched_articles": [
+        {
+          "id": "17",
+          "title": "Ekspor Minyak Sawit Indonesia Naik 5,91%, Nilainya Tembus US$ 22,95 Miliar",
+          "link": "https://id.tradingview.com/news/kontan:8107868ee87ea:0/",
+          "canonical_url": "https://id.tradingview.com/news/kontan:8107868ee87ea:0",
+          "media_name": "TradingView",
+          "tanggal": "Tue, 01 Dec 2026 06:51:00 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K4",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_db36b19efc",
+      "isu": "BOILER: SISTEM PENGHASIL UAP DAN SUMBER ENERGI UTAMA DI PABRIK KELAPA SAWIT",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-01",
+      "tanggal_terakhir": "2026-12-01",
+      "_norm_title": "boiler sistem penghasil uap dan sumber energi utama di pabrik kelapa sawit",
+      "tone": "Netral",
+      "tone_alasan": "Artikel merupakan edukasi teknis mengenai fungsi dan komponen boiler di pabrik kelapa sawit tanpa menyertakan penyebutan atau kaitan dengan Kemenperin.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-02 03:56:08",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "BOILER: SISTEM PENGHASIL UAP DAN SUMBER ENERGI UTAMA DI PABRIK KELAPA SAWIT"
+      ],
+      "sample_snippets": [
+        "Pendahuluan\nBoiler merupakan salah satu sistem utilitas paling penting dalam Pabrik Kelapa Sawit. Mesin ini berfungsi menghasilkan uap bertekanan dan bertemperatur tinggi melalui proses pemanasan air menggunakan energi panas dari pembakaran bahan bakar. Uap yang dihasilkan digunakan untuk mendukung kebutuhan proses produksi, pemanasan peralatan, serta menggerakkan Steam Turbine sebagai pembangkit tenaga listrik. Keberadaan Boiler sangat penting karena sebagian besar proses pengolahan sawit membutuhkan pasokan energi panas yang stabil.\nFungsi Boiler di PKS\nBoiler memiliki beberapa fungsi utama, yaitu:\n- Menghasilkan uap untuk kebutuhan proses pengolahan.\n- Menyediakan energi untuk pengoperasian turbin uap.\n- Mendukung pemanasan tangki minyak dan peralatan proses.\n- Menjaga ketersediaan energi termal selama produksi berlangsung.\nDi banyak PKS, Boiler memanfaatkan limbah biomassa hasil pengolahan sawit, terutama serat mesocarp atau fiber dan cangkang atau palm kernel shell.\nPemanfaatan bahan bakar tersebut membantu mengurangi ketergantungan pada bahan bakar fosil.\nBagaimana Cara Kerja Boiler?\nProses dimulai dari penyediaan air umpan yang telah melalui pengolahan di Water Treatment Pla"
+      ],
+      "matched_articles": [
+        {
+          "id": "19",
+          "title": "BOILER: SISTEM PENGHASIL UAP DAN SUMBER ENERGI UTAMA DI PABRIK KELAPA SAWIT",
+          "link": "https://news.kharisma-sawit.com/berita-terkini-boiler-sistem-penghasil-uap-dan-sumber-energi-utama-di-pabrik-kelapa-sawit-826",
+          "canonical_url": "https://news.kharisma-sawit.com/berita-terkini-boiler-sistem-penghasil-uap-dan-sumber-energi-utama-di-pabrik-kelapa-sawit-826",
+          "media_name": "news.kharisma-sawit.com",
+          "tanggal": "Tue, 01 Dec 2026 06:24:53 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K4",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_33ed006bff",
+      "isu": "Tak Sekadar Hemat Energi, Ini Kriteria Kemenperin untuk Transformasi Industri Hijau",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-01",
+      "tanggal_terakhir": "2026-12-01",
+      "_norm_title": "tak sekadar hemat energi ini kriteria kemenperin untuk transformasi industri hijau",
+      "tone": "Positif",
+      "tone_alasan": "Kemenperin menjadi subjek utama melalui penetapan standar dan pemberian penghargaan industri hijau, sehingga dikategorikan Positif (P1).",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-02 03:56:08",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Tak Sekadar Hemat Energi, Ini Kriteria Kemenperin untuk Transformasi Industri Hijau"
+      ],
+      "sample_snippets": [
+        "Tak Sekadar Hemat Energi, Ini Kriteria Kemenperin untuk Transformasi Industri Hijau\nJAKARTA, DISWAY.ID – Industri hijau tidak hanya dituntut mampu menekan penggunaan energi, tetapi juga harus memperhatikan efisiensi pemanfaatan bahan baku, pengurangan emisi, hingga pengelolaan lingkungan.\nKementerian Perindustrian (Kemenperin) menetapkan Standar Industri Hijau (SIH) sebagai acuan bagi perusahaan dalam menerapkan proses produksi yang lebih efisien dan berkelanjutan.\nPenerapan standar tersebut mencakup sejumlah aspek, mulai dari efisiensi penggunaan sumber daya dan bahan baku, pengurangan intensitas emisi karbon, penguatan sistem pengelolaan lingkungan, hingga penerapan ekonomi sirkular.\nPerusahaan yang memenuhi kriteria tersebut dapat memperoleh Sertifikasi Industri Hijau sebagai bentuk pengakuan atas penerapan standar dalam kegiatan operasionalnya.\nSalah satu perusahaan yang telah memperoleh sertifikasi tersebut adalah PT Chandra Asri Pacific Tbk (Chandra Asri Group).\nFasilitas pabrik Polietilena dan Polipropilena (Poliolefin) perusahaan ini telah memenuhi seluruh kriteria dalam Standar Industri Hijau yang ditetapkan Kemenperin.\nPencapaian tersebut sekaligus menjadikan pabrik Polio"
+      ],
+      "matched_articles": [
+        {
+          "id": "43",
+          "title": "Tak Sekadar Hemat Energi, Ini Kriteria Kemenperin untuk Transformasi Industri Hijau",
+          "link": "https://disway.id/read/982230/tak-sekadar-hemat-energi-ini-kriteria-kemenperin-untuk-transformasi-industri-hijau",
+          "canonical_url": "https://disway.id/read/982230/tak-sekadar-hemat-energi-ini-kriteria-kemenperin-untuk-transformasi-industri-hijau",
+          "media_name": "Disway",
+          "tanggal": "Tue, 01 Dec 2026 07:51:00 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K1",
+      "tone_arah": "mendukung"
+    },
+    {
+      "isu_id": "klaster_8c56dace90",
+      "isu": "Evaluasi kabupaten - Pascakebakaran Pabrik FAM, GAPMMI Minta Industri Mamin Evaluasi Penerapan K3",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-01",
+      "tanggal_terakhir": "2026-12-01",
+      "_norm_title": "evaluasi kabupaten pascakebakaran pabrik fam gapmmi minta industri mamin evaluasi penerapan k3",
+      "tone": "Netral",
+      "tone_alasan": "Berita memuat imbauan GAPMMI kepada industri mamin untuk evaluasi K3 pascakebakaran pabrik tanpa menyebut Kemenperin, masuk K4 dan bernilai Netral.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-02 03:56:08",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Evaluasi kabupaten - Pascakebakaran Pabrik FAM, GAPMMI Minta Industri Mamin Evaluasi Penerapan K3"
+      ],
+      "sample_snippets": [
+        "KONTAN.CO.ID - JAKARTA. Gabungan Produsen Makanan dan Minuman Indonesia (GAPMMI) mendorong pelaku industri makanan dan minuman (mamin) mengevaluasi penerapan keselamatan dan kesehatan kerja (K3) di fasilitas produksi masing-masing.\nImbauan ini menyusul kebakaran yang terjadi di pabrik permen PT Fonusa Agung Mulia (FAM) di Cikande, Kabupaten Serang, Banten, Sabtu (21/11).\nKetua Umum GAPMMI Adhi S. Lukman mengatakan, evaluasi diperlukan untuk memastikan sistem pencegahan kebakaran, deteksi dini, hingga prosedur evakuasi berjalan optimal di fasilitas industri."
+      ],
+      "matched_articles": [
+        {
+          "id": "1",
+          "title": "Evaluasi kabupaten - Pascakebakaran Pabrik FAM, GAPMMI Minta Industri Mamin Evaluasi Penerapan K3",
+          "link": "https://kontan.co.id/tag/evaluasi-kabupaten",
+          "canonical_url": "https://kontan.co.id/tag/evaluasi-kabupaten",
+          "media_name": "KONTAN",
+          "tanggal": "Tue, 01 Dec 2026 08:02:33 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K4",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_1f6babf061",
+      "isu": "Sekjen Kemenperin menyatakan 18 subsektor industri pengolahan masih mencatat pertumbuhan positif dan ekspansi.",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-01",
+      "tanggal_terakhir": "2026-12-01",
+      "_norm_title": "sekjen kemenperin menyatakan 18 subsektor industri pengolahan masih mencatat pertumbuhan positif dan ekspansi",
+      "tone": "Positif",
+      "tone_alasan": "Pejabat utama Kemenperin menyampaikan laporan kinerja positif subsektor industri yang mendukung citra positif institusi.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-02 03:56:13",
+      "member_count_at_eval": 2,
+      "member_count": 2,
+      "sample_titles": [
+        "18 Subsektor Industri Pengolahan Masih Ekspansi",
+        "KEMENPERIN : 18 SUBSEKTOR INDUSTRI MANUFAKTUR TUMBUH POSITIF"
+      ],
+      "sample_snippets": [
+        "Jakarta, TopBusiness—Industri manufaktur nasional masih menunjukkan ketahanan di tengah berbagai tantangan perekonomian domestik dan global. Hal ini tercermin dari Indeks Kepercayaan Industri (IKI) pada November 2026 yang berada di level 52,80.\n“Atau tetap dalam fase ekspansi, meskipun melambat dibandingkan Oktober 2026 yang mencapai 53,77,” kata Sekretaris Jenderal Kementerian Perindustrian RI (Kemenperin) Eko S.A. Cahyanto, di Jakarta\nIa, dalam keterangan resmi, menyampakan: ekspansi industri manufaktur nasional menunjukkan bahwa aktivitas produksi dan permintaan terhadap produk industri masih terjaga. Namun demikian, perlambatan tersebut perlu menjadi perhatian bersama, terutama dalam menjaga daya beli masyarakat, memperkuat pasar domestik, serta menciptakan iklim usaha yang kondusif bagi pelaku industri.\nDari 23 subsektor industri pengolahan yang dianalisis, sebanyak 18 subsektor berada dalam fase ekspansi dan lima subsektor mengalami kontraksi.\n“Subsektor yang ekspansi tersebut memberikan kontribusi sebesar 85,8 persen terhadap PDB industri pengolahan nonmigas pada triwulan III tahun 2026,” ujar Eko.\nDua subsektor dengan nilai IKI tertinggi pada November 2026 adalah industri k",
+        "33430547\nIQPlus, (1/12) - Industri manufaktur nasional masih menunjukkan ketahanan di tengah berbagai tantangan perekonomian domestik dan global. Hal ini tercermin dari Indeks Kepercayaan Industri (IKI) pada November 2026 yang berada di level 52,80 atau tetap dalam fase ekspansi, meskipun melambat dibandingkan Oktober 2026 yang mencapai 53,77.\nSekretaris Jenderal Kementerian Perindustrian (Kemenperin) Eko S.A. Cahyanto menyampaikan, ekspansi industri manufaktur nasional menunjukkan bahwa aktivitas produksi dan permintaan terhadap produk industri masih terjaga. Namun demikian, perlambatan tersebut perlu menjadi perhatian bersama, terutama dalam menjaga daya beli masyarakat, memperkuat pasar domestik, serta menciptakan iklim usaha yang kondusif bagi pelaku industri.\n\"Dari 23 subsektor industri pengolahan yang dianalisis, sebanyak 18 subsektor berada dalam fase ekspansi dan lima subsektor mengalami kontraksi. Subsektor yang ekspansi tersebut memberikan kontribusi sebesar 85,8 persen terhadap PDB industri pengolahan nonmigas pada triwulan III tahun 2026,\" ujar Eko di Jakarta, Senin (30/11).\nDua subsektor dengan nilai IKI tertinggi pada November 2026 adalah industri kertas dan barang da"
+      ],
+      "matched_articles": [
+        {
+          "id": "7",
+          "title": "18 Subsektor Industri Pengolahan Masih Ekspansi",
+          "link": "https://www.topbusiness.id/141259/18-subsektor-industru-pengolahan-masih-ekspansi.html",
+          "canonical_url": "https://topbusiness.id/141259/18-subsektor-industru-pengolahan-masih-ekspansi.html",
+          "media_name": "TopBusiness.id",
+          "tanggal": "Tue, 01 Dec 2026 04:27:00 GMT",
+          "skor": 0.5451
+        },
+        {
+          "id": "6",
+          "title": "KEMENPERIN : 18 SUBSEKTOR INDUSTRI MANUFAKTUR TUMBUH POSITIF",
+          "link": "https://itrade.cgsi.co.id/kemenperin-18-subsektor-industri-manufaktur-tumbuh-positif",
+          "canonical_url": "https://itrade.cgsi.co.id/kemenperin-18-subsektor-industri-manufaktur-tumbuh-positif",
+          "media_name": "iTrade CGS International",
+          "tanggal": "Tue, 01 Dec 2026 02:04:39 GMT",
+          "skor": 0.5451
+        }
+      ],
+      "tone_hubungan": "K1",
+      "tone_arah": "mendukung",
+      "tone_metode": "AI-isu"
+    },
+    {
+      "isu_id": "klaster_1a66a04b72",
+      "isu": "Kemenperin mencatat Indeks Kepercayaan Industri (IKI) pada November 2026 berada di level 52,80 dan tetap ekspansif.",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-01",
+      "tanggal_terakhir": "2026-12-01",
+      "_norm_title": "kemenperin mencatat indeks kepercayaan industri iki pada november 2026 berada di level 52 80 dan tetap ekspansif",
+      "tone": "Positif",
+      "tone_alasan": "Sekjen Kemenperin menyampaikan data IKI yang menunjukkan industri tetap ekspansif sehingga memperkuat eksistensi lembaga.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-02 03:56:13",
+      "member_count_at_eval": 3,
+      "member_count": 3,
+      "sample_titles": [
+        "IKI November 2026 Turun ke 52,80, Industri Tetap Ekspansif",
+        "Indeks Kepercayaan Industri November 2026 Menurun, Industri Berorientasi Pasar Domestik Perlu Diperhatikan",
+        "Pesanan Baru Menurun, Indeks Kepercayaan Industri Melambat di November 2026"
+      ],
+      "sample_snippets": [
+        "IKI November 2026 Turun ke 52,80, Industri Tetap Ekspansif\nAktivitas manufaktur Indonesia masih menunjukkan ekspansi pada November 2026 meskipun kepercayaan pelaku industri melemah. Kementerian Perindustrian (Kemenperin) mencatat Indeks Kepercayaan Industri (IKI) sebesar 52,80, dengan 18 dari 23 subsektor industri pengolahan masih mencatat pertumbuhan positif.\nData tersebut menunjukkan IKI November turun 0,97 poin dibandingkan Oktober 2026 yang mencapai 53,77. Secara tahunan, indeks tersebut juga mengalami penurunan 0,65 poin dibandingkan November 2025, berdasarkan data Kemenperin yang dilaporkan ANTARA.\nMeski mengalami perlambatan, subsektor yang masih berekspansi memberikan kontribusi sebesar 85,8 persen terhadap produk domestik bruto (PDB) industri pengolahan nonmigas pada triwulan III 2026.\nSekretaris Jenderal Kemenperin Eko S.A. Cahyanto menjelaskan bahwa sebagian besar subsektor manufaktur masih mempertahankan aktivitas positif di tengah perlambatan indeks kepercayaan industri.\n\"Dari 23 subsektor industri pengolahan yang dianalisis, sebanyak 18 subsektor berada dalam fase ekspansi dan lima subsektor mengalami kontraksi. Subsektor yang ekspansi tersebut memberikan kontribusi s",
+        "Indeks Kepercayaan Industri (IKI) November 2026 mengalami perlambatan, turun menjadi 52,80 dari 53,77 pada Oktober 2026. Namun, industri manufaktur nasional masih berada di zona ekspansi, yang menunjukkan aktivitas produksi dan permintaan produk industri tetap berjalan di tengah tekanan ekonomi domestik dan global.\nSekretaris Jenderal Kementerian Perindustrian (Kemenperin), Eko S.A. Cahyanto mengatakan capaian IKI tersebut menunjukkan ketahanan industri manufaktur nasional masih terjaga. Namun, penurunan indeks perlu menjadi perhatian, terutama terkait daya beli masyarakat, penyerapan produk di pasar domestik, dan iklim usaha.\n“Dari 23 subsektor industri pengolahan yang dianalisis, sebanyak 18 subsektor berada dalam fase ekspansi dan lima subsektor mengalami kontraksi. Subsektor yang ekspansi tersebut memberikan kontribusi sebesar 85,8% terhadap PDB industri pengolahan nonmigas pada triwulan III tahun 2026,” kata Eko dalam keterangannya.\nBerdasarkan variabel pembentuknya, indeks pesanan baru pada November 2026 tercatat sebesar 54,50 atau turun 1,58 poin dibandingkan bulan sebelumnya. Indeks produksi juga mengalami penurunan 1,72 poin menjadi 53,66, tetapi masih berada dalam fase ek"
+      ],
+      "matched_articles": [
+        {
+          "id": "34",
+          "title": "IKI November 2026 Turun ke 52,80, Industri Tetap Ekspansif",
+          "link": "https://demokratis.co.id/iki-november-2026-industri-ekspansif",
+          "canonical_url": "https://demokratis.co.id/iki-november-2026-industri-ekspansif",
+          "media_name": "Demokratis.co.id",
+          "tanggal": "Tue, 01 Dec 2026 00:45:14 GMT",
+          "skor": 0.4093
+        },
+        {
+          "id": "33",
+          "title": "Indeks Kepercayaan Industri November 2026 Menurun, Industri Berorientasi Pasar Domestik Perlu Diperhatikan",
+          "link": "https://www.theiconomics.com/change-management/indeks-kepercayaan-industri-november-2026-menurun-industri-berorientasi-pasar-domestik-perlu-diperhatikan/",
+          "canonical_url": "https://theiconomics.com/change-management/indeks-kepercayaan-industri-november-2026-menurun-industri-berorientasi-pasar-domestik-perlu-diperhatikan",
+          "media_name": "Iconomics",
+          "tanggal": "Tue, 01 Dec 2026 05:17:32 GMT",
+          "skor": 0.8523
+        },
+        {
+          "id": "38",
+          "title": "Pesanan Baru Menurun, Indeks Kepercayaan Industri Melambat di November 2026",
+          "link": "https://www.idxchannel.com/economics/pesanan-baru-menurun-indeks-kepercayaan-industri-melambat-di-november-2026",
+          "canonical_url": "https://idxchannel.com/economics/pesanan-baru-menurun-indeks-kepercayaan-industri-melambat-di-november-2026",
+          "media_name": "IDX Channel",
+          "tanggal": "Tue, 01 Dec 2026 00:30:00 GMT",
+          "skor": 0.8523
+        }
+      ],
+      "tone_hubungan": "K1",
+      "tone_arah": "mendukung",
+      "tone_metode": "AI-isu"
+    },
+    {
+      "isu_id": "klaster_ff55fb8db9",
+      "isu": "Kemenperin Ungkap Penyebab Industri Minuman Kontraksi pada November 2026",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-01",
+      "tanggal_terakhir": "2026-12-01",
+      "_norm_title": "kemenperin ungkap penyebab industri minuman kontraksi pada november 2026",
+      "tone": "Positif",
+      "tone_alasan": "Sekretaris Ditjen Industri Agro Kemenperin menjadi narasumber utama yang memberikan penjelasan resmi untuk meluruskan isu kontraksi industri minuman, masuk dalam indikator P1.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-02 03:56:08",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Kemenperin Ungkap Penyebab Industri Minuman Kontraksi pada November 2026"
+      ],
+      "sample_snippets": [
+        "Industri minuman Indonesia mengalami kontraksi pada November 2026 di tengah persiapan menghadapi momentum Natal dan Tahun Baru (Nataru). Namun, pelemahan tersebut bukan disebabkan oleh penurunan aktivitas produksi, melainkan strategi perusahaan dalam mengelola persediaan untuk mengantisipasi peningkatan kebutuhan selama periode libur akhir tahun.\nSekretaris Direktorat Jenderal Industri Agro Kementerian Perindustrian, Yulia Astuti, menjelaskan kontraksi pada industri minuman terutama berkaitan dengan kondisi persediaan barang di gudang. Pelaku industri saat ini tengah menyiapkan stok untuk memenuhi kebutuhan pasar menjelang Nataru.\n\"Namun terkait kontraksi ini adalah karena adanya persediaan di gudang, Pak, persediaan stok atau stok di gudang. Hal ini adalah untuk mengantisipasi terkait dengan Nataru,\" ujarnya dalam pemaparan Indeks Kepercayaan Industri (IKI) November 2026.\nDia menegaskan, kondisi tersebut tidak mencerminkan penurunan aktivitas produksi. Menurutnya, kegiatan produksi industri minuman masih berjalan dengan baik, sementara perusahaan memilih menyiapkan persediaan sebagai bagian dari strategi menghadapi periode akhir tahun.\n\"Jadi secara produksi berjalan secara baik, n"
+      ],
+      "matched_articles": [
+        {
+          "id": "2",
+          "title": "Kemenperin Ungkap Penyebab Industri Minuman Kontraksi pada November 2026",
+          "link": "https://wartaekonomi.co.id/amp/read651565/kemenperin-ungkap-penyebab-industri-minuman-kontraksi-pada-november-2026",
+          "canonical_url": "https://wartaekonomi.co.id/amp/read651565/kemenperin-ungkap-penyebab-industri-minuman-kontraksi-pada-november-2026",
+          "media_name": "Warta Ekonomi",
+          "tanggal": "Tue, 01 Dec 2026 04:09:12 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K1",
+      "tone_arah": "mendukung"
+    },
+    {
+      "isu_id": "klaster_0872fcba33",
+      "isu": "S&P Global mencatat PMI manufaktur Indonesia mencapai 54,8 pada November 2026 atau tertinggi dalam lima tahun.",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-01",
+      "tanggal_terakhir": "2026-12-01",
+      "_norm_title": "s p global mencatat pmi manufaktur indonesia mencapai 54 8 pada november 2026 atau tertinggi dalam lima tahun",
+      "tone": "Netral",
+      "tone_alasan": "Berita bersumber dari S&P Global mengenai PMI manufaktur tanpa menyebut Kemenperin secara langsung sehingga bernilai netral.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-02 03:56:13",
+      "member_count_at_eval": 2,
+      "member_count": 2,
+      "sample_titles": [
+        "Manufaktur Indonesia Tumbuh Terkuat dalam Lima Tahun",
+        "PMI manufaktur RI November naik ke 54,8, tertinggi dalam lima tahun"
+      ],
+      "sample_snippets": [
+        "Pesanan baru mendorong produksi tumbuh paling cepat dalam 32 bulan. Kenaikan biaya bahan baku dan pelemahan rupiah masih membayangi industri.\nJAKARTA (gokepri) – Industri manufaktur Indonesia mencatat pertumbuhan aktivitas tertinggi dalam lima tahun terakhir pada November 2026. Purchasing Managers’ Index (PMI) Manufaktur Indonesia versi S&P Global mencapai 54,8, naik dari 54,0 pada Oktober 2026.\nKenaikan tersebut mencerminkan penguatan aktivitas pabrik di tengah permintaan domestik dan ekspor yang membaik. PMI di atas 50 menunjukkan ekspansi atau pertumbuhan aktivitas manufaktur. Capaian November itu juga menjadi yang tertinggi sejak Oktober 2021.\nEkonom S&P Global Market Intelligence Usamah Bhatti menjelaskan, peningkatan pesanan baru menjadi pendorong utama penguatan industri manufaktur pada November 2026. Kondisi tersebut turut mengerek produksi ke level pertumbuhan tercepat dalam 32 bulan terakhir.\nBaca Juga: Manufaktur dan Proyek Data Center Dongkrak Ekonomi Kepri 7,52 Persen\nProduksi manufaktur juga tumbuh selama tiga bulan berturut-turut. Perbaikan permintaan dan bertambahnya pesanan baru menopang pertumbuhan tersebut.\nPertumbuhan pesanan baru tetap kuat pada November, meski",
+        "Jakarta (ANTARA) - S&P Global mencatat Purchasing Manager's Index (PMI) Manufaktur Indonesia mencapai 54,8 pada November 2026, meningkat dari 54,0 pada Oktober 2026 dan menjadi capaian tertinggi dalam lima tahun terakhir atau sejak Oktober 2021.\nEkonom S&P Global Market Intelligence Usamah Bhatti, dalam keterangan resminya yang dikutip di Jakarta, Selasa, menyampaikan peningkatan pesanan baru menjadi pendorong utama penguatan aktivitas manufaktur pada November 2026.\nMenurut Bhatti, peningkatan pesanan baru turut mendorong produksi manufaktur tumbuh pada laju tercepat dalam 32 bulan terakhir.\nSelain itu, produksi meningkat selama tiga bulan berturut-turut seiring perbaikan permintaan dan bertambahnya pesanan baru.\nPertumbuhan pesanan baru juga tetap kuat pada November, meski lajunya relatif tidak berubah dibandingkan bulan sebelumnya. Sementara itu, peningkatan penjualan didorong oleh daya beli pelanggan yang membaik, peluncuran produk baru, serta permintaan ekspor yang solid.\nDari sisi ketenagakerjaan, penyerapan tenaga kerja masih terbatas meski jumlah pekerja meningkat untuk bulan ketiga berturut-turut.\nTekanan rantai pasok juga masih menjadi perhatian karena waktu pengiriman pem"
+      ],
+      "matched_articles": [
+        {
+          "id": "40",
+          "title": "Manufaktur Indonesia Tumbuh Terkuat dalam Lima Tahun",
+          "link": "https://gokepri.com/manufaktur-indonesia-tumbuh-terkuat-dalam-lima-tahun/",
+          "canonical_url": "https://gokepri.com/manufaktur-indonesia-tumbuh-terkuat-dalam-lima-tahun",
+          "media_name": "gokepri",
+          "tanggal": "Tue, 01 Dec 2026 04:08:40 GMT",
+          "skor": 0.5781
+        },
+        {
+          "id": "28",
+          "title": "PMI manufaktur RI November naik ke 54,8, tertinggi dalam lima tahun",
+          "link": "https://www.antaranews.com/berita/5889779/pmi-manufaktur-ri-november-naik-ke-548-tertinggi-dalam-lima-tahun",
+          "canonical_url": "https://antaranews.com/berita/5889779/pmi-manufaktur-ri-november-naik-ke-548-tertinggi-dalam-lima-tahun",
+          "media_name": "ANTARA News",
+          "tanggal": "Tue, 01 Dec 2026 03:15:17 GMT",
+          "skor": 0.5781
+        }
+      ],
+      "tone_hubungan": "K3",
+      "tone_arah": "tidak ada",
+      "tone_metode": "AI-isu"
+    },
+    {
+      "isu_id": "klaster_25bfc6cd52",
+      "isu": "PMI Manufaktur Indonesia Menguat, Industri Belum Sepenuhnya Pulih",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-01",
+      "tanggal_terakhir": "2026-12-01",
+      "_norm_title": "pmi manufaktur indonesia menguat industri belum sepenuhnya pulih",
+      "tone": "Positif",
+      "tone_alasan": "Menperin menjadi narasumber utama yang menyampaikan pernyataan optimis terkait kenaikan PMI manufaktur, sehingga dikategorikan Positif (P1).",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-02 03:56:08",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "PMI Manufaktur Indonesia Menguat, Industri Belum Sepenuhnya Pulih"
+      ],
+      "sample_snippets": [
+        "PMI Manufaktur Indonesia Menguat, Industri Belum Sepenuhnya Pulih\nAktivitas manufaktur Indonesia semakin ekspansif pada November 2026. Namun, kenaikan aktivitas produksi dan pesanan belum otomatis menunjukkan pemulihan industri yang merata maupun perbaikan profitabilitas pelaku usaha.\nS&P Global mencatat Purchasing Managers' Index (PMI) Manufaktur Indonesia naik menjadi 54,8 pada November 2026 dari 54,0 pada Oktober. Level tersebut menjadi yang tertinggi sejak Oktober 2021.\nPenguatan PMI terutama didorong peningkatan pesanan baru, termasuk pesanan ekspor yang tumbuh pada laju tercepat sejak survei PMI Indonesia dimulai pada April 2011.\nMenteri Perindustrian Muhammad Sarmuji menilai kenaikan PMI menunjukkan permintaan terhadap produk manufaktur nasional masih solid, baik dari pasar domestik maupun ekspor.\n\"Alhamdulillah. Luar biasa. PMI 54,8 tertinggi sejak November 2021. Pesanan terus berdatangan, baik dari dalam maupun luar negeri, dan pabrik-pabrik kita makin sibuk berproduksi,\" ujar Sarmuji di Jakarta, Selasa (1/12/2026).\nMenurut dia, momentum tersebut perlu dimanfaatkan industri untuk meningkatkan aktivitas usaha dan kapasitas produksi.\n\"Momentum itu harus kita manfaatkan, disa"
+      ],
+      "matched_articles": [
+        {
+          "id": "9",
+          "title": "PMI Manufaktur Indonesia Menguat, Industri Belum Sepenuhnya Pulih",
+          "link": "https://id.tradingview.com/news/kontan:cbb0011a487ea:0/",
+          "canonical_url": "https://id.tradingview.com/news/kontan:cbb0011a487ea:0",
+          "media_name": "TradingView",
+          "tanggal": "Tue, 01 Dec 2026 10:01:06 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K1",
+      "tone_arah": "mendukung"
+    },
+    {
+      "isu_id": "klaster_96aa6565c4",
+      "isu": "Gubernur Usulkan Penguatan Industri Perikanan dan Rumput Laut Kaltara ke Pemerintah Pusat",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-01",
+      "tanggal_terakhir": "2026-12-01",
+      "_norm_title": "gubernur usulkan penguatan industri perikanan dan rumput_laut kaltara ke pemerintah pusat",
+      "tone": "Netral",
+      "tone_alasan": "Usulan penguatan industri perikanan dan rumput laut ditujukan kepada 'pemerintah pusat' secara umum tanpa menyebut Kemenperin secara langsung (K3, Ne2 + A2).",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-02 03:56:08",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Gubernur Usulkan Penguatan Industri Perikanan dan Rumput Laut Kaltara ke Pemerintah Pusat"
+      ],
+      "sample_snippets": [
+        "Gubernur Usulkan Penguatan Industri Perikanan dan Rumput Laut Kaltara ke Pemerintah Pusat\nTANJUNG SELOR – Gubernur Kalimantan Utara (Kaltara), Dr. H. Zainal A. Paliwang, S.H., M.Hum., mengusulkan tiga langkah strategis kepada pemerintah pusat untuk memperkuat sektor perikanan dan rumput laut sebagai salah satu penggerak pertumbuhan ekonomi daerah.\nUsulan tersebut disampaikan Gubernur Zainal saat mengikuti Rapat Koordinasi Pusat dan Daerah (Rakorpusda) Pertumbuhan Ekonomi Tahun 2026 secara virtual dari Rumah Jabatan Gubernur Kaltara, Selasa (1/12).\nRakorpusda yang berlangsung di Oval Room, Lantai 4 Menara Sjafruddin Prawiranegara, Bank Indonesia (BI), Jakarta, dipimpin Menteri Koordinator Bidang Perekonomian, Airlangga Hartarto.\nDalam kesempatan tersebut, Gubernur Zainal menyampaikan bahwa sektor perikanan memiliki peran penting dalam perekonomian Kaltara. Saat ini, sektor tersebut memberikan kontribusi sebesar 7,75 persen terhadap Produk Domestik Regional Bruto (PDRB) dan menguasai sekitar 40,4 persen pangsa produksi perikanan di wilayah Kalimantan.\nSalah satu komoditas unggulan Kaltara adalah rumput laut. Pada 2026, produksinya mencapai 832.361 ton rumput laut basah atau setara de"
+      ],
+      "matched_articles": [
+        {
+          "id": "4",
+          "title": "Gubernur Usulkan Penguatan Industri Perikanan dan Rumput Laut Kaltara ke Pemerintah Pusat",
+          "link": "https://diskominfo.kaltaraprov.go.id/gubernur-usulkan-penguatan-industri-perikanan-dan-rumput-laut-kaltara-ke-pemerintah-pusat/",
+          "canonical_url": "https://diskominfo.kaltaraprov.go.id/gubernur-usulkan-penguatan-industri-perikanan-dan-rumput-laut-kaltara-ke-pemerintah-pusat",
+          "media_name": "Kaltaraprov.go.id",
+          "tanggal": "Mon, 30 Nov 2026 22:04:00 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K3",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_c35c94f758",
+      "isu": "Memacu Ekonomi Daerah Lewat Industri Padat Karya",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-01",
+      "tanggal_terakhir": "2026-12-01",
+      "_norm_title": "memacu ekonomi daerah lewat industri padat karya",
+      "tone": "Netral",
+      "tone_alasan": "Berita menyoroti industri padat karya dan pertumbuhan ekonomi daerah yang berkaitan dengan kebijakan pemerintah secara luas tanpa menyebut institusi Kemenperin (K3, Ne2 + A2).",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-02 03:56:08",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Memacu Ekonomi Daerah Lewat Industri Padat Karya"
+      ],
+      "sample_snippets": [
+        "Padat Karya\nMemacu Ekonomi Daerah Lewat Industri Padat Karya\nPeluang industri padat karya terbuka lebar bersamaan dengan ditekennya sejumlah perjanjian dagang. Efisiensi biaya ketenagakerjaan menjadi kunci memaksimalkan manfaat\nPemerintah bekerja sama dengan Bank Indonesia (BI) mempercepat pertumbuhan ekonomi daerah dengan mengibarkan peluang sektor industri padat karya. Terbukanya peluang investasi pascapenandatanganan sejumlah perjanjian dagang melatarbelakangi keputusan ini. Di sisi lain, efisiensi biaya ketenagakerjaan dinilai menjadi kunci memaksimalkan manfaat kesebelas proyek ini.\nMenteri Dalam Negeri Tito Karnavian mengutarakan, meski ekonomi RI tumbuh triwulan III-2026 mencapai 5,47% (yoy), terdapat disparitas pertumbuhan antardaerah. Meski sejumlah provinsi seperti Maluku Utara, Kepulauan Riau, dan Nusa Tenggara Barat mencatatkan pertumbuhan lebih tinggi dari rata-rata nasional, masih ada provinsi yang tumbuh di bawah 5%, bahkan tumbuh minus.\n“Daerah-daerah yang pertumbuhannya masih di bawah ini perlu didorong, perlu belajar dari daerah-daerah lain yang berhasil. Sebagian besar usaha yang berpengaruh pada ekonomi daerah ini adalah industri pengolahan, pertanian, perdagang"
+      ],
+      "matched_articles": [
+        {
+          "id": "42",
+          "title": "Memacu Ekonomi Daerah Lewat Industri Padat Karya",
+          "link": "https://www.suar.id/padat-karya/memacu-ekonomi-daerah-lewat-industri-padat-karya/",
+          "canonical_url": "https://suar.id/padat-karya/memacu-ekonomi-daerah-lewat-industri-padat-karya",
+          "media_name": "suar.id",
+          "tanggal": "Tue, 01 Dec 2026 15:32:37 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K3",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_83f8463116",
+      "isu": "Prabowo Beri Sinyal BBM Biodiesel Naik ke B70",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-01",
+      "tanggal_terakhir": "2026-12-01",
+      "_norm_title": "prabowo beri sinyal bbm biodiesel naik ke b70",
+      "tone": "Netral",
+      "tone_alasan": "Berita membahas kebijakan energi, mandatori biodiesel ESDM, dan pengawasan solar subsidi tanpa menyebut Kemenperin, sehingga termasuk K4 dan dinilai Netral.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-02 03:56:08",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Prabowo Beri Sinyal BBM Biodiesel Naik ke B70"
+      ],
+      "sample_snippets": [
+        "Jakarta, CNN Indonesia --\nPresiden Prabowo Subianto memberi sinyal Indonesia berpotensi meningkatkan campuran biodiesel menjadi 70 persen atau B70. Ia menilai itu menjadi keuntungan bagi Indonesia, lantaran dapat mengurangi ketergantungan terhadap impor solar.\nHal tersebut disampaikan Prabowo dalam pidato pada perhelatan puncak HUT ke-62 Partai Golkar di Sentul, Jawa Barat, Minggu (29/11).\n\"Swasembada BBM kita sedang menuju, kita sudah mencapai B50. Kalau perlu kita B70. Dengan B50 kita tak impor solar lagi dari luar,\" kata Prabowo dalam pidatonya.\nPemerintah telah menetapkan mandatori biodiesel 50 persen melalui Keputusan Menteri Energi dan Sumber Daya Mineral (Kepmen ESDM) Nomor 257.K/EK.01/MEM.E/2026 yang berlaku sejak 1 Juli 2026. Kepmen ini sekaligus mencabut aturan sebelumnya yang mewajibkan campuran 40 persen atau B40.\nSebelum B50, Indonesia sudah menerapkan Biosolar sejak 2008 dengan B2,5. Kemudian pada 2010 naik menjadi B7,5, menjadi B10 pada 2013, B15 pada 2015, B20 pada 2016, B30 pada 2020, B35 pada 2023, B40 pada 2025, lantas pada tahun ini menjadi B50.\nAwasi solar subsidi\nPrabowo juga mengingatkan persoalan penyaluran solar subsidi yang masih perlu mendapat perhatian. "
+      ],
+      "matched_articles": [
+        {
+          "id": "24",
+          "title": "Prabowo Beri Sinyal BBM Biodiesel Naik ke B70",
+          "link": "https://www.cnnindonesia.com/otomotif/20261201115843-579-1433588/prabowo-beri-sinyal-bbm-biodiesel-naik-ke-b70",
+          "canonical_url": "https://cnnindonesia.com/otomotif/20261201115843-579-1433588/prabowo-beri-sinyal-bbm-biodiesel-naik-ke-b70",
+          "media_name": "CNN Indonesia",
+          "tanggal": "Tue, 01 Dec 2026 05:35:01 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K4",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_4ab667aaa2",
+      "isu": "I-EU CEPA Buka Peluang Produk Sulsel Tembus Eropa",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-01",
+      "tanggal_terakhir": "2026-12-01",
+      "_norm_title": "i eu cepa buka peluang produk sulsel tembus eropa",
+      "tone": "Netral",
+      "tone_alasan": "Berita membahas perdagangan regional dan pernyataan pejabat Disperindag Sulsel tanpa melibatkan institusi Kemenperin, sehingga dikategorikan Netral.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-02 03:56:08",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "I-EU CEPA Buka Peluang Produk Sulsel Tembus Eropa"
+      ],
+      "sample_snippets": [
+        "MAKASSAR, RAKYATSULSEL – Perjanjian perdagangan Indonesia-European Union Comprehensive Economic Partnership Agreement (I-EU CEPA) membuka peluang lebih luas bagi produk unggulan Sulawesi Selatan (Sulsel) menembus pasar Eropa. Selain memberikan preferensi tarif, kesepakatan tersebut berpotensi menarik investasi untuk mengembangkan industri pengolahan komoditas daerah.\nPlt Kepala Bidang Perdagangan Luar Negeri Dinas Perindustrian dan Perdagangan (Disperindag) Sulsel, Munarti, mengatakan perjanjian tersebut dapat menjadi momentum memperkenalkan produk asal Sulsel ke pasar internasional. Identitas daerah asal produk dapat dicantumkan melalui Certificate of Origin (CO) atau Surat Keterangan Asal (SKA).\nMenurutnya, peluang tersebut tidak hanya berkaitan dengan peningkatan ekspor, tetapi juga membuka ruang bagi investor untuk melihat potensi komoditas unggulan Sulsel, terutama sektor perikanan dan rumput laut.\nSelama ini, sebagian komoditas tersebut masih dipasarkan dalam bentuk bahan mentah atau produk dengan pengolahan terbatas. Padahal, pengembangan industri hilir berpotensi meningkatkan nilai tambah sekaligus memperluas kesempatan investasi.\n\"Apalagi misalnya industri rumput laut dan "
+      ],
+      "matched_articles": [
+        {
+          "id": "5",
+          "title": "I-EU CEPA Buka Peluang Produk Sulsel Tembus Eropa",
+          "link": "https://rakyatsulsel.fajar.co.id/2026/12/01/i-eu-cepa-buka-peluang-produk-sulsel-tembus-eropa/",
+          "canonical_url": "https://rakyatsulsel.fajar.co.id/2026/12/01/i-eu-cepa-buka-peluang-produk-sulsel-tembus-eropa",
+          "media_name": "Rakyat Sulsel",
+          "tanggal": "Tue, 01 Dec 2026 11:19:59 GMT",
           "skor": 1.0
         }
       ],
