@@ -19803,5 +19803,2370 @@
     "id": 99,
     "label": "HILIR",
     "alasan": "Memuat data resmi dari Ditjen Industri Agro Kemenperin terkait nilai investasi industri rokok elektronik di dalam negeri."
+  },
+  "870d378228ba9c20621812eddcdceaecdd5d7cb7037a881691f1a77de22d3088": {
+    "id": 1,
+    "label": "HILIR",
+    "alasan": "Berita mengenai program restrukturisasi mesin Kemenperin untuk industri agro hasil hutan dan perkebunan."
+  },
+  "dfd8fccc4abf2f468185fef709b05c43cfb50e706cded7692a1491216abf2bc5": {
+    "id": 2,
+    "label": "HILIR",
+    "alasan": "Penyaluran dana bantuan restrukturisasi mesin Kemenperin kepada 11 perusahaan industri."
+  },
+  "2a7a5ccf13f2272c59539acc01e79b36954655e02afa77a8a1b53ac596f390ef": {
+    "id": 3,
+    "label": "HILIR",
+    "alasan": "Pernyataan Menperin terkait kinerja ekspor industri pengolahan manufaktur."
+  },
+  "ac5c39fbd4549d21cb300f727753841d75f626a7f95219a5cb100c1e81ff0407": {
+    "id": 4,
+    "label": "HILIR",
+    "alasan": "Program modernisasi mesin untuk sektor industri kayu dan furnitur oleh Kemenperin."
+  },
+  "3aedac338d10c6c45c43d6e9e54ff30a7e6c1dfb986a87488442acd8180d42b2": {
+    "id": 5,
+    "label": "HILIR",
+    "alasan": "Bantuan modernisasi mesin industri agro dan nilai investasi perusahaan."
+  },
+  "2c01f58b901443f720ab40b8b013b2761fff92cc65a7a02eb3e48f0d1864ce97": {
+    "id": 6,
+    "label": "HILIR",
+    "alasan": "Pernyataan resmi Ditjen Industri Agro Kemenperin terkait investasi dan pengawasan industri rokok elektronik."
+  },
+  "565791a2d2fc27c6b0ca97b1fd5f2510e475a252095b6e9ce77081a3cb21f8be": {
+    "id": 7,
+    "label": "HILIR",
+    "alasan": "Penyaluran bantuan restrukturisasi mesin Kemenperin untuk 11 perusahaan industri."
+  },
+  "4c5b393e77d37968e9abaa5dc4e21f2d1056a7ef88f7c6345d139e3dc8edc0ca": {
+    "id": 9,
+    "label": "HILIR",
+    "alasan": "Penandatanganan perjanjian restrukturisasi mesin bagi perusahaan industri hasil hutan dan perkebunan."
+  },
+  "bfa733788c581bdb1c0f7064522cd9b09271d28850ff28dbadffbf4499eff739": {
+    "id": 10,
+    "label": "HILIR",
+    "alasan": "Kemenperin membela industri vape/rokok elektronik demi kelangsungan investasi dan tenaga kerja."
+  },
+  "9a174391a852baab5a2dc24bee1206c82298a50081729c964a04648c85324235": {
+    "id": 11,
+    "label": "HILIR",
+    "alasan": "Pembahasan dampak wacana pelarangan vape terhadap keberlangsungan industri legal."
+  },
+  "3bf419a812f76b8dcc10e6db9f69c43cb47414f12f7de0bad63812e5d4ec0351": {
+    "id": 12,
+    "label": "HILIR",
+    "alasan": "Pandangan resmi Polri terhadap wacana pelarangan rokok elektronik dan dampaknya pada sektor industri."
+  },
+  "fe3870eb77f4368654027c6152a34194cf607d70b52cd8317c9d8c20814d8cf8": {
+    "id": 13,
+    "label": "HILIR",
+    "alasan": "Pernyataan terkait ekosistem industri vape dan keterlibatan Kemenperin dalam sidang uji materiil UU Kesehatan."
+  },
+  "00ca161c83ae3af492b45fcd4edbe021034f24b55f5263c2f7291c4f4ef02a90": {
+    "id": 14,
+    "label": "HILIR",
+    "alasan": "Tanggapan resmi institusi terhadap regulasi vape yang berdampak langsung pada kelangsungan industri."
+  },
+  "0532542035f5e911227b1a34bc18d9fc414a1645524dd041a4e53e1b9471d589": {
+    "id": 15,
+    "label": "HILIR",
+    "alasan": "Program restrukturisasi mesin Kemenperin untuk mendorong modernisasi industri kayu dan furnitur."
+  },
+  "19b7caeb838ae15008e646f3db8664f8c519c13848e2e11760b7cc5307e69bc4": {
+    "id": 16,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita umum mengenai potensi ekonomi wilayah, perkebunan, dan pertanian secara makro tanpa fokus pada industri pengolahan hilir."
+  },
+  "1c3369064cd8899ce7f5832cfe510debc85b4a57841b83a6ab7443e6206c9992": {
+    "id": 18,
+    "label": "HILIR",
+    "alasan": "Berita berfokus pada penguatan ekosistem ekspor produk olahan gula kelapa bersertifikasi standar internasional."
+  },
+  "f37221d5e18f5a89b04eea51033725a70dc3f0659305d32e42a3a276400cdbfa": {
+    "id": 19,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita berkaitan dengan sertifikasi tingkat pekebun/hulu sawit swadaya di perkebunan."
+  },
+  "148b05da86b87e3394b95fa957be08b3d8e362852d9e95185dcdff468d79f855": {
+    "id": 20,
+    "label": "HILIR",
+    "alasan": "Berita membahas relokasi dan pendirian pabrik pengolahan briket kelapa berorientasi ekspor."
+  },
+  "d11eb6c1ce299935e2af7d92f0cd74040e72544f03dd8bfa368d3261216b812e": {
+    "id": 21,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita merupakan opini mahasiswa umum mengenai industri kelapa sawit tanpa konteks manufaktur spesifik."
+  },
+  "275b72a693e8849be0be3b60460642cd831b89a112d6c42e435c4f0bdc1eb537": {
+    "id": 22,
+    "label": "HILIR",
+    "alasan": "Berita membahas proyek hilirisasi industri kelapa sawit melalui pengolahan limbah pabrik menjadi biometanol."
+  },
+  "978e595082876ec9e82fbe28eec3b79f348cdf42bc7d06c1f076130ccc44889e": {
+    "id": 23,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita berfokus pada kegiatan asosiasi perkebunan hulu (GAPKI) terkait investasi kebun dan kemitraan masyarakat."
+  },
+  "b664344f16a4150e9dbfef4f837af01ae4ae0b79b0444afa23a9e6c2464089f5": {
+    "id": 24,
+    "label": "HILIR",
+    "alasan": "Berita memuat kinerja PDB industri manufaktur dan kebijakan Menperin terkait ekspansi industri sarung."
+  },
+  "f69372fa5277fb4cd6a34a4fb6abb29ff3d5a3398332d3c875ed84943b77d329": {
+    "id": 25,
+    "label": "HILIR",
+    "alasan": "Berita memuat program resmi Kemenperin penyaluran restrukturisasi mesin untuk modernisasi industri agro."
+  },
+  "77cee51c08b06947b75496ae3dd5e8ce7a7eb9cbf51fe732bae7011aa2fce660": {
+    "id": 26,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita fokus pada keluhan harga bahan baku bagi UMKM dan asosiasi UMKM, bukan industri menengah-besar."
+  },
+  "52191b49b8ee52548688dcb65f4f93e0327c254339bdafa6c5a0881c06e2eb73": {
+    "id": 27,
+    "label": "HILIR",
+    "alasan": "Berita membahas pembangunan ekosistem hilirisasi singkong menjadi tepung tapioka untuk pasar nasional dan ekspor."
+  },
+  "ed9d5937ae6bdfebaa74d6ad88e9bad1fe653fa9cbfc00ab6c906d13a23cab55": {
+    "id": 28,
+    "label": "HILIR",
+    "alasan": "Berita membahas posisi industri kertas nasional serta dorongan Menperin terkait hilirisasi hingga tekstil rayon."
+  },
+  "64bb3d486367b1ccadc87886ee0ee17f57603b2bcb49172bb5929a5e9975284f": {
+    "id": 29,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita membahas potensi ekonomi makro dan lahan budidaya hulu komoditas seperti rumput laut."
+  },
+  "131f2161f9c299960fbf78e915bbcde767aa731247131c101fba30ea4a9b0fa2": {
+    "id": 30,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita berupa studi etnografi/akademis mengenai kehidupan dan tenaga kerja perempuan di budidaya hulu rumput laut."
+  },
+  "7b2533813ff740bfe2529040cf7b2ff02e6da3d948f9e6c0804dd50b70e627cb": {
+    "id": 31,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita berkaitan dengan program pengabdian masyarakat perguruan tinggi untuk pemberdayaan ekonomi pesisir."
+  },
+  "c529b2710e45e396122c68b2362828083d31b51b6406c690869e3047e0d5ba63": {
+    "id": 32,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita membahas usulan penambahan luas lahan dan izin budidaya hulu rumput laut oleh Dinas Perikanan."
+  },
+  "cb3bcfbfc4032f437551b750eb2170d59667e1b39890e441ffa062d18db58824": {
+    "id": 33,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita ini membahas inovasi mahasiswa untuk UMKM dan usaha mikro, bukan industri manufaktur skala menengah-besar."
+  },
+  "6749b322d283636841c8d770bae0a2ef8d6f581d8ebed82ebf284f2c121c2d3b": {
+    "id": 34,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita ini fokus pada budidaya mikroorganisme (hulu/pertanian), bukan pabrik pengolahan agro skala industri."
+  },
+  "247b11c418dfd7b319841708653b1c809f8dc5dfdd1697cf2649fa6fda64f1c3": {
+    "id": 35,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita ini membahas pencabutan konsesi hutan dan izin PBPH hulu, bukan proses pabrik pengolahan pulp dan kertas."
+  },
+  "79cd9674befc96551093c255cec9e734b9e2531202d64bd697fff5a894d6e05d": {
+    "id": 36,
+    "label": "HILIR",
+    "alasan": "Memuat peresmian pabrik manufaktur sepatu, kapasitas produksi, investasi, dan penyerapan tenaga kerja."
+  },
+  "7f0ceb5dbf89854829990c1313057af9b719eedc6755ec21051fc01324105297": {
+    "id": 38,
+    "label": "HILIR",
+    "alasan": "Memuat kebijakan Kemenperin dan penguatan daya saing industri kimia, farmasi, dan tekstil."
+  },
+  "566f4aa36c6fda5187d624a7c77e76e93acf9225c95022b7bb13dbc0dcb90166": {
+    "id": 39,
+    "label": "HILIR",
+    "alasan": "Memuat kinerja ekspor industri pengolahan manufaktur secara nasional oleh Menteri Perindustrian."
+  },
+  "7358b91d4cf56d62cbe03c18064da175dce996f305f99bf40050af75f23ab997": {
+    "id": 40,
+    "label": "HILIR",
+    "alasan": "Memuat program Kemenperin melalui balai pembinaan industri dalam pengembangan wastra/fesyen."
+  },
+  "cb779bac5a276b45059e5d050218fb430fe245e39c5ec0658b0e831162b10df2": {
+    "id": 41,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan direktori profil perusahaan atau direktori bisnis global (PaperIndex), bukan berita aktual sektor hilir."
+  },
+  "d5fbc5c55ac08bcc77b745c7498b77411a68a1f68520ef9ed94909243089989d": {
+    "id": 42,
+    "label": "HILIR",
+    "alasan": "Membahas dampak turunan kebijakan penertiban konsesi terhadap kelangsungan buruh industri pengolahan."
+  },
+  "0687eda668eb38990d2b77f3207f2e4913faba46d19220ce1e5644b84a5badc3": {
+    "id": 43,
+    "label": "HILIR",
+    "alasan": "Memuat pernyataan asosiasi industri hasil tembakau (AMTI) mengenai penerapan SNI untuk menjaga daya saing industri."
+  },
+  "3f053a82f5a5019480390d98e010d3446391f1f0810df23c9929a333c91e3205": {
+    "id": 44,
+    "label": "HILIR",
+    "alasan": "Membahas proses produksi di pabrik sigaret kretek tangan (SKT) dan penyerapan tenaga kerja sektor padat karya."
+  },
+  "631eb76c41608332866fac1a1840deb924320ec7d73431139f354a9fd9e3d3a2": {
+    "id": 45,
+    "label": "HILIR",
+    "alasan": "Memuat pernyataan asosiasi industri hasil tembakau (AMTI) mengenai penerapan SNI untuk menjaga daya saing industri."
+  },
+  "c7bc7936e8addfaaee5d1306cc885f80eac1be3260c68c9aed861f0e569e8a9d": {
+    "id": 46,
+    "label": "HILIR",
+    "alasan": "Membahas penindakan rokok ilegal yang berdampak langsung dan mengancam kelangsungan industri hasil tembakau dalam negeri."
+  },
+  "021aa07b455caca5146ae5ea4f0543e3833ae2d2514457f8e23e7c0f1873a0bf": {
+    "id": 47,
+    "label": "HILIR",
+    "alasan": "Membahas penindakan rokok ilegal impor yang mengancam keberlangsungan industri hasil tembakau lokal."
+  },
+  "c01d3c019f427dd35e2ba7e9e3af002e668c567fdec05dd10ff710aba8961dc3": {
+    "id": 48,
+    "label": "HILIR",
+    "alasan": "Membahas perencanaan pengembangan industri pengolahan tembakau untuk meningkatkan nilai tambah komoditas."
+  },
+  "35d1c1fe0ad76d07d25b71334b26f37eeaf849981014db1237d68b39f1771677": {
+    "id": 49,
+    "label": "HILIR",
+    "alasan": "Membahas regulasi dan pengawasan rokok elektrik yang berdampak langsung pada industri dan perdagangan."
+  },
+  "5bbf470a76c36a46c9885281712d119444848decf88f3364a57b16359ccf4f55": {
+    "id": 50,
+    "label": "HILIR",
+    "alasan": "Tanggapan asosiasi industri (AKVINDO) terkait dampak pelarangan vape terhadap pasar dan industri."
+  },
+  "8a441b164b0cb296abf67b498acde71191ab36c244e65d65e93123fbdb331bb5": {
+    "id": 51,
+    "label": "HILIR",
+    "alasan": "Memuat intervensi resmi Kemenperin (Dirjen Industri Agro) untuk melindungi industri rokok elektrik legal."
+  },
+  "b9c04f5359476aed55a4bee69940e4f04e06e978b558076e4dc1d90879d3ed8d": {
+    "id": 52,
+    "label": "BUKAN_HILIR",
+    "alasan": "Lebih fokus pada pengembangan hulu petani dan koperasi serta laporan perencanaan pembangunan wilayah (Bappenas)."
+  },
+  "ba622fbdbec8311f12e650fe271a7f7473d9acbc99c743c8140fe91b246058d2": {
+    "id": 53,
+    "label": "BUKAN_HILIR",
+    "alasan": "Lebih fokus pada pengembangan hulu petani dan koperasi serta laporan perencanaan pembangunan wilayah (Bappenas)."
+  },
+  "f69cd74a9c2eea65eb7f5228b6614a0b756ea03233bc1f165daa5df9f6bec7bd": {
+    "id": 54,
+    "label": "BUKAN_HILIR",
+    "alasan": "Kegiatan kampus dan pelatihan/pendampingan petani kakao di tingkat hulu."
+  },
+  "e91a294f1b0f7dacfcfd68f3b940ba7db1d0d05c32d63bb0ca59473c52942535": {
+    "id": 56,
+    "label": "BUKAN_HILIR",
+    "alasan": "Informasi harga komoditas ment\nah di bursa berjangka internasional (hulu perkebunan)."
+  },
+  "a17965f7e1c41c2aad6f9bf433dd308bafd7f78f78cd8c7ee44b51f2f710af2a": {
+    "id": 57,
+    "label": "RAGU",
+    "alasan": "Meskipun menyebut hilirisasi, inisiatif berasal dari Bank Indonesia untuk wilayah Sulawesi Barat dengan fokus makro."
+  },
+  "6e784bf866a6e5bb1cdd5a7a9be654c873d5ed62ae564584374d537fb765c1b1": {
+    "id": 58,
+    "label": "BUKAN_HILIR",
+    "alasan": "Dokumen tarif kepabeanan/kode HS luar negeri (Turki) yang bersifat referensi umum."
+  },
+  "b0dbdc3d319062dde568cc605ec78836c76b95602ff21c016a4358bbd5e464eb": {
+    "id": 59,
+    "label": "BUKAN_HILIR",
+    "alasan": "Fokus pada alat pengering di tingkat desa untuk membantu pendapatan petani (hulu)."
+  },
+  "5b24b41d30ede61abdcdbaca3090137113e3d6480ebea6d371daedda146a2e6c": {
+    "id": 60,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel promosi produk pengering/silica gel komersial untuk logistik."
+  },
+  "23dc3735114e6d062e447b0d0d1ce61492ccc8a73ac4d047b8b6ec743e1d5ba5": {
+    "id": 61,
+    "label": "BUKAN_HILIR",
+    "alasan": "Informasi direktori kode HS kepabeanan internasional (Turki)."
+  },
+  "6cea3faa92aaa9dbcbe891ea4ba75fb5fc12b0c2303f22b7131d3ed2e1422cc5": {
+    "id": 62,
+    "label": "BUKAN_HILIR",
+    "alasan": "Lebih fokus pada investasi peternakan sapi perah di tingkat hulu dan DPRD lokal."
+  },
+  "9d87d18a67f6f3a453d29c6e372c5bd53b7420bff46e60b6ace8e9a6ab271e05": {
+    "id": 63,
+    "label": "HILIR",
+    "alasan": "Kegiatan ekspor produk olahan manufaktur (susu bubuk MILO) oleh PT Nestlé Indonesia."
+  },
+  "e05d89f864a6555084c0b5082f04104a9b46a37bdd98a08b4a51c9e64c057498": {
+    "id": 64,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita gaya hidup, pameran kopi, dan konsumsi ritel umum."
+  },
+  "d4ad9d80f163288475b7698eb8c5f40423494b9deb01ca51315c3eb6b3c10aa4": {
+    "id": 65,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita berfokus pada festival dan pameran konsumen (lifestyle/event) tanpa keterkaitan langsung dengan data produksi manufaktur atau kebijakan industri."
+  },
+  "1b8da2699f1c0a048687e2ba65e9d01ee6a682a87964b3f63d5f16b759939435": {
+    "id": 66,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita mengenai lelang kopi spesialti tingkat petani/perorangan (Cup of Excellence) yang lebih condong ke ranah hulu komoditas."
+  },
+  "364f3a020d3eda0e744a2638986d20c334b5b74c7dc541ab45a25fcca4d2591a": {
+    "id": 67,
+    "label": "HILIR",
+    "alasan": "Membahas kemitraan strategis industri manufaktur kemasan fleksibel dan distribusi untuk produk olahan kopi."
+  },
+  "fb2a6b729878202962d6a89bd6d29568ae3fe6ef9b7d724ee53bedd2171786db": {
+    "id": 68,
+    "label": "HILIR",
+    "alasan": "Meskipun membahas festival kopi, artikel secara spesifik menyoroti kolaborasi dari hulu ke hilir industri kopi termasuk sektor pengolahan."
+  },
+  "180aca50f420a006705c907e58f8ff2a39f340083fabb7412e043a685581f034": {
+    "id": 69,
+    "label": "HILIR",
+    "alasan": "Memuat kerja sama transfer teknologi internasional untuk peningkatan daya saing pengolahan (roasting) industri kopi nasional."
+  },
+  "5b96b38537d491722ce908a904c3777daf1cf11e0885f1866855aa830ad5d51a": {
+    "id": 70,
+    "label": "BUKAN_HILIR",
+    "alasan": "Lebih menitikberatkan pada aspek hulu pertanian, keterlacakan kebun, dan cara petani mengolah hasil panen."
+  },
+  "83b60f70eabc79d1a494635ac3e93e4a6aba1a3d2d0201e4068a9c8ff26ede67": {
+    "id": 71,
+    "label": "HILIR",
+    "alasan": "Membahas kerja sama internasional dalam hal pengolahan dan pemasaran produk hilir kopi untuk memperkuat industri nasional."
+  },
+  "54e1baa73f16a07160ec91cdaa3fe1814e0fe8db7143b359b52cc9ad527047eb": {
+    "id": 72,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan liputan event/festival konsumen (Jakarta Coffee Week) yang bersifat promosi dan gaya hidup."
+  },
+  "3c1e6ec5207f3b44185805a3703420cb61c25f1e8223e0fc679617578c8c831e": {
+    "id": 73,
+    "label": "HILIR",
+    "alasan": "Mendorong penguatan riset dan pengembangan berkelanjutan untuk sektor industri kopi."
+  },
+  "14c2ddab95f3800ed7fe1efcf26316d6aafdae3095bfd87325484194a4b20e8d": {
+    "id": 74,
+    "label": "HILIR",
+    "alasan": "Menyoroti dinamika pertumbuhan industri kopi dari hulu hingga hilir serta perkembangan tren racikan industri."
+  },
+  "7300149006e20f93f69989ad0602913ac6956ee4e1727792186c1cd82d5b6d9f": {
+    "id": 75,
+    "label": "HILIR",
+    "alasan": "Berfokus pada peningkatan kualitas SDM pelaku industri kopi nasional agar mampu menembus pasar global."
+  },
+  "67ef2da9fc13e59fedc4a6ab12fb6236fc52740157990f965161cf3892238f4c": {
+    "id": 76,
+    "label": "HILIR",
+    "alasan": "Membahas peningkatan kapasitas SDM dan transfer keahlian bagi pelaku industri pengolahan kopi tanah air."
+  },
+  "4b3623498bb4e1a41ed6a2c7843043a3caa20c8a8a0637e3847d413ed5cddb87": {
+    "id": 77,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan liputan pembukaan festival dan pameran kopi (event lifestyle/konsumen)."
+  },
+  "bd41b6466c078beebe58cc8f4c2a7d9a02495d1d32f0cf724fefbb2ac083ed2e": {
+    "id": 78,
+    "label": "BUKAN_HILIR",
+    "alasan": "Jelas merupakan berita hulu pertanian berupa penyerahan bantuan alat dan mesin pertanian (alsintan) kepada kelompok tani."
+  },
+  "0d1d68b9b29b44529aaaee2b6a4af736bd28b3cd6176a718221135afe15c0e05": {
+    "id": 79,
+    "label": "HILIR",
+    "alasan": "Membahas kinerja korporasi sektor industri minyak kelapa sawit (CPO) serta dampaknya terhadap kebijakan biodiesel."
+  },
+  "bf78425b50bf95762a0757a7e28f00200558487eb53a3a0207bfb0e32d202935": {
+    "id": 80,
+    "label": "HILIR",
+    "alasan": "Berita terkait kebijakan EUDR dan satgas CPOPC berdampak langsung pada ekspor produk olahan sawit nasional."
+  },
+  "df2f394ad94a7112a03a89522543c1e9a2f76557c349698a17f8f0c2cfba3002": {
+    "id": 81,
+    "label": "HILIR",
+    "alasan": "Fokus pada penguatan kampanye positif dan standar keberlanjutan produk hilir industri sawit di pasar global."
+  },
+  "8ef1e83401c39a5ff04bde1cbf6f22d8d237af5474b73a5fb13703d5580529e6": {
+    "id": 82,
+    "label": "HILIR",
+    "alasan": "Membahas evaluasi rantai hilirisasi industri kelapa sawit dan pentingnya produk turunan bernilai tambah."
+  },
+  "b32f96808591ad06d1760c4593114fe6f4dcf00dfae0a345f2d9c11533018dad": {
+    "id": 83,
+    "label": "HILIR",
+    "alasan": "Pergerakan harga komoditas CPO secara langsung memengaruhi ekonomi sektor industri pengolahan sawit."
+  },
+  "9a6f2b801ef6574b21407440f16c2a4f15eb47fe2a2512f971630d6d29c6a67d": {
+    "id": 85,
+    "label": "HILIR",
+    "alasan": "Kerja sama pengolahan limbah padat pabrik kelapa sawit menjadi biometanol merupakan bentuk nyata hilirisasi industri."
+  },
+  "1632384c23f2c767857901514681aee03d3be9eec5312a8a99fb4ade5d7b7159": {
+    "id": 86,
+    "label": "HILIR",
+    "alasan": "Inisiatif pengkajian biometanol dari limbah pabrik sawit mendukung program hilirisasi produk turunan industri."
+  },
+  "a3a1b8752af576f67655edd9e5d5ba6494cbcc166839ed0d61b57bb7e82a8e5c": {
+    "id": 87,
+    "label": "HILIR",
+    "alasan": "Proyek pengembangan biometanol dari limbah padat pabrik sawit berkaitan langsung dengan sektor pengolahan agro."
+  },
+  "697f5ecd9cacf66c7ba8921129029e288e7bcff90cb56528ff21f6c8065a95af": {
+    "id": 89,
+    "label": "HILIR",
+    "alasan": "Pembentukan task force CPOPC untuk menghadapi EUDR sangat krusial bagi keberlanjutan ekspor industri hilir sawit."
+  },
+  "06880c6897ffe7eebccabaaa38f1148ca90888368fa0e19d290ecea2ac8f8cbe": {
+    "id": 90,
+    "label": "HILIR",
+    "alasan": "Kinerja keuangan emiten sektor sawit mencerminkan kesehatan korporasi manufaktur dan pengolahan."
+  },
+  "74df803f0864664296f799e0cba06896ea4297c672087b010d853ac978d25bdb": {
+    "id": 91,
+    "label": "HILIR",
+    "alasan": "Pernyataan Menko Perekonomian mengenai pendekatan sains dan keberlanjutan untuk melindungi pasar industri sawit."
+  },
+  "d53520bb2312109a253700515e488e78a3b19cc231380181b00db6a705e97659": {
+    "id": 93,
+    "label": "HILIR",
+    "alasan": "Pembentukan gugus tugas CPOPC dalam menghadapi aturan EUDR berdampak langsung pada kelangsungan industri hilir sawit."
+  },
+  "3c0f71be1683978cbc4a728940de09cb3deb688956f24836167efdf4ae1fa847": {
+    "id": 94,
+    "label": "HILIR",
+    "alasan": "Dorongan pengakuan internasional terhadap sertifikasi ISPO berkaitan langsung dengan standar ekspor produk hilir sawit."
+  },
+  "e8294d38483f6c35e68a46ecab33d2c39f8abd7881d0edacec4b4188259df6bc": {
+    "id": 96,
+    "label": "HILIR",
+    "alasan": "Koordinasi pemerintah dengan CPOPC menjelang pemberlakuan EUDR krusial bagi pengamanan pasar ekspor olahan sawit."
+  },
+  "30724aafc5f1667a54ceaaeacb32df58c9bbeacef6b730e7f9ecb812be84c821": {
+    "id": 97,
+    "label": "HILIR",
+    "alasan": "Pertemuan tingkat menteri negara produsen sawit membahas strategi penyelamatan industri pengolahan sawit nasional."
+  },
+  "a0e61c951fddbc23fe23fbb8f278d05ef8be99025b68541eef30d46bc3bd071e": {
+    "id": 98,
+    "label": "HILIR",
+    "alasan": "Pemanfaatan limbah pabrik sawit menjadi biometanol bernilai tambah merupakan strategi penguatan hilirisasi industri agro."
+  },
+  "ebc2307ebff3d5db9896446831f5f8698dff9c1a50a3a785321fa3e3628080fb": {
+    "id": 99,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita membahas kerja sama pengembangan energi baru terbarukan oleh Pertamina NRE dan perusahaan Australia, bukan fokus pada manufaktur industri agro."
+  },
+  "4e5480f6b4e5c652ab60a2873e3359b8061440dd56fb1a123cb59146555ebdf1": {
+    "id": 100,
+    "label": "BUKAN_HILIR",
+    "alasan": "Fokus berita adalah rantai pasok hulu, pekebun swadaya, serta penerapan sertifikasi perkebunan di tingkat kebun."
+  },
+  "d11156811ca8314ac6706ee872970c1d683ecef99151dc8ffdc77fd4dbe73717": {
+    "id": 101,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita ini murni membahas verifikasi bantuan jalan kebun sawit di tingkat hulu (perkebunan)."
+  },
+  "27c8909a5803c95db7e08b27fffb3e94c8723c5c320d4905eb690acd3441984a": {
+    "id": 102,
+    "label": "BUKAN_HILIR",
+    "alasan": "Membahas aturan deforestasi Uni Eropa dan dampaknya bagi petani kecil serta negara produsen tanpa keterlibatan langsung industri pengolahan dalam negeri."
+  },
+  "125ef7c85622ef963ee46270c475aa4b4ac2ca0a0e0d5a22253c7504b47ef3c2": {
+    "id": 103,
+    "label": "BUKAN_HILIR",
+    "alasan": "Pembentukan satgas CPOPC untuk merespons kebijakan EUDR lebih condong ke isu perdagangan internasional dan makro ketimbang operasional pabrik hilir."
+  },
+  "87f043c1a12ce994b66d2ec8be2e9ea716435ed953ce805b95425c2c879e9ea5": {
+    "id": 104,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita membahas proyeksi pasokan dan harga komoditas sawit global oleh CPOPC, bukan kinerja langsung pabrik pengolahan di dalam negeri."
+  },
+  "e974fac92a185b3b14a22e1f96b1aae01b089ffa8ee2ae2125813e8cb1255929": {
+    "id": 105,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel bersifat kampanye/opini umum oleh Gen Z terkait pandangan terhadap industri sawit secara umum."
+  },
+  "cc29f5d13888bc0b9866d36bd264dcbcb2a25bc597db06196d4b401e56c45017": {
+    "id": 106,
+    "label": "BUKAN_HILIR",
+    "alasan": "Fokus pada pembentukan task force EUDR, sertifikasi hulu (ISPO/MSPO), dan produktivitas pertanian/kebun."
+  },
+  "9b4c6d0466fbd6e8a25db91c5f637ef21647ff3dc4aec19367c7e97914f3136c": {
+    "id": 107,
+    "label": "HILIR",
+    "alasan": "Meskipun ada isu limbah kebun, kerja sama ini secara spesifik mengkaji pemanfaatan limbah padat pabrik kelapa sawit untuk produk hilir biometanol."
+  },
+  "357ba0f2a36264df83955caf462ece571abf9ca3382cfeac7b857a47d06d3711": {
+    "id": 108,
+    "label": "BUKAN_HILIR",
+    "alasan": "Membahas dorongan pengakuan sertifikasi keberlanjutan hulu (ISPO dan MSPO) di tingkat internasional."
+  },
+  "a0724388c07935162985513745ecd697dcd43869d45fda28d78c7a3b70013dee": {
+    "id": 109,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita membahas penyiapan lahan perkebunan dan kawasan hutan hulu untuk tanaman pangan dan bioetanol."
+  },
+  "8b2b7f46450ebe1a39cffb31628526cbd9432cf9b3fb44c20dfa21288831a687": {
+    "id": 110,
+    "label": "HILIR",
+    "alasan": "Memuat pernyataan Ketua Umum GAPKI mengenai pemanfaatan sawit untuk produk pangan, kosmetik, hingga biodiesel yang berkaitan erat dengan industri pengolahan."
+  },
+  "791d7cf2d2916ef66251f12b8140deb4b49b1b40cc4bde5a63d827f3e2116b53": {
+    "id": 111,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berfokus pada prediksi pasokan dan harga sawit global akibat faktor cuaca serta kebutuhan biodiesel secara makro."
+  },
+  "f2305f7f3701f08144104fc57e713d238236d224a629c63dcbdbd150dd38ace4": {
+    "id": 112,
+    "label": "BUKAN_HILIR",
+    "alasan": "Membahas perluasan keanggotaan CPOPC dan dinamika perdagangan minyak sawit global."
+  },
+  "572dfd75e247947244a9ab205395e48229f6703cfc367c7334c70296122f4e6d": {
+    "id": 113,
+    "label": "BUKAN_HILIR",
+    "alasan": "Fokus acara adalah Rakercab GAPKI dan manfaat ekonomi sawit bagi masyarakat serta pembangunan daerah di Papua."
+  },
+  "f53617690a71ee77367323893bd5bb3a55ddf8ba9cd2a22e5c6b416e57c02eeb": {
+    "id": 114,
+    "label": "HILIR",
+    "alasan": "Berita membahas pemanfaatan serat sawit sebagai bahan bakar di Pabrik Kelapa Sawit (PKS)."
+  },
+  "0dd92377f2e9c992b2c92b20e3ef51f402d909ce19ed24eec0efc2aad48557ca": {
+    "id": 115,
+    "label": "HILIR",
+    "alasan": "Berita membahas penguatan standar keberlanjutan dan citra industri minyak sawit nasional."
+  },
+  "dadf59941ff258077ed15d4d51d02c3f964b30655175c96b1780658512d877d3": {
+    "id": 116,
+    "label": "HILIR",
+    "alasan": "Pembentukan satgas CPOPC berdampak langsung pada kelangsungan ekspor dan industri hilir sawit."
+  },
+  "6ff52c0260f71da5e9047d2c7b7583552690f95e266b70cad311ca0ea2ed9971": {
+    "id": 117,
+    "label": "HILIR",
+    "alasan": "Kebijakan dan respons industri sawit terhadap regulasi Uni Eropa berdampak langsung pada sektor hilir."
+  },
+  "d302829a5376a4ed3f834d648f375d9aa9e64566f02ba5bf24d2f1613ad108a7": {
+    "id": 119,
+    "label": "HILIR",
+    "alasan": "Koordinasi CPOPC menghadapi EUDR berkaitan langsung dengan perlindungan ekspor produk olahan sawit."
+  },
+  "9f8f7515f482180b09648c6b53de90285028f622e2b238e2290b3a803aab2ae8": {
+    "id": 120,
+    "label": "HILIR",
+    "alasan": "Desakan pengakuan ISPO terkait langsung dengan keberlanjutan pasokan dan ekspor industri sawit."
+  },
+  "7b8860d1b8b16fb58e4a3ae82c30d818f45ba4d449fc721ffe2537e521e80689": {
+    "id": 121,
+    "label": "HILIR",
+    "alasan": "Pergerakan harga CPO domestik dan internasional berdampak langsung pada ekonomi industri pengolahan."
+  },
+  "57073b7762d9771bdb3880b864f48666092122a49e26a8c9e5ecb3d485901ab7": {
+    "id": 122,
+    "label": "HILIR",
+    "alasan": "Fasilitas kuota ekspor minyak sawit dan produk turunannya berkaitan langsung dengan perdagangan industri."
+  },
+  "a42cea7463c09c1ea301dc9129c6a3cee2f4229b05f5862a3ef84f055c67d939": {
+    "id": 123,
+    "label": "HILIR",
+    "alasan": "Tanggapan GAPKI mengenai peluang ekspor produk sawit melalui perjanjian dagang I-CA CEPA."
+  },
+  "d5f4a6aaf5200492559bf1cbfedd11c2eee1efeeb9f0f92c2ce6b43c57f5246b": {
+    "id": 124,
+    "label": "HILIR",
+    "alasan": "Fluktuasi harga kontrak berjangka CPO memengaruhi biaya dan ekonomi sektor hilir sawit."
+  },
+  "7e30f2aa0e58db5876ba16c19f78dbbb31b30e37634fa1abf62bfff32c25e9c4": {
+    "id": 125,
+    "label": "HILIR",
+    "alasan": "Rencana pembentukan task force CPOPC berdampak pada rantai pasok dan ekspor industri sawit."
+  },
+  "98d6601dec5ebc93e8dc6de951260193a78ff0256746780c8c2ab5d2285bcfd6": {
+    "id": 126,
+    "label": "HILIR",
+    "alasan": "Pembentukan gugus tugas menghadapi EUDR penting untuk menjaga pasar ekspor produk sawit nasional."
+  },
+  "9e4aa12c993b2cd7391bea5645adbe6edbfb0b4546dd703c037704f3aa9c90c0": {
+    "id": 127,
+    "label": "HILIR",
+    "alasan": "Pemanfaatan limbah cair (POME) di pabrik kelapa sawit merupakan bagian dari operasional hilir."
+  },
+  "e52e1112d9b2845a93119b9d0a433d12c8f63547c08bfc9a2a13a9a2fc6b5e93": {
+    "id": 128,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita membahas konversi sampah plastik menjadi solar yang merupakan sektor energi non-agro."
+  },
+  "5ee9320c0e3ec80f16471770494c90c7984101e4d4aa277dde8be5ab35622fd0": {
+    "id": 129,
+    "label": "HILIR",
+    "alasan": "Kerja sama pengembangan biometanol dari limbah pabrik kelapa sawit melibatkan sektor industri."
+  },
+  "7e5eed9ca3eba8138fea8a46bb4bfbe199493dd7c94d8c773c64e911d085f517": {
+    "id": 130,
+    "label": "HILIR",
+    "alasan": "Berita membahas kebijakan hilirisasi sawit melalui program mandatori biodiesel B50 dan dampaknya terhadap industri energi."
+  },
+  "e5a5b0f18d91e055276838d3c498ac4e96373efeea832f0142f0e0272eb64634": {
+    "id": 131,
+    "label": "HILIR",
+    "alasan": "Membahas pencapaian swasembada solar lewat program biodiesel B50 dan rencana peningkatan campuran ke B70."
+  },
+  "811b8e792adc528716494d2482f7061a434569f352857e494e064b9aebb4fd1b": {
+    "id": 132,
+    "label": "HILIR",
+    "alasan": "Fokus pada serapan CPO oleh industri biodiesel dan dampaknya terhadap ekonomi sektor hilir sawit."
+  },
+  "d05c29a178b9a5bdaed230f19f2809f9a66c5e9afabc944e73f037652cef1d61": {
+    "id": 133,
+    "label": "HILIR",
+    "alasan": "Membahas pemanfaatan limbah padat pabrik kelapa sawit untuk diolah menjadi biometanol."
+  },
+  "88cd68332e83e99ab950325da2b7fa2d45855ac2dad23c73a73b639fb9bbacc5": {
+    "id": 134,
+    "label": "HILIR",
+    "alasan": "Kajian pengembangan fasilitas produksi biometanol berbahan baku limbah padat pabrik kelapa sawit."
+  },
+  "ac8ade8da11ad3cc3649511576ed8ed2acb08d6086cb81d7bedbdc28a73cc392": {
+    "id": 135,
+    "label": "HILIR",
+    "alasan": "Memuat kebijakan resmi Kemenperin dalam memperkuat kerja sama industri dan manufaktur nasional."
+  },
+  "409f428f87108b8614bcb56662f8743816a469087f91145e140b8593ecf992d1": {
+    "id": 136,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel bersifat edukasi umum mengenai klasifikasi dan pengelolaan limbah industri secara teoretis."
+  },
+  "5171230e0bf89db979fd75991b68506147fcdb40504023fd731a2b03a1392dbb": {
+    "id": 137,
+    "label": "HILIR",
+    "alasan": "Membahas penguatan SDM dan tenaga teknis yang mencakup kebutuhan hilir industri kelapa sawit."
+  },
+  "6d391f8378201899e642dbc4ff94be4bbd517513ad3e2ac5f17960e1f74a5b89": {
+    "id": 138,
+    "label": "BUKAN_HILIR",
+    "alasan": "Lebih fokus pada kegiatan asosiasi perkebunan, masyarakat adat, dan pembangunan daerah di hulu."
+  },
+  "f839915db0a5a4d038aa758806cbbe755f17452da39704bdf1442861e950766d": {
+    "id": 139,
+    "label": "HILIR",
+    "alasan": "Membahas efisiensi operasional pabrik, pemanfaatan energi terbarukan, dan penurunan emisi korporasi agro."
+  },
+  "108108011f43b45a674cd03e68afd510808a183a9fdf0e27546199ecc3bde5ae": {
+    "id": 140,
+    "label": "HILIR",
+    "alasan": "Pemerintah daerah mendorong hilirisasi dan pengembangan industri pengolahan rumput laut."
+  },
+  "449d91e771bf0cb40f9795db5df256bd48457582dab7e8d379d9933c4ef2432d": {
+    "id": 141,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan arsip regulasi/peraturan pemerintah terkait pembubaran perusahaan perseroan masa lalu."
+  },
+  "da78e9b4efd42a362b3e0a4a74144e2d9f280e4b2dcec478af55f80fb2a3a889": {
+    "id": 142,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita makroekonomi global dan nasional secara umum mengenai proyeksi pertumbuhan dan pangan."
+  },
+  "2f5364ab30f3277c65d235c3d479ccd82278ee976de71f491220b4eed7e4d3b5": {
+    "id": 143,
+    "label": "HILIR",
+    "alasan": "Membahas dampak rokok ilegal terhadap kelangsungan industri hasil tembakau (IHT) dalam negeri."
+  },
+  "78bb16b5dbc38615638eeb1b30168c0ba7f4209e662c826a2437bc96c5b427ba": {
+    "id": 144,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan laporan tugas akhir/magang mahasiswa politeknik (arsip akademik)."
+  },
+  "c86e8f797266534eb3ec1a15743878d653e0023aad97fbc8b9581fd071308b68": {
+    "id": 145,
+    "label": "HILIR",
+    "alasan": "Berita memuat data intelijen pasar dan direktori perusahaan manufaktur sektor hilir industri AMDK."
+  },
+  "5bad687d4e742a76bc44375962dcb7f11bee559894c320d6d5b33fafd81c4c35": {
+    "id": 146,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita membahas opini mahasiswa mengenai persepsi umum terhadap kelapa sawit dan isu lingkungan perkebunan."
+  },
+  "4f0dfe2c397e26a4c0a509d66e7dee6c470c8fd82c4425452d093c144fa75ea5": {
+    "id": 147,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita berfokus pada hubungan kemitraan dengan pemilik hak ulayat dan kebijakan hulu perkebunan di tingkat daerah."
+  },
+  "95c5d4d9ffde9b5537da07a333ee5e82e5fc81c349ef9419010480e452af2a16": {
+    "id": 148,
+    "label": "HILIR",
+    "alasan": "Berita membahas hilirisasi industri kelapa sawit dan pemanfaatan bahan baku untuk penciptaan nilai tambah."
+  },
+  "2a1423806516b993a52f5d656fa22f29801b893e30865d2c145284cc501f58db": {
+    "id": 149,
+    "label": "HILIR",
+    "alasan": "Berita membahas arahan pemerintah agar industri sawit fokus pada produktivitas, pengolahan, dan hilirisasi."
+  },
+  "c37a0c66e6d6b6d03085a388e12a09a34437743034b9a98bca92536e6de70859": {
+    "id": 150,
+    "label": "HILIR",
+    "alasan": "Berita terkait kerja sama internasional antarnegara produsen minyak sawit (CPOPC) yang berdampak pada perdagangan industri pengolahan."
+  },
+  "a5d9e0105df9d6b35f664e9a5522cda8b2fe73f36f8235966ab27148b5e2857e": {
+    "id": 151,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita berfokus pada isu kesejahteraan petani dan karyawan perkebunan hulu sawit."
+  },
+  "63c35f4cc6eaefc86effeb11478caee5458d67ccda1bf4b71fd48388a758570e": {
+    "id": 152,
+    "label": "HILIR",
+    "alasan": "Berita membahas perkembangan strategis CPOPC dalam menghadapi dinamika perdagangan global minyak sawit."
+  },
+  "001b7cb93d33bf4ca231dc69318e9dc6bc301d0a4bd0acf99db09cb9d6dfddcd": {
+    "id": 1,
+    "label": "HILIR",
+    "alasan": "Artikel membahas program restrukturisasi mesin pabrik industri hasil hutan dan perkebunan oleh Kemenperin."
+  },
+  "b536b8fe20c11485af8e87b92ed614b511141ce7704c9535696868b5fca3e469": {
+    "id": 2,
+    "label": "HILIR",
+    "alasan": "Penyaluran bantuan restrukturisasi mesin secara langsung kepada 11 perusahaan industri manufaktur pengolahan."
+  },
+  "139ccc354952cfd30833458f15bbd55d676e243c19b3fc65ccc4388dca29fe2b": {
+    "id": 3,
+    "label": "HILIR",
+    "alasan": "Memuat data resmi kinerja ekspor industri pengolahan manufaktur nasional oleh Menteri Perindustrian."
+  },
+  "f8c428e57dfd5f6d4ce8a30a37ffc867ff994bd658835493dfa3d9d4fdf14299": {
+    "id": 4,
+    "label": "HILIR",
+    "alasan": "Fokus pada modernisasi pabrik sektor industri kayu dan furnitur melalui program resmi Kemenperin."
+  },
+  "8a7d8c6299775d311e3b2cab9103917b787ad32f86cb22e73fa6657cf35bf6ae": {
+    "id": 5,
+    "label": "HILIR",
+    "alasan": "Investasi pembelian mesin dan peralatan pabrik industri agro mencapai Rp24 miliar dengan fasilitas Kemenperin."
+  },
+  "50ffb41120f041367b07d3b748f0cf7eaf7532675fba16161365d4e56e4a7bb3": {
+    "id": 6,
+    "label": "HILIR",
+    "alasan": "Pernyataan resmi Dirjen Industri Agro Kemenperin terkait nilai investasi dan tenaga kerja pabrik rokok elektronik."
+  },
+  "d078ed033882d03b0e7d61182d2f6e7bc8835fe1a4dcef5df650bbaefbbf68ac": {
+    "id": 7,
+    "label": "HILIR",
+    "alasan": "Penyaluran dana restrukturisasi mesin pabrik kepada 11 perusahaan industri hasil hutan dan perkebunan."
+  },
+  "6750eaaae74c9a228c6f8259220765c835d2dad106f11a2f7dbbf355be8be20a": {
+    "id": 9,
+    "label": "HILIR",
+    "alasan": "Pelaksanaan program restrukturisasi mesin dan peralatan untuk perusahaan industri pengolahan hasil hutan dan perkebunan."
+  },
+  "480118aec933e5aca9c354fb828489de9c1088d86c08fa0dbf206585f9595437": {
+    "id": 10,
+    "label": "HILIR",
+    "alasan": "Pembahasan nilai investasi pabrik vape serta penyerapan tenaga kerja industri legal oleh Kemenperin."
+  },
+  "ee23b8be777ea62466dd8f6e1073f5a8d3c7cfbb12e44bef667a7ab4ff33d9f8": {
+    "id": 11,
+    "label": "HILIR",
+    "alasan": "Membahas dampak kebijakan pelarangan produk terhadap kelangsungan industri legal dan tenaga kerja manufaktur."
+  },
+  "e0a96df247dd7b6697a7f0b15baff4c356fd3cf58ee6d97250808005af1933d4": {
+    "id": 12,
+    "label": "HILIR",
+    "alasan": "Tanggapan institusi resmi terhadap dampak wacana pelarangan produk rokok elektronik terhadap sektor industri dan cukai."
+  },
+  "120f47d55e734abfa073cbea09918e51eaa940478221d86a1c38fe8881f489a9": {
+    "id": 13,
+    "label": "HILIR",
+    "alasan": "Pernyataan resmi Kemenperin dalam sidang uji materiil UU yang mempertahankan ekosistem industri vape legal."
+  },
+  "caf0f41074cf79b4b816fbc4b899dc7e3745ef3b07d32da822bb0336d5357ce8": {
+    "id": 14,
+    "label": "HILIR",
+    "alasan": "Kajian dampak pelarangan produk terhadap kelangsungan sektor industri manufaktur legal dan risiko pasar ilegal."
+  },
+  "6ccd62434afe85c327e3d765a775b513d02e623d4a3787a10b24f17d2a6c2881": {
+    "id": 15,
+    "label": "HILIR",
+    "alasan": "Realisasi anggaran restrukturisasi mesin untuk mendorong modernisasi pabrik industri kayu dan furnitur."
+  },
+  "d2a6ca3327c17871dabffb1be8ca3e52d601c872b8d4e0e20afc73c423e97c12": {
+    "id": 18,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel hanya membahas penguatan ekosistem ekspor komoditas pertanian oleh Pemkab Kulon Progo tanpa melibatkan pabrik pengolahan besar atau Kemenperin."
+  },
+  "03e4704ae8be3981944a2c4bac335c802ce6463b3c18d7826eabe7088135c353": {
+    "id": 20,
+    "label": "HILIR",
+    "alasan": "Artikel membahas relokasi dan operasional pabrik pengolahan briket arang ekspor yang merupakan sektor industri agro."
+  },
+  "1dbd07e1790d29a55d9566d8a249e50ce9aed1859f24a8ddf263f3929ad364e0": {
+    "id": 22,
+    "label": "HILIR",
+    "alasan": "Artikel membahas hilirisasi industri kelapa sawit melalui pemanfaatan limbah pabrik untuk produk biometanol."
+  },
+  "7640793804be4b1586d6a93704128dc30c3b05aab504da1e69edd534a4e53e00": {
+    "id": 24,
+    "label": "HILIR",
+    "alasan": "Artikel memuat kinerja PDB industri fesyen dan kriya serta dorongan Menperin bagi industri sarung nasional."
+  },
+  "432c5a845a4b5cc4aba4ca6d61343bfb6a7053e1b92f6065c967374809b8cf3e": {
+    "id": 25,
+    "label": "HILIR",
+    "alasan": "Artikel membahas penyaluran dana restrukturisasi mesin oleh Kemenperin untuk perusahaan industri hasil hutan dan perkebunan."
+  },
+  "ef4eb54c6813772a14954bdb439d4524d71be36c4389b81c18519fb4b1e3fde4": {
+    "id": 27,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel lebih menitikberatkan pada inisiatif peningkatan kesejahteraan petani dan pembangunan ekosistem pengolahan di tingkat lokal yang dekat dengan ranah hulu."
+  },
+  "131fed491ad4f2d2860f3b88c3399223e88fda95f1f5acb03ae335e06dd6d13c": {
+    "id": 28,
+    "label": "HILIR",
+    "alasan": "Artikel membahas industri kertas nasional, kebutuhan bahan baku pulp, serta dorongan hilirisasi hingga tekstil rayon oleh Menperin."
+  },
+  "2e733b6822a1f4b979aaa63f1521f8436a20ae459b732a208340b4b74c34faad": {
+    "id": 36,
+    "label": "HILIR",
+    "alasan": "Artikel membahas peresmian pabrik sepatu oleh Menteri Perindustrian lengkap dengan data serapan tenaga kerja dan investasi."
+  },
+  "9b4fa4fc58a3cbf938e699162d8b8a7a13407e57f55e0836b03ed4343c0469ac": {
+    "id": 38,
+    "label": "HILIR",
+    "alasan": "Artikel memuat strategi Kemenperin dalam memperkuat daya saing sektor industri kimia, farmasi, dan tekstil (IKFT) untuk mencapai target pertumbuhan ekonomi."
+  },
+  "500ef50cbb8fe5f0e009d5c5462e3d7d5c24fea8d8e956d856363a3af26b1443": {
+    "id": 39,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kinerja ekspor industri pengolahan manufaktur nasional secara keseluruhan yang dilepas langsung oleh Menperin."
+  },
+  "88eec8023c1e4f5859929cc97628e35e1c9912b2c801a611841e40a7c6303143": {
+    "id": 40,
+    "label": "HILIR",
+    "alasan": "Artikel membahas program pengembangan industri wastra nasional oleh Kemenperin melalui kolaborasi dengan sektor industri fesyen."
+  },
+  "b14bbdf47177111e1371bdd631b45aeb5292eb3f8c6076d758400547b19cd850": {
+    "id": 42,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pencabutan izin konsesi hutan tanaman industri dan dampaknya terhadap operasional buruh serta industri pulp dan kertas."
+  },
+  "537a473e2ca72c4ad7a9194ad89afcbef181e9ade09f648d52cf217f96e8087d": {
+    "id": 43,
+    "label": "HILIR",
+    "alasan": "Artikel memuat pernyataan asosiasi industri (AMTI) terkait penerapan SNI untuk menjaga daya saing industri hasil tembakau di dalam negeri."
+  },
+  "0190c8e54048c83c7b519f835d4f84b1e1579e87dcc91a606c929c34a048b43b": {
+    "id": 44,
+    "label": "HILIR",
+    "alasan": "Artikel membahas proses produksi sigaret kretek tangan di pabrik rokok serta penyerapan tenaga kerja sektor industri hasil tembakau."
+  },
+  "f6c7c417f54ea44706a35215575dd6b4994ac07e51f792630cef1407bfcb439a": {
+    "id": 45,
+    "label": "HILIR",
+    "alasan": "Artikel memuat tanggapan resmi asosiasi industri (AMTI) mengenai regulasi SNI untuk melindungi daya saing industri hasil tembakau."
+  },
+  "48db9f6f6ac1c9e6c57e70887fd368469ada8cd7c14857dea2580c7d5a3220d8": {
+    "id": 46,
+    "label": "HILIR",
+    "alasan": "Artikel membahas penindakan rokok ilegal oleh Bea Cukai yang berdampak langsung pada pelindungan keberlangsungan industri hasil tembakau dalam negeri."
+  },
+  "472e3f643d2ec8bc0ee0ebe5a8d066493b748c04c34122789d388c1e0446e31c": {
+    "id": 47,
+    "label": "HILIR",
+    "alasan": "Artikel membahas penindakan rokok ilegal yang berdampak langsung terhadap keberlangsungan industri hasil tembakau dalam negeri."
+  },
+  "c6c0ee13660ceafddbefa4c877b6d788df111268936d35de3f66cdf0cfa81b02": {
+    "id": 48,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pengembangan industri pengolahan tembakau di tingkat kabupaten untuk memberikan nilai tambah pada komoditas lokal."
+  },
+  "c05c7081470db445f55c24283eb8e40708597a9b4ece0a13b78e4b5939e405e2": {
+    "id": 49,
+    "label": "HILIR",
+    "alasan": "Artikel membahas wacana pelarangan rokok elektrik yang dikaji dampaknya terhadap perdagangan, industri, dan penerimaan cukai."
+  },
+  "43450dd796c256b98754b1bd4dbfb4f39440c3659a99e6ad7fb479d93ccaf686": {
+    "id": 50,
+    "label": "HILIR",
+    "alasan": "Artikel memuat asosiasi industri (AKVINDO) yang membahas dampak pelarangan vape terhadap pasar ilegal dan operasional industri."
+  },
+  "75174de3c9dbc27a376b6d93936bcc8a4ab8ba7c9559e33cc3ca3a70ab0921da": {
+    "id": 51,
+    "label": "HILIR",
+    "alasan": "Artikel memuat pernyataan resmi Dirjen Industri Agro Kemenperin terkait perlindungan industri legal rokok elektrik."
+  },
+  "e38a699bfc281623d1f020169607f602e3b5e2001839736a509824465519af07": {
+    "id": 57,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel berfokus pada proyek investasi dan dorongan hilirisasi di tingkat hulu perkebunan daerah oleh Bank Indonesia tanpa melibatkan pabrik pengolahan agro spesifik."
+  },
+  "3d40dc4c597e1dd99cd4a0256a8442630bbf5164422949b8af01d24c2eef68d9": {
+    "id": 63,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kegiatan ekspor produk susu bubuk olahan pabrik (PT Nestlé Indonesia) ke pasar internasional."
+  },
+  "a314e409864778fb8601de1dd28936d0981b9014dad9b48da96cba054d7b4dad": {
+    "id": 67,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel membahas kerja sama kemasan di luar negeri (Vietnam) antara perusahaan asing tanpa keterkaitan langsung dengan industri manufaktur agro di Indonesia."
+  },
+  "f3f46121fe421afe0ddcad2b06fc4a3728823f575d53cb351176c34cb463be9e": {
+    "id": 68,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel merupakan liputan acara festival kopi (Jakarta Coffee Week) yang bersifat pameran dan perayaan konsumen, bukan berita operasional pabrik hilir."
+  },
+  "68380a69a2062c01eef9d223931b95379d8e0118c436fbb81ce8fb2dbdf910f7": {
+    "id": 69,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kerja sama transfer teknologi roasting dan pengolahan biji kopi untuk meningkatkan daya saing industri kopi nasional."
+  },
+  "d5fcee207ee781ab99e4bfa565f6e5c3f4ae523cdc81adeab2e2d4bac32081af": {
+    "id": 71,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kerja sama pengolahan dan pemasaran kopi antara Italia dan Indonesia guna memperkuat sektor hilir industri kopi."
+  },
+  "fdfd902b842e9afaf1b82a1d574b781268ad761a753d85366109035bc29091b8": {
+    "id": 73,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel berfokus pada kolaborasi riset akademik dan pendidikan antara kedutaan asing dengan institusi tanpa membahas langsung kegiatan pabrik industri."
+  },
+  "22fdba1f7f7e3c3cce316881e49d5892e375e90deedc1465a320694100730761": {
+    "id": 74,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel membahas pameran festival Jakarta Coffee Week dan peluncuran buku sejarah kopi yang lebih condong ke arah promosi budaya ketimbang manufaktur industri agro."
+  },
+  "b75c44e19f4dbb6777849547a0af658861ba4ee5e82af3dfb1358af35b316cec": {
+    "id": 75,
+    "label": "HILIR",
+    "alasan": "Artikel membahas peningkatan kualitas SDM industri kopi nasional melalui forum kerja sama bilateral untuk menembus pasar global."
+  },
+  "f537eeed181c64afaba17d859e5105113f377e637036d6d58bf03a1de943bb7a": {
+    "id": 76,
+    "label": "HILIR",
+    "alasan": "Artikel membahas program peningkatan kapasitas SDM dan transfer keahlian bagi pelaku industri kopi tanah air untuk meningkatkan produksi."
+  },
+  "fe9b16f9a1ac4702de82abacaeba8a29e794851fc5849c9bdcdc3acc93ae564f": {
+    "id": 79,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kinerja emiten sawit serta sentimen hilirisasi seperti program biodiesel B50."
+  },
+  "6493124d0708862e1616089a4260ae877ab6263286631de7d7150f629553c6b1": {
+    "id": 80,
+    "label": "HILIR",
+    "alasan": "Membahas pembentukan satgas CPOPC dalam menghadapi EUDR yang berdampak langsung pada ekspor produk olahan sawit nasional."
+  },
+  "d848baaf2dc4a091b9505751b0b25fc5ab801ce0c7636313e35321e4c1f8e0a1": {
+    "id": 81,
+    "label": "HILIR",
+    "alasan": "Fokus pada penguatan kampanye positif dan standar keberlanjutan produk hilir sawit di pasar global."
+  },
+  "f48b15df6c5566b0d6e2188a3ad895a441e41ffb4ef8901e88452bf9c2418437": {
+    "id": 82,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel menyoroti kelemahan industri sawit yang masih bertumpu pada perluasan lahan dan budidaya hulu."
+  },
+  "2cd44f517275a12d9cbcfc4790720d8e8b028ff6715179f32f24d0e0276b554a": {
+    "id": 83,
+    "label": "HILIR",
+    "alasan": "Membahas pergerakan harga komoditas CPO global yang mempengaruhi rantai pasok industri pengolahan."
+  },
+  "77bc4a64bf85023bba64c2cb16e7f96a2ad7629a52c422b8bd4aa731fcbafccf": {
+    "id": 85,
+    "label": "HILIR",
+    "alasan": "Secara eksplisit membahas kerja sama hilirisasi limbah pabrik kelapa sawit menjadi biometanol."
+  },
+  "845018cb94971af1fa149132c6af5c52a1b9383ffe01ade0d2ac4e4487d257a0": {
+    "id": 86,
+    "label": "HILIR",
+    "alasan": "Membahas upaya hilirisasi industri kelapa sawit melalui pengolahan limbah padat pabrik menjadi biometanol."
+  },
+  "2e287db56241463b07b97e36c0e76a0f1477868d2672568bfc635cb1844739e2": {
+    "id": 87,
+    "label": "HILIR",
+    "alasan": "Fokus pada proyek hilirisasi limbah padat pabrik kelapa sawit menjadi produk energi baru terbarukan."
+  },
+  "a6c51cb63862c2654f18f045fb0491835cc6f1c326b53c401798aa590d2582b6": {
+    "id": 89,
+    "label": "HILIR",
+    "alasan": "Membahas koordinasi negara produsen CPO dalam menghadapi regulasi perdagangan internasional EUDR yang berdampak ke industri."
+  },
+  "2ea5a09b3436ab1501d52718f8b7502d579bbcb8ccebc8bfa2b6d37a2ad4b29a": {
+    "id": 90,
+    "label": "HILIR",
+    "alasan": "Membahas kinerja keuangan dan pendapatan emiten sektor kelapa sawit di pasar modal."
+  },
+  "0995cc8b8031ce8889d993db20e0107604df4e4d87e71d9736bbe8086defd6b2": {
+    "id": 91,
+    "label": "HILIR",
+    "alasan": "Membahas strategi pemerintah dan CPOPC dalam mengawal keberlanjutan industri sawit nasional dari kampanye negatif."
+  },
+  "77d8061211c5ae3e4c573eb05f216d271076fa761ef03c7e9d048777ca7fddcd": {
+    "id": 93,
+    "label": "HILIR",
+    "alasan": "Membahas langkah mitigasi industri sawit nasional terhadap aturan perdagangan internasional EUDR."
+  },
+  "e658faafe0edc6f89dfab9f2985ea4fd656cac9a686be7df5550348c524c7a76": {
+    "id": 94,
+    "label": "HILIR",
+    "alasan": "Mendorong pengakuan internasional terhadap sertifikasi ISPO dan MSPO untuk kelancaran ekspor produk sawit."
+  },
+  "efaa4e0775b61fa2948a07214e9bc5a531d5ffc601cdc321c4d47762cfb41dad": {
+    "id": 96,
+    "label": "HILIR",
+    "alasan": "Membahas upaya pemerintah menghadapi regulasi EUDR yang berdampak langsung pada kelangsungan ekspor industri sawit."
+  },
+  "36169b0401693fb227f9c9dc7adf8cb827c60d277dafa5446a6894a7fd258b47": {
+    "id": 97,
+    "label": "HILIR",
+    "alasan": "Membahas pertemuan tingkat menteri negara produsen sawit (CPOPC) untuk membahas kebijakan strategis industri."
+  },
+  "303798e4c8abd97b8b8fb9ff7787e11f02773c0cf57b13a326b957f022381012": {
+    "id": 98,
+    "label": "HILIR",
+    "alasan": "Artikel membahas hilirisasi industri sawit melalui kerja sama pengolahan limbah pabrik sawit menjadi biometanol."
+  },
+  "9a85c3548d4a840461263edb3bc3c604ddde56d548b5d0e78ea1d308441531f7": {
+    "id": 107,
+    "label": "HILIR",
+    "alasan": "Artikel berkaitan dengan program hilirisasi industri sawit lewat pemanfaatan limbah padat pabrik menjadi biometanol."
+  },
+  "c2712d99eec374d68f19bcdac015142bfd743e96596d895b74cd3f82e7f1e05c": {
+    "id": 110,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pemanfaatan hilir minyak sawit untuk produk pangan, kosmetik, dan biodiesel bersama asosiasi GAPKI."
+  },
+  "1f4422ff0e55a8f5a6a5e176919100a7073a0384cd69866349412292d87822e7": {
+    "id": 114,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pemanfaatan hasil samping atau limbah padat pengolahan di Pabrik Kelapa Sawit (PKS) sebagai bahan bakar boiler."
+  },
+  "8ac0dd4276374084db0db19eb9e1fd442a3e3d4390ce1f180b77e60d257fe095": {
+    "id": 115,
+    "label": "HILIR",
+    "alasan": "Artikel membahas penguatan standar keberlanjutan dan citra industri minyak sawit nasional oleh CPOPC."
+  },
+  "1a8559c3e6455b0171d1574635814d3da6b14bb8c91699907f472520b6d85f3e": {
+    "id": 116,
+    "label": "HILIR",
+    "alasan": "Artikel membahas langkah strategis industri sawit dalam menghadapi aturan perdagangan internasional dan regulasi EUDR."
+  },
+  "bfb6323332688d7ed4f1e405d3e146dbec8f6f188c3b718800db213314f7b31d": {
+    "id": 117,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kebijakan dan respons industri sawit terhadap regulasi ekspor dan sertifikasi keberlanjutan Uni Eropa."
+  },
+  "e1c364afc9db79f350a5a0c8acee36fbcba01978c9bc2a2153af44d86cbdefc6": {
+    "id": 119,
+    "label": "HILIR",
+    "alasan": "Artikel membahas koordinasi tingkat menteri terkait kebijakan perdagangan ekspor dan regulasi deforestasi EUDR bagi industri sawit."
+  },
+  "d6870049c3fc65f73130a3f89d6ab139c624aee72078e3105454a0cd144db4e6": {
+    "id": 120,
+    "label": "HILIR",
+    "alasan": "Artikel membahas upaya industri sawit mendesak pengakuan sertifikasi ISPO dalam kerangka perdagangan internasional."
+  },
+  "5cc4d563982dd1efad6357306e96cad744413dc6a171f9eb297d20ff8946e32f": {
+    "id": 121,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pergerakan harga komoditas olahan utama CPO di bursa domestik dan global."
+  },
+  "1702d3b021125fcb8bc65c42ae35f1d65e29bebad16d78f29df26f078fb7f0a7": {
+    "id": 122,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kebijakan kuota ekspor produk minyak sawit dan turunannya berdasarkan perjanjian dagang internasional."
+  },
+  "b6c7b0e019a4df60942d3ca44a667a70477818564b2fb7f6700e619d2ade1afc": {
+    "id": 123,
+    "label": "HILIR",
+    "alasan": "Artikel membahas analisis peluang ekspor produk minyak sawit oleh asosiasi industri GAPKI."
+  },
+  "b3048c926f7f27839367b3504d1aac3a73ef2810a58a83014b30d89daaf577c8": {
+    "id": 124,
+    "label": "HILIR",
+    "alasan": "Artikel membahas fluktuasi harga kontrak berjangka CPO di pasar komoditas internasional."
+  },
+  "56309762f3edb0c7d4c36f95758b66490bcb05b064447bd252b6d1249240a98d": {
+    "id": 125,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pembentukan satuan tugas oleh CPOPC untuk merespons kebijakan perdagangan internasional terhadap CPO."
+  },
+  "8c42e00fc296ad3bd6f8b2863cbecad976def04451374f942a2d60a04ad9e346": {
+    "id": 126,
+    "label": "HILIR",
+    "alasan": "Artikel membahas aliansi strategis negara produsen dalam mengamankan pasar ekspor produk hilir sawit dari hambatan regulasi."
+  },
+  "a1ec3f5ec02fcaa9c9783e27e1a6be9270be30e63a3138d4488aa840ef17bcc7": {
+    "id": 127,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pemanfaatan limbah cair Pabrik Kelapa Sawit (POME) menjadi biogas yang merupakan bagian dari operasional industri pengolahan."
+  },
+  "dbc402316fff818b60e9159fecb666b27c807de72d9df814a320c784443300b5": {
+    "id": 129,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kerja sama pengembangan biometanol dari limbah padat pabrik kelapa sawit yang melibatkan korporasi energi."
+  },
+  "2b67607243f2786b2e66c5cf45ac6d3a7efd9829be3938d1b658fef9b3e44792": {
+    "id": 130,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kebijakan strategis nasional mandatori biodiesel B50 dan dampaknya terhadap industri pengolahan sawit dan energi."
+  },
+  "0ffbbdc42c9029e66b28501e337a5ea25b7f4d85de737de0a43b7870a24080fb": {
+    "id": 131,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pencapaian swasembada solar nasional melalui program biodiesel B50 yang berkaitan erat dengan industri hilir."
+  },
+  "42d6ea3f437311c26009f952dc63b550bc5cb015b55848fcacca2b7dae1fa56b": {
+    "id": 132,
+    "label": "HILIR",
+    "alasan": "Artikel mengulas dampak program biodiesel B50 terhadap penyerapan CPO, industri biodiesel, dan efisiensi rantai pasok hilir."
+  },
+  "c5407c513081470bab92a6cbfe8387453c21645c22ead384179d01db92011573": {
+    "id": 133,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pengembangan biometanol dari limbah padat pabrik kelapa sawit oleh Pertamina NRE."
+  },
+  "d54ba635164f4d05c693a195d0b83bf2f30a0754256348d3f56a6d06042641db": {
+    "id": 134,
+    "label": "HILIR",
+    "alasan": "Artikel mengkaji potensi produksi biometanol dari limbah padat pabrik kelapa sawit melalui kerja sama industri."
+  },
+  "8cc5894141cc174a6d9f9453fc13182a5406cd7f1e4fce73f65e05463d1b5884": {
+    "id": 135,
+    "label": "HILIR",
+    "alasan": "Artikel memuat langkah strategis Kementerian Perindustrian dalam memperkuat kerja sama industri dan manufaktur nasional dengan Uni Eropa."
+  },
+  "3f99758c5b6b7448ba670a1ca536cabf17f579d9846652943acd4ef0b3ebfc1e": {
+    "id": 137,
+    "label": "RAGU",
+    "alasan": "Artikel membahas pengembangan SDM perkebunan sawit dari hulu hingga hilir secara umum tanpa fokus spesifik pada pabrik pengolahan."
+  },
+  "6164161a483609da541eec5449a2bac54034b1de85330508bebdc8be7f7d7c74": {
+    "id": 139,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pencapaian penurunan emisi dan pemanfaatan energi terbarukan dalam operasional pengolahan PT Astra Agro Lestari."
+  },
+  "e37559ed25aa5334c9cc27483c42a67075e1cc32fa059c1a84bf0ef7fc7f61de": {
+    "id": 140,
+    "label": "HILIR",
+    "alasan": "Artikel membahas dorongan pemerintah daerah dalam mengembangkan industri pengolahan rumput laut untuk meningkatkan nilai tambah."
+  },
+  "7b68f32df026271d424a48199e8e8661b9cf6b69b7c8630b47b6bc9ed8d79886": {
+    "id": 143,
+    "label": "HILIR",
+    "alasan": "Artikel membahas ancaman peredaran rokok ilegal terhadap keberlangsungan industri hasil tembakau (IHT) legal di dalam negeri."
+  },
+  "8237870dafb6ad1bcbb9a02465cd8d0493400ff4a18bc9d5e9bc8776a19b2123": {
+    "id": 145,
+    "label": "HILIR",
+    "alasan": "Artikel memuat data intelijen pasar dan direktori perusahaan industri pengolahan Air Minum Dalam Kemasan (AMDK)."
+  },
+  "997f0bb2c7d6063fc6a82ceaf29817669390c1dd340bd6e89530740575d372b6": {
+    "id": 148,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel merupakan liputan kegiatan edukasi mahasiswa di kampus (Sustainability Talks) tanpa adanya kebijakan atau respons langsung dari industri manufaktur."
+  },
+  "91c280117e7daa84d2e5212a3e614511d9f6e977ea535926bbba3b316e5c3b77": {
+    "id": 149,
+    "label": "HILIR",
+    "alasan": "Artikel membahas arahan Bappenas agar industri kelapa sawit fokus pada produktivitas, penguasaan teknologi, dan hilirisasi terintegrasi."
+  },
+  "ad70304d5fe9e308fe4a34fc5296bbc4f6813bec507ff1b5b54db91b12400de8": {
+    "id": 150,
+    "label": "HILIR",
+    "alasan": "Meskipun melibatkan asosiasi petani APKASINDO dan CPOPC, artikel ini membahas kerja sama strategis internasional produsen minyak sawit yang berdampak langsung pada perdagangan dan kebijakan industri sawit nasional."
+  },
+  "88ea3db92d1310efdc5f78fc21367bac86fe4c56e0f5ac5fbf7e1f16e5dccb55": {
+    "id": 152,
+    "label": "HILIR",
+    "alasan": "Artikel ini membahas perluasan kekuatan global CPOPC melalui bergabungnya Nigeria yang berkaitan langsung dengan dinamika pasar, perdagangan, dan keberlanjutan industri minyak nabati/sawit."
+  },
+  "47c3243348bee29a18874a6658bb74939b77428223ab9d81de9feddcb1c79b71": {
+    "id": 1,
+    "label": "HILIR",
+    "alasan": "Artikel membahas program restrukturisasi mesin pabrik industri hasil hutan dan perkebunan oleh Kemenperin secara langsung."
+  },
+  "2898e6c15ccfaeaf8cffe767574d2c07afd388bae46d603ff0745fa9a9b0a0fe": {
+    "id": 2,
+    "label": "HILIR",
+    "alasan": "Penyaluran dana restrukturisasi mesin secara nyata diberikan kepada 11 perusahaan industri pengolahan dalam negeri."
+  },
+  "8122610647370aa25ea8fe25bd416f894d10102272f4d94212243b3486d00d73": {
+    "id": 3,
+    "label": "HILIR",
+    "alasan": "Memuat data resmi kinerja ekspor industri pengolahan manufaktur nasional yang didorong oleh Kemenperin."
+  },
+  "a4f2fdbcca4d47986cb087b8b072c1e836abe6fa78d6e472051ce4541ec989ad": {
+    "id": 4,
+    "label": "HILIR",
+    "alasan": "Fokus pada modernisasi peralatan dan mesin di sektor industri kayu dan furnitur dalam negeri."
+  },
+  "8b07080b350dc8ee8e8c10377b7cfa502f96137f3ac4239d3324c3fbcb788295": {
+    "id": 5,
+    "label": "HILIR",
+    "alasan": "Menyoroti investasi pembelian mesin dan peralatan pabrik senilai Rp24 miliar untuk 11 perusahaan industri agro."
+  },
+  "41ae242217da69c1db524c0e0f77869acab54a92b76ab0cfa91d9d28b0d11ab9": {
+    "id": 6,
+    "label": "HILIR",
+    "alasan": "Secara langsung membahas nilai investasi pabrik rokok elektronik (vape) dan posisi resmi Ditjen Industri Agro Kemenperin."
+  },
+  "74b398a128c979ba95a4a704be00ab1a6fcd0405726116b04861d09643d8bc33": {
+    "id": 7,
+    "label": "HILIR",
+    "alasan": "Berisi laporan penyaluran bantuan mesin dan peralatan produksi kepada perusahaan industri hasil hutan dan perkebunan."
+  },
+  "5ad623574db0241d4f709fd6f120720135d3e471888bd070b8f823d49e2ba1b8": {
+    "id": 9,
+    "label": "HILIR",
+    "alasan": "Melaporkan perjanjian restrukturisasi mesin dan peralatan produksi untuk 11 perusahaan industri agro."
+  },
+  "6f2b7e0d37be5c58da9fbcf81e9d993415b0b5aa168bc2fddefb6c9a47ad9d93": {
+    "id": 10,
+    "label": "HILIR",
+    "alasan": "Membahas nilai investasi riil, tenaga kerja pabrik, dan pembelaan Kemenperin terhadap keberlangsungan industri rokok elektrik."
+  },
+  "efe1870c10b65ba9013491e0405e02520f62d938d69def88808746ea7ec79117": {
+    "id": 11,
+    "label": "HILIR",
+    "alasan": "Meskipun mengutip pengamat, artikel ini secara substansial membahas perlindungan ekosistem industri legal dan tenaga kerja."
+  },
+  "1aec70fdc343aaf1b25a1013a2be850999451de7dc7818c5fa739d15861a3478": {
+    "id": 12,
+    "label": "HILIR",
+    "alasan": "Memuat posisi resmi aparat dan institusi negara dalam melihat dampak wacana pelarangan terhadap kelangsungan industri dan cukai."
+  },
+  "1b081ccc7658817ffa82abc9a1cef8ac36eb2cd742d5edc18544f6a70b272295": {
+    "id": 13,
+    "label": "HILIR",
+    "alasan": "Meliput langsung kehadiran dan argumen resmi Kementerian Perindustrian dalam sidang uji materiil UU Kesehatan terkait industri vape."
+  },
+  "ed2bcfa07fae4d51bedeb338768fc0030db4a8240933f3423a75f64717ae8de8": {
+    "id": 14,
+    "label": "HILIR",
+    "alasan": "Membahas risiko ekonomi dan industri dari wacana kebijakan pelarangan total terhadap sektor manufaktur rokok elektrik."
+  },
+  "bf322ae98b86e186313751abf543e8e658f3b214b1d3821ebd4f6aee1e490cd3": {
+    "id": 15,
+    "label": "HILIR",
+    "alasan": "Menjelaskan penyerapan anggaran program restrukturisasi mesin untuk memperkuat struktur industri kayu dan furnitur."
+  },
+  "0b83b316edb8320c9b15953da034e3c4ed66c438fb68e204e32bd4f3dd82be21": {
+    "id": 20,
+    "label": "HILIR",
+    "alasan": "Membahas relokasi dan pendirian pabrik pengolahan briket arang kelapa berorientasi ekspor di Lampung Selatan."
+  },
+  "3bda0864da3717157fd35437caed5e94e81b57a5e849a528bb401f95a52647c3": {
+    "id": 22,
+    "label": "HILIR",
+    "alasan": "Artikel membahas hilirisasi industri kelapa sawit melalui pengolahan limbah pabrik menjadi biometanol."
+  },
+  "3fefa29ae3357e26a4ce4fed14ea740f71ebe7ae075939ba8925bdf2851b4f62": {
+    "id": 24,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pertumbuhan PDB serta kebijakan Kemenperin untuk mendorong industri fesyen dan sarung nasional."
+  },
+  "62c4cb5c9ed456aba9a1e097847ae3054782e5c0378e30363612b15bab367182": {
+    "id": 25,
+    "label": "HILIR",
+    "alasan": "Artikel membahas penyaluran program restrukturisasi mesin oleh Kemenperin untuk perusahaan industri hasil hutan dan perkebunan."
+  },
+  "c84d64a4fed53e60cd04727e93b8abd5740ab1f833dfa2ee451d4211afd7f027": {
+    "id": 28,
+    "label": "HILIR",
+    "alasan": "Artikel membahas posisi ekspor industri pulp serta dorongan Menperin terhadap hilirisasi industri kertas dan tekstil rayon."
+  },
+  "ae3690f32711a8be949d957ea3fe2d336b98c131ec68342bbfa2177cf09cfe2f": {
+    "id": 36,
+    "label": "HILIR",
+    "alasan": "Artikel melaporkan peresmian pabrik sepatu di Pemalang oleh Menteri Perindustrian beserta data kapasitas produksi dan tenaga kerjanya."
+  },
+  "3afbedba3e1b50d1f4fc4f8767ea82ab2e8d5bbfb90706b5b86c7a282af6b30a": {
+    "id": 38,
+    "label": "HILIR",
+    "alasan": "Artikel membahas strategi Kemenperin dalam memperkuat daya saing sektor industri kimia, farmasi, dan tekstil (IKFT)."
+  },
+  "23197733b7db4964736262eaec1a1bbe17f6c02d582d3f77609d36c48491eb66": {
+    "id": 39,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kinerja ekspor industri pengolahan manufaktur nasional yang dilepas secara resmi oleh Menperin."
+  },
+  "fd33a2cbd1417f27efc42d8efdb61d5f4c9a4cae71708d7d46c76934db8566c3": {
+    "id": 40,
+    "label": "HILIR",
+    "alasan": "Artikel membahas program Kemenperin melalui BPIFK dalam pengembangan industri wastra dan fesyen nasional."
+  },
+  "952629b736ee0d27ef5d3cdfa4966cd433f21d4effbc9d107dbc8c16de1d85bf": {
+    "id": 42,
+    "label": "HILIR",
+    "alasan": "Artikel membahas dampak pencabutan izin konsesi PT RAPP terhadap kelangsungan operasional pabrik dan tenaga kerja di sektor hilir."
+  },
+  "85a17a66f82106c8901266b1611a696b63e81a7f9f60f3500651ba2dd006e7b1": {
+    "id": 43,
+    "label": "HILIR",
+    "alasan": "Artikel memuat respons asosiasi industri (AMTI) terkait penerapan SNI untuk menjaga daya saing industri hasil tembakau."
+  },
+  "ef6b9a9ce9c9d4cb8b4ddc6ab8b56a5b7d9e2cbe7664add940a8f84bce2903e0": {
+    "id": 44,
+    "label": "HILIR",
+    "alasan": "Artikel meliput proses produksi rokok di pabrik SKT dan penyerapan tenaga kerja sektor industri hasil tembakau."
+  },
+  "b69422c0d46586c2f669098c22f99c351f995db2e6c35d3554728d1b9c50a0b9": {
+    "id": 45,
+    "label": "HILIR",
+    "alasan": "Artikel memuat pernyataan resmi AMTI mengenai penggunaan SNI untuk mendukung daya saing industri hasil tembakau dalam negeri."
+  },
+  "36a72688930b425293b5509540b5a491d3199fa27f4c76f3b0da05fcff1e5179": {
+    "id": 46,
+    "label": "HILIR",
+    "alasan": "Artikel membahas penindakan rokok ilegal yang dinilai mengancam keberlangsungan industri hasil tembakau dalam negeri."
+  },
+  "b0ccfec0ade12747bb283e8146fc8ece8255b2ff59f8b1ac73974db04e2f9387": {
+    "id": 47,
+    "label": "HILIR",
+    "alasan": "Artikel membahas perlindungan industri hasil tembakau lokal dari ancaman peredaran rokok ilegal impor."
+  },
+  "8fd211645ac99e818c652165a58c8f148daa849e71906808753ef1e1355f0fec": {
+    "id": 48,
+    "label": "HILIR",
+    "alasan": "Artikel membahas penyiapan cetak biru pengembangan industri pengolahan tembakau untuk memberikan nilai tambah pada komoditas lokal."
+  },
+  "f56cdfde081949c44276671edf7b5d3c39baee1155164a0bde8e19ca2e3b2452": {
+    "id": 49,
+    "label": "HILIR",
+    "alasan": "Membahas regulasi dan pengawasan rokok elektrik yang berdampak langsung pada kelangsungan industri manufaktur."
+  },
+  "1486c29e5ead1a46c8d86e4c5e8eec6e8fdff57cb1d353c0622caf284dc3c438": {
+    "id": 50,
+    "label": "HILIR",
+    "alasan": "Memuat pandangan asosiasi industri (AKVINDO) terkait dampak pelarangan produk vape terhadap kelangsungan industri."
+  },
+  "3910c6697eba0dc92976fad5823a31a6cb731b942713cf653394e0096582acc1": {
+    "id": 51,
+    "label": "HILIR",
+    "alasan": "Secara langsung melibatkan pernyataan resmi Dirjen Industri Agro Kemenperin terkait perlindungan investasi pabrik rokok elektrik."
+  },
+  "a1b945bede61e00290d96ffc8066f55c36e4109703c9a2c83c86fd6400809814": {
+    "id": 63,
+    "label": "HILIR",
+    "alasan": "Melaporkan aktivitas ekspor produk olahan makanan dan minuman (susu bubuk MILO) oleh pabrik PT Nestlé Indonesia."
+  },
+  "f7bdc60a0396acedb8cae069074d82aebbebeb9eea94318ab8f2909277c52cbd": {
+    "id": 69,
+    "label": "HILIR",
+    "alasan": "Membahas kerja sama transfer teknologi pengolahan dan roasting untuk meningkatkan daya saing industri pengolahan kopi nasional."
+  },
+  "e9ba3a1e72acf1c7a31d40eaa7074bd7f1fbfa49d8bf39dbd3f8d3c1c9a1c9ea": {
+    "id": 71,
+    "label": "HILIR",
+    "alasan": "Fokus pada peningkatan nilai tambah melalui pengolahan dan pemasaran produk kopi olahan nasional bersama mitra internasional."
+  },
+  "6437957d98907a315bd8594773f8b0f73f59d8f3e12d39424f665ffd590e9c55": {
+    "id": 75,
+    "label": "HILIR",
+    "alasan": "Melibatkan kolaborasi dengan pelaku industri pengolahan kopi untuk peningkatan kapasitas SDM dan kualitas produk hilir."
+  },
+  "582c451beb0403de0ee1ecb812200f8706ca5e9571794b9e708df4af5b821082": {
+    "id": 76,
+    "label": "HILIR",
+    "alasan": "Mendukung peningkatan kapasitas teknis pelaku industri pengolahan kopi tanah air agar mampu menembus pasar ekspor."
+  },
+  "66f96bea3733021a55d4c6d713f0d6c45a405bad687d99278f72753353d8eb3d": {
+    "id": 79,
+    "label": "BUKAN_HILIR",
+    "alasan": "Lebih condong membahas kinerja korporasi dan pergerakan harga komoditas CPO hulu tanpa fokus operasional pabrik hilir."
+  },
+  "0bde22fcb79d66a34a9d4f75fb57c8088b0c5fcb0f02171657cbcef33313ebb4": {
+    "id": 80,
+    "label": "HILIR",
+    "alasan": "Membahas kebijakan strategis tingkat menteri (CPOPC) merespons regulasi ekspor produk turunan sawit menghadapi EUDR."
+  },
+  "c5b98340d9ad17a3693e68efceb9d26eec98098b6bc923e6797b375723ad0f1e": {
+    "id": 81,
+    "label": "HILIR",
+    "alasan": "Fokus pada strategi pemasaran global dan standar keberlanjutan produk olahan sawit oleh dewan negara produsen."
+  },
+  "0adf7adfc38b9d20970019f9904b85eb9ded6aa40cb40afc260f3d95c39887f9": {
+    "id": 83,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan laporan fluktuasi harga komoditas mentah CPO di bursa berjangka tanpa keterkaitan langsung operasional pabrik."
+  },
+  "ad8906232162895ead626f75c386e0d91cc9b8fa138017161675514e7b11a182": {
+    "id": 85,
+    "label": "HILIR",
+    "alasan": "Membahas proyek hilirisasi pengolahan limbah padat pabrik kelapa sawit menjadi biometanol oleh Pertamina NRE."
+  },
+  "560afd183301b8b31355804b313d3f56fee576e00893cb2f7fea319b6767ec26": {
+    "id": 86,
+    "label": "HILIR",
+    "alasan": "Secara eksplisit mengangkat agenda hilirisasi industri kelapa sawit melalui pengolahan limbah pabrik menjadi energi."
+  },
+  "8f70ef271d2e128e1a4994e6416c2c30f276756af36c26c5d971a04755e487b8": {
+    "id": 87,
+    "label": "HILIR",
+    "alasan": "Menyoroti kerja sama strategis dalam rangka hilirisasi pengolahan limbah pabrik sawit menjadi produk bernilai tambah."
+  },
+  "d00d3f38faf47135f4a4f725e3c999f3b4953162c6f7871576d7f03975e8ff87": {
+    "id": 89,
+    "label": "HILIR",
+    "alasan": "Meskipun membahas CPO, artikel ini terkait kebijakan strategis nasional dan ekspor industri sawit menghadapi EUDR yang berdampak luas bagi pabrik pengolahan dalam negeri."
+  },
+  "7589f73ec95dd89bad44ef2171f0ed532621f8c0605dfd3e58b669162c2be369": {
+    "id": 90,
+    "label": "HILIR",
+    "alasan": "Membahas kinerja keuangan emiten sawit secara makro yang merefleksikan kesehatan korporasi industri pengolahan hilir."
+  },
+  "5123321881348b81d11e0ac5c633ea6478afbb80705047e0ac56c25369b82649": {
+    "id": 91,
+    "label": "HILIR",
+    "alasan": "Pendekatan sains dan task force CPOPC merupakan respons kebijakan makro yang krusial untuk kelangsungan ekspor produk olahan industri sawit Indonesia."
+  },
+  "f308d468d31c92c794683135134a355feebddb61fec301f35ccb1f50fbd772e3": {
+    "id": 93,
+    "label": "HILIR",
+    "alasan": "Pertemuan tingkat menteri CPOPC membahas kesiapan menghadapi EUDR yang secara langsung berdampak pada hilirisasi dan ekspor produk sawit nasional."
+  },
+  "03b99521087822e295f92d1a21b066447b80a60e68b07420c6fdbc00d3e26182": {
+    "id": 94,
+    "label": "HILIR",
+    "alasan": "Mendorong pengakuan standar sertifikasi ISPO dan MSPO internasional sangat penting bagi jaminan pasar produk hilir olahan sawit di Eropa."
+  },
+  "11489cd8d0d29433a9ba9b3c97da80af1b67eef8ab612d45957cd6d470909b56": {
+    "id": 96,
+    "label": "HILIR",
+    "alasan": "Konsolidasi negara produsen sawit menghadapi EUDR merupakan isu strategis yang melindungi pasar hilir industri sawit dalam negeri."
+  },
+  "0fe11dc9c372b14fb2f159d3e9d0e6ab8528ccea0bdc0093ac8f5f4a6a900836": {
+    "id": 97,
+    "label": "HILIR",
+    "alasan": "Pertemuan bilateral tingkat menteri negara produsen sawit berkaitan langsung dengan kebijakan perdagangan ekspor produk hilir industri."
+  },
+  "6f6b87e4182fbf1023261bc0b219fa353d7c80ac83faf661fdac161edfa2968c": {
+    "id": 98,
+    "label": "HILIR",
+    "alasan": "Secara eksplisit membahas proyek hilirisasi industri kelapa sawit melalui pengolahan limbah pabrik menjadi biometanol."
+  },
+  "6ff786514e8017636be4c0cc010ef85c7e7b4bff88af30d5db3ee0c245846ace": {
+    "id": 107,
+    "label": "HILIR",
+    "alasan": "Secara langsung membahas upaya hilirisasi industri kelapa sawit lewat kerja sama pengolahan limbah pabrik sawit menjadi biometanol."
+  },
+  "d9d3074a7b5f72dc0f24b27e89fc2f06e2ffccfd0f230f504be141b23d51c269": {
+    "id": 110,
+    "label": "HILIR",
+    "alasan": "Melibatkan asosiasi industri utama (GAPKI) dalam membangun narasi positif produk hilir sawit seperti biodiesel, pangan, dan kosmetik."
+  },
+  "a02cf0be2e77bed5bb716c715a945da47f5b9573c3ad21652a52bbff99a7cec9": {
+    "id": 114,
+    "label": "HILIR",
+    "alasan": "Membahas pemanfaatan hasil samping atau limbah pengolahan di dalam Pabrik Kelapa Sawit (PKS) sebagai bahan bakar boiler."
+  },
+  "6fac2417b479356772b933d7e527b2fd32a095390c590ef6a24bdd6cf2a92361": {
+    "id": 115,
+    "label": "HILIR",
+    "alasan": "Penguatan standar keberlanjutan dan ketertelusuran produk oleh CPOPC mendukung langsung keberlangsungan industri hilir sawit di pasar global."
+  },
+  "b74b691cdefb2536874673793f745423d3406831fab19fe4cf6f0f06fc4823b1": {
+    "id": 116,
+    "label": "HILIR",
+    "alasan": "Pembentukan satgas CPOPC adalah langkah perlindungan akses pasar ekspor bagi industri pengolahan sawit nasional terhadap regulasi Eropa."
+  },
+  "7193bdac0674232d07dfea9d821d3ccd886f36e3253b6c5d1ff861bb08cc5aad": {
+    "id": 117,
+    "label": "HILIR",
+    "alasan": "Pembentukan satgas dan pengakuan standar sertifikasi bertujuan mengamankan kepentingan industri sawit nasional di pasar global."
+  },
+  "8ba078f979b670b599a68dd16fa8f0d5e5fa9d1abf57bd857b78f7c2ee5ee888": {
+    "id": 119,
+    "label": "HILIR",
+    "alasan": "Koordinasi CPOPC dalam menghadapi EUDR merupakan langkah strategis perlindungan pasar bagi industri manufaktur dan pengolahan sawit."
+  },
+  "60462caba1b083d7c1b54f08f218e8c5a1319b0da776ff87c7833e26c06ec7b5": {
+    "id": 120,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kebijakan internasional dan sertifikasi ISPO yang berdampak langsung pada rantai pasok industri pengolahan sawit nasional."
+  },
+  "5bc16890c27c29ef6d5aec82aaff819f11cf086f4cab63d05e8073c3a682cf9e": {
+    "id": 121,
+    "label": "HILIR",
+    "alasan": "Artikel mengulas pergerakan harga komoditas CPO di pasar domestik dan global yang menjadi bahan baku utama industri hilir agro."
+  },
+  "c7d170133c54326b37284b479fba6ea377c3feab622ff89c5782c433d804e528": {
+    "id": 122,
+    "label": "HILIR",
+    "alasan": "Artikel memuat kebijakan kuota ekspor minyak sawit dan produk turunannya oleh Kementerian Perdagangan yang langsung memengaruhi industri pengolahan."
+  },
+  "a165f23f9ea1dca2af3747cba261b791669889de6207619142ae212b07f644dd": {
+    "id": 123,
+    "label": "HILIR",
+    "alasan": "Artikel memuat tanggapan resmi GAPKI selaku asosiasi industri terkait peluang ekspor produk sawit pasca perjanjian dagang internasional."
+  },
+  "63072475b0df68544feee0939c98f7f8bef0aa59f48e6dc8ca0b8123769c1568": {
+    "id": 124,
+    "label": "HILIR",
+    "alasan": "Artikel membahas fluktuasi harga kontrak berjangka CPO bursa berjangka yang merefleksikan dinamika pasokan industri pengolahan minyak sawit."
+  },
+  "9e6260d875682d080229680ff7386ebc08b678dffa75ab8553294cb1239b2534": {
+    "id": 125,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pembentukan satuan tugas tingkat menteri oleh CPOPC untuk merespons kebijakan perdagangan internasional yang memengaruhi industri sawit."
+  },
+  "19341c7fbafeb620b65f2e2e7b58d7a892a4c7b004aa5983f27a0d8f727bb2f1": {
+    "id": 126,
+    "label": "HILIR",
+    "alasan": "Artikel menyoroti langkah strategis pemerintah dan aliansi produsen sawit dalam menghadapi aturan perdagangan global yang berdampak pada industri hilir."
+  },
+  "e4f76a63d9582a7418f46606fe8c7e1e5507a8eb626e5b82bdf3ab8b853aa203": {
+    "id": 127,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel membahas pengelolaan limbah cair POME secara teknis umum sebagai energi terbarukan tanpa fokus pada aktivitas pabrik pengolahan industri."
+  },
+  "c25d914c0ece47088ac2d8a1d91412bbfe05a5eb76ca15b30f204b15ba865ad8": {
+    "id": 129,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kerja sama korporasi energi nasional untuk mengolah limbah padat pabrik kelapa sawit menjadi biometanol bernilai tambah."
+  },
+  "f21cbe8a7a15cf322518e4fafaabbd4699f96134a067f6f3d63fd7982e9b051b": {
+    "id": 130,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kebijakan mandatori biodiesel B50 dan dampaknya terhadap penyerapan CPO serta ketahanan energi nasional."
+  },
+  "85524eb22581a0e614785f9291954c381de5fd7b3d50f2cbf318ef35d7d2a648": {
+    "id": 131,
+    "label": "HILIR",
+    "alasan": "Artikel mengulas implementasi program biodiesel B50 oleh pemerintah yang berkaitan langsung dengan hilirisasi dan penyerapan produk sawit domestik."
+  },
+  "c4e6e408a81d84f7d0d8a7af2459063640f8a857070322d18a84440e118fcb1e": {
+    "id": 132,
+    "label": "HILIR",
+    "alasan": "Artikel menganalisis dampak program hilirisasi biodiesel B50 terhadap penyerapan CPO dan kinerja industri pengolahan terkait."
+  },
+  "8c4cd818cd98164c9966aa28fdad6b23380c417236a06d79aa44d0df42f50f2c": {
+    "id": 133,
+    "label": "HILIR",
+    "alasan": "Artikel membahas proyek pengembangan pemanfaatan limbah padat industri kelapa sawit menjadi biometanol oleh korporasi energi."
+  },
+  "7746e031742885e77fe3ff7de7113ce79e048e3facaad22b40b9f35697f18e8d": {
+    "id": 134,
+    "label": "HILIR",
+    "alasan": "Artikel mengulas nota kesepahaman studi kelayakan pengolahan limbah padat pabrik kelapa sawit menjadi produk energi alternatif."
+  },
+  "9c9c584bd1df3e5197725ebc2a3251d9d82073feae8045dd3189094b0d02182a": {
+    "id": 135,
+    "label": "HILIR",
+    "alasan": "Artikel memuat langkah resmi Kementerian Perindustrian dalam memperkuat kerja sama manufaktur dan rantai pasok industri nasional."
+  },
+  "29065eb7cfac910f5580557252e1411168959a4c2d370bcf3a96fe8abf778184": {
+    "id": 137,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel ini membahas pengembangan SDM perkebunan dan pendidikan secara umum dari hulu hingga hilir tanpa fokus spesifik pada operasional pabrik pengolahan agro."
+  },
+  "08c0e1d055bb2dba754a043e346d61cd2addf7ba15943c20628ff85c09ade327": {
+    "id": 139,
+    "label": "HILIR",
+    "alasan": "Artikel membahas efisiensi operasional, teknologi pengolahan limbah, dan penurunan emisi oleh perusahaan kelapa sawit terintegrasi."
+  },
+  "11111233509099cf97b9cd023dd6be95a37ae751c4cfab0a495ce61e529af9f1": {
+    "id": 140,
+    "label": "HILIR",
+    "alasan": "Artikel secara tegas mendorong pengembangan industri pengolahan hilir rumput laut untuk memberikan nilai tambah produk di dalam negeri."
+  },
+  "3e6914c7d076c83cc9ade621e2e7393d16b9fdf1ac4dbffd55988b5f376ffab3": {
+    "id": 143,
+    "label": "HILIR",
+    "alasan": "Artikel membahas ancaman peredaran rokok ilegal terhadap kinerja dan kelangsungan industri hasil tembakau legal di dalam negeri."
+  },
+  "b10d19e2d9f9fd785ecbfcc16d3736b6155b6d203ae5299e47864b896b0de8d1": {
+    "id": 145,
+    "label": "HILIR",
+    "alasan": "Artikel membahas direktori dan peta persaingan korporasi perusahaan Air Minum Dalam Kemasan (AMDK) yang merupakan industri manufaktur pangan."
+  },
+  "d2f441d75280b66bdee82aa11798f8b2eca962ad3f4517374df9bfd7abf909b6": {
+    "id": 149,
+    "label": "HILIR",
+    "alasan": "Artikel memuat arahan pemerintah agar industri sawit fokus pada peningkatan produktivitas, penguatan industri pengolahan, dan hilirisasi terintegrasi."
+  },
+  "0d7f75cb05d607be453f1a7e47eabbbdde10f6f85ead834866ae8f49abf2b3ab": {
+    "id": 150,
+    "label": "HILIR",
+    "alasan": "Artikel membahas diplomasi dan kerja sama internasional melalui CPOPC untuk memperkuat posisi strategis industri minyak sawit Indonesia."
+  },
+  "f8755bbcb9b99ae3d33222a8fc7795e14b5d0fc335f816d1017d508008322eee": {
+    "id": 152,
+    "label": "HILIR",
+    "alasan": "Artikel membahas perluasan kerja sama global CPOPC dalam menghadapi tantangan perdagangan dan pasar minyak nabati dunia yang berdampak pada industri sawit."
+  },
+  "998ddb1aa24af53bb8370f10ea2f954b4050d807c4fd3b4201a0303306a05728": {
+    "id": 1,
+    "label": "HILIR",
+    "alasan": "Artikel membahas program restrukturisasi mesin dan peralatan pabrik sektor industri hasil hutan dan perkebunan oleh Kemenperin."
+  },
+  "486da8e1c2e129811c775ec8d0e9666c5a93f9a35d765e4b249a6e1e433571dc": {
+    "id": 2,
+    "label": "HILIR",
+    "alasan": "Artikel mengulas penyaluran dana restrukturisasi mesin kepada 11 perusahaan industri manufaktur pengolahan."
+  },
+  "e518dacb18b5c3bf27eb6d79b4cab9fd34aba28836bb624f47ea0c7e8fcdc9d3": {
+    "id": 3,
+    "label": "HILIR",
+    "alasan": "Artikel memuat data resmi kinerja ekspor industri pengolahan manufaktur nasional secara makro."
+  },
+  "ad95031bc9bcbc53b364f5faa74cb0e6d8e73502949dc7466763af07058b0170": {
+    "id": 4,
+    "label": "HILIR",
+    "alasan": "Artikel membahas modernisasi mesin pada sektor industri kayu dan furnitur oleh Kemenperin."
+  },
+  "1056612476fc25b78f8ed487e70ce0119d50b7b54ea3137ce849615b166b9ef6": {
+    "id": 5,
+    "label": "HILIR",
+    "alasan": "Artikel memuat investasi dan bantuan modernisasi mesin pabrik untuk 11 perusahaan industri agro."
+  },
+  "7bd10d3568e70de41eaf757f3bab56da7ce398604b9f7f66187133a27f58310c": {
+    "id": 6,
+    "label": "HILIR",
+    "alasan": "Artikel memuat pernyataan resmi Ditjen Industri Agro Kemenperin terkait nilai investasi dan tenaga kerja pabrik rokok elektronik."
+  },
+  "e5f2892633d0bcb74130d0faec104630e700bc6bf61828eddc77328285a47c62": {
+    "id": 7,
+    "label": "HILIR",
+    "alasan": "Artikel membahas program bantuan mesin pabrik pengolahan hasil hutan dan perkebunan."
+  },
+  "28b299cb9f446115b8af068989baa442471ce41d39b55dd4e38a04a84cc29646": {
+    "id": 9,
+    "label": "HILIR",
+    "alasan": "Artikel mencatat penandatanganan perjanjian restrukturisasi mesin pabrik antara PPK Kemenperin dan 11 perusahaan."
+  },
+  "57410f41c057ff6dda648a592fcd9e2c75f4443ee69ba989abd997223403d757": {
+    "id": 10,
+    "label": "HILIR",
+    "alasan": "Artikel menyoroti nilai investasi manufaktur dan penyerapan tenaga kerja industri rokok elektrik."
+  },
+  "d29c99776c3049a70647960cd557346c231d705007ea733ba75bc39202dfee52": {
+    "id": 11,
+    "label": "HILIR",
+    "alasan": "Artikel membahas dampak regulasi terhadap kelangsungan operasional industri dan tenaga kerja rokok elektronik."
+  },
+  "059346f938f51e819c757064eed5b933287f707146a140603282e3e989e1f7ca": {
+    "id": 12,
+    "label": "HILIR",
+    "alasan": "Artikel memuat pandangan resmi institusi negara terhadap dampak kebijakan rokok elektronik pada sektor industri dan perdagangan."
+  },
+  "5b49db44742bb23aaa026d394fde2d7cf05c8ba84dd709be2ab1ea95937f213e": {
+    "id": 13,
+    "label": "HILIR",
+    "alasan": "Artikel mencakup kehadiran dan posisi resmi Kemenperin dalam sidang uji materiil UU Kesehatan yang berkaitan dengan industri."
+  },
+  "67f48791dab80077a2bd7e69508cb7ee6708ca76c57f8b6ef6a81d21e9291f79": {
+    "id": 14,
+    "label": "HILIR",
+    "alasan": "Artikel membahas risiko kebijakan pelarangan total terhadap kelangsungan industri legal rokok elektronik."
+  },
+  "919c0666b0a6a12d2d41210e5047992dd2a1a512b0fefdae7df11cee0e3dc7bf": {
+    "id": 15,
+    "label": "HILIR",
+    "alasan": "Artikel mengonfirmasi penyerapan dana restrukturisasi mesin untuk pabrik industri kayu dan furnitur."
+  },
+  "7a18fbc14858a956ae4e07cf72c40490bced770a97cc6309f95cdc9de4e1fd30": {
+    "id": 20,
+    "label": "HILIR",
+    "alasan": "Artikel melaporkan relokasi dan pendirian pabrik pengolahan briket arang kelapa berorientasi ekspor."
+  },
+  "31c9e21a20bc13767f933fe8b488ea2dd2d3571990363c92e7b995ba3a3d1723": {
+    "id": 22,
+    "label": "HILIR",
+    "alasan": "Artikel membahas hilirisasi industri sawit melalui kerja sama pengolahan limbah pabrik menjadi biometanol."
+  },
+  "39dbdae1cd01fbced12dbae34a0c75b18fd7cb2a2d4ed89bedf5b0744d1f9fdd": {
+    "id": 24,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kinerja PDB dan dorongan inovasi bagi industri manufaktur fesyen dan kriya nasional."
+  },
+  "483a7d1e374c4a2b353dd240d482799c8a6574475bb8eaa249a7de7481fbdf7f": {
+    "id": 25,
+    "label": "HILIR",
+    "alasan": "Artikel membahas program restrukturisasi mesin oleh Kemenperin untuk memodernisasi perusahaan industri hasil hutan dan perkebunan."
+  },
+  "c8d10a22db5851712980fec3fc54ad329fb52cd08af36100383dabbe2fdf9c43": {
+    "id": 28,
+    "label": "HILIR",
+    "alasan": "Artikel membahas industri pulp dan kertas nasional serta dorongan hilirisasi hingga tekstil rayon oleh Kemenperin."
+  },
+  "e13d49f624c61e9580e75215a701e3988a6024f8a231897acd9c19d293580998": {
+    "id": 36,
+    "label": "HILIR",
+    "alasan": "Artikel membahas peresmian pabrik sepatu di Pemalang oleh Menteri Perindustrian beserta data penyerapan tenaga kerjanya."
+  },
+  "476391e2f33cf74530542a1523379c1c39c6e12fa66616878994c01a0ac3515a": {
+    "id": 38,
+    "label": "HILIR",
+    "alasan": "Artikel membahas penguatan daya saing sektor industri kimia, farmasi, dan tekstil (IKFT) oleh Kemenperin."
+  },
+  "95c162d18f3a188eab21c711add4ff155dd0aded169eceaf69460b54be2fc7e7": {
+    "id": 39,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kinerja ekspor industri pengolahan manufaktur nasional yang dilepas langsung oleh Menperin."
+  },
+  "6d15334cd6401c6c3a6f1e13755fc03fcf14a3550d24242856f1cc1f3cb38a7e": {
+    "id": 40,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pengembangan industri wastra nasional melalui kolaborasi Balai Pemberdayaan Industri Fesyen dan Kriya."
+  },
+  "a02c916aee02079aec7a9cfd05ba46e3fff300daf42e45f957b82b8c27423f2b": {
+    "id": 42,
+    "label": "HILIR",
+    "alasan": "Artikel membahas dampak pencabutan izin konsesi industri pulp dan kertas terhadap operasional perusahaan dan buruh."
+  },
+  "b83ffcbe424d03dbef2be987b1c947c12189497d50b1c110591a6d4b2ac6508c": {
+    "id": 43,
+    "label": "HILIR",
+    "alasan": "Artikel membahas penerapan SNI oleh asosiasi industri hasil tembakau (AMTI) untuk menjaga daya saing industri."
+  },
+  "6515a16f533e6443e2d86ec948d23ee4635e5101f33df0621a6028211f5839f9": {
+    "id": 44,
+    "label": "HILIR",
+    "alasan": "Artikel membahas proses produksi dan penyerapan tenaga kerja di pabrik Sigaret Kretek Tangan (SKT)."
+  },
+  "6ff8edf853cf02aff26efe1e98eb52adcdba322525996a80007b4ea71bc27b1a": {
+    "id": 45,
+    "label": "HILIR",
+    "alasan": "Artikel membahas standar nasional industri (SNI) untuk menjaga daya saing sektor industri hasil tembakau."
+  },
+  "38b8a8a6f6dcde1f18756ffd22eb7275f4f1f40c588be7d2a096309cfc8ab48c": {
+    "id": 46,
+    "label": "HILIR",
+    "alasan": "Artikel membahas penindakan rokok ilegal yang mengancam keberlangsungan industri hasil tembakau dalam negeri."
+  },
+  "e212fb89da2f224f3ca3b1eed58f4b0cad2d454970f74d5f28ca957024f33930": {
+    "id": 47,
+    "label": "HILIR",
+    "alasan": "Artikel membahas perlindungan industri hasil tembakau dalam negeri dari ancaman peredaran rokok ilegal."
+  },
+  "c7df79e1554d74e5a7d9ffbb76f4aa177ac8a4ee1b931df20f61dbb3991ad990": {
+    "id": 48,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel lebih fokus pada perencanaan tingkat daerah/kabupaten dan kesejahteraan petani bahan mentah tembakau."
+  },
+  "3781632f514f7c9c4f330d15bcbc9e972345c9ddf80f4e003541347dba78c18a": {
+    "id": 49,
+    "label": "HILIR",
+    "alasan": "Membahas regulasi dan pengawasan industri rokok elektrik yang berdampak langsung pada sektor manufaktur dan cukai."
+  },
+  "1d2c800cf48574683af115a4c2c03ef25ee8f02aeac60b77578dad344ddc0309": {
+    "id": 50,
+    "label": "HILIR",
+    "alasan": "Asosiasi industri vape membahas dampak pelarangan terhadap kelangsungan industri dan peredaran produk."
+  },
+  "6ed073f911cfc749faeaae855ac643c3f2cb0ca15a240b2f9fdc6b3e144e5208": {
+    "id": 51,
+    "label": "HILIR",
+    "alasan": "Melibatkan pernyataan resmi Kemenperin (Dirjen Industri Agro) terkait perlindungan investasi dan tenaga kerja industri rokok elektrik."
+  },
+  "7af1482dfe71fa3613c1cd24c12f1902dd4ff698b5b8669f8458859c914332ab": {
+    "id": 63,
+    "label": "HILIR",
+    "alasan": "Berisi kegiatan ekspor produk olahan makanan manufaktur (susu bubuk MILO) oleh PT Nestlé Indonesia."
+  },
+  "43b272ed29c4f0e28f051a50cdaf9d4795a39ea00b03285a4d3031c7c4020b53": {
+    "id": 69,
+    "label": "HILIR",
+    "alasan": "Membahas transfer teknologi pengolahan dan roasting untuk meningkatkan daya saing industri kopi nasional."
+  },
+  "1d18ac3777a7134344b5a3b9aed8d1e65730917b6825ad8a01c11be7e3aeef09": {
+    "id": 71,
+    "label": "HILIR",
+    "alasan": "Kerja sama internasional dalam pengolahan dan pemasaran produk kopi untuk memperkuat industri hilir."
+  },
+  "1427b17aa34fe3a60baf10560c5f15eba02bb9b73c62e195de6ecf8155d495d1": {
+    "id": 75,
+    "label": "HILIR",
+    "alasan": "Pelibatan pelaku industri dalam peningkatan kualitas SDM pengolahan kopi untuk menembus pasar global."
+  },
+  "98de79f68831c973afb70fbdf810436bf3e64c0ef81a6aae2df20d5284784f9e": {
+    "id": 76,
+    "label": "HILIR",
+    "alasan": "Program peningkatan kapasitas SDM dan pendidikan bagi pelaku industri kopi untuk mendongkrak kualitas produksi."
+  },
+  "7ec7475cb0814c8d4c02cbf7757123d9c89a78e9d41f2f6234d5b80b930d5a6d": {
+    "id": 80,
+    "label": "HILIR",
+    "alasan": "Pembentukan satgas oleh negara produsen CPO untuk merespons regulasi EUDR yang berdampak langsung pada ekspor industri sawit."
+  },
+  "93c52d5b5d4adb82bee96bfbc32db0d8d3270545a1b0147e2db3135d4351bad3": {
+    "id": 81,
+    "label": "HILIR",
+    "alasan": "Fokus CPOPC pada standar keberlanjutan dan ketertelusuran produk untuk kepentingan industri sawit nasional di pasar global."
+  },
+  "6c02c933504250b1adc868a41d70f5216e74234be8ffc7643fdef26a45c51d2d": {
+    "id": 85,
+    "label": "HILIR",
+    "alasan": "Membahas proyek hilirisasi pengolahan limbah padat pabrik kelapa sawit menjadi biometanol."
+  },
+  "b912aeca6440542810860e098107aecff9158d9b7ea62f4b3ac92fd373f1bd9f": {
+    "id": 86,
+    "label": "HILIR",
+    "alasan": "Kerja sama strategis dalam rangka mendorong hilirisasi industri kelapa sawit melalui pemanfaatan limbah pabrik."
+  },
+  "52f7a20530d391a2568010c2f47777fc8320ad5a7ae957143df44af725982c74": {
+    "id": 87,
+    "label": "HILIR",
+    "alasan": "Inisiatif hilirisasi industri sawit lewat pengkajian produk turunan biometanol dari limbah pabrik kelapa sawit."
+  },
+  "9dd1c193fb679efc98683fd269d05ebd5fe73b4862a7989283d89317ebd71882": {
+    "id": 89,
+    "label": "HILIR",
+    "alasan": "Koordinasi negara produsen CPO dalam menghadapi kebijakan EUDR yang berdampak langsung pada perdagangan dan industri olahan sawit."
+  },
+  "c000da95ffd342cfad23033221f2a4ef0bc651cafe3086926cfe296aaa9f0a49": {
+    "id": 90,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel ini hanya membahas kinerja keuangan dan pendapatan emiten sawit di pasar modal tanpa membahas operasional pabrik atau kebijakan industri agro."
+  },
+  "e4b6a2b76a1e7d881780a139ebf71e6f195575e580ef6a8f1ccd45e49a6d937b": {
+    "id": 91,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kebijakan strategis CPOPC dan pemerintah menghadapi EUDR yang berdampak langsung pada kelangsungan ekspor industri hilir sawit nasional."
+  },
+  "aca1cb91f4f8bbe47dd348a6b3b085164d7d730977ece5430f0b8ef0e81b83a4": {
+    "id": 93,
+    "label": "HILIR",
+    "alasan": "Fokus berita adalah langkah mitigasi tingkat menteri negara produsen sawit terhadap aturan EUDR yang memengaruhi industri pengolahan dan perdagangan ekspor."
+  },
+  "32a2ce1ed74b10f050d4522d48c03bda5c36068ae89ad9413cdb5e6a28400728": {
+    "id": 94,
+    "label": "HILIR",
+    "alasan": "Membahas dorongan pengakuan standar sertifikasi ISPO dan MSPO secara internasional untuk mengamankan akses pasar industri pengolahan sawit."
+  },
+  "af3fa8b69686debfca890d1155a3954a11fc9a0b093537f91a28241a4e485846": {
+    "id": 96,
+    "label": "HILIR",
+    "alasan": "Memuat koordinasi tingkat tinggi negara produsen dalam menghadapi regulasi perdagangan internasional (EUDR) yang berdampak langsung pada sektor industri sawit."
+  },
+  "99a575e193c4129072b25a48e81f9f0c97c45bf4f1ef81ae4b779e07bcd85aa0": {
+    "id": 97,
+    "label": "HILIR",
+    "alasan": "Pertemuan tingkat menteri anggota CPOPC membahas masa depan komoditas dan industri sawit nasional di kancah global."
+  },
+  "7663baf923148e6aa0c988219b6b86d843c594794d79eb4ac7a7f29b54004d11": {
+    "id": 98,
+    "label": "HILIR",
+    "alasan": "Secara eksplisit membahas hilirisasi industri kelapa sawit melalui kerja sama pengkajian biometanol berbahan baku limbah pabrik kelapa sawit."
+  },
+  "0cd9d588c17fb41177c8857bfc2a60a50d86c2f3585c5c1a6e836507d2fbc8a7": {
+    "id": 107,
+    "label": "HILIR",
+    "alasan": "Memuat kerja sama industri pengolahan limbah pabrik kelapa sawit menjadi biometanol sebagai bentuk nyata hilirisasi."
+  },
+  "300d99a9df7b217f4d617a5353f68bf87c091e993eb4d71aca76d021e61f43eb": {
+    "id": 110,
+    "label": "HILIR",
+    "alasan": "Melibatkan Ketua Umum GAPKI dalam membahas pemanfaatan hilir sawit seperti pangan, kosmetik, dan biodiesel."
+  },
+  "886b18f84540e48d8cff83207930c90ead83624b67d75c1da923d0678c58691f": {
+    "id": 114,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel ini lebih spesifik mengulas teknis operasional internal Pabrik Kelapa Sawit (PKS) dan pemanfaatan serat mesocarp untuk boiler internal, bukan kebijakan atau hilirisasi industri agro secara luas."
+  },
+  "16037d412a73178e09157ca8c0621246dfdebace71a386388c49e5e580c82343": {
+    "id": 115,
+    "label": "HILIR",
+    "alasan": "Membahas penguatan citra dan standar keberlanjutan industri minyak sawit melalui forum internasional CPOPC."
+  },
+  "5b6bb29ab2fd7516de0bb4b7eda3585599ac8c7f869fe6850fb1cc71f4e5f6b6": {
+    "id": 116,
+    "label": "HILIR",
+    "alasan": "Membahas pembentukan satgas CPOPC untuk mengamankan akses pasar ekspor produk hilir sawit dari hambatan regulasi Eropa (EUDR)."
+  },
+  "848314241c6b4bab8f87ed200cb26b8c9eb477c8225fd3cdb875cb9701ab0b1f": {
+    "id": 117,
+    "label": "HILIR",
+    "alasan": "Fokus pada langkah strategis industri sawit nasional menghadapi regulasi perdagangan internasional EUDR."
+  },
+  "ecc2ba0b5f704e3e5dd9b95670e8f6c20a4e2e6c32537c767f83900e8da0fd57": {
+    "id": 119,
+    "label": "HILIR",
+    "alasan": "Memuat upaya koordinasi negara produsen sawit dalam menghadapi aturan EUDR demi keberlanjutan ekspor industri."
+  },
+  "6f84ecdd06c3f620a02e1719ba8d703f3bc1046e213f896b55571ae3cbacefca": {
+    "id": 120,
+    "label": "HILIR",
+    "alasan": "Membahas desakan pengakuan sertifikasi ISPO-MSPO oleh blok produsen sawit menjelang pemberlakuan EUDR."
+  },
+  "d64273cb82a7074a0134f5399f0f1584cb01ae8764aec6f8e800eb7b7b9cb21c": {
+    "id": 121,
+    "label": "HILIR",
+    "alasan": "Mengulas dinamika harga CPO global dan domestik di bursa serta pasar KPBN yang menjadi acuan utama industri pengolahan minyak sawit."
+  },
+  "9d0bcba0b2190f639ccb6a3168bf56c2a9de99d1c8fa1192234d33eb5ec014cd": {
+    "id": 122,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kebijakan kuota ekspor minyak sawit dan produk turunannya yang berdampak langsung pada perdagangan industri pengolahan."
+  },
+  "429b608951c12029dac57e46fd13b85afc74371ca44e87b64ceb7a4b433bc2f2": {
+    "id": 123,
+    "label": "HILIR",
+    "alasan": "Artikel membahas peluang ekspor sawit oleh asosiasi industri GAPKI dalam kerangka perjanjian dagang internasional."
+  },
+  "1679d1be78880cc679619f3c015beeadafa4e7bb3a85ffffdbcb4a3dc3f804ec": {
+    "id": 124,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pergerakan harga CPO di bursa berjangka yang menjadi bahan baku utama industri hilir sawit."
+  },
+  "fde706b348f008501e1fc2ad434e0c0166bf75f6b4e28c32f83f432d2f8cddb2": {
+    "id": 125,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pembentukan satgas oleh CPOPC untuk merespons kebijakan EUDR yang berdampak pada industri sawit nasional."
+  },
+  "c3e34379bcd4d4c7a3ef697235cca643a6b82f4b66b56de378d2ec2a0eb5e360": {
+    "id": 126,
+    "label": "HILIR",
+    "alasan": "Artikel membahas langkah strategis pemerintah dan aliansi produsen dalam menghadapi aturan EUDR bagi industri sawit."
+  },
+  "3ea89d827196b81b6072eecf56b90c99f2bc0dcd7dcca578f2a231a7d418832e": {
+    "id": 129,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kerja sama pengolahan limbah pabrik kelapa sawit menjadi biometanol oleh korporasi energi."
+  },
+  "c28453ab90cdccf451fa569b91042b85351acb7740715dc02846702e9e6e1c88": {
+    "id": 130,
+    "label": "HILIR",
+    "alasan": "Artikel membahas implementasi mandatori biodiesel B50 yang menyerap produk olahan CPO dalam negeri."
+  },
+  "ba76460af42041c2aabff3e6ce6699de213376d8eab25047a170453841933ecf": {
+    "id": 131,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pencapaian swasembada solar nasional melalui program hilirisasi biodiesel B50."
+  },
+  "4040c93a926a9d427840b724535bedec25d6b7b951fa613482fddbdc822edc45": {
+    "id": 132,
+    "label": "HILIR",
+    "alasan": "Artikel membahas dampak ekonomi program biodiesel B50 terhadap penyerapan CPO dan industri hilir."
+  },
+  "5d554238bf41cf1e0a0d103b30a3fd6a40c1ad02c1233fd6fc3b6729ac5e87ac": {
+    "id": 133,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pemanfaatan limbah padat pabrik kelapa sawit untuk produksi biometanol."
+  },
+  "c62188819437b228ecb8835db41a1ab58fcbc5366edf599e261efcabad7bf6e5": {
+    "id": 134,
+    "label": "HILIR",
+    "alasan": "Artikel membahas studi kelanjutan proyek biometanol dari limbah pabrik kelapa sawit."
+  },
+  "406eaeb71772ca94cbff62a1ce2cef6a096163c211852068610f0e0e11b13434": {
+    "id": 135,
+    "label": "HILIR",
+    "alasan": "Artikel membahas langkah Kemenperin dalam memperkuat rantai pasok dan investasi manufaktur nasional."
+  },
+  "c59e8342c5ea3a7a08a9531e02d12b66cdc9b8f3f2d90eee89ab6510a765ffc8": {
+    "id": 139,
+    "label": "HILIR",
+    "alasan": "Artikel membahas efisiensi energi dan pengolahan limbah di pabrik pengolahan kelapa sawit."
+  },
+  "06d970dfbd96741fb823f4816af7e8c9885287f681f87aebcac33a1d11c70e49": {
+    "id": 140,
+    "label": "HILIR",
+    "alasan": "Artikel membahas dorongan pemerintah daerah untuk pengembangan industri pengolahan rumput laut bernilai tambah."
+  },
+  "9fc9e99e58651d04be87df1910884acf1d478329e034096c20c6ee6648536d49": {
+    "id": 143,
+    "label": "HILIR",
+    "alasan": "Artikel membahas ancaman peredaran rokok ilegal terhadap kelangsungan industri hasil tembakau di dalam negeri."
+  },
+  "cf9b49947b0a104e20e01f9da2dbe098a83c7d891c2b080f3c7018a2acc53cef": {
+    "id": 145,
+    "label": "HILIR",
+    "alasan": "Artikel membahas direktori dan peta persaingan 540 perusahaan/pabrik pengolahan Air Minum Dalam Kemasan (AMDK) yang merupakan sektor manufaktur agro."
+  },
+  "54127b5a0be98029205650c55aa8da17f52c95af938e50c890c63a914e79660c": {
+    "id": 149,
+    "label": "HILIR",
+    "alasan": "Meskipun menyinggung perkebunan, fokus utama artikel adalah dorongan Bappenas agar industri sawit fokus pada hilirisasi, penguatan industri pengolahan, dan nilai tambah."
+  },
+  "b471842e5287d7432fefddb2754258cfd6c8803413d1abbfb01000b6f680c3fe": {
+    "id": 150,
+    "label": "HILIR",
+    "alasan": "Artikel membahas organisasi internasional CPOPC dan tanggapan asosiasi sawit Indonesia (APKASINDO) terkait penguatan kerja sama dagang dan industri sawit global."
+  },
+  "3db71db24e8c7bf46108577107e68302c24ed9d7d482c0fbc7e634e5ccb8bb1e": {
+    "id": 152,
+    "label": "HILIR",
+    "alasan": "Artikel membahas perluasan kekuatan global CPOPC dan dinamika perdagangan minyak sawit dunia yang berdampak langsung pada industri hilir sawit nasional."
+  },
+  "4ac7d697e3c20addfa487f8495a994097e445c78ffcd52bc0aaff90fa359f2d0": {
+    "id": 1,
+    "label": "HILIR",
+    "alasan": "Artikel membahas program restrukturisasi mesin pabrik industri hasil hutan dan perkebunan oleh Kemenperin."
+  },
+  "39e16c69ce4af255a08d72c82980ed5bedae796e2af734aff3b79107c2ad0631": {
+    "id": 2,
+    "label": "HILIR",
+    "alasan": "Penyaluran dana restrukturisasi mesin secara nyata diberikan kepada 11 perusahaan industri pengolahan."
+  },
+  "7765167f2363ae00a28ed49b5fe4b962b621eb65086c3c976c9c3f9c3172f352": {
+    "id": 3,
+    "label": "HILIR",
+    "alasan": "Memuat data resmi kinerja ekspor industri pengolahan manufaktur nasional secara makro oleh Kemenperin."
+  },
+  "f1428af34479b55584274837f550c59760ec088d2a464eb54e4dfd41653cb818": {
+    "id": 4,
+    "label": "HILIR",
+    "alasan": "Fokus pada modernisasi pabrik industri kayu dan furnitur melalui program resmi Kemenperin."
+  },
+  "41faea86d3a2f10ad910af27d59e469e40a84e41a50f1b783c9c04f262cac961": {
+    "id": 5,
+    "label": "HILIR",
+    "alasan": "Menyoroti investasi pembelian mesin dan peralatan pada 11 perusahaan industri agro."
+  },
+  "e4355390bdc149e809a22d5646e9a25582e0e7062c99c6354c99e776e666f837": {
+    "id": 6,
+    "label": "HILIR",
+    "alasan": "Membahas nilai investasi pabrik rokok elektronik serta posisi resmi Kemenperin terkait sektor hilir tersebut."
+  },
+  "b5e21f5ac7f860e35e223b0c6a21089b2a101129791ae4820e39e769573f0169": {
+    "id": 7,
+    "label": "HILIR",
+    "alasan": "Penyaluran fasilitas restrukturisasi mesin pabrik kepada 11 perusahaan industri hasil hutan dan perkebunan."
+  },
+  "26a4d7c98485354ece11132b238f3707e38778eb51b05609d70c3bd9c758cc9e": {
+    "id": 9,
+    "label": "HILIR",
+    "alasan": "Perjanjian restrukturisasi mesin dan peralatan yang melibatkan 11 perusahaan industri pengolahan."
+  },
+  "ba249246d31bd2861ce8a54b3e40d7ea152b775a7c39087e8b22283aec205046": {
+    "id": 10,
+    "label": "HILIR",
+    "alasan": "Memuat data investasi industri pabrik vape serta penyerapan tenaga kerja yang dibela oleh Kemenperin."
+  },
+  "b4987fe992bd5c3b3c99c9c0eda6d4230fcb33d6ad3de00c868c9e1c2d2933d6": {
+    "id": 11,
+    "label": "HILIR",
+    "alasan": "Membahas dampak wacana pelarangan produk terhadap kelangsungan pabrik industri legal dan tenaga kerja."
+  },
+  "4f8be2f547d80fad8278b82a591944f1ddedf759ae849d41901296383df0abd1": {
+    "id": 12,
+    "label": "HILIR",
+    "alasan": "Tanggapan institusi resmi terhadap dampak wacana pelarangan produk terhadap sektor industri dan cukai."
+  },
+  "6bf407193ffa6b59d1ef26b73447f2dad35951d91e2de1de872254799b3c79f4": {
+    "id": 13,
+    "label": "HILIR",
+    "alasan": "Melibatkan pembelaan ekosistem industri vape yang sah secara hukum serta kehadiran Kemenperin di MK."
+  },
+  "8054d243a00c22f2953e79d3fb4c80edd5d53878df12a7300203031aad0dfa96": {
+    "id": 14,
+    "label": "HILIR",
+    "alasan": "Pernyataan resmi aparat penegak hukum terkait risiko ekonomi dan industri dari wacana pelarangan produk."
+  },
+  "55655832ff1c947f1d8c05accfdfa7c807581a079becbbbb488a92d02d7bbec0": {
+    "id": 15,
+    "label": "HILIR",
+    "alasan": "Realisasi anggaran restrukturisasi mesin untuk mendukung modernisasi pabrik industri kayu dan furnitur."
+  },
+  "d23b4926111e8e1439452b7f36349546be24daf603995374df1f5c45093d3ada": {
+    "id": 20,
+    "label": "HILIR",
+    "alasan": "Relokasi dan pendirian pabrik pengolahan briket arang kelapa berorientasi ekspor di Lampung Selatan."
+  },
+  "0068ae6c5d0c051a2a4a9a09fc94f54509e872a4cd1b699f7afc6a5236b434d5": {
+    "id": 22,
+    "label": "HILIR",
+    "alasan": "Artikel membahas hilirisasi industri kelapa sawit melalui pengolahan limbah pabrik menjadi biometanol."
+  },
+  "a4dcc9aac9008d3171e8261c5fbfba8c7c03030723a517df578083b1fe4599bd": {
+    "id": 24,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pertumbuhan PDB industri fesyen dan kriya serta kebijakan Kemenperin untuk industri sarung nasional."
+  },
+  "b34826adda757b28d61931d5af3241cdd30d0b9944b8dddb7bb24e77d11e3303": {
+    "id": 25,
+    "label": "HILIR",
+    "alasan": "Artikel membahas program restrukturisasi mesin oleh Kemenperin untuk perusahaan industri hasil hutan dan perkebunan."
+  },
+  "aad5488b6cc9c426cdc911f8cc3dd6c4cacc5bd3cf53821a5118f969b15bcd80": {
+    "id": 28,
+    "label": "HILIR",
+    "alasan": "Artikel membahas posisi Indonesia sebagai eksportir pulp serta dorongan hilirisasi industri kertas hingga tekstil rayon."
+  },
+  "a5078ca488efb7ddb44c0255d172ae518cc6bc9413f48fe1b203da9ea4594431": {
+    "id": 36,
+    "label": "HILIR",
+    "alasan": "Artikel membahas peresmian pabrik sepatu di Pemalang oleh Menteri Perindustrian beserta kapasitas produksinya."
+  },
+  "c669fcad55f13dff42a133dcdfdc108dbbaf98826dbd4fbd015488ca9871aa2d": {
+    "id": 38,
+    "label": "HILIR",
+    "alasan": "Artikel membahas penguatan daya saing sektor industri kimia, farmasi, dan tekstil (IKFT) oleh Kemenperin."
+  },
+  "fea22efd548fe384d15c7c0a94d8e1ef98032b774e880742e74e74d7ea5da331": {
+    "id": 39,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kinerja ekspor industri pengolahan manufaktur nasional yang dilepas langsung oleh Menperin."
+  },
+  "2a9c2b9d5c472ab089ea232b23ce1e4bfd00cab88d6b7d778aaf11a4438897ff": {
+    "id": 40,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pengembangan industri wastra nasional melalui kolaborasi Kemenperin dan sektor pariwisata."
+  },
+  "445af1dee267172b0e4d9f7ec864487a3bc822915840f56be2ff62cbfb071b87": {
+    "id": 42,
+    "label": "HILIR",
+    "alasan": "Artikel membahas dampak pencabutan izin operasional pabrik dan hutan tanaman industri (HTI) PT RAPP terhadap buruh."
+  },
+  "a68eb2ffc8a31d12d8e90a301d6c950ad071e7ecbf2bcfb7732233ab33d07364": {
+    "id": 43,
+    "label": "HILIR",
+    "alasan": "Artikel membahas penerapan SNI oleh asosiasi industri hasil tembakau (AMTI) untuk menjaga daya saing industri."
+  },
+  "0d68acf86135616bd573ae4bc20b5f613bcbd8cae7435715742f969d86157ed2": {
+    "id": 44,
+    "label": "HILIR",
+    "alasan": "Artikel membahas proses produksi sigaret kretek tangan di pabrik rokok serta penyerapan tenaga kerja industri tembakau."
+  },
+  "60d9e8edb660db7701807fe9bc6ccbac7406d383ab9815356ef7a3230f277fb7": {
+    "id": 45,
+    "label": "HILIR",
+    "alasan": "Artikel membahas penerapan Standar Nasional Indonesia (SNI) oleh AMTI untuk menjaga daya saing industri hasil tembakau."
+  },
+  "a632913b17e649ee8778202211e23dd25f3d576bca15de207b2e8fad7c6c5605": {
+    "id": 46,
+    "label": "HILIR",
+    "alasan": "Artikel membahas penindakan rokok ilegal oleh Bea Cukai untuk melindungi kelangsungan industri hasil tembakau dalam negeri."
+  },
+  "580cbd8f60805a0d09c9e5b8abf79bbcd7f2eb847444b33e3c87de1dd2df933c": {
+    "id": 47,
+    "label": "HILIR",
+    "alasan": "Artikel membahas ancaman rokok ilegal impor terhadap keberlangsungan industri hasil tembakau dalam negeri."
+  },
+  "01a5916b47a43ff5e7e2e49326ca44fad44eeaad59b7b57e93f81c5076c7efdb": {
+    "id": 49,
+    "label": "HILIR",
+    "alasan": "Artikel membahas wacana pengawasan rokok elektrik yang berdampak langsung pada kelangsungan industri dan perdagangan."
+  },
+  "0282619aab94fc06e8b4eacd8fe76abbf7ce60fd185e0d6e050abe8955367ab7": {
+    "id": 50,
+    "label": "HILIR",
+    "alasan": "Artikel membahas dampak kebijakan terhadap kelangsungan industri rokok elektrik (vape) legal yang merupakan bagian dari sektor manufaktur hasil tembakau."
+  },
+  "e74822f33281fa02acabb57c6c9857e5a4fc00a27deca5ca6b44b22bc787eb4a": {
+    "id": 51,
+    "label": "HILIR",
+    "alasan": "Melibatkan langsung Dirjen Industri Agro Kemenperin yang membela investasi dan tenaga kerja pada sektor industri pengolahan rokok elektrik."
+  },
+  "da3748f4a02f4a3f0da6ade776164f1cd32337a788d17772bd4a90185bc47a2b": {
+    "id": 63,
+    "label": "HILIR",
+    "alasan": "Berisi aktivitas ekspor produk olahan pangan manufaktur (susu bubuk MILO oleh PT Nestlé Indonesia) ke pasar internasional."
+  },
+  "1a9dd04ac7f39e126f5133c46c22eec393a9d839e42b79ae59f669e6eb0843a7": {
+    "id": 69,
+    "label": "HILIR",
+    "alasan": "Fokus pada peningkatan daya saing pengolahan kopi nasional (proses roasting dan seleksi biji) untuk industri hilir."
+  },
+  "c30f47b7c9d16bbc2eb823a386101cccb1709f32b48a969c8755746207bae5c7": {
+    "id": 71,
+    "label": "HILIR",
+    "alasan": "Membahas kerja sama pengolahan dan pemasaran produk kopi olahan nasional bersama Italia."
+  },
+  "20d8059d80245244230074dc8ecf52344858cd747a3d71c5d3bd34e4b32d0b4a": {
+    "id": 75,
+    "label": "HILIR",
+    "alasan": "Kegiatan peningkatan SDM kopi melibatkan langsung para pelaku industri pengolahan kopi di Indonesia."
+  },
+  "5530a76cebe6f64a1b96abc8dd741a0e850df945342437396aa4332634c630c3": {
+    "id": 76,
+    "label": "HILIR",
+    "alasan": "Ditujukan untuk memperkuat kapasitas SDM pelaku industri kopi tanah air agar mampu meningkatkan kualitas produksi hilir."
+  },
+  "6edaa7e1aa5e9a8a689889eacecbe10c9e12ed9e8f6a2dc80dd2d7fdc013c25d": {
+    "id": 80,
+    "label": "HILIR",
+    "alasan": "Kebijakan EUDR dan pembentukan satgas CPOPC berdampak langsung pada rantai pasok dan ekspor industri pengolahan kelapa sawit nasional."
+  },
+  "3f69436f37e946b00e1f359af688d24b874592367e8303ca65bae2f59a1b5716": {
+    "id": 81,
+    "label": "HILIR",
+    "alasan": "Membahas strategi standar keberlanjutan dan ketertelusuran produk untuk kepentingan industri sawit nasional di pasar global."
+  },
+  "b410d8519e7d643734f9d4b2939fffbbd7230870840355dab9ed93fde7893c6d": {
+    "id": 85,
+    "label": "HILIR",
+    "alasan": "Mengkaji hilirisasi limbah padat pabrik kelapa sawit menjadi biometanol yang melibatkan operasional industri pengolahan."
+  },
+  "788384174d97b4f4d79957203d8f131f14661ae5c73a570eec17e5f872397953": {
+    "id": 86,
+    "label": "HILIR",
+    "alasan": "Merupakan upaya konkret mendorong hilirisasi industri kelapa sawit melalui pemanfaatan limbah padat pabrik."
+  },
+  "46f6f59e74ea39877eba78be016e798cc5b7af116bfd41d26b2dc002868db7b4": {
+    "id": 87,
+    "label": "HILIR",
+    "alasan": "Secara eksplisit membahas proyek hilirisasi pengolahan limbah pabrik sawit menjadi biometanol oleh korporasi energi dan industri."
+  },
+  "74f23ce91b72c8115263750ca5e5da1976d38d24a510404b4f13c0aa4bdab6ca": {
+    "id": 89,
+    "label": "HILIR",
+    "alasan": "Koordinasi negara produsen sawit dalam menghadapi EUDR menyangkut langsung keberlanjutan ekspor produk olahan CPO dalam negeri."
+  },
+  "3a846bcc6ad3b0a8fa923637c79b24d2777f0fac4dfb7e9240b97b9322999c22": {
+    "id": 91,
+    "label": "HILIR",
+    "alasan": "Pendekatan sains dan keberlanjutan oleh CPOPC bertujuan melindungi pasar ekspor industri pengolahan kelapa sawit Indonesia."
+  },
+  "d5fd208b5777ef2de0e8377febdb903d8873001188895a8073b3e605fb982f66": {
+    "id": 93,
+    "label": "HILIR",
+    "alasan": "Persiapan menghadapi aturan EUDR sangat krusial bagi kelangsungan industri dan ekspor minyak sawit olahan Indonesia."
+  },
+  "5b8f7aaae712a2e79e1a4541e77fc18946d038ab5703d5f2097d538b93b0b6ad": {
+    "id": 94,
+    "label": "HILIR",
+    "alasan": "Membahas sertifikasi keberlanjutan sawit nasional (ISPO/MSPO) yang berdampak langsung pada ekspor produk olahan industri sawit ke Eropa."
+  },
+  "25c736ccb66906f90f744deb5bd09ec8a644a186b42784dd4b8dec3eba064c93": {
+    "id": 96,
+    "label": "HILIR",
+    "alasan": "Terkait kebijakan regulasi Uni Eropa (EUDR) yang berdampak langsung pada akses pasar industri pengolahan sawit nasional."
+  },
+  "fdef73549803a807a2ab864756c221582d181308dd071c12774ad0017a45626c": {
+    "id": 97,
+    "label": "HILIR",
+    "alasan": "Pertemuan tingkat menteri negara produsen sawit membahas strategi industri hilir menghadapi regulasi perdagangan internasional."
+  },
+  "2e65a825e78a50da95f190e9a9dc08c7e4a985a93ef5ac3001232316084e004c": {
+    "id": 98,
+    "label": "HILIR",
+    "alasan": "Secara langsung membahas proyek hilirisasi industri sawit berupa pengolahan limbah pabrik sawit menjadi biometanol."
+  },
+  "d0dc0242fa0bfc95b6c3a257b532feb9ac64d1f5c9c92d836108b216f8f19f9d": {
+    "id": 107,
+    "label": "HILIR",
+    "alasan": "Fokus pada kerja sama industri pengolahan dan pemanfaatan limbah padat pabrik kelapa sawit menjadi produk bernilai tambah."
+  },
+  "c04f1efe2e2109b1b631c0187d7846ef76fad04bde5bd80efd12f1d1c953f68a": {
+    "id": 110,
+    "label": "HILIR",
+    "alasan": "Melibatkan asosiasi industri GAPKI dalam sosialisasi pemanfaatan produk hilir sawit seperti pangan, kosmetik, dan biodiesel."
+  },
+  "85756b8093ec5cea206b566f1949962a5f7bdfe5a23567baf5a166770c8ea1dc": {
+    "id": 115,
+    "label": "HILIR",
+    "alasan": "Membahas penguatan citra dan standar keberlanjutan produk olahan industri sawit di pasar global oleh CPOPC."
+  },
+  "777229ab0967b94ca86be4afb5bb12fdc8ed9e4200d4653faed897d031a81c71": {
+    "id": 116,
+    "label": "HILIR",
+    "alasan": "Pembentukan satgas oleh CPOPC untuk mengamankan pasar ekspor produk hilir sawit dari hambatan regulasi Eropa."
+  },
+  "43789fff50e2451b68406635f6e1c475e05bd067ffccb6a0172e4ac0b8b81721": {
+    "id": 117,
+    "label": "HILIR",
+    "alasan": "Terkait upaya strategis industri sawit nasional dan internasional dalam menghadapi kebijakan perdagangan Uni Eropa."
+  },
+  "45a514e71f8726f4c9e442de153fce31a49118f693ff00aafdfcd88661f0e327": {
+    "id": 119,
+    "label": "HILIR",
+    "alasan": "Koordinasi negara produsen sawit untuk melindungi pasar ekspor produk industri sawit dari aturan EUDR."
+  },
+  "72ddca900b20cb3f2549e6fb2a9eb3b27f0c9537c4239ce2ffba5189093c90f9": {
+    "id": 120,
+    "label": "HILIR",
+    "alasan": "Mendesak pengakuan sertifikasi ISPO demi kelancaran rantai pasok dan ekspor produk industri sawit."
+  },
+  "f96586f286f40f79b9c1207dab8f9f5067372506d02f4eb717ae79aaf8918b7c": {
+    "id": 121,
+    "label": "HILIR",
+    "alasan": "Membahas pergerakan harga komoditas utama industri pengolahan yaitu CPO di pasar domestik dan global."
+  },
+  "9b5b5b01233f329ddaea817f1cdd754b08090f7e23a546a0cae0ef76791f8720": {
+    "id": 122,
+    "label": "HILIR",
+    "alasan": "Kebijakan kuota ekspor minyak sawit dan produk turunannya ke Eropa melalui perjanjian dagang IEU-CEPA."
+  },
+  "26849cf4f8b1ee98a240c2c6a7ead69d538f932c663b7a2adb5e32aabe6485ff": {
+    "id": 123,
+    "label": "HILIR",
+    "alasan": "Analisis asosiasi industri GAPKI terkait peluang ekspor produk turunan sawit pasca berlakunya I-CA CEPA."
+  },
+  "3e0f356e282249ea4e7f27337453421aabd84f6f633e804d937b18cc7acdf7be": {
+    "id": 124,
+    "label": "HILIR",
+    "alasan": "Memuat fluktuasi harga kontrak berjangka CPO yang menjadi bahan baku utama industri hilir sawit."
+  },
+  "a4605c33a873ec5ae0b9b6690862a8500a3c42505c4624ecdc6a8388ad7f3d9b": {
+    "id": 125,
+    "label": "HILIR",
+    "alasan": "Membahas kebijakan strategis internasional CPOPC dan respons pemerintah terhadap komoditas hilir minyak sawit mentah (CPO)."
+  },
+  "37218eba766568572281418c6a94a8960c2c9ce6f9158c4c6fc42645a8f820d3": {
+    "id": 126,
+    "label": "HILIR",
+    "alasan": "Fokus pada aliansi negara produsen dan gugus tugas menghadapi regulasi ekspor produk turunan kelapa sawit."
+  },
+  "8f6edf3d01b09a80acda1c9b6452eb5c537d8c6c86f80615bab05d98b2c7be38": {
+    "id": 129,
+    "label": "HILIR",
+    "alasan": "Secara langsung membahas pengolahan limbah padat pabrik kelapa sawit menjadi biometanol."
+  },
+  "601d7d9e1084d32ca6d4f4c3ac7db0f48d29445fedbdb7040086db2ba204a4a5": {
+    "id": 130,
+    "label": "HILIR",
+    "alasan": "Membahas mandatori biodiesel B50 dan hilirisasi lanjutan produk olahan sawit untuk energi nasional."
+  },
+  "0e2e8395e24336d337d99590f9a8339375fc33a3e7a25c1eb9ea66ca6203c162": {
+    "id": 131,
+    "label": "HILIR",
+    "alasan": "Melaporkan pencapaian hilirisasi sawit melalui program biodiesel B50 dan rencana peningkatan kadar bahan bakar nabati."
+  },
+  "5c57f0fa39b7fd1193cb195dcf9daaaada3a4a1c55f919421fe3f94c687272b8": {
+    "id": 132,
+    "label": "HILIR",
+    "alasan": "Meskipun menyinggung harga petani, inti pembahasan berfokus pada industri biodiesel, penyerapan CPO, dan rantai pasok hilir."
+  },
+  "10a8f27586f56bc01d303f0a0836a5f5cc13b6429e22d81a852f664987bba3dc": {
+    "id": 133,
+    "label": "HILIR",
+    "alasan": "Fokus pada pemanfaatan limbah pabrik kelapa sawit untuk diolah menjadi energi bernilai tambah (biometanol)."
+  },
+  "61035b30aa596168725f762d4f87a3edb202b553a2110e154bc1931cc9f1be58": {
+    "id": 134,
+    "label": "HILIR",
+    "alasan": "Mengkaji fasilitas produksi pengolahan limbah padat sawit menjadi produk biometanol oleh entitas industri."
+  },
+  "09d767ee606e79e50b1ee22dbac93dbaa46a218b63276cfef970fa4e530717f7": {
+    "id": 135,
+    "label": "HILIR",
+    "alasan": "Secara eksplisit membahas kerja sama Kemenperin dengan Uni Eropa untuk penguatan manufaktur dan rantai pasok industri nasional."
+  },
+  "47f708f484c8e98a3c72b12e6fa6751d357dc3eeec9ec55160849b2c6df1efd9": {
+    "id": 139,
+    "label": "HILIR",
+    "alasan": "Membahas transformasi pabrik dan teknologi pengolahan limbah serta efisiensi energi di dalam operasional industri kelapa sawit."
+  },
+  "8a3d5a60fcbe57e963bd418f8faae86eac5a9ae9eac51a81a958f82b76af40ee": {
+    "id": 140,
+    "label": "HILIR",
+    "alasan": "Secara langsung mendorong pengembangan industri pengolahan rumput laut untuk nilai tambah manufaktur domestik."
+  },
+  "578bddcf498d2f91d84e52c7a024bd4697f6f98054ce6f03063130aaebbc00b1": {
+    "id": 143,
+    "label": "HILIR",
+    "alasan": "Membahas ancaman peredaran barang ilegal terhadap kelangsungan industri hasil tembakau (IHT) dan pabrik rokok legal di dalam negeri."
+  },
+  "aecf408613df46ee55c7508ab22039834a344f464d11d76f51a7546050890347": {
+    "id": 145,
+    "label": "HILIR",
+    "alasan": "Fokus pada direktori perusahaan manufaktur dan pemetaan persaingan industri Air Minum Dalam Kemasan (AMDK)."
+  },
+  "a2fe49db4ca4184c5434657e71ed059736b23357ec7434edbd64b8232264dfad": {
+    "id": 149,
+    "label": "HILIR",
+    "alasan": "Membahas strategi nasional Bappenas agar industri sawit fokus pada hilirisasi, pengolahan, dan peningkatan nilai tambah."
+  },
+  "238717c9eee71362161c5dc39b649584ba95e9353d837e8b36cc4b5e2e072c8c": {
+    "id": 150,
+    "label": "HILIR",
+    "alasan": "Membahas perkuatan kerja sama internasional antarnegara produsen untuk mengamankan pasar industri minyak sawit."
+  },
+  "19ddb8a82f44b86baa6057ee28ecfff198fb20ec1ecfc91afd9a9bf3bb6d8cd2": {
+    "id": 152,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel ini membahas geopolitik dan kerja sama internasional tingkat menteri terkait organisasi produsen minyak sawit (CPOPC) dan bergabungnya Nigeria, bukan operasional pabrik pengolahan atau hilirisasi industri agro di dalam negeri."
   }
 }
