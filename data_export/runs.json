@@ -1,5 +1,26 @@
 [
   {
+    "id": "run-20261206-035238",
+    "waktu_display": "06 Des, 03.52",
+    "timestamp": "2026-12-06T03:52:38",
+    "durasi": "38m 08s",
+    "hasil_berita": 30,
+    "status": "Berhasil",
+    "target_date": "2026-12-05",
+    "pemicu": "Terjadwal",
+    "rentang_data": "5 Des 2026",
+    "stats": {
+      "final": 30,
+      "perlu_review": 5,
+      "tanpa_spokesperson": 22,
+      "mentah": 4003,
+      "filter_tgl": 1970,
+      "unik": 101,
+      "noise_dibuang_pct": 99
+    },
+    "log_url": "https://github.com/rizkyrachma/scraping-artikel-news/actions/runs/47564095028"
+  },
+  {
     "id": "run-20261205-040743",
     "waktu_display": "05 Des, 04.07",
     "timestamp": "2026-12-05T04:07:43",
@@ -575,26 +596,5 @@
       "noise_dibuang_pct": 99
     },
     "catatan": "Terminal Lokal + GitHub Actions (50 Berita Hilir)"
-  },
-  {
-    "id": "run-20261111-035701",
-    "waktu_display": "11 Nov, 03.57",
-    "timestamp": "2026-11-11T03:57:01",
-    "durasi": "41m 45s",
-    "hasil_berita": 61,
-    "status": "Berhasil",
-    "target_date": "2026-11-10",
-    "pemicu": "Terjadwal",
-    "rentang_data": "10 Nov 2026",
-    "stats": {
-      "final": 61,
-      "perlu_review": 46,
-      "tanpa_spokesperson": 44,
-      "mentah": 4086,
-      "filter_tgl": 2387,
-      "unik": 270,
-      "noise_dibuang_pct": 99
-    },
-    "log_url": "https://github.com/rizkyrachma/scraping-artikel-news/actions/runs/42893084594"
   }
 ]
