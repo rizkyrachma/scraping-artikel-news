@@ -3293,5 +3293,40 @@
     "ts": 1797021730.6758652,
     "reason": "rejected_target",
     "validator_version": "v1"
+  },
+  "https://news.google.com/articles/CBMiQ0FVX3lxTFBjMjcwTHl0SmJQQnF2ZllwWFRIWUs3dWhHMTRHalFnSWZVZlljbm5GU051UXRMUG14SExOcXcyOTl1amc::val_v1": {
+    "ts": 1797106847.679716,
+    "reason": "rejected_target",
+    "validator_version": "v1"
+  },
+  "https://news.google.com/articles/CBMiQ0FVX3lxTE9HSHA3cWJ4b3RKQTl3aXBHcWkxLU9xenVFWVpQZElfaWhSdlhhdEtVbjFsZDA3RkZZMmFwajRNMlRFSkU::val_v1": {
+    "ts": 1797106993.4761732,
+    "reason": "rejected_target",
+    "validator_version": "v1"
+  },
+  "https://news.google.com/articles/CBMiZ0FVX3lxTE13RjBnMS1FeThnWXRQZ3VNS0JIUnlRUlYzR2ZCelpsOTJiQVRxSDFJeEVYcHY0d29aMExxNWNYZndQTm5NOGp0MzgxeTlCLU0tUFJDSkJQbGF2SnFUeWpnanZnQ0t4OFU::val_v1": {
+    "ts": 1797107287.1627002,
+    "reason": "rejected_target",
+    "validator_version": "v1"
+  },
+  "https://news.google.com/articles/CBMiS0FVX3lxTE9VeTQwM3ItTHN5ckNqN2gwaGFYdk1vRjJMbWktaEhYOEo5T3JPZXktemUta2Q1N2NybG1pQ1o4bExDNXFrOHhMRUFRQQ::val_v1": {
+    "ts": 1797107439.2084742,
+    "reason": "rejected_target",
+    "validator_version": "v1"
+  },
+  "https://news.google.com/articles/CBMiwwFBVV95cUxQc25icDYzZVJFbGZILUJwWXZ5bnJzSXVPdXZuckZZcmVzNXR2TTdMellUb3JuQVVXS1FEeHR0YngxbXlqZDZNNURWbll4OUlqdXc2RlFoUXdJNE80WDl3WEZnUUxpSXUwbC1ULWZXX1NrYnkyOHQ3bzFlWmF0T1I5S2tjN3Fac3FmalpVS2pqUVVWNURCTDJxbjFybm94dEJZOUFIOHpCZVNsYXZsZko1cmJ3QkxPWl9KQXdzYWFoM1RwREk::val_v1": {
+    "ts": 1797107635.1719587,
+    "reason": "rejected_target",
+    "validator_version": "v1"
+  },
+  "https://news.google.com/articles/CBMieEFVX3lxTE51dENPaFZuUFdzWV9xMFJVTTNXcDNLcGV2eDNQTWlwaGhlRmtCVllSQ0J2NW13Q1ZMbHVrQlY2aFhtQ3RjT01KTHo1M0FaRzlPRVBxcXZCSG5paHNzRmFta3hSNk9uTUdlZW13X0otYzFsRlNwTmVqUQ::val_v1": {
+    "ts": 1797107853.7316751,
+    "reason": "rejected_target",
+    "validator_version": "v1"
+  },
+  "https://news.google.com/articles/CBMiYEFVX3lxTE5KbnE2VTEyal9pT2Z4ODUtQ0cwdWpwYlM3bHFVekxvUVZ5bmczcVBTM29zclQteEF1b0hrejMwY2VxR1dNNDVtNG9MUzVBTDVwZW5ONHpNVWxsUGs4bU80MA::val_v1": {
+    "ts": 1797107950.755377,
+    "reason": "rejected_target",
+    "validator_version": "v1"
   }
 }

@@ -30698,5 +30698,800 @@
     "id": 104,
     "label": "HILIR",
     "alasan": "Artikel ini membahas langsung dampak pembatasan truk terhadap kegiatan manufaktur dan distribusi logistik industri serta memuat respons resmi dari Menteri Perindustrian."
+  },
+  "b0b691324365ebe773cfa294af6eb83406038cb679c396d4362ec21f43cecf17": {
+    "id": 1,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita membahas sektor otomotif aftermarket yang merupakan ranah industri logam, mesin, dan alat transportasi (bukan industri agro)."
+  },
+  "845e94b23f9375a982b522fad42de19a2008b98e1665a17b8faf9ebf1cd8018b": {
+    "id": 2,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan publikasi skripsi/penelitian akademis mengenai aplikasi pendeteksi kedaluwarsa, bukan berita industri manufaktur pangan."
+  },
+  "737f93f3bbf122e57a04d71908b5eed9b7af95aa60a7ec1e796d063791878a9e": {
+    "id": 3,
+    "label": "HILIR",
+    "alasan": "Kebijakan Kemenperin terkait program restrukturisasi mesin dan peralatan bagi 26 perusahaan industri pengolahan agro."
+  },
+  "8d00e5c8def72776e939817e4f807195bd2711cb2bb3e525af2c454d93435491": {
+    "id": 4,
+    "label": "HILIR",
+    "alasan": "Pemberitaan mengenai program Kemenperin dalam memfasilitasi modernisasi mesin pabrik industri agro nasional."
+  },
+  "5d45c63e8db2067deb341bcbd2c41d499592fb80d82070f46dd854d2c0346f84": {
+    "id": 5,
+    "label": "HILIR",
+    "alasan": "Fasilitasi bantuan restrukturisasi mesin industri pengolahan agro oleh Kemenperin untuk meningkatkan produktivitas pabrik."
+  },
+  "457766b4bb38e0dd623c27e2abdbf5c30447297a5399de4e5f6caccf18f395b6": {
+    "id": 6,
+    "label": "HILIR",
+    "alasan": "Penyaluran bantuan restrukturisasi mesin Kemenperin kepada 26 perusahaan industri agro."
+  },
+  "b3a979daf371db7bb6fc512fee8a273628d6fbcec1812139a40805b5dd6cb119": {
+    "id": 7,
+    "label": "HILIR",
+    "alasan": "Kebijakan Kemenperin memberikan fasilitas restrukturisasi mesin bagi perusahaan di sektor industri agro."
+  },
+  "a4c271ef3d44e331b80103c29ece15ab23642ad1d14803b201a144c25ec5ae3e": {
+    "id": 8,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berfokus pada sektor hulu perkebunan terkait pembukaan lahan kebun kelapa sawit oleh koperasi."
+  },
+  "e0631d4131d03366b4411bc30ea763d7fe9d83900cc1bde6e4097b320ff69f9d": {
+    "id": 9,
+    "label": "BUKAN_HILIR",
+    "alasan": "Kegiatan riset perkebunan sawit bersama asosiasi perusahaan perkebunan hulu (GPPI), bukan industri pengolahan."
+  },
+  "f5e291c61ac26c5b529aabec05d8eb5aee1b2f5a2c722d0f7a8030ea3b5ff289": {
+    "id": 10,
+    "label": "BUKAN_HILIR",
+    "alasan": "Membahas ranah hulu agronomi mengenai teknik pengendalian hama tanaman kelapa sawit di kebun."
+  },
+  "7d6344815921f0b4816af5cf339f587af91724508f3b4b5b384d90950fd6ff7e": {
+    "id": 11,
+    "label": "BUKAN_HILIR",
+    "alasan": "Tindakan pemeriksaan teknis karantina pertanian terhadap komoditas bahan mentah inti kelapa sawit."
+  },
+  "4623e7bb24ef612204847d592e5064ff73c9bc24ef6f904af58d1a026cb62b01": {
+    "id": 14,
+    "label": "HILIR",
+    "alasan": "Membahas ketersediaan bahan baku singkong dan kebijakan impor yang berdampak langsung pada industri tapioka nasional."
+  },
+  "f55261adba1e0c49a2cffed2ab51b5f5efd4ec95b07685bb93f7cd32e68c4bae": {
+    "id": 15,
+    "label": "HILIR",
+    "alasan": "Kunjungan kerja tim Kemenperin untuk peninjauan kawasan industri dan pengembangan ekosistem industri pengolahan sagu."
+  },
+  "e7c942fc4f38965051998c928df84e1fc29b4f094881d40fcffa76d6d1abc5c6": {
+    "id": 16,
+    "label": "BUKAN_HILIR",
+    "alasan": "Kegiatan pengabdian masyarakat/KKN mahasiswa di desa nelayan, bukan aktivitas industri manufaktur skala menengah-besar."
+  },
+  "497be86bee450d79a48784b0099df9236315d212c9a0bd8b378df0804009c00c": {
+    "id": 17,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berfokus pada isu perpajakan industri perbukuan dan royalti penulis dalam revisi UU Sistem Perbukuan."
+  },
+  "2d1da1a5ff23bc6c68de12e10b00decebdd7c49ed9eb7b65961c439bd3602145": {
+    "id": 18,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita mengenai pengelolaan limbah daur ulang kain dan kertas secara umum oleh pihak swasta/komunitas tanpa kaitan langsung dengan industri manufaktur besar sektor agro."
+  },
+  "9ec986432448177f5d8cdd6591463796b0aa6ee60d1f6d122daa5fe0238e371d": {
+    "id": 19,
+    "label": "HILIR",
+    "alasan": "Membahas dugaan manipulasi laporan ekspor oleh perusahaan pulp atau bubur kertas yang berkaitan langsung dengan industri pengolahan besar."
+  },
+  "ca2baf8bc8c0910baa9c5980fa1945bbabe96b017575620292c93393aeb65566": {
+    "id": 20,
+    "label": "HILIR",
+    "alasan": "Memuat usulan resmi Menteri Perindustrian terkait kelancaran distribusi bahan baku dan logistik industri manufaktur."
+  },
+  "9be870afe9d8f50ec0eeeed228fc55b7b93b6741d03f0529a0fad50f9709b141": {
+    "id": 22,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita pemeringkatan kredit korporasi (Pefindo untuk emiten pulp INKP) yang merupakan aksi finansial murni."
+  },
+  "92b9f659f1ac162798c651e9dab3e8ce658d7f247303653a68390075eb0a73ec": {
+    "id": 23,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita kinerja keuangan kuartalan dan laporan laba-rugi emiten (Toba Pulp Lestari) yang merupakan aksi korporasi murni."
+  },
+  "d5742bf745b11074a8234fa89dab3caa26602cb74c19beb0e3dafa90d9a54c95": {
+    "id": 24,
+    "label": "HILIR",
+    "alasan": "Pernyataan resmi asosiasi industri furnitur (HIMKI) mengenai peningkatan produktivitas sektor industri pengolahan."
+  },
+  "976dff310406681085a128c42a880931d1fcc58c2587ccced465499fa45f67a8": {
+    "id": 26,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita hulu perkebunan terkait penyaluran bibit dan peremajaan kebun karet di tingkat petani oleh Dinas Pertanian."
+  },
+  "68e16e0325b1ce07ddb4f7c0e69b8fdb2beb414aa7008babff0d5c513b22eaa0": {
+    "id": 27,
+    "label": "HILIR",
+    "alasan": "Program resmi Kemenperin (Direktorat Jenderal Industri Agro) dalam menyalurkan restrukturisasi mesin dan modernisasi industri agro."
+  },
+  "9b187bc40fa3356e8a327274ddee6933361d9e5ff1a78a0303e25fa93522e5b3": {
+    "id": 28,
+    "label": "HILIR",
+    "alasan": "Fokus pada industri pengolahan kakao dan hilirisasi produk bernilai tambah di pabrik (Cargill Gresik) untuk pasar ekspor."
+  },
+  "c1cc853a3651682a2efcf36c5a3ded1b0042908468f91e89d3de357f1b965759": {
+    "id": 29,
+    "label": "HILIR",
+    "alasan": "Seremoni ekspor produk kakao olahan dari pabrik pengolahan, mencerminkan aktivitas hilirisasi industri agro."
+  },
+  "853fe7b56c233989dcc8182133d87c391e7472182c7061af7789f481749baf14": {
+    "id": 30,
+    "label": "BUKAN_HILIR",
+    "alasan": "Membahas peluang pengembangan komoditas hulu perkebunan kakao dan tantangan petani di tingkat daerah (Dinas Perkebunan)."
+  },
+  "d8e9c7bcaafe1f70ead6f491485923f2523a60cc69e89e23ace6745b9f37bd7f": {
+    "id": 31,
+    "label": "HILIR",
+    "alasan": "Aktivitas ekspor produk kakao olahan dari fasilitas pabrik pengolahan multinasional ke pasar global."
+  },
+  "06050e79f45d003033a026b8dab5dc8a177c98dff6881e238743c0f6e176d0da": {
+    "id": 32,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita penarikan produk (recall) susu formula di luar negeri akibat kontaminasi yang bersifat insidentil/keamanan produk konsumen."
+  },
+  "4be8c648c661f7041631bcb87427b99ebe56195dc8d407de86ff949c17a9bf18": {
+    "id": 33,
+    "label": "BUKAN_HILIR",
+    "alasan": "Program hulu peternakan dan penyerapan susu segar oleh Kementerian Pertanian (Kementan)."
+  },
+  "15321bdfb96c0cd20db36b210fd2ce481621a4d60b66a93232540f8ec508aa90": {
+    "id": 34,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita terkait produktivitas hulu peternakan sapi perah dan uji zuriat di tingkat daerah oleh Pemprov Lampung."
+  },
+  "4270768cd6dc878b05e1b6add03ed19f396fb5dcf38ae9375c6aa78d757ab784": {
+    "id": 35,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita berfokus pada rantai pasok hulu tingkat petani kopi dan kafe, bukan manufaktur industri pengolahan besar."
+  },
+  "89a5d989e30ea426ca1993bc386800d355d56ef107148b5f04beb4ca856c158a": {
+    "id": 36,
+    "label": "HILIR",
+    "alasan": "Membahas perjanjian perdagangan internasional (I-EU CEPA) yang berdampak langsung pada ekspor produk olahan agro dan kapasitas produksi industri."
+  },
+  "0b7f471de85bfcfec5feb170cec297250bbb8ccb0315812a228336ca2ac388f4": {
+    "id": 37,
+    "label": "HILIR",
+    "alasan": "Memuat data harga tender CPO domestik dan internasional yang menjadi indikator ekonomi utama industri hilir sawit."
+  },
+  "f92e920d7c9ffb57b1aefe4c22aee881a90dd405be5e437779a14d178f3c8736": {
+    "id": 38,
+    "label": "HILIR",
+    "alasan": "Memuat perkembangan harga tender CPO KPBN Inacom yang menjadi acuan bahan baku industri pengolahan minyak sawit."
+  },
+  "9782c26b8891c67a0174ac9a52ece226f38c9896c3cd517deae9fbbd812779cb": {
+    "id": 39,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan kompetisi inovasi mahasiswa (lomba karya tulis), bukan aktivitas atau kebijakan industri manufaktur nyata."
+  },
+  "35b9574916b7ad57e2c25a6291dc6077c9a78e35d9c1e324e84fd19e6937f9ba": {
+    "id": 40,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan berita prestasi mahasiswa dalam kompetisi inovasi wadah ramah lingkungan, bukan skala industri komersial."
+  },
+  "7be3deff5bb97e3a3ce2f9f24f7651d5ad92debbed4a665d8657f4e00772b0a1": {
+    "id": 41,
+    "label": "HILIR",
+    "alasan": "Membahas target ekspor produk turunan kelapa sawit ke Uni Eropa berdasarkan pemaparan pejabat Kementerian Perdagangan."
+  },
+  "10f29e9235332764ffd0498d0f0c8785678c13269be542c88e88fecb57b715fa": {
+    "id": 42,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan berita kompetisi esai mahasiswa mengenai filter air gambut, bukan aktivitas sektor industri agro."
+  },
+  "5a19b492c7d69b184127c49dfe7a2ea2317a94b8e0db42a68393b57ac23665e7": {
+    "id": 43,
+    "label": "HILIR",
+    "alasan": "Membahas posisi strategis kelapa sawit dan industri pengolahannya dalam perekonomian nasional dan global oleh CPOPC."
+  },
+  "bb385fcb6a775dc42566b49ffb6891f3fbf9e8ebaf14ed0034fb3949ad0ed3b9": {
+    "id": 44,
+    "label": "HILIR",
+    "alasan": "Asosiasi industri besar (GAPKI) memberikan pandangan resmi terkait RUU Komoditas Strategis dan hilirisasi industri."
+  },
+  "eeef4ec4309f11a5745ff51658dc90442494c2e70e9292cc968eb7e3303cbaac": {
+    "id": 45,
+    "label": "HILIR",
+    "alasan": "Membahas peluang industri farmasi dalam negeri memanfaatkan bahan baku turunan sawit dan limbah ikan terkait kewajiban halal."
+  },
+  "245097d15a64a02aaaf3f373dba3b407c19b34cefd53645c105351bab3ac06af": {
+    "id": 46,
+    "label": "HILIR",
+    "alasan": "Secara langsung berkaitan dengan program resmi Kemenperin berupa restrukturisasi mesin untuk sektor industri agro."
+  },
+  "faeaabac32fbb0800eb3886bf325e761f7f7d34ee938bef2f979699d94bc4d1f": {
+    "id": 47,
+    "label": "HILIR",
+    "alasan": "Membahas pembangunan pabrik baru NPK oleh BUMN pupuk untuk memperkuat kapasitas produksi industri nasional."
+  },
+  "1885dba8e40861d818f2493110736b3d51137b4ab69a9b1c42e547abf065b7e8": {
+    "id": 48,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berfokus pada kurikulum pendidikan tinggi perkebunan dan agronomi hulu, bukan industri pengolahan hilir."
+  },
+  "5d3deb30d025f68c2a74dd414bfba7cc9fa0f5fd261c64ad36b4955d0c0081e1": {
+    "id": 49,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berfokus pada rencana pengembangan tingkat kabupaten dan kendala bahan baku petani singkong di tingkat lokal."
+  },
+  "49b1f7c494260b4a031aa869108a3082fb75430392eaaef0ee580efaf688fcd1": {
+    "id": 50,
+    "label": "HILIR",
+    "alasan": "Berita membahas pembukaan peluang investasi pembangunan pabrik pengolahan tapioka."
+  },
+  "2716d1e6f21569919f36333fcc3c6fd217cf9740e1da3ff32399f62d9dbca26b": {
+    "id": 51,
+    "label": "BUKAN_HILIR",
+    "alasan": "Fokus pada industri tapioka tradisional skala mikro/kecil yang mengalami kemerosotan jumlah perajin."
+  },
+  "fcf606e1e2df997896ccf244e086df1a2415260a3880e762e857c8e6058218ae": {
+    "id": 52,
+    "label": "BUKAN_HILIR",
+    "alasan": "Lebih condong membahas potensi hulu komoditas rumput laut dan aktivitas nelayan/penjemuran."
+  },
+  "1be6779aa331a0f2ec4eec1e6ca1dfcd1f4296f29d77e5970b54afdca3e15715": {
+    "id": 53,
+    "label": "HILIR",
+    "alasan": "Memuat pandangan resmi Ketua Umum HIMKI terkait daya saing industri mebel dan kerajinan."
+  },
+  "9a3801c77bb496bdd11ad00d0361db470046ce63189b4152b1ab2769675db464": {
+    "id": 54,
+    "label": "HILIR",
+    "alasan": "Membahas pengawasan aktivitas produksi dan kepatuhan hukum pada pabrik rokok di Madura."
+  },
+  "d158565049b8aceae1770527f1b3b3fb4b30a298cabc994f268469b0068fdfb4": {
+    "id": 55,
+    "label": "HILIR",
+    "alasan": "Memuat program resmi Kemenperin terkait fasilitasi modernisasi mesin bagi perusahaan industri agro."
+  },
+  "3043ba36ac51c82892e93ddaa8c20ce62029c1707f951ba41e95a909fd129cf0": {
+    "id": 56,
+    "label": "HILIR",
+    "alasan": "Berita resmi Kemenperin mengenai penyaluran dana restrukturisasi mesin untuk perusahaan industri agro."
+  },
+  "465a85bd965ad73eaf0b8c69d7ce8f392a00eccd6c18361227df48f5bb6ed2b8": {
+    "id": 57,
+    "label": "BUKAN_HILIR",
+    "alasan": "Lebih bersifat liputan pameran/festival kopi dan transaksi konsumen, bukan kebijakan atau manufaktur agro utama."
+  },
+  "dda0f25c5da9d8a56d4ee951b4e1c9fb3feeaff382de845fb8b11974a06ef0cd": {
+    "id": 58,
+    "label": "BUKAN_HILIR",
+    "alasan": "Membahas alokasi fiskal Dana Bagi Hasil (DBH) pemerintah daerah, bukan operasional pabrik atau hilirisasi sawit."
+  },
+  "d1bf0aec072641d1c300f619a439beb89c91b085d407a88dc5ec1cfac5509a1c": {
+    "id": 3,
+    "label": "HILIR",
+    "alasan": "Artikel membahas program restrukturisasi mesin dan peralatan resmi dari Kemenperin untuk perusahaan sektor industri agro."
+  },
+  "d27998e642fa5d149706d5a88fbb6ccb656536e6528e76a56c1861d21083cbc9": {
+    "id": 4,
+    "label": "HILIR",
+    "alasan": "Memuat kebijakan resmi Kemenperin terkait bantuan reimbursement mesin bagi 26 perusahaan industri agro."
+  },
+  "b34119f4680dece5a3f716a2ef4961d228f2e2a207fbf1432954deac2e9637b2": {
+    "id": 5,
+    "label": "HILIR",
+    "alasan": "Fokus pada program restrukturisasi mesin Kemenperin untuk meningkatkan produktivitas sektor industri agro nasional."
+  },
+  "8bb5bfe1c9bc9f6ce68adc24ecbdcbf80c6a9d9a81900c9f708628722e15aa86": {
+    "id": 6,
+    "label": "HILIR",
+    "alasan": "Secara jelas membahas penyaluran bantuan restrukturisasi mesin oleh Kemenperin kepada 26 perusahaan agro di 2026."
+  },
+  "1945444655f7322a189b9e733b2a6390c17845771d8be31c6b942dcae94aed08": {
+    "id": 7,
+    "label": "HILIR",
+    "alasan": "Berisi laporan fasilitasi modernisasi peralatan produksi dan restrukturisasi mesin untuk perusahaan industri agro oleh Kemenperin."
+  },
+  "410b3e44f5e8c38ffc89145ce58c7da2cdf5394e218a38c32b0510678a987944": {
+    "id": 14,
+    "label": "HILIR",
+    "alasan": "Meskipun menyinggung petani, artikel ini berfokus utama pada masalah pasokan bahan baku industri tapioka dan penutupan keran impor."
+  },
+  "f38acbd411412fd808513c468c564126773c860b6955eafdbc416a6792596471": {
+    "id": 15,
+    "label": "HILIR",
+    "alasan": "Melibatkan peninjauan lapangan oleh tim Kemenperin terkait kawasan industri dan ekosistem pengolahan sagu di daerah."
+  },
+  "4670354007e4898a51db8ba02ee217efa82ff983e2e3288c673076798b25ac0f": {
+    "id": 19,
+    "label": "HILIR",
+    "alasan": "Membahas dugaan manipulasi data ekspor perdagangan oleh perusahaan industri pulp atau bubur kertas nasional."
+  },
+  "4428a0ba321abef4dee5bbee9a7a1ac5e226ddd4dcccec9166f444e5b5cd3b10": {
+    "id": 20,
+    "label": "HILIR",
+    "alasan": "Memuat usulan resmi Menteri Perindustrian terkait kelancaran distribusi logistik dan bahan baku industri manufaktur."
+  },
+  "22d9c04d98e2483f66fcacf12cade459dbc64a40604eae41f6523ae79aa77f73": {
+    "id": 24,
+    "label": "HILIR",
+    "alasan": "Memuat pernyataan asosiasi industri (HIMKI) mengenai strategi peningkatan produktivitas dan daya saing industri."
+  },
+  "fde6e6fa1dd927e1445395ce376fae1b7ddefbb23c592c2617cd639ba9d952c5": {
+    "id": 27,
+    "label": "HILIR",
+    "alasan": "Membahas program restrukturisasi mesin dan modernisasi peralatan produksi untuk perusahaan industri agro oleh Kemenperin."
+  },
+  "3cc1002b6856ea27497a51cc1319328cd5d31554cfae20bdf5327015e5511902": {
+    "id": 28,
+    "label": "HILIR",
+    "alasan": "Secara spesifik membahas kegiatan pabrik pengolahan kakao (Cargill di Gresik) yang mengekspor produk olahan bernilai tambah."
+  },
+  "f31f2348786b0e3005b2ca524971d4335c8c0cf0b8703d0f3edddf4dfe1ae98b": {
+    "id": 29,
+    "label": "HILIR",
+    "alasan": "Fokus pada pelepasan ekspor produk kakao olahan dari fasilitas pabrik Cargill sebagai bagian dari hilirisasi industri."
+  },
+  "3cf550799982d336f1a050073f5810ec34a989e844d9fb1f4bcee563c574ecbe": {
+    "id": 31,
+    "label": "HILIR",
+    "alasan": "Melaporkan aktivitas ekspor produk kakao olahan (bubuk, lemak, pasta) dari pabrik pengolahan Cargill di Gresik ke pasar global."
+  },
+  "7f01124c1ec4bed98b48fbc1064e195fc42dd6d3e08c048781891a787471fa31": {
+    "id": 36,
+    "label": "HILIR",
+    "alasan": "Membahas ratifikasi perjanjian dagang I-EU CEPA yang memberikan fasilitas tarif nol persen bagi ekspor produk olahan Indonesia."
+  },
+  "00121a97c841851d4bba12de1a63324cde1349b8509e3477872e47266226b41a": {
+    "id": 37,
+    "label": "HILIR",
+    "alasan": "Membahas harga tender komoditas CPO secara nasional dan internasional yang berdampak langsung pada operasional industri pengolahan hilir."
+  },
+  "3cf543053eed314f7bfa8888c91b16c9c1e4e72479484d6b194759a3e7ae1114": {
+    "id": 38,
+    "label": "HILIR",
+    "alasan": "Memuat perkembangan harga CPO di bursa tender KPBN Inacom yang menjadi acuan penting bagi pabrik pengolahan kelapa sawit."
+  },
+  "402f8d103aa3e5e503631a7241ea2fde71f865b045e88c25aa90f0a30d941358": {
+    "id": 41,
+    "label": "HILIR",
+    "alasan": "Membahas target tarif ekspor produk turunan kelapa sawit ke Uni Eropa yang melibatkan pejabat Kementerian Perdagangan dan asosiasi."
+  },
+  "0670846621ddcdd15a2c609c1821194a0474909b73aafcf09a15f24600a8aad6": {
+    "id": 43,
+    "label": "HILIR",
+    "alasan": "Memuat posisi strategis kelapa sawit Indonesia dalam rantai pasok global dan ekspor produk olahan oleh CPOPC."
+  },
+  "d1bec238087a9a106677ca2df42a4110defdaa6b8fca7dc6684fa041e011332c": {
+    "id": 44,
+    "label": "HILIR",
+    "alasan": "Membahas pandangan resmi GAPKI selaku asosiasi industri dalam RUU Komoditas Strategis terkait hilirisasi dan investasi pabrik."
+  },
+  "b2897dbac66ccbaa420e4ee85185e3976e462d99af5ab253126c5acf6244972b": {
+    "id": 45,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel ini merupakan seminar akademik kampus (UM Bandung) tentang bahan baku obat halal tanpa respons langsung dari industri manufaktur."
+  },
+  "b448dd209a0f7d6dcfa1c0003fb937d1badc1f743015c50879b4dab8b259feee": {
+    "id": 46,
+    "label": "HILIR",
+    "alasan": "Secara langsung membahas program restrukturisasi mesin industri agro oleh Kemenperin untuk perusahaan manufaktur penerima fasilitas."
+  },
+  "4e3c546a868b69f305003a2816950f82d08bed1f8419e80cf097fc7f3ef9953c": {
+    "id": 47,
+    "label": "HILIR",
+    "alasan": "Membahas pembangunan pabrik NPK baru oleh anak usaha Pupuk Indonesia yang merupakan investasi langsung sektor industri agro."
+  },
+  "60adffbbcf82b133f1c0a58f42a03c87286c95a351da4a92a6c34e5226092188": {
+    "id": 50,
+    "label": "HILIR",
+    "alasan": "Rubrik RAGU: memuat dampak langsung ke industri/pabrik dalam negeri"
+  },
+  "595e9fed5e4b5982666b4d90e62eaa6ed3c1f87b58eb582b70a8e2fc9b41a579": {
+    "id": 53,
+    "label": "HILIR",
+    "alasan": "Memuat pandangan Ketua Umum HIMKI Abdul Sobur mengenai daya saing industri mebel dan kerajinan nasional."
+  },
+  "e9df1ae0fee4dd8535af59aa407be6db2085cb0ea6a88b5d6c221071da9353e1": {
+    "id": 54,
+    "label": "HILIR",
+    "alasan": "Membahas pengawasan aktivitas produksi dan kepatuhan hukum pada 19 pabrik rokok di Madura oleh aliansi pemuda dan bea cukai."
+  },
+  "c7e1d930b75649d1ccba89cf8a48efbe66dd11e89b99afc336d2f4cb3bc649f9": {
+    "id": 55,
+    "label": "HILIR",
+    "alasan": "Secara eksplisit membahas fasilitasi modernisasi mesin oleh Kemenperin bagi 26 perusahaan industri agro untuk memperkuat produktivitas."
+  },
+  "3c178384a91d1a45cd454ec6ee1ecc6517345f28a5beb101b751dcd679ea2152": {
+    "id": 56,
+    "label": "HILIR",
+    "alasan": "Melaporkan penyaluran dana program restrukturisasi mesin oleh Kemenperin kepada 26 perusahaan industri agro manufaktur."
+  },
+  "3814123b1e6b1f1bc43bb7d5d7bd03272f32f3a2fd1f78fc79a660e37883d5b6": {
+    "id": 3,
+    "label": "HILIR",
+    "alasan": "Artikel membahas program restrukturisasi mesin dan peralatan langsung untuk 26 perusahaan industri agro oleh Kemenperin."
+  },
+  "725964db891516db63855b344eae0c2c36e87e130c27ccd5a6217e36c510d60d": {
+    "id": 4,
+    "label": "HILIR",
+    "alasan": "Artikel memuat fasilitas restrukturisasi mesin bagi perusahaan industri agro untuk meningkatkan daya saing manufaktur."
+  },
+  "bce0c471fbc401ae7667f1d3b43670c690e01f7b3980d509d5174f614b70061f": {
+    "id": 5,
+    "label": "HILIR",
+    "alasan": "Artikel secara spesifik membahas program modernisasi teknologi dan restrukturisasi mesin untuk sektor industri agro."
+  },
+  "ca4430ed30d0e2b5c80b063a993e49b623ae46ea007ec55e11780d47318e77e1": {
+    "id": 6,
+    "label": "HILIR",
+    "alasan": "Artikel mendokumentasikan penyaluran bantuan restrukturisasi mesin Kemenperin untuk perusahaan industri agro."
+  },
+  "f276f243fa07752b59b03ade916a8968842680c2e1048321077653ecc9a2c919": {
+    "id": 7,
+    "label": "HILIR",
+    "alasan": "Artikel melaporkan dukungan Kemenperin berupa restrukturisasi mesin dan peralatan bagi sektor industri agro."
+  },
+  "ddee90eec4fe982a1f88516d41986549bd1c07e291c47a9f89d6eee95cbb53bf": {
+    "id": 14,
+    "label": "HILIR",
+    "alasan": "Artikel membahas tata niaga singkong dan tapioka yang berdampak langsung pada pasokan bahan baku industri pengolahan."
+  },
+  "ea74288338338ad7ae1d1c77da0ccc81ae6b343308703025a541386f05848533": {
+    "id": 15,
+    "label": "HILIR",
+    "alasan": "Artikel memuat kunjungan Kemenperin untuk peninjauan kawasan industri dan ekosistem pengolahan sagu di Maluku."
+  },
+  "bafd890d38db92628e78dba8032bc9d4e6d5640dfe318cb55fc887e34c6075ef": {
+    "id": 19,
+    "label": "HILIR",
+    "alasan": "Artikel menyoroti dugaan manipulasi laporan perdagangan ekspor oleh perusahaan industri pulp atau bubur kertas."
+  },
+  "459425560d552bf8654bea6f5f548557f777055519b793df728ef0f49d80ab55": {
+    "id": 20,
+    "label": "HILIR",
+    "alasan": "Artikel memuat usulan Menperin terkait fleksibilitas truk logistik demi kelancaran distribusi bahan baku industri."
+  },
+  "3f3dba7bf6c2de5bde5ab106ffe603d812c35721777f2111e86da289c2fb2717": {
+    "id": 24,
+    "label": "HILIR",
+    "alasan": "Artikel memuat pernyataan asosiasi industri HIMKI mengenai peningkatan produktivitas sektor manufaktur kerajinan."
+  },
+  "fce38977ac4ead5f74d612ac1458e2e6b49abfe0761ba4efd59fd7baa7d38464": {
+    "id": 27,
+    "label": "HILIR",
+    "alasan": "Artikel mengulas program restrukturisasi mesin Kemenperin untuk modernisasi peralatan produksi perusahaan industri agro."
+  },
+  "bec8f3de1f5a970065a4396694d58d24519d53d6f25dad867cbeedb65452d595": {
+    "id": 28,
+    "label": "HILIR",
+    "alasan": "Artikel membahas aktivitas pabrik pengolahan kakao Cargill di Gresik yang melakukan ekspor produk olahan bernilai tambah."
+  },
+  "1842a27b98c9690d2075901bdac184aa1ec01e74c603fc19d8c53a7102f862ba": {
+    "id": 29,
+    "label": "HILIR",
+    "alasan": "Artikel menyoroti seremoni ekspor produk kakao olahan dari fasilitas pabrik Cargill di Gresik sebagai wujud hilirisasi."
+  },
+  "39639b1f35bb14f31d31c81db0d47c4fbdfb2bb6b5b720023e7a7b9921aee865": {
+    "id": 31,
+    "label": "HILIR",
+    "alasan": "Artikel melaporkan ekspor produk kakao olahan dari pabrik pengolahan Cargill di Gresik ke berbagai pasar global."
+  },
+  "c992081d40d499ee174e7c293335d6ccc27e20f59149bd44eabd38a2fa44f138": {
+    "id": 36,
+    "label": "HILIR",
+    "alasan": "Artikel membahas ratifikasi I-EU CEPA yang memberikan pembebasan tarif bea masuk bagi produk olahan ekspor Indonesia ke Uni Eropa."
+  },
+  "6eb786bcea1caddae41f90d75f8898df9e8e11b4d0e6d5234634bda95872f5f8": {
+    "id": 37,
+    "label": "HILIR",
+    "alasan": "Artikel membahas harga komoditas CPO di pasar domestik dan internasional yang berdampak langsung pada biaya bahan baku industri pengolahan hilir."
+  },
+  "51aa527569641ebaacb680431c5a817d1c43da1615f6de8a431494e35109d966": {
+    "id": 38,
+    "label": "HILIR",
+    "alasan": "Artikel memuat data harga tender CPO domestik dan internasional yang menjadi acuan penting bagi operasional industri pengolahan kelapa sawit."
+  },
+  "b96a9407847bea54e6da75a2f0aa90f00d9d46c4a802389e2d8564f8754de1de": {
+    "id": 41,
+    "label": "HILIR",
+    "alasan": "Artikel membahas ekspor produk turunan kelapa sawit olahan ke Uni Eropa serta kebijakan tarif perdagangan internasional."
+  },
+  "68e0164774f64beee1c679e0d2e6a2cfab3fe9599782dba709c230ef20f7b6a5": {
+    "id": 43,
+    "label": "HILIR",
+    "alasan": "Artikel memuat kontribusi strategis kelapa sawit dalam hilirisasi dan perekonomian global oleh CPOPC."
+  },
+  "f27900e8606d4a4f30fee53468fcbaf2f1e64f22bb83319d96f35818a9dcd99c": {
+    "id": 44,
+    "label": "HILIR",
+    "alasan": "Artikel melibatkan asosiasi industri GAPKI yang secara resmi mendukung hilirisasi dan RUU terkait sektor komoditas strategis."
+  },
+  "7a8a7da49620e1d51dc9056f15f97f256a3a6049da0aa93b4c8181af70e057bb": {
+    "id": 46,
+    "label": "HILIR",
+    "alasan": "Artikel secara langsung membahas program resmi Kemenperin terkait restrukturisasi mesin dan peralatan untuk perusahaan industri agro."
+  },
+  "dc68e3b98e40a814327cf44d16e0cbef6eeb0008f0872bf995b7930deda41ea2": {
+    "id": 47,
+    "label": "HILIR",
+    "alasan": "Artikel membahas investasi pembangunan pabrik pengolahan pupuk NPK skala besar oleh BUMN untuk mendukung sektor manufaktur agro."
+  },
+  "70703a4870db1081bf1a0c158b4f02735e6c0db3efcf0d8c18609d5661d523d3": {
+    "id": 50,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel ini hanya membahas wacana dan peluang investasi pembukaan pabrik tapioka di tingkat kabupaten yang belum berjalan, bukan aktivitas pabrik hilir yang sudah beroperasi."
+  },
+  "0e52e49b66d703fe18a643b25456df5520e34a55f8778bc924bf80a3354f383e": {
+    "id": 53,
+    "label": "HILIR",
+    "alasan": "Artikel ditulis oleh Ketua Umum HIMKI yang membahas secara langsung daya saing sektor industri mebel dan kerajinan dalam negeri."
+  },
+  "792ae2370bc4e0abf26126faab61b2f4e1e05b47827d9ca714a5e215df11ad15": {
+    "id": 54,
+    "label": "HILIR",
+    "alasan": "Artikel menyoroti operasional dan pengawasan terhadap 19 pabrik rokok di Madura yang merupakan bagian dari industri hasil tembakau."
+  },
+  "0ada0404c3c843abb07370444fe57f9dc1a30c3668463fe93922ff0b0371f2e1": {
+    "id": 55,
+    "label": "HILIR",
+    "alasan": "Artikel membahas program Kemenperin dalam memfasilitasi modernisasi mesin bagi 26 perusahaan industri agro."
+  },
+  "3ce4108666955ce6295c3010fb12271219ad48c99b0dd0e3bc62e4d6b63fb5a6": {
+    "id": 56,
+    "label": "HILIR",
+    "alasan": "Artikel memuat program penyaluran dana restrukturisasi mesin oleh Kemenperin untuk meningkatkan kapasitas produksi 26 perusahaan industri."
+  },
+  "e36db2a1d5339be1863d96128f7a3fad1a04a342a6ce35049a6d4f90f600d995": {
+    "id": 3,
+    "label": "HILIR",
+    "alasan": "Artikel membahas program restrukturisasi mesin oleh Kemenperin untuk 26 perusahaan sektor industri agro."
+  },
+  "d3a2544f65529703287290d1e6f1a79f56156450828d4b68447d76da11cc81a6": {
+    "id": 4,
+    "label": "HILIR",
+    "alasan": "Fokus berita adalah fasilitasi restrukturisasi mesin dan peralatan bagi perusahaan industri agro oleh Kemenperin."
+  },
+  "b933e70e53b5a8142796166f40b732c0dbfd54988ad87ae65b7a0b9ca716a34d": {
+    "id": 5,
+    "label": "HILIR",
+    "alasan": "Artikel membahas program restrukturisasi mesin Kemenperin untuk modernisasi teknologi perusahaan industri agro."
+  },
+  "5de7992d5dd94c35e540bf6ae41e15ce772563a1880b9d058f6cae6e48c338ba": {
+    "id": 6,
+    "label": "HILIR",
+    "alasan": "Memuat informasi penyaluran bantuan restrukturisasi mesin Kemenperin untuk 26 perusahaan agro."
+  },
+  "869b616cfc2fc6d720adc3d4b749cda0c56824de50ca08ef57c7434f1e309441": {
+    "id": 7,
+    "label": "HILIR",
+    "alasan": "Berisi tentang fasilitasi restrukturisasi mesin oleh Kemenperin guna meningkatkan daya saing industri agro."
+  },
+  "447811aa747a85c4de2b1a9947f56dc67e6cb7f72064f5ee09ec1bdf5c3ef424": {
+    "id": 14,
+    "label": "HILIR",
+    "alasan": "Meskipun menyinggung petani singkong, fokus utama berita adalah polemik industri tapioka, harga, dan tata niaga hilir."
+  },
+  "064d9c9db17db2dfc867ad3715ee76936afc2e440d5b43703f93badc2906013f": {
+    "id": 15,
+    "label": "HILIR",
+    "alasan": "Kunjungan kerja Kemenperin meninjau kawasan industri dan ekosistem pengolahan sagu di Maluku."
+  },
+  "4700588e13d7bcac94d2361abd325824fee290ba0e37d93f48750b46717aa140": {
+    "id": 19,
+    "label": "HILIR",
+    "alasan": "Membahas dugaan manipulasi laporan perdagangan oleh industri pulp atau bubur kertas nasional."
+  },
+  "248db3e89c26eff010752134893dce4656f878754c05dff1b273a6431aadaf5b": {
+    "id": 20,
+    "label": "HILIR",
+    "alasan": "Menampilkan kebijakan Menperin terkait usulan fleksibilitas pembatasan truk logistik demi kelancaran bahan baku industri."
+  },
+  "928b7aaf2c698c4f150f778084dfce939c4fe82517bc698ad15157b83b4ec091": {
+    "id": 24,
+    "label": "HILIR",
+    "alasan": "Pernyataan asosiasi HIMKI mengenai peningkatan produktivitas dan daya saing industri pengolahan rotan/furnitur."
+  },
+  "4274dfe330e0f39f71c487375fe1001bbec455a82e122e73b708b0974fe417cf": {
+    "id": 27,
+    "label": "HILIR",
+    "alasan": "Berita mengenai penyaluran dana restrukturisasi mesin oleh Kemenperin untuk modernisasi 26 perusahaan industri agro."
+  },
+  "fbfe7c8ef19e1b212632f32299858062d784609fea7f2ac77cad8c403f001261": {
+    "id": 28,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kegiatan pabrik pengolahan kakao Cargill di Gresik yang mengekspor produk olahan bernilai tambah."
+  },
+  "7be7514f1045fceb522e84f9b380cd52fe3e60ddd4853b3d21903d1567f2223e": {
+    "id": 29,
+    "label": "HILIR",
+    "alasan": "Seremoni ekspor produk kakao olahan dari fasilitas pabrik Cargill di Gresik sebagai wujud hilirisasi."
+  },
+  "1c49b545d1d22bc839dfaf12467f17bd7f07813e0d28bc7c41753403b6cf51a1": {
+    "id": 31,
+    "label": "HILIR",
+    "alasan": "Aktivitas ekspor produk kakao olahan (bubuk, lemak, pasta) dari pabrik Cargill Gresik ke pasar global."
+  },
+  "9faeb82085ae028dfd22a68d3bf81ae9950b1bedbf90cc8d5da4fbb926d7635a": {
+    "id": 36,
+    "label": "HILIR",
+    "alasan": "Ratifikasi perjanjian I-EU CEPA yang berdampak langsung pada peluang ekspor produk olahan industri seperti kopi dan sawit."
+  },
+  "b9bc3fe94af5bdd385c42c1ca38a54518ec162293eec919f3df6ddfe1006034d": {
+    "id": 37,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel ini membahas fluktuasi harga komoditas CPO mentah di pasar tender dan bursa internasional (Rotterdam), bukan aktivitas pengolahan industri manufaktur hilir."
+  },
+  "21e39d07dba68bc5e1d8666631314ba53f1dd48b5c2d15e7fd74dd7f26de43f8": {
+    "id": 38,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel ini hanya memuat perkembangan harga tender CPO mentah di KPBN Inacom dan bursa Rotterdam, tidak membahas operasional pabrik pengolahan hilir."
+  },
+  "29de118399bdd7cbe71f453e60e917325046c39f240d90f3bad8b6a43f8cad14": {
+    "id": 41,
+    "label": "HILIR",
+    "alasan": "Artikel membahas ekspor produk kelapa sawit dan turunannya (olahan hilir) ke Uni Eropa serta kebijakan tarif perdagangan internasional."
+  },
+  "f1e28f9c217143a915d2a72c478ade80fdff8245784ee8bd72fafbf0a69c2a20": {
+    "id": 43,
+    "label": "HILIR",
+    "alasan": "Artikel membahas posisi strategis industri kelapa sawit dan kontribusinya terhadap produksi serta ekspor global oleh lembaga CPOPC."
+  },
+  "ce7c772f5f9e86100bd77fd6f4c08857a8601f1e0ff32f7ca07e3a79b889bafd": {
+    "id": 44,
+    "label": "HILIR",
+    "alasan": "Artikel memuat pernyataan resmi GAPKI terkait dukungan terhadap RUU Komoditas Strategis yang berkaitan langsung dengan investasi dan hilirisasi industri."
+  },
+  "8b1e3c92f4a7a86f642359ceb6a32a777b9fc615a2369905833059af89940c9b": {
+    "id": 46,
+    "label": "HILIR",
+    "alasan": "Artikel secara langsung membahas program resmi Kemenperin terkait restrukturisasi mesin dan peralatan untuk perusahaan industri agro."
+  },
+  "7296494f58dcc17088040683e3562ec500d780a0950750ee6d0196164d5f76c9": {
+    "id": 47,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pembangunan pabrik NPK baru oleh anak usaha PT Pupuk Indonesia untuk memperkuat kapasitas produksi industri pupuk nasional."
+  },
+  "73f43ce631755206606ba2f3e3c8826dd44a5345c600f80e8944af3d1dc7274f": {
+    "id": 53,
+    "label": "HILIR",
+    "alasan": "Artikel ditulis oleh Ketua Umum HIMKI yang membahas daya saing industri mebel dan kerajinan nasional."
+  },
+  "75c26322a895a1eaecbedc3bb98184d11163fb230e1ecba90faa1d476e93eeea": {
+    "id": 54,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pengawasan aktivitas produksi dan legalitas 19 pabrik rokok di Madura oleh instansi terkait."
+  },
+  "8ea563b53331e6d1338f90369e4c0f44765e0002febe11034409b8c70db30c11": {
+    "id": 55,
+    "label": "HILIR",
+    "alasan": "Artikel membahas program fasilitasi modernisasi mesin oleh Kemenperin yang menyasar 26 perusahaan di sektor industri agro."
+  },
+  "4f35d9b4842c91e3ccce56abe196a006d52cc66f6c12c9c18dc48fe610bfe932": {
+    "id": 56,
+    "label": "HILIR",
+    "alasan": "Artikel membahas penyaluran dana program restrukturisasi mesin oleh Kemenperin untuk meningkatkan produktivitas 26 perusahaan industri agro."
+  },
+  "55f9d29f48ec7d5a2028a9e2e010c901d0d2161319db223d8afff6f7d64d3372": {
+    "id": 3,
+    "label": "HILIR",
+    "alasan": "Artikel membahas program restrukturisasi mesin dan peralatan langsung untuk perusahaan sektor industri agro oleh Kemenperin."
+  },
+  "42e3a3f337432787b1dc1301a1fdb3060e7c142a9aea13af80e0bb60fa48c789": {
+    "id": 4,
+    "label": "HILIR",
+    "alasan": "Artikel membahas fasilitas restrukturisasi mesin bagi 26 perusahaan industri agro guna mendongkrak daya saing manufaktur nasional."
+  },
+  "6686698a302dab0ab98a5301b698a39c2e3f27f1565dd9ff651fb1ae162a19c9": {
+    "id": 5,
+    "label": "HILIR",
+    "alasan": "Artikel menyoroti program modernisasi teknologi melalui restrukturisasi mesin untuk perusahaan di sektor industri agro."
+  },
+  "85e665146504b2aee46d0189e90af5b3946bea06e07bbe7407bc45cd200796d0": {
+    "id": 6,
+    "label": "HILIR",
+    "alasan": "Artikel mengulas penyaluran bantuan restrukturisasi mesin pabrik dan peralatan untuk perusahaan agro oleh Kemenperin."
+  },
+  "f685a3d2883d512db30931aeac0154b7a7081383b1b80df985b4357a14431f56": {
+    "id": 7,
+    "label": "HILIR",
+    "alasan": "Artikel memuat informasi resmi Kemenperin mengenai fasilitasi restrukturisasi mesin bagi 26 perusahaan industri agro."
+  },
+  "cb9f1189c81ade3a3abd9d8f7e697e1ed12e2566946ebe70f0fa2528dd993534": {
+    "id": 14,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rantai pasok industri tapioka, kebijakan impor, dan dampaknya bagi kelangsungan pabrik pengolahan."
+  },
+  "245dff4c4d57f81d832e7d53d71dfa94462ab25595514e721eee1aea7f6fc6b0": {
+    "id": 15,
+    "label": "HILIR",
+    "alasan": "Artikel mendokumentasikan peninjauan langsung Kemenperin ke kawasan industri dan ekosistem pengolahan sagu di daerah."
+  },
+  "06a7afb03ef8f5103e089c6bcedc5eaf3a8e91bb1de14945d815680ddcbb8d37": {
+    "id": 19,
+    "label": "HILIR",
+    "alasan": "Artikel membahas temuan presiden terkait dugaan manipulasi laporan perdagangan oleh korporasi industri pengolahan pulp atau kertas."
+  },
+  "d7fffe23f5fbc5566ec478b36df63e8d5f0106945426b325b3c28452fe332236": {
+    "id": 20,
+    "label": "HILIR",
+    "alasan": "Artikel mengulas usulan kebijakan Menperin terkait fleksibilitas logistik truk industri untuk kelancaran bahan baku pabrik."
+  },
+  "e8791dc8cf96beda3d6431bb091a908584801a5f825cb844005e5a6f97d2848a": {
+    "id": 24,
+    "label": "HILIR",
+    "alasan": "Artikel memuat dorongan asosiasi industri HIMKI untuk meningkatkan produktivitas sektor manufaktur pengolahan kayu dan rotan."
+  },
+  "0a06d2073e4a6566cc3f343ca3d408e129489cb7e0449626f71cf160271067cb": {
+    "id": 27,
+    "label": "HILIR",
+    "alasan": "Artikel membahas penyaluran dana restrukturisasi mesin untuk modernisasi peralatan produksi 26 perusahaan industri agro."
+  },
+  "895203301cc481ed50af08feb21fb68d11f2aa9bfe756fe97223abcf36cafd8d": {
+    "id": 28,
+    "label": "HILIR",
+    "alasan": "Artikel mengulas kiprah pabrik pengolahan kakao Cargill di Gresik dalam memproduksi dan mengekspor produk turunan bernilai tambah."
+  },
+  "d791c3951468a62d99f9df3ca0fd751bc5cf37849905f194d4c3befd7558679b": {
+    "id": 29,
+    "label": "HILIR",
+    "alasan": "Artikel menyoroti seremoni pelepasan ekspor produk kakao olahan dari fasilitas pabrik Cargill di Gresik."
+  },
+  "943faf63ff93ecb98c94a5c80fbc79e6fa869b0a2a5295262732760eb6446ba8": {
+    "id": 31,
+    "label": "HILIR",
+    "alasan": "Artikel membahas aktivitas pabrik pengolahan kakao Cargill di Gresik yang mengekspor produk olahan ke berbagai belahan dunia."
+  },
+  "30499751169072be306cf2ad3c564e21a20e7413722c83182b8fc31317bca702": {
+    "id": 36,
+    "label": "HILIR",
+    "alasan": "Artikel membahas ratifikasi perjanjian I-EU CEPA yang memberikan pembebasan bea masuk bagi ekspor produk olahan industri dalam negeri ke Uni Eropa."
+  },
+  "4dc01dbc5f50b5763615cebf2d33b11f9ff915969d3d4a0b69304fdc8dc69fe5": {
+    "id": 41,
+    "label": "HILIR",
+    "alasan": "Artikel membahas ekspor produk kelapa sawit dan turunannya (hilir) ke Uni Eropa."
+  },
+  "d7cec147be9dd5e0acc97e1af65b198fa4a062400f7ba98d156f7c0d5d085a5d": {
+    "id": 43,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kontribusi industri kelapa sawit dan posisi strategisnya di pasar global."
+  },
+  "7649d60377f1035911727028a4c3ca2cbea763206d92e6b66cb4321bf7fdfea4": {
+    "id": 44,
+    "label": "HILIR",
+    "alasan": "Pernyataan resmi GAPKI mendukung RUU Komoditas Strategis yang berkaitan langsung dengan hilirisasi industri."
+  },
+  "abf623ba3b19ecb1976ad24269d42c65e25c89841f524c8a0cdf3f7937f6f9ac": {
+    "id": 46,
+    "label": "HILIR",
+    "alasan": "Membahas program resmi Kemenperin terkait restrukturisasi mesin perusahaan industri agro."
+  },
+  "53e13a4ba2011d6987c1ad46d33898f189c09ab244183071e797f00c52df1863": {
+    "id": 47,
+    "label": "HILIR",
+    "alasan": "Membahas pembangunan pabrik NPK baru oleh anak perusahaan BUMN yang memperkuat kapasitas produksi manufaktur."
+  },
+  "04f03391a5c4e8a6ca31aca1f150a1cde466b4d257c03847861e9dd049b300fa": {
+    "id": 53,
+    "label": "HILIR",
+    "alasan": "Ditulis oleh Ketua Umum HIMKI yang membahas daya saing industri mebel dan kerajinan dalam negeri."
+  },
+  "3ec21da6a1a138fd266aaf30f274d812d96ede5915e6c2c5c77716f72a99fe12": {
+    "id": 54,
+    "label": "HILIR",
+    "alasan": "Membahas pengawasan aktivitas produksi dan kepatuhan dari pabrik rokok (industri hasil tembakau)."
+  },
+  "c9448ca5a4b7dee59e64cd462db2e2f753cebe92ce59d20cd689ac200d54b455": {
+    "id": 55,
+    "label": "HILIR",
+    "alasan": "Secara langsung membahas fasilitasi modernisasi mesin 26 perusahaan industri agro oleh Kemenperin."
+  },
+  "5040d8c5fd69e253aad21fb4e8c81d8bfe11de7e1e574c6ee5d16ad8a66c5688": {
+    "id": 56,
+    "label": "HILIR",
+    "alasan": "Membahas penyaluran dana restrukturisasi mesin oleh Kemenperin untuk 26 perusahaan industri agro."
   }
 }

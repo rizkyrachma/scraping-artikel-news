@@ -2518,16 +2518,16 @@
     }
   },
   "f4c5450ef26aa8dc95953ce440c066a215284f310b957765e60f4b2db9a9a0a6": {
-    "ts": 1795205818.131767,
+    "ts": 1797106720.3233106,
     "url": "https://disbun.kalteng.go.id/berita/read/335/implementasi-pembangunan-kelapa-sawit-yang-berkelanjutan",
     "stage": "ai_relevance",
     "prompt_version": "v2026-11-12-b",
     "model": "gemini-flash-lite-latest",
     "value": {
-      "id": 6,
+      "id": 5,
       "status": "relevan",
       "sub_sektor": "Sawit/CPO",
-      "alasan": "Artikel membahas kontribusi ekonomi dan pembangunan industri kelapa sawit yang berkelanjutan."
+      "alasan": "Pembahasan kontribusi strategis dan devisa ekspor minyak kelapa sawit nasional."
     }
   },
   "c23c2cefa03a25f7916798460b15243075ae860083758fd5cc2449522a43e050": {
@@ -147170,6 +147170,3850 @@
       "metode": "AI-isu",
       "from_combined": true,
       "isu": "Menteri Perindustrian Muhammad Sarmuji Meminta Pemerintah Melonggarkan Aturan Pembatasan Truk Angkutan Barang Saat Nataru"
+    }
+  },
+  "cc138b3a00719144b2dd9770765793c750cece49bb701b53598c91be33f874ca": {
+    "ts": 1797106515.7101595,
+    "url": "https://detik.com/kalimantan/berita/d-8794691/ratusan-jemaah-haul-guru-sekumpul-mulai-singgah-di-rest-area-pulang-pisau",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "kegiatan sosial dan keagamaan non-industri"
+    }
+  },
+  "fca7287ed3c0b4164ee1a9c2fd8be9aec242463aef07907bcdc60ae88231c7a3": {
+    "ts": 1797106515.7101805,
+    "url": "https://tangsel.inews.id/read/736769/kemenperin-buka-peluang-investasi-industri-aftermarket-otomotif",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 2,
+      "status": "review",
+      "sub_sektor": "ILMATE",
+      "alasan": "Kebijakan Kemenperin Sektor Non-IA (ILMATE)"
+    }
+  },
+  "2412e61c9eff2f366f4acc3f96e3f13619e565ddb3924d693ebbe2b88baece23": {
+    "ts": 1797106515.7101948,
+    "url": "https://library.gunadarma.ac.id/repository/implementasi-yolov11-dan-paddleocr-dalam-sistem-pengingat-tanggal-kedaluwarsa-produk-makanan-dan-minuman-berbasis-android-skripsi",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 3,
+      "status": "review",
+      "sub_sektor": "Mamin",
+      "alasan": "Riset kampus terkait sistem pendeteksi kedaluwarsa produk makanan dan minuman"
+    }
+  },
+  "f78ae683d0dc33ddd9dc126e3ded3042e4efe95fc75b7a2ccc731bd51bb7a4b9": {
+    "ts": 1797106515.7102082,
+    "url": "https://diskominfomc.kalselprov.go.id/berita/pemprov-kalsel-hadirkan-posko-pelayanan-pengajian-rutin-sekumpul-disbunnak-siapkan-20-ribu-porsi-makan-gratis",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 4,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "kegiatan sosial pembagian makanan gratis acara keagamaan"
+    }
+  },
+  "c4afae4d8385ad087a29c20900f590bfb06607172bb45e18eafe6870c72d8f67": {
+    "ts": 1797106556.3158157,
+    "url": "https://jogja.antaranews.com/berita/875195/menperin-usulkan-pembatasan-truk-logistik-saat-nataru-lebih-fleksibel",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "Logistik atau transportasi umum non-agro (pembatasan truk Nataru)"
+    }
+  },
+  "d87db8bc2aa45d6d1f93ed0dc2f8399a24a128943289f8b047eecf79795a571d": {
+    "ts": 1797106630.7897582,
+    "url": "https://finance.detik.com/industri/d-8794665/kemenperin-restrukturisasi-mesin-industri-agro-rp-9-m",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 1,
+      "status": "relevan",
+      "sub_sektor": "Industri Umum",
+      "alasan": "Kebijakan Kemenperin memfasilitasi program restrukturisasi mesin sektor industri agro."
+    }
+  },
+  "496d60ae97b402589f7ad51ba2fae7c292fc668f8d76e1dfe072ca69beef14db": {
+    "ts": 1797106630.7897782,
+    "url": "https://jatim.antaranews.com/berita/1130427/kemenperin-fasilitasi-restrukturisasi-mesin-agro-pacu-daya-saing",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 2,
+      "status": "relevan",
+      "sub_sektor": "Industri Umum",
+      "alasan": "Fasilitasi Kemenperin dalam restrukturisasi mesin untuk memacu daya saing industri agro."
+    }
+  },
+  "88d6948b9177c89cc7ff6ef901c683d970b5f680db33fa1828dae68c5332fe17": {
+    "ts": 1797106630.7897923,
+    "url": "https://akurat.co/riil/914482/industri-agro-dapat-suntikan-rp9-miliar-ini-3-sektor-penerimanya",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 3,
+      "status": "relevan",
+      "sub_sektor": "Industri Umum",
+      "alasan": "Program Kemenperin menyalurkan bantuan modernisasi mesin bagi perusahaan industri agro."
+    }
+  },
+  "1d6edb0a9290c028abf34762f7695698c783b01fa9036dbf79cee79a2547872a": {
+    "ts": 1797106630.7898047,
+    "url": "https://investortrust.id/business/125443/kemenperin-salurkan-bantuan-restrukturisasi-mesin-rp9-02-miliar-untuk-26-perusahaan-agro-di-2026",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 4,
+      "status": "relevan",
+      "sub_sektor": "Industri Umum",
+      "alasan": "Penyaluran bantuan restrukturisasi mesin bagi 26 perusahaan industri agro oleh Kemenperin."
+    }
+  },
+  "3662df4a287235e98a058ecd8ec0b6bb63209cf5ea3cb616d1a85089cfc122cb": {
+    "ts": 1797106630.789817,
+    "url": "https://agrofarm.co.id/2026/12/kemenperin-fasilitasi-restrukturisasi-mesin-26-perusahaan-industri-agro-senilai-rp902-miliar",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 5,
+      "status": "relevan",
+      "sub_sektor": "Industri Umum",
+      "alasan": "Fasilitasi Kemenperin untuk modernisasi dan restrukturisasi mesin industri agro nasional."
+    }
+  },
+  "207221e0af970000f0c158feec7d8847502bd194fbc3395a0af8fff863514d0e": {
+    "ts": 1797106630.789828,
+    "url": "https://agrofarm.co.id/2026/12/pupuk-indonesia-tancap-gas-perkuat-industri-pupuk-nasional-bangun-pabrik-npk-rp6829-miliar",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 6,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "sektor industri pupuk kimia non-agro di bawah binaan Ditjen IKFT"
+    }
+  },
+  "df2e570f16591fa8f97fcc41efa2a1cb217b8013be9a083a7ecb61f9e0148541": {
+    "ts": 1797106630.789839,
+    "url": "https://agrofarm.co.id/2026/12/menperin-sarmuji-apresiasi-smk-smak-makassar-sekolah-pertama-di-indonesia-timur-peraih-predikat-wbbm",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 7,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "penghargaan birokrasi dan pendidikan vokasi BPSDMI bukan industri agro"
+    }
+  },
+  "65d38338ffe38ce69167c2083e47bd6286f3fa75c2e4f1a4618d31f8b0c152d9": {
+    "ts": 1797106630.78985,
+    "url": "https://agrofarm.co.id/2026/12/menperin-sarmuji-usul-pembatasan-truk-logistik-saat-nataru-diperpendek-dan-lebih-fleksibel",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 8,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "isu logistik transportasi umum pembatasan truk Nataru bukan sektor agro"
+    }
+  },
+  "0aad6d7cd93cd6d469db2a97df820add89d29a392ea568b72dea6cd9729fa7f6": {
+    "ts": 1797106720.3232603,
+    "url": "https://kaltim.antaranews.com/berita/273251/pengembangan-kebun-sawit-berau-diproyeksi-serap-640-pekerja",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "review",
+      "sub_sektor": "Sawit/CPO",
+      "alasan": "Program pengembangan perkebunan sawit oleh koperasi dan perguruan tinggi yang berdampak pada penyerapan tenaga kerja daerah."
+    }
+  },
+  "dac8081c38bcf862a7370954fa261ec55fa2a973159f3253676b0c826840e310": {
+    "ts": 1797106720.3232775,
+    "url": "https://m.antaranews.com/amp/berita/5917203/brin-gppi-perkuat-inovasi-dan-keberlanjutan-sawit-melalui-iporice",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "relevan",
+      "sub_sektor": "Sawit/CPO",
+      "alasan": "Berita riset, inovasi, dan keberlanjutan industri sawit melalui konferensi nasional (IPORICE)."
+    }
+  },
+  "f5a8fe61a8d2d6ea78d1c0157404208fae5ec2bd623d3ed87f316e306f826d49": {
+    "ts": 1797106720.3232894,
+    "url": "https://haisawit.co.id/news/detail/guru-besar-agroteknologi-usu-marheni-uraikan-strategi-pengendalian-hama-kelapa-sawit",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "review",
+      "sub_sektor": "Sawit/CPO",
+      "alasan": "Materi pengendalian hama kelapa sawit untuk mendukung pasokan bahan baku perkebunan PTPN."
+    }
+  },
+  "15a7ce09b64fbea44706ef037b86945100f8a5d6df236cd8e4c04a045767df55": {
+    "ts": 1797106720.3233004,
+    "url": "https://karantinaindonesia.go.id/berita/pastikan-kesehatan-media-pembawa-karantina-periksa-inti-kelapa-sawit",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "status": "review",
+      "sub_sektor": "Sawit/CPO",
+      "alasan": "Prosedur pemeriksaan karantina untuk komoditas ekspor/penyimpanan inti kelapa sawit (Palm Kernel)."
+    }
+  },
+  "f1532a377fb8ff2767264e8fc1f807a2da575090203e9f7e4016cc851ca32c32": {
+    "ts": 1797106751.6100302,
+    "url": "https://detik.com/jatim/berita/d-8794757/harga-tepung-tapioka-makin-meroket-pakar-unair-ungkap-penyebabnya",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "harga pasar eceran"
+    }
+  },
+  "a65217bf8bfd4763d0b97554fc18e66c98ab1f87b177460db62a20ce6a6a7058": {
+    "ts": 1797106751.6100767,
+    "url": "https://ukaw.eakademik.id/ukaw/repository/search?subject=karakteristik+sensorik+%28tekstur",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "review",
+      "sub_sektor": "Kelapa",
+      "alasan": "Riset kampus terkait inovasi produk olahan agro (tepung ampas kelapa)."
+    }
+  },
+  "689cdb0d1fa726a7cbb51c8ab27300f34cd64d840ebb6b2e5a8c77168008966b": {
+    "ts": 1797106772.533171,
+    "url": "https://kompas.id/artikel/polemik-singkong-dan-tapioka-saatnya-benahi-tata-niaga-komoditas",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "relevan",
+      "sub_sektor": "Lainnya",
+      "alasan": "Berita membahas kendala pasokan bahan baku singkong dan tata niaga yang berdampak langsung pada industri pengolahan tapioka."
+    }
+  },
+  "b0973d2abd475134610cd2a880bb33a457816e3b4fac75ede7369c2f9cc35c79": {
+    "ts": 1797106798.8915071,
+    "url": "https://tribratanews.polri.go.id/article/program-keladi-sagu-layani-kesehatan-masyarakat-sugapa",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "kegiatan kesehatan masyarakat oleh kepolisian"
+    }
+  },
+  "e1943fa269bead6687f487a5f1c326e85d2313860d93ff3fd2bf546967d9d584": {
+    "ts": 1797106798.891484,
+    "url": "https://ameks.fajar.co.id/2026/12/12/tim-kemenperin-ri-turun-ke-seram-bagian-timur-tinjau-kawasan-industri-dan-ekosistem-sagu-di-teluk-waru",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "relevan",
+      "sub_sektor": "Lainnya",
+      "alasan": "Kunjungan kerja Kemenperin meninjau kawasan industri dan ekosistem sagu"
+    }
+  },
+  "3443fab896df721417ff7b00cfd59d681f1b63abe60b492c44881a0cda73465e": {
+    "ts": 1797106798.8914962,
+    "url": "https://metrotvnews.com/read/bzGC2pWR-festival-transmigrasi-papua-2026-perkenalkan-potensi-unggulan-kawasan-transmigrasi",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "festival transmigrasi dan potensi wilayah tanpa fokus industri agro"
+    }
+  },
+  "be8cf23a9c61ee6111e288674383119bc2726490ab0cec374ff8c70248f43ae8": {
+    "ts": 1797106814.8692148,
+    "url": "https://jobploy.kr/id/company/venus-3",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "halaman promosi/jualan/profil perusahaan atau tenaga kerja asing yang tidak relevan dengan sektor IA"
+    }
+  },
+  "d0bd8866faf9a3333daf05454bf8e494300596aa279b9936c6870c598f675100": {
+    "ts": 1797106814.869232,
+    "url": "https://harian.fajar.co.id/2026/12/12/dari-limbah-rumput-laut-hingga-pojok-baca-19-mahasiswa-uniprima-dampingi-keluarga-nelayan-wajo",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "review",
+      "sub_sektor": "Rumput Laut/Hasil Laut",
+      "alasan": "Riset kampus, inovasi, atau pengabdian masyarakat terkait pengolahan produk/limbah agro (rumput laut)"
+    }
+  },
+  "1792ea0076f87ef812d4f0e22a16e835257b0e03e4a93f5390b0ed0aa7633afb": {
+    "ts": 1797106814.869244,
+    "url": "https://atomm.com/id/project/349259-ocean-guardian-sea-turtle-acrylic-art",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "satwa, seni, atau kerajinan tangan dekoratif tanpa kaitan dengan industri pengolahan agro"
+    }
+  },
+  "961c90eebb6cef8bbe0e8f6a11c12c8f5a8066e7950bbfa584c896433625765f": {
+    "ts": 1797106831.8468966,
+    "url": "https://detik.com/jabar/berita/d-8793680/hutan-laut-terbesar-di-dunia-ditemukan-di-brasil-ini-keistimewaannya",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "satwa"
+    }
+  },
+  "c590801ff74567a18c9e307327bcd4a03ca1fb311f15c6d781fffe423d685298": {
+    "ts": 1797106897.4373362,
+    "url": "https://natindocargo.id/articles/mengenal-lartas-barang-yang-perlu-izin-khusus-saat-impor-dar-1797037239",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "halaman promosi/jualan atau logistik umum"
+    }
+  },
+  "e21c3ee3153328388517743659573e5a7f3c69a6bd2796748b3b7f6f8c76c566": {
+    "ts": 1797106947.4771545,
+    "url": "https://tirto.id/hapus-pajak-buku-nol-persen-ampuhkah-redam-pembajakan-ieJL",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "relevan",
+      "sub_sektor": "Pulp & Kertas",
+      "alasan": "Wacana relaksasi pajak bahan baku kertas berkaitan langsung dengan ekosistem industri kertas."
+    }
+  },
+  "80d3618bd97ca928a19af0e6c5b242cfa8dd7d3f01292d9d52eaf9e4a986605e": {
+    "ts": 1797106947.4771733,
+    "url": "https://metrotvnews.com/read/b3JC9VJL-menghidupkan-kembali-kain-dan-kertas-bekas-lewat-pengolahan-berbasis-sirkularitas",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "review",
+      "sub_sektor": "Pulp & Kertas",
+      "alasan": "Pengolahan limbah dan kertas bekas berbasis sirkularitas masuk dalam kategori riset/inovasi pengolahan agro."
+    }
+  },
+  "47e786c5485212ebf7fbb9e84b4b6b3c58c1f41b10cd1e43cebd3b838e641cbc": {
+    "ts": 1797106947.477186,
+    "url": "https://katadata.co.id/berita/industri/6b1cc5558945c/prabowo-klaim-pegang-bukti-dugaan-manipulasi-laporan-perusahaan-kertas-ri",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "relevan",
+      "sub_sektor": "Pulp & Kertas",
+      "alasan": "Pernyataan kepala negara mengenai dugaan manipulasi laporan perusahaan pulp dan kertas nasional."
+    }
+  },
+  "c485d214778f045f6cf42dd97c9db9854c2b4507b6c237bef003ec32f8cb6316": {
+    "ts": 1797106947.4771974,
+    "url": "https://idnfinancials.com/tl/tkim/pt-pabrik-kertas-tjiwi-kimia-tbk",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "analisis saham"
+    }
+  },
+  "e0aaebe93d5020461e79b0d9daa3ab2ac41a86a50b8050f5d83022dbcf628518": {
+    "ts": 1797106972.4762628,
+    "url": "https://cnnindonesia.com/nasional/20261212121813-12-1438024/pt-tpl-dihukum-bayar-rp389-triliun-lebih-atas-bencana-sumatra",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "kriminal/penindakan hukum"
+    }
+  },
+  "dab9cb7840ee6815f756a9f9c56bedc06d323b24059c77d9274dfc9457288c14": {
+    "ts": 1797106972.476281,
+    "url": "https://borneonews.co.id/berita/10005896-dua-korporasi-digugat-wajib-bayar-ganti-rugi-rp4-t",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "kriminal/penindakan hukum"
+    }
+  },
+  "751808312718e7ef039a3942116cde0bfdf615daa5444f1b1062a97aa5be1c60": {
+    "ts": 1797106972.4762928,
+    "url": "https://gorontalo.antaranews.com/berita/441343/menperin-usulkan-pembatasan-truk-logistik-saat-nataru-lebih-fleksibel",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "relevan",
+      "sub_sektor": "Industri Umum",
+      "alasan": "Pernyataan resmi Menperin terkait kebijakan logistik industri nasional."
+    }
+  },
+  "e05722870bf95e1457a305fc42407d7a908b81451ca8a34ec106c46677f1d312": {
+    "ts": 1797106972.4763033,
+    "url": "https://suarabsdk.com/pt-toba-pulp-lestari-dihukum-bayar-rp389-triliun-dan-pulihkan-1-2615-hektare-hutan",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "kriminal/penindakan hukum"
+    }
+  },
+  "74b65cd8e2ac7e36f0ac615696dec02f41e64adb16406277986e33182f26c7f7": {
+    "ts": 1797106972.4763148,
+    "url": "https://emitennews.com/news/hadapi-risiko-volatilitas-peringkat-inkp-tetap-ida",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 5,
+      "status": "review",
+      "sub_sektor": "Pulp & Kertas",
+      "alasan": "Meskipun membahas peringkat utang PEFINDO yang biasanya masuk kategori pendanaan korporasi, berita ini juga membahas kondisi risiko volatilitas operasional emiten pulp."
+    }
+  },
+  "f40dcb1d514871c0a29eed498c2f8cc27f05ea0c2fc6a1ec656b26f57faa6401": {
+    "ts": 1797106972.4763246,
+    "url": "https://emitennews.com/news/toba-pulp-inru-catat-ekuitas-negatif-di-q3-2026-penjualan-turun-82",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 6,
+      "status": "relevan",
+      "sub_sektor": "Pulp & Kertas",
+      "alasan": "Kinerja operasional emiten (penjualan dan kinerja keuangan) sektor pulp dan kertas."
+    }
+  },
+  "1752d992c0c51213bbba602150d05329c24a18f17a962c762c82737cb1039796": {
+    "ts": 1797106985.9832447,
+    "url": "https://m.antaranews.com/amp/berita/5917355/himki-dorong-2027-jadi-tahun-peningkatan-produktivitas-industri",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "relevan",
+      "sub_sektor": "Kayu & Furnitur",
+      "alasan": "Berita terkait dorongan peningkatan produktivitas oleh asosiasi industri furnitur (HIMKI)."
+    }
+  },
+  "45886a47e4deddbb0a60c1cbadb6393781c516cd3140e3cfd720f51aeea8e5e5": {
+    "ts": 1797107004.7956152,
+    "url": "https://isobenchs.com/lab-furniture",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "halaman promosi/jualan produk atau perusahaan"
+    }
+  },
+  "47acc4a9757967d1537efa6e926e9f2f77a15a7e007a52d27d72e571e0e2587b": {
+    "ts": 1797107004.7956321,
+    "url": "https://isobenchs.com/about",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "halaman promosi/jualan produk atau perusahaan"
+    }
+  },
+  "c411b0c663328ac5c54a36702b85403eda94964c97734982c4409b983cc72bfc": {
+    "ts": 1797107004.7956433,
+    "url": "https://lunarsolfurniture.com/blog/tag/desain-furniture",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "halaman promosi/jualan/tips produk"
+    }
+  },
+  "2cf3aa51f79067eeeb5a85d2f9bf947bcfc03ffa637f026c885f4756085a4eef": {
+    "ts": 1797107031.5259879,
+    "url": "https://idnfinancials.com/fr/buat/pt-bumi-atsiri-prima-tbk",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "analisis saham murni"
+    }
+  },
+  "19d00cc41a213f2740d682b16e1d4e5e6e8289ad16754066173d2099d97828d0": {
+    "ts": 1797107069.9500096,
+    "url": "https://m.antaranews.com/amp/berita/5917375/bksda-evakuasi-induk-dan-anak-orang-utandi-kebun-karet-warga",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "satwa"
+    }
+  },
+  "49a13a2b02b75ae465abda3694409d6aa0c7659ec808d2fd85857dfe05aa239b": {
+    "ts": 1797107069.9500275,
+    "url": "https://kumparan.com/kumparannews/ada-panggung-tutup-jalan-kh-mas-mansyur-arah-tanah-abang-lalu-lintas-padat-28kelZjz9Gy",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "logistik/transportasi umum yang bukan sektor agro"
+    }
+  },
+  "7adeb7e58d7c3fd5bee4108d8dba233af026a09f9b6cbcb93dac65a5b206e9e4": {
+    "ts": 1797107069.9500394,
+    "url": "https://tvtabalong.com/kabar-baik-petani-karet-21-ribu-bibit-disalurkan-50-hektare-kebun-diremajakan",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "review",
+      "sub_sektor": "Karet",
+      "alasan": "Program pemerintah daerah tentang peremajaan perkebunan karet dan penyaluran bibit."
+    }
+  },
+  "57968433d90c301687d04c31b8f881e852b781949adc4cd1fdb4e5aeed9f4cf3": {
+    "ts": 1797107069.9500506,
+    "url": "https://roblox.com/id/games/101917126846061/Bubble-Gum-Legends-4hrs",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "sumber tidak relevan atau spam"
+    }
+  },
+  "143628d86415fc2b610d7c1195297a08aababe1ea19cc990e72f4a4c47ec0d38": {
+    "ts": 1797107069.9500623,
+    "url": "https://remax.co.id/en/properties/dijual-cepat-tempat-usaha-strategis-di-karet-setiabudi-jakarta-26S25301",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 5,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "halaman promosi/jualan/profil perusahaan atau mesin"
+    }
+  },
+  "6d393ff612f52297a63269d2e1449c421bf790ff53da07c6a142ddc14cc84854": {
+    "ts": 1797107069.9500728,
+    "url": "https://popmama.com/life/health/bahan-jas-hujan-yang-bagus-00-1pn9s-6t3kw3",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 6,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "tips produk/how-to dan edukasi konsumen"
+    }
+  },
+  "9f3d1b4b8e23d3d82fb5acf50ce865429a932dd601a8d73ec0b0357dfe70c3e3": {
+    "ts": 1797107081.0055766,
+    "url": "https://jatim.antaranews.com/berita/1130427/kemenperin-fasilitasi-restrukturisasi-mesin-agro-pacu-daya-saing",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "relevan",
+      "sub_sektor": "Industri Umum",
+      "alasan": "Kebijakan Kemenperin terkait restrukturisasi mesin dan peralatan untuk industri agro."
+    }
+  },
+  "9b0d7cb327f6bf3143ee30e6d0a013c5429c40412ec22a44eef123a41ed09ad2": {
+    "ts": 1797107081.0055952,
+    "url": "https://agrofarm.co.id/2026/12/kemenperin-fasilitasi-restrukturisasi-mesin-26-perusahaan-industri-agro-senilai-rp902-miliar",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "relevan",
+      "sub_sektor": "Industri Umum",
+      "alasan": "Program restrukturisasi mesin dan modernisasi teknologi sektor industri agro oleh Kemenperin."
+    }
+  },
+  "a827852b7710e74e3f2f395a8328d8f9926916cc71b31fe7d3dd4e541423f004": {
+    "ts": 1797107081.0056076,
+    "url": "https://investortrust.id/business/125443/kemenperin-salurkan-bantuan-restrukturisasi-mesin-rp9-02-miliar-untuk-26-perusahaan-agro-di-2026",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "relevan",
+      "sub_sektor": "Industri Umum",
+      "alasan": "Penyaluran bantuan restrukturisasi mesin untuk perusahaan industri agro oleh Kemenperin."
+    }
+  },
+  "a5a90672a67b82f222138c366ac58917efe3004e15e56e61ef365b8a2ac2f91b": {
+    "ts": 1797107081.0056193,
+    "url": "https://demokratis.co.id/kemenperin-modernisasi-industri-agro",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "status": "relevan",
+      "sub_sektor": "Industri Umum",
+      "alasan": "Fasilitasi modernisasi peralatan produksi dan restrukturisasi mesin industri agro oleh Kemenperin."
+    }
+  },
+  "7c92c3bcd7544f8261fec75ed31dc045d97380bc773be091474a84f27cd0acbc": {
+    "ts": 1797107092.9655962,
+    "url": "https://infoekonomi.id/2026/12/bea-cukai-ketapang-musnahkan-166-ribu-batang-hasil-tembakau-dan-905-liter-mmea-ilegal",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "kriminal/penindakan hukum pemusnahan barang ilegal oleh bea cukai"
+    }
+  },
+  "0c5c34a6bbed7b633a074d62ec5afc6ccb61c2c2de78b8a28421fa9cab60532e": {
+    "ts": 1797107143.714627,
+    "url": "https://utusanrakyat.id/gelar-operasi-gabungan-satpol-pp-dairi-dan-bea-cukai-amankan-500-bungkus-rokok-tanpa-pita-cukai",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "kriminal/penindakan hukum"
+    }
+  },
+  "b2a2c8e918d92f40c9e871b01865058e2258ed0df42249d0f9aef9b05b2683f2": {
+    "ts": 1797107166.9282784,
+    "url": "https://finance.detik.com/industri/d-8794665/kemenperin-restrukturisasi-mesin-industri-agro-rp-9-m",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "relevan",
+      "sub_sektor": "Industri Umum",
+      "alasan": "Berita kebijakan resmi Kemenperin terkait program restrukturisasi mesin dan peralatan sektor industri agro."
+    }
+  },
+  "1b5b5cf87bc57c7dad84f42e6113bdcb57f8c194604364457f7ae0356978e1d0": {
+    "ts": 1797107196.24652,
+    "url": "https://beritajatim.com/industri-kakao-gresik-tembus-pasar-dunia-produk-cargil-diekspor-ke-lima-kawasan",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "relevan",
+      "sub_sektor": "Kakao",
+      "alasan": "Berita fokus pada ekspor dan hilirisasi industri pengolahan kakao."
+    }
+  },
+  "311747f12d60a5b509161a65f63ade2f43ac9687082a2e7e53140e056829d239": {
+    "ts": 1797107196.246538,
+    "url": "https://radargresik.jawapos.com/ekonomi-bisnis/2612120001/cargill-lepas-ekspor-kakao-olahan-dari-pabrik-gresik-perkuat-posisi-indonesia-di-pasar-global",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "relevan",
+      "sub_sektor": "Kakao",
+      "alasan": "Berita mengenai pelepasan ekspor produk kakao olahan oleh industri."
+    }
+  },
+  "e6fd936861e1b37946e72ca1e4e3acff65459db202b44d80cf5805834bd5bbae": {
+    "ts": 1797107196.2465503,
+    "url": "https://women.okezone.com/read/2026/12/12/298/3259518/sering-dianggap-sama-kakao-dan-kokoa-ternyata-punya-perbedaan",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "tips produk/how-to dan edukasi konsumen"
+    }
+  },
+  "8cd8d5d5a972ca49788d35c2702c848e59979345d7e6c4d07ef995191fff84b0": {
+    "ts": 1797107196.2465615,
+    "url": "https://dimensinews.id/2026/12/11/peluang-kakao-berau-terbuka-lebar-disbun-akui-masih-sulit-gaet-petani-baru",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 5,
+      "status": "review",
+      "sub_sektor": "Kakao",
+      "alasan": "Pernyataan program pemda/dinas perkebunan tentang pengembangan komoditas kakao."
+    }
+  },
+  "77b4cc1e6b01f9a1880bd2356b2e6aa673a969d87fff8590e3bcc558f4863104": {
+    "ts": 1797107196.2465723,
+    "url": "https://infogresik.id/dari-gresik-ke-lima-benua-cargill-ekspor-produk-kakao-olahan-ke-pasar-global",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 6,
+      "status": "relevan",
+      "sub_sektor": "Kakao",
+      "alasan": "Berita ekspor produk kakao olahan dari fasilitas industri pengolahan."
+    }
+  },
+  "4e0673a4fcf628caea3164369eaa0978b0d3b73f5dea5316d23adc935d1a2b84": {
+    "ts": 1797107211.3654237,
+    "url": "https://idntimes.com/life/diy/hampers-cokelat-the-rr-chocolate-singapore-airlines-00-rqp85-8spvwv",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "tips produk/how-to dan edukasi konsumen/kolaborasi ritel"
+    }
+  },
+  "a184c4ab6e58e43142cb0871befc17e2ec49675926d004f49fa83717c5a1992d": {
+    "ts": 1797107211.3654425,
+    "url": "https://chocolicious.id/artikel/dessert-box-pettarani-choco-cheese-red-velvet-choco-milk",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "halaman promosi/jualan/ulasan produk kuliner eceran"
+    }
+  },
+  "65bf5d3f2395f4119d89ba027ceeab65e650d7ef4db31c902a5915c7c279337f": {
+    "ts": 1797107229.9703205,
+    "url": "https://suarantb.com/2026/12/12/pemkab-lobar-diminta-proaktif-laksanakan-perda",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "politik praktis/pemerintahan daerah umum"
+    }
+  },
+  "8c42ec44a012b052dec82422860bdd799ecce091eeb40391957334a6aec93926": {
+    "ts": 1797107256.7216687,
+    "url": "https://kaihairclinic.com/dampak-rokok-dan-vape-pada-folikel-rambut",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "edukasi kesehatan/riset medis"
+    }
+  },
+  "d0434ff6d232fa16c0d90c89ef4377f6b1767be1308ed575d8e08bf0e5ac6398": {
+    "ts": 1797107256.7216856,
+    "url": "https://zyn.com/id/id/news/komposisi-zyn-kantong-nikotin.html",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "halaman promosi/jualan/profil produk"
+    }
+  },
+  "d24997d1cf9ff413c61c9d3c0fa684d804947d6747d433aaf07e02fa64dd5cbd": {
+    "ts": 1797107296.1166475,
+    "url": "https://jawapos.com/kuliner/2612120157/teh-hijau-identik-dengan-jepang-ironisnya-industri-minumannya-kini-bergantung-pada-impor?page=all",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "Berita mengulas industri teh hijau di Jepang, di luar cakupan Sektor Industri Agro Indonesia."
+    }
+  },
+  "46f1944c1cdcc5ec9b2691879671cb23a9f5d502f81126105af41635f5d226ee": {
+    "ts": 1797107296.11667,
+    "url": "https://hmnsperfume.com/blogs/blog/parfum-aroma-green-tea",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "Tips produk, how-to, atau\n ulasan parfum/konsumen."
+    }
+  },
+  "85d25775ccb91d6ac561bb3b313f14998fe368792658cf13b28cba2689f689aa": {
+    "ts": 1797107328.0795844,
+    "url": "https://ekbis.sindonews.com/read/1782513/34/nestle-tarik-susu-formula-anak-imbas-penemuan-zat-beracun-1797045147",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "relevan",
+      "sub_sektor": "Susu",
+      "alasan": "Berita penarikan produk olahan susu oleh produsen terkait masalah keamanan pangan industri."
+    }
+  },
+  "a261e0148b3ff6b9b61ab38aff3a62715b0e27ea657220bf872c78a7a93c3bdc": {
+    "ts": 1797107328.0796113,
+    "url": "https://jpnn.com/news/3-pilihan-susu-untuk-menurunkan-asam-lambung",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "tips produk/how-to dan edukasi konsumen"
+    }
+  },
+  "13ae38ce9ed9524ecc4154b2d8a7b283213d353e0c23a591bb8e04ec0dc9beed": {
+    "ts": 1797107328.0796294,
+    "url": "https://cnbcindonesia.com/lifestyle/20261212133743-33-793588/7-layanan-perawatan-gigi-ditanggung-bpjs-dari-tambal-hingga-scaling/amp",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "sektor non-IA swasta/umum tanpa kebijakan Kemenperin"
+    }
+  },
+  "aeaad4c28013b6994551f153e0b298e49e8bcd08d6d4a5ffd4718a4ba11884af": {
+    "ts": 1797107328.079641,
+    "url": "https://tribratanews.polri.go.id/article/kementan-siapkan-dapur-susu-indonesia-perkuat-pasokan-susu-program-mbg",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "status": "relevan",
+      "sub_sektor": "Susu",
+      "alasan": "Kebijakan pemerintah terkait unit pengolahan susu untuk pasokan bahan baku industri dan program nasional."
+    }
+  },
+  "6f829a3e11a060021ffa08853b29cb8bc2e153ca971bca39495bb507921055f6": {
+    "ts": 1797107328.079653,
+    "url": "https://diskominfotik.lampungprov.go.id/detail-post/wagub-jihan-dorong-pengembangan-sapi-perah-lampung-produktivitas-capai-20-liter-per-ekor",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 6,
+      "status": "review",
+      "sub_sektor": "Susu",
+      "alasan": "Program pemda tentang pengembangan sapi perah sebagai penopang pasokan bahan baku susu."
+    }
+  },
+  "c6c90abe2b25ae59d7a416ad1795fe542a7709af6d9586ba798946bfa7747f34": {
+    "ts": 1797107328.0796647,
+    "url": "https://salatiga.go.id/berita/serahkan-22-kambing-robby-berdayakan-masyarakat-dukung-ketahanan-pangan",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 7,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "bantuan sosial/hibah/pemberdayaan peternakan hulu murni"
+    }
+  },
+  "16acebc0c766e4eb9fdea4c0c25359b20a638f7dd40a53817efb6aae2e495d9d": {
+    "ts": 1797107381.7737572,
+    "url": "https://attaujieh.id/ar-royan-water-andalusia-terima-bantuan-mesin-wtp-amdk-dari-bank-indonesia",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "pembinaan UMKM atau bantuan hibah pesantren oleh lembaga non-industri"
+    }
+  },
+  "f3af5b48c8e577d2ddc74e8d634a97b16e6920a58ce197e05e0691ff1a209059": {
+    "ts": 1797107381.7737756,
+    "url": "https://nusma.id/mesin-wtp-banyuwangi",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "halaman promosi atau jualan mesin, bukan berita"
+    }
+  },
+  "cbd2c8071d2f425cef0840d04bd9934eb15aa323a77f0974b2a0437ad4b49bf5": {
+    "ts": 1797107381.7737875,
+    "url": "https://nusma.id/mesin-wtp-depok",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "halaman promosi atau jualan mesin, bukan berita"
+    }
+  },
+  "6fecc472fc05d881c0b6cb9df3e573d653e00de1a3eb0d83077e17b03d0dad87": {
+    "ts": 1797107444.2754278,
+    "url": "https://kompas.id/artikel/kedai-kopi-24-jam-pendobrak-tradisi-situbondo?open_from=Ekonomi_",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "ritel dan konsumsi"
+    }
+  },
+  "632fb573b83c90dddc9701569cda5826bda7be105cacdb14a7bedb77b100512d": {
+    "ts": 1797107444.2754507,
+    "url": "https://kompas.id/artikel/menjaga-takaran-adil-rantai-pasok-kopi-dari-ceri-hingga-cangkir",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "review",
+      "sub_sektor": "Kakao",
+      "alasan": "Pembahasan rantai pasok komoditas kopi dari hulu ke hilir yang memerlukan peninjauan lebih lanjut."
+    }
+  },
+  "1e39662109866998a9611642256dcae3b703adfb16a252fd3a08ca3fb56dc50e": {
+    "ts": 1797107444.275462,
+    "url": "https://kompas.id/artikel/post-76202",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "ritel dan konsumsi"
+    }
+  },
+  "d2752b0224e40c77ce0a295132e80d489831de3aee97e6c8f5e4a7db7583267e": {
+    "ts": 1797107444.275473,
+    "url": "https://suara.com/bisnis/2026/12/12/110500/tarif-ekspor-bakal-dipangkas-kopi-hingga-sepatu-indonesia-berpeluang-masuk-27-negara-uni-eropa",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "status": "relevan",
+      "sub_sektor": "Kakao",
+      "alasan": "Berita perjanjian dagang internasional dan fasilitas tarif ekspor produk agro seperti kopi ke Uni Eropa."
+    }
+  },
+  "27921389305aafc7f523140f9bac524a9ba4cc617cfb847f4ea119d88295a86f": {
+    "ts": 1797107444.2754846,
+    "url": "https://liputan6.com/citizen6/read/8353029/top-3-citizen6-ajaran-hidup-jawa-sejarah-kopi-dan-cara-menyiapkan-dana-pensiun",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 5,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "sumber tidak relevan atau spam"
+    }
+  },
+  "890c55203527a6a7937e38dc9479058966563d29e5dd6bf7a6a026482e906ad2": {
+    "ts": 1797107444.2754965,
+    "url": "https://idntimes.com/food/diet/quiz-dari-menu-kopi-favoritmu-kami-tahu-kamu-tipe-karyawan-gen-z-seperti-apa-quiz-00-z5hk4-t4fj60",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 6,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "tips produk/how-to dan edukasi konsumen"
+    }
+  },
+  "7511176270a9d9291633fef31ffad95fd88fec5821409e6fb80fc35895f762ae": {
+    "ts": 1797107444.2755072,
+    "url": "https://yoursay.suara.com/kolom/2026/12/12/082525/kopi-kekinian-hingga-checkout-tanggal-kembar-kapan-self-reward-berubah-jadi-beban-keuangan",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 7,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "tips produk/how-to dan edukasi konsumen"
+    }
+  },
+  "e725450a49dd4fc30c83786be81d5f5744b013a772f49f389b146874df812942": {
+    "ts": 1797107444.2755225,
+    "url": "https://joglosemarnews.com/?p=643136",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 8,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "pelatihan, sertifikasi profesi, karier, atau kompetensi individu"
+    }
+  },
+  "2e050593be1fabf6dae5eed045fca68eea9f3bf23933d4a3a1e88df5f1fe03ed": {
+    "ts": 1797107444.2755365,
+    "url": "https://bandung.viva.co.id/olahraga/60203-persib-ajak-bobotoh-jaga-hubungan-baik-dengan-kapal-api-dan-kopi-abc",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 9,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "ritel dan konsumsi"
+    }
+  },
+  "37a171657e852e4cca284404ae1262e55fa4eb20068d66ab35cf8c37617b78fc": {
+    "ts": 1797107444.275548,
+    "url": "https://mediaindonesia.com/humaniora/966837/kardiolog-ungkap-6-minuman-terbaik-untuk-jantung-kopi-pagi-ikut-masuk-hitungan",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 10,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "edukasi kesehatan/opini keagamaan/riset medis"
+    }
+  },
+  "d82721f4ed6fc96f245c12d19d1e4df157e90e772b213e8cf07448f81cb6c239": {
+    "ts": 1797107444.2755616,
+    "url": "https://pt-medan.go.id/?p=39448",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 11,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "sumber tidak relevan atau spam"
+    }
+  },
+  "e4beeeb6e87a8e91c92ceba5e9ecf5ce47b30a8a8474ab13c1cd46ab7c4ab49c": {
+    "ts": 1797107467.8417249,
+    "url": "https://palmoilmagazine.com/cpo-price/2026/12/12/kpbn-inacom-cpo-price-rises-idr-200-to-idr-14800-kg-on-friday-dec-11-rotterdam-cpo-gains-us25-30-tonne",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "relevan",
+      "sub_sektor": "Sawit/CPO",
+      "alasan": "Harga tender CPO KPBN dan pasar internasional merupakan kinerja sektor komoditas agro."
+    }
+  },
+  "5d7baa297734e56903805f87f87740f012f4a0588faedd3446fcc47060501e0c": {
+    "ts": 1797107467.8417423,
+    "url": "https://sorotanpublik.id/skandal-ekspor-sawit-rp737-triliun-cpo-diduga-diselundupkan-berkedok-limbah-selisih-rp349-triliun-menjadi-tanda-tanya",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "kriminal/penindakan hukum"
+    }
+  },
+  "59bfd81f65aebf940bd09f9f29b6c2c901a1e924c0e03aa8457c619118fb0634": {
+    "ts": 1797107467.8417554,
+    "url": "https://agricom.id/2026/2457/harga-minyak-sawit-cpo/harga-cpo-kpbn-inacom-jumat-11-desember-2026-naik-rp200-jadi-rp14-800-kg-cpo-rotterdam-menguat-us25-30-ton",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "relevan",
+      "sub_sektor": "Sawit/CPO",
+      "alasan": "Harga tender CPO KPBN dan pasar internasional merupakan kinerja sektor komoditas agro."
+    }
+  },
+  "6ac4a56cd138bf271af3aaed43c484aff0e17c56838b9745facf593f40d3dff0": {
+    "ts": 1797107553.9472446,
+    "url": "https://cnnindonesia.com/nasional/20261212214224-20-1438162/gp-ansor-dorong-pemberantasan-tambang-dan-sawit-ilegal",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "politik praktis"
+    }
+  },
+  "b28f199a37b3c017bb826b90e559a05b37ecfb21b010dd54a90783df66b08d75": {
+    "ts": 1797107553.9472632,
+    "url": "https://borneonews.co.id/berita/10005869-dad-kotim-soroti-sengketa-lahan-sawit-libatkan-agrinas-hingga-warga-dipenjara",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "kewajiban lahan/HGU"
+    }
+  },
+  "c0779c600c933f7942fa4f8ea45232b0f9a9e5a6f020ac4c2b6024d6c1124d38": {
+    "ts": 1797107553.9474018,
+    "url": "https://haisawit.co.id/news/detail/olah-limbah-tandan-kosong-sawit-jadi-emulsifier-bahan-peledak-mahasiswa-ugm-raih-juara-ii-dbest-2026",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 18,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "lomba/penghargaan mahasiswa"
+    }
+  },
+  "b19b01e6ee7f3f42c94caaae1a68b0a9b2096392a56cb2f355f2eac178d3ea82": {
+    "ts": 1797107553.9472873,
+    "url": "https://riau.suara.com/read/2026/12/12/215323/samade-dengan-ketua-umum-baru-siap-hadapi-tantangan-industri-sawit",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 6,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "organisasi petani dan seminar umum"
+    }
+  },
+  "c5dab460888133afc8fe8eff116e0c2a95ebacad4b326c9539cfd7f20d39bc6e": {
+    "ts": 1797107553.9472985,
+    "url": "https://haisawit.co.id/news/detail/mahasiswa-umb-olah-eceng-gondok-dan-tandan-kosong-sawit-jadi-wadah-ikan-ramah-lingkungan",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 7,
+      "status": "review",
+      "sub_sektor": "Sawit/CPO",
+      "alasan": "Inovasi mahasiswa mengolah tandan kosong sawit menjadi wadah ramah lingkungan."
+    }
+  },
+  "a20ba71bf3e4f3f3df4326a8f685bc0e621f88c39bc5c82939c2da5f605aebf3": {
+    "ts": 1797107553.9473093,
+    "url": "https://mediaperkebunan.id/berita/kemendag-sejumlah-produk-sawit-indonesia-ditargetkan-bertarif-0-ke-uni-eropa-mulai-1-januari-2027",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 9,
+      "status": "relevan",
+      "sub_sektor": "Sawit/CPO",
+      "alasan": "Membahas target tarif ekspor produk sawit Indonesia ke Uni Eropa."
+    }
+  },
+  "b189f5bff1d194f021c96cb6032d1fb8fe820427927bd5e7caa86a2d9428b375": {
+    "ts": 1797107553.94732,
+    "url": "https://haisawit.co.id/news/detail/kebun-sawit-terserang-kumbang-badak-yuk-ikuti-pelatihan-bpi-dan-pelajari-kunci-sukses-mengatasinya",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 10,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "pelatihan budidaya hulu"
+    }
+  },
+  "167c3e5af06b467ad6a8222519ed64237b5bc3c23922480a26a2e81633af4167": {
+    "ts": 1797107553.9473312,
+    "url": "https://haisawit.co.id/news/detail/mahasiswa-unair-rancang-filter-air-gambut-berbahan-cangkang-sawit-dan-pemantauan-whatsapp-bot",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 11,
+      "status": "review",
+      "sub_sektor": "Sawit/CPO",
+      "alasan": "Riset mahasiswa merancang filter air berbahan cangkang sawit."
+    }
+  },
+  "fb9be6719fb7e42ea35d693e5982fa4055d5136c0e1cb2db8e5e9a0ae8770966": {
+    "ts": 1797107553.9473417,
+    "url": "https://mediaperkebunan.id/berita/cpopc-sawit-jadi-tumpuan-ekonomi-indonesia-berperan-penting-di-pasar-global",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 12,
+      "status": "relevan",
+      "sub_sektor": "Sawit/CPO",
+      "alasan": "Membahas peran strategis kelapa sawit dalam perekonomian dan pangsa pasar global."
+    }
+  },
+  "7ba96c903cecd39524f98505cceb4a50e804f81b33530185715afe7a1f27d2e6": {
+    "ts": 1797107553.947365,
+    "url": "https://gapki.id/?p=32324",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 13,
+      "status": "relevan",
+      "sub_sektor": "Sawit/CPO",
+      "alasan": "Membahas dukungan GAPKI terhadap kebijakan RUU Komoditas Strategis."
+    }
+  },
+  "5ad66ea468b7c05551c96a3d271cd4615ec7d3c8a57211da563675909f30f29e": {
+    "ts": 1797107553.9473808,
+    "url": "https://karantinaindonesia.go.id/papua-tengah/berita/pastikan-kesehatan-media-pembawa-karantina-periksa-inti-kelapa-sawit",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 14,
+      "status": "review",
+      "sub_sektor": "Sawit/CPO",
+      "alasan": "Prosedur karantina untuk ekspor/pemeriksaan media pembawa inti kelapa sawit."
+    }
+  },
+  "39574fa0c29b0e06407b86e1a0e4d38b707ca4106fea8c7ccad1ea074f84d23e": {
+    "ts": 1797107553.9473922,
+    "url": "https://umbandung.ac.id/kabar_umbdg/berita/seminar-farmasi-um-bandung-ungkap-potensi-kelapa-sawit-dan-limbah-ikan-sebagai-bahan-baku-obat-halal",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 15,
+      "status": "relevan",
+      "sub_sektor": "Sawit/CPO",
+      "alasan": "Membahas pemanfaatan kelapa sawit sebagai bahan baku obat halal untuk industri."
+    }
+  },
+  "3c199cafb24cd1948c4264e503484b898cdc3d6188d0dce96ce1c8f37b5422da": {
+    "ts": 1797107580.6901593,
+    "url": "https://m.antaranews.com/amp/berita/5916579/hukum-kemarin-kprp-serahkan-rekomendasi-reformasi-polri-kpk-dalami-kasus-bnpb",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "kriminalitas dan penegakan hukum umum tanpa kaitan Sektor IA"
+    }
+  },
+  "ef38145f2ccc5aa4f9141b1fb1ed916b71fc89adb4f3e656db4d206fb959e1b3": {
+    "ts": 1797107615.6752968,
+    "url": "https://sawitindonesia.com/topik/kementerian-esdm",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "halaman promosi/placeholder berita Kementerian ESDM tanpa substansi industri agro"
+    }
+  },
+  "1185ec3a436463f952f8331c1e1a3b273d8988c79ebd0729c16581a03b1c602f": {
+    "ts": 1797107615.6753147,
+    "url": "https://petromindo.com/news/article/oasa-allocates-rp340-5-billion-for-biodiesel-gas-fired-power-business",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "aksi pendanaan korporasi/alokasi dana perusahaan"
+    }
+  },
+  "f93f6972d36d43a234b9d0f13a8865389cfc4d34b6d14cfc90dbd88cdbb94c1c": {
+    "ts": 1797107644.9914656,
+    "url": "https://rekrutmencpns.id/formasi/pengawas-bibit-ternak-terampil-kementerian-pertanian-eb3aed5487fd",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "pelatihan, sertifikasi profesi, karier, atau kompetensi individu"
+    }
+  },
+  "2c46b0fe78ec1d48fe8fcdfa8b01978c369ebf6544f4eb9d02e2ea97796ef27b": {
+    "ts": 1797107644.9914832,
+    "url": "https://rekrutmencpns.id/formasi/pengawas-mutu-pakan-ahli-pertama-kementerian-pertanian-e87a9ffe7dc3",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "pelatihan, sertifikasi profesi, karier, atau kompetensi individu"
+    }
+  },
+  "329659f9969915e6afd2e7cb7e323671d7b85d745797be9048209f15193db16d": {
+    "ts": 1797107644.9914944,
+    "url": "https://rekrutmencpns.id/formasi/pengawas-mutu-pakan-ahli-pertama-kementerian-pertanian-1ebbd530f487",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "pelatihan, sertifikasi profesi, karier, atau kompetensi individu"
+    }
+  },
+  "116bdae5299834b992b63c9100a01638ff5a078a0e98765d0077671bffb43a51": {
+    "ts": 1797107661.3334932,
+    "url": "https://tangsel.inews.id/read/736769/kemenperin-buka-peluang-investasi-industri-aftermarket-otomotif",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "review",
+      "sub_sektor": "ILMATE",
+      "alasan": "Kebijakan Kemenperin Sektor Non-IA (ILMATE)"
+    }
+  },
+  "2eb6fb31efba85f8f87364f93809fb2b935e33f0484cef0cce49bf13d7ad6029": {
+    "ts": 1797107661.3335116,
+    "url": "https://smartlegal.id/hki/merek/2026/12/12/merek-coffee-shop",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 5,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "tips produk/how-to dan edukasi konsumen"
+    }
+  },
+  "0133d70d4f582dbe775032b2cfb214b2138fcaab5c3ab2bf8fc26a5cc47b79a8": {
+    "ts": 1797107668.2800312,
+    "url": "https://jogja.antaranews.com/berita/875195/menperin-usulkan-pembatasan-truk-logistik-saat-nataru-lebih-fleksibel",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "relevan",
+      "sub_sektor": "Industri Umum",
+      "alasan": "Pernyataan Menperin terkait kebijakan operasional truk logistik untuk sektor industri."
+    }
+  },
+  "e759a8a10923b907439851604afa5aeb9d37360c5432b38cc879f53822af349c": {
+    "ts": 1797107668.280049,
+    "url": "https://investor.id/business/465542/kemenperin-gelontorkan-rp9-miliar-untuk-restrukturisasi-mesin-industri-agro/2",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "relevan",
+      "sub_sektor": "Industri Umum",
+      "alasan": "Program restrukturisasi mesin industri agro oleh Kemenperin."
+    }
+  },
+  "d7e46f0a9615ca101dad9e2f376f89eaf5621e19c1df3886abe163a183496491": {
+    "ts": 1797107684.3152425,
+    "url": "https://akurat.co/riil/914482/industri-agro-dapat-suntikan-rp9-miliar-ini-3-sektor-penerimanya",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "relevan",
+      "sub_sektor": "Industri Umum",
+      "alasan": "Berita mengenai program Kemenperin untuk modernisasi teknologi dan dukungan anggaran pada sektor industri agro nasional."
+    }
+  },
+  "e1a42aa300a9945b71047369b10def5aec750a8558f7a63b8d8f74f671382b67": {
+    "ts": 1797107684.315263,
+    "url": "https://agrofarm.co.id/2026/12/pupuk-indonesia-tancap-gas-perkuat-industri-pupuk-nasional-bangun-pabrik-npk-rp6829-miliar",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 5,
+      "status": "review",
+      "sub_sektor": "Industri Umum",
+      "alasan": "Berita pembangunan pabrik NPK oleh Pupuk Indonesia terkait pasokan bahan baku sektor hulu."
+    }
+  },
+  "8cbf722f43db294a7ee629236725d7b38b42d0193e93230d7f628634fd9c79a6": {
+    "ts": 1797107684.3152778,
+    "url": "https://agrofarm.co.id/2026/12/menperin-sarmuji-apresiasi-smk-smak-makassar-sekolah-pertama-di-indonesia-timur-peraih-predikat-wbbm",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 7,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "penghargaan/award sekolah/lembaga pendidikan binaan"
+    }
+  },
+  "dfe9c8c6c339046a19bf0434f126686a5e2a8f52104597fb79631c66b1e6d5c0": {
+    "ts": 1797107684.3152912,
+    "url": "https://agrofarm.co.id/2026/12/menperin-sarmuji-usul-pembatasan-truk-logistik-saat-nataru-diperpendek-dan-lebih-fleksibel",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 8,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "logistik/transportasi umum yang bukan sektor agro"
+    }
+  },
+  "df64efe2cda52ac16fffbfea9a0b2676da9bad4618354ca82f3de701520fd384": {
+    "ts": 1797107692.4165094,
+    "url": "https://sawitindonesia.com/sdm-sawit-dituntut-kuasai-teknologi",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "review",
+      "sub_sektor": "Sawit/CPO",
+      "alasan": "Berita berkaitan dengan kebutuhan peningkatan kapasitas SDM dan teknologi di sektor sawit yang masuk kategori review."
+    }
+  },
+  "19802778d5e1c43166c01df6340df26140d9ab3e3eea006a14e41819b6a830dc": {
+    "ts": 1797107725.9009087,
+    "url": "https://editorialkaltim.com/kukar-lirik-pengembangan-industri-tapioka",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "relevan",
+      "sub_sektor": "Lainnya",
+      "alasan": "Berita mengenai program pemda dalam mendorong pengembangan industri pengolahan tepung tapioka."
+    }
+  },
+  "f36cb869e983987984e9fdcc21b1b9bdab9a4dc136c3a44bb7bd5df8f6006f10": {
+    "ts": 1797107725.9009252,
+    "url": "https://pusaranmedia.com/read/54825/bupati-aulia-buka-peluang-investasi-pabrik-tapioka-di-kukar",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "relevan",
+      "sub_sektor": "Lainnya",
+      "alasan": "Berita pembukaan peluang investasi pabrik tapioka oleh kepala daerah untuk memperkuat hilirisasi."
+    }
+  },
+  "7b667a73610ba9f5796abd96f833286741e29819ebeddbf8012c41d2697d6af3": {
+    "ts": 1797107725.9009378,
+    "url": "https://rasioo.id/2026/12/12/tak-punya-modal-dan-bahan-baku-mahal-pengrajin-tapioka-ciluar-bogor-terus-berguguran",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "review",
+      "sub_sektor": "Lainnya",
+      "alasan": "Berita mengenai kondisi pengrajin tapioka tradisional yang mengalami kemerosotan dan kendala bahan baku."
+    }
+  },
+  "f6ad1387d16970d1a606244228786c32d8e1409c52c688d29578df0d8d1e71b4": {
+    "ts": 1797107725.9009485,
+    "url": "https://harianpublik.id/tembus-pasar-china-ekspor-tepung-tapioka-sultra-capai-rp72-miliar",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "status": "buang",
+      "sub_sektor": "-",
+      "alasan": "headline umkm"
+    }
+  },
+  "680fa1fd7055ec32e225bb6ffe647ba9941c8f1ef2e22468f066e44f83352b91": {
+    "ts": 1797107740.906861,
+    "url": "https://suaratimur.com/berita/potensi-rumput-laut-sulawesi-selatan-hilirisasi",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "relevan",
+      "sub_sektor": "Rumput Laut/Hasil Laut",
+      "alasan": "Berita membahas potensi rumput laut dan hilirisasi untuk industri pengolahan."
+    }
+  },
+  "961b482baa5432be97578707be933828876490eadcbefad4f7410c615271dd48": {
+    "ts": 1797107832.2254086,
+    "url": "https://mediakompeten.co.id/kekayaan-indonesia-daya-saing-industri",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "relevan",
+      "sub_sektor": "Kayu & Furnitur",
+      "alasan": "Artikel opini Ketua Umum HIMKI membahas daya saing dan pengembangan industri mebel dan kerajinan."
+    }
+  },
+  "a881102c853559aef5b31980b8d79bd300efcf25a1f86f5a6369fbcef73026fd": {
+    "ts": 1797107832.2254262,
+    "url": "https://id.headtopics.com/news/himki-dorong-2027-jadi-tahun-peningkatan-produktivitas-90679855",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "status": "relevan",
+      "sub_sektor": "Kayu & Furnitur",
+      "alasan": "Berita dorongan HIMKI untuk peningkatan produktivitas industri mebel dan rotan nasional."
+    }
+  },
+  "37457d7c4be75cbe98695b0c7817b252e6e92c5e1c0d9734a6b39facee64d17a": {
+    "ts": 1797107877.5504742,
+    "url": "https://nusantaravoice.com/2026/12/12/alpart-soroti-19-pabrik-rokok-di-madura-desak-bea-cukai-buka-data-pengawasan",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "relevan",
+      "sub_sektor": "Hasil Tembakau",
+      "alasan": "Berita terkait pengawasan pabrik rokok dan industri hasil tembakau."
+    }
+  },
+  "8f504b86f8d4d658bfc5f769573a88cd42e956091f40d4c7323d0c132a7839dd": {
+    "ts": 1797107953.5505595,
+    "url": "https://limapagi.id/kemenperin-restrukturisasi-mesin-industri-agro",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "relevan",
+      "sub_sektor": "Industri Umum",
+      "alasan": "Berita program Kemenperin terkait fasilitasi modernisasi mesin perusahaan sektor agro."
+    }
+  },
+  "d4d532355f6d79f0f32a6c926895630dcc1f2d4ed3c3bd1858c0cc4ecdcbf549": {
+    "ts": 1797107953.550577,
+    "url": "https://cwibc.co.id/kemenperin-restrukturisasi-mesin-agro",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "relevan",
+      "sub_sektor": "Industri Umum",
+      "alasan": "Berita program restrukturisasi mesin Kemenperin untuk memperkuat daya saing industri agro."
+    }
+  },
+  "3adbf1ceb8b31fec7e7b9ced99061572c5b094b0ae3ac363e8338d954d7160e1": {
+    "ts": 1797107992.709973,
+    "url": "https://teknopedia.teknokrat.ac.id/2026/12/12/jakarta-coffee-week-2026-industri-kopi-tetap-primadona-tren-dan-inovasi-yang-menggugah-2",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 1,
+      "status": "relevan",
+      "sub_sektor": "Mamin",
+      "alasan": "Berita membahas pameran industri kopi dan tren inovasi pengolahan kopi."
+    }
+  },
+  "670c5380fa7e23202c1254938c7eb786584a617acea39d8adcad0253fe83cc3e": {
+    "ts": 1797108016.7560563,
+    "url": "https://antaranews.com/berita/5917203/brin-gppi-perkuat-inovasi-dan-keberlanjutan-sawit-melalui-iporice",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 2,
+      "status": "relevan",
+      "sub_sektor": "Sawit/CPO",
+      "alasan": "Berita kolaborasi riset dan inovasi sawit untuk keberlanjutan dan daya saing global."
+    }
+  },
+  "3d8104011c682d5f0ab50ad93d45e23aec3a85864d9924dbed2c98e7d70a0185": {
+    "ts": 1797108016.7560744,
+    "url": "https://infosawit.com/2026/12/12/dbh-sawit-turun-747-dalam-dua-tahun-gubernur-kaltim-desak-pemerintah-pusat-evaluasi-alokasi",
+    "stage": "ai_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "status": "review",
+      "sub_sektor": "Sawit/CPO",
+      "alasan": "Pernyataan atau program pemerintah daerah tentang sawit dan alokasi dana bagi hasil."
+    }
+  },
+  "b0b691324365ebe773cfa294af6eb83406038cb679c396d4362ec21f43cecf17": {
+    "ts": 1797108376.8636951,
+    "url": "https://tangsel.inews.id/read/736769/kemenperin-buka-peluang-investasi-industri-aftermarket-otomotif",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 1,
+      "label": "BUKAN_HILIR",
+      "alasan": "Berita membahas sektor otomotif aftermarket yang merupakan ranah industri logam, mesin, dan alat transportasi (bukan industri agro)."
+    }
+  },
+  "845e94b23f9375a982b522fad42de19a2008b98e1665a17b8faf9ebf1cd8018b": {
+    "ts": 1797108376.8637192,
+    "url": "https://library.gunadarma.ac.id/repository/implementasi-yolov11-dan-paddleocr-dalam-sistem-pengingat-tanggal-kedaluwarsa-produk-makanan-dan-minuman-berbasis-android-skripsi",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 2,
+      "label": "BUKAN_HILIR",
+      "alasan": "Merupakan publikasi skripsi/penelitian akademis mengenai aplikasi pendeteksi kedaluwarsa, bukan berita industri manufaktur pangan."
+    }
+  },
+  "737f93f3bbf122e57a04d71908b5eed9b7af95aa60a7ec1e796d063791878a9e": {
+    "ts": 1797108376.8637369,
+    "url": "https://finance.detik.com/industri/d-8794665/kemenperin-restrukturisasi-mesin-industri-agro-rp-9-m",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 3,
+      "label": "HILIR",
+      "alasan": "Kebijakan Kemenperin terkait program restrukturisasi mesin dan peralatan bagi 26 perusahaan industri pengolahan agro."
+    }
+  },
+  "8d00e5c8def72776e939817e4f807195bd2711cb2bb3e525af2c454d93435491": {
+    "ts": 1797108376.8637543,
+    "url": "https://jatim.antaranews.com/berita/1130427/kemenperin-fasilitasi-restrukturisasi-mesin-agro-pacu-daya-saing",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 4,
+      "label": "HILIR",
+      "alasan": "Pemberitaan mengenai program Kemenperin dalam memfasilitasi modernisasi mesin pabrik industri agro nasional."
+    }
+  },
+  "5d45c63e8db2067deb341bcbd2c41d499592fb80d82070f46dd854d2c0346f84": {
+    "ts": 1797108376.8637714,
+    "url": "https://akurat.co/riil/914482/industri-agro-dapat-suntikan-rp9-miliar-ini-3-sektor-penerimanya",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 5,
+      "label": "HILIR",
+      "alasan": "Fasilitasi bantuan restrukturisasi mesin industri pengolahan agro oleh Kemenperin untuk meningkatkan produktivitas pabrik."
+    }
+  },
+  "457766b4bb38e0dd623c27e2abdbf5c30447297a5399de4e5f6caccf18f395b6": {
+    "ts": 1797108376.863788,
+    "url": "https://investortrust.id/business/125443/kemenperin-salurkan-bantuan-restrukturisasi-mesin-rp9-02-miliar-untuk-26-perusahaan-agro-di-2026",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 6,
+      "label": "HILIR",
+      "alasan": "Penyaluran bantuan restrukturisasi mesin Kemenperin kepada 26 perusahaan industri agro."
+    }
+  },
+  "b3a979daf371db7bb6fc512fee8a273628d6fbcec1812139a40805b5dd6cb119": {
+    "ts": 1797108376.8638043,
+    "url": "https://agrofarm.co.id/2026/12/kemenperin-fasilitasi-restrukturisasi-mesin-26-perusahaan-industri-agro-senilai-rp902-miliar",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 7,
+      "label": "HILIR",
+      "alasan": "Kebijakan Kemenperin memberikan fasilitas restrukturisasi mesin bagi perusahaan di sektor industri agro."
+    }
+  },
+  "a4c271ef3d44e331b80103c29ece15ab23642ad1d14803b201a144c25ec5ae3e": {
+    "ts": 1797108376.863825,
+    "url": "https://kaltim.antaranews.com/berita/273251/pengembangan-kebun-sawit-berau-diproyeksi-serap-640-pekerja",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 8,
+      "label": "BUKAN_HILIR",
+      "alasan": "Berfokus pada sektor hulu perkebunan terkait pembukaan lahan kebun kelapa sawit oleh koperasi."
+    }
+  },
+  "e0631d4131d03366b4411bc30ea763d7fe9d83900cc1bde6e4097b320ff69f9d": {
+    "ts": 1797108376.863842,
+    "url": "https://antaranews.com/berita/5917203/brin-gppi-perkuat-inovasi-dan-keberlanjutan-sawit-melalui-iporice",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 9,
+      "label": "BUKAN_HILIR",
+      "alasan": "Kegiatan riset perkebunan sawit bersama asosiasi perusahaan perkebunan hulu (GPPI), bukan industri pengolahan."
+    }
+  },
+  "f5e291c61ac26c5b529aabec05d8eb5aee1b2f5a2c722d0f7a8030ea3b5ff289": {
+    "ts": 1797108376.8638582,
+    "url": "https://haisawit.co.id/news/detail/guru-besar-agroteknologi-usu-marheni-uraikan-strategi-pengendalian-hama-kelapa-sawit",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 10,
+      "label": "BUKAN_HILIR",
+      "alasan": "Membahas ranah hulu agronomi mengenai teknik pengendalian hama tanaman kelapa sawit di kebun."
+    }
+  },
+  "7d6344815921f0b4816af5cf339f587af91724508f3b4b5b384d90950fd6ff7e": {
+    "ts": 1797108376.8638742,
+    "url": "https://karantinaindonesia.go.id/berita/pastikan-kesehatan-media-pembawa-karantina-periksa-inti-kelapa-sawit",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 11,
+      "label": "BUKAN_HILIR",
+      "alasan": "Tindakan pemeriksaan teknis karantina pertanian terhadap komoditas bahan mentah inti kelapa sawit."
+    }
+  },
+  "4623e7bb24ef612204847d592e5064ff73c9bc24ef6f904af58d1a026cb62b01": {
+    "ts": 1797108376.8638895,
+    "url": "https://kompas.id/artikel/polemik-singkong-dan-tapioka-saatnya-benahi-tata-niaga-komoditas",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 14,
+      "label": "HILIR",
+      "alasan": "Membahas ketersediaan bahan baku singkong dan kebijakan impor yang berdampak langsung pada industri tapioka nasional."
+    }
+  },
+  "f55261adba1e0c49a2cffed2ab51b5f5efd4ec95b07685bb93f7cd32e68c4bae": {
+    "ts": 1797108376.8639061,
+    "url": "https://ameks.fajar.co.id/2026/12/12/tim-kemenperin-ri-turun-ke-seram-bagian-timur-tinjau-kawasan-industri-dan-ekosistem-sagu-di-teluk-waru",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 15,
+      "label": "HILIR",
+      "alasan": "Kunjungan kerja tim Kemenperin untuk peninjauan kawasan industri dan pengembangan ekosistem industri pengolahan sagu."
+    }
+  },
+  "e7c942fc4f38965051998c928df84e1fc29b4f094881d40fcffa76d6d1abc5c6": {
+    "ts": 1797108376.8639216,
+    "url": "https://harian.fajar.co.id/2026/12/12/dari-limbah-rumput-laut-hingga-pojok-baca-19-mahasiswa-uniprima-dampingi-keluarga-nelayan-wajo",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 16,
+      "label": "BUKAN_HILIR",
+      "alasan": "Kegiatan pengabdian masyarakat/KKN mahasiswa di desa nelayan, bukan aktivitas industri manufaktur skala menengah-besar."
+    }
+  },
+  "497be86bee450d79a48784b0099df9236315d212c9a0bd8b378df0804009c00c": {
+    "ts": 1797108376.8639374,
+    "url": "https://tirto.id/hapus-pajak-buku-nol-persen-ampuhkah-redam-pembajakan-ieJL",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 17,
+      "label": "BUKAN_HILIR",
+      "alasan": "Berfokus pada isu perpajakan industri perbukuan dan royalti penulis dalam revisi UU Sistem Perbukuan."
+    }
+  },
+  "2d1da1a5ff23bc6c68de12e10b00decebdd7c49ed9eb7b65961c439bd3602145": {
+    "ts": 1797108384.2615287,
+    "url": "https://metrotvnews.com/read/b3JC9VJL-menghidupkan-kembali-kain-dan-kertas-bekas-lewat-pengolahan-berbasis-sirkularitas",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 18,
+      "label": "BUKAN_HILIR",
+      "alasan": "Berita mengenai pengelolaan limbah daur ulang kain dan kertas secara umum oleh pihak swasta/komunitas tanpa kaitan langsung dengan industri manufaktur besar sektor agro."
+    }
+  },
+  "9ec986432448177f5d8cdd6591463796b0aa6ee60d1f6d122daa5fe0238e371d": {
+    "ts": 1797108384.2615519,
+    "url": "https://katadata.co.id/berita/industri/6b1cc5558945c/prabowo-klaim-pegang-bukti-dugaan-manipulasi-laporan-perusahaan-kertas-ri",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 19,
+      "label": "HILIR",
+      "alasan": "Membahas dugaan manipulasi laporan ekspor oleh perusahaan pulp atau bubur kertas yang berkaitan langsung dengan industri pengolahan besar."
+    }
+  },
+  "ca2baf8bc8c0910baa9c5980fa1945bbabe96b017575620292c93393aeb65566": {
+    "ts": 1797108384.2615695,
+    "url": "https://gorontalo.antaranews.com/berita/441343/menperin-usulkan-pembatasan-truk-logistik-saat-nataru-lebih-fleksibel",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 20,
+      "label": "HILIR",
+      "alasan": "Memuat usulan resmi Menteri Perindustrian terkait kelancaran distribusi bahan baku dan logistik industri manufaktur."
+    }
+  },
+  "9be870afe9d8f50ec0eeeed228fc55b7b93b6741d03f0529a0fad50f9709b141": {
+    "ts": 1797108384.2615876,
+    "url": "https://emitennews.com/news/hadapi-risiko-volatilitas-peringkat-inkp-tetap-ida",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 22,
+      "label": "BUKAN_HILIR",
+      "alasan": "Berita pemeringkatan kredit korporasi (Pefindo untuk emiten pulp INKP) yang merupakan aksi finansial murni."
+    }
+  },
+  "92b9f659f1ac162798c651e9dab3e8ce658d7f247303653a68390075eb0a73ec": {
+    "ts": 1797108384.2616045,
+    "url": "https://emitennews.com/news/toba-pulp-inru-catat-ekuitas-negatif-di-q3-2026-penjualan-turun-82",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 23,
+      "label": "BUKAN_HILIR",
+      "alasan": "Berita kinerja keuangan kuartalan dan laporan laba-rugi emiten (Toba Pulp Lestari) yang merupakan aksi korporasi murni."
+    }
+  },
+  "d5742bf745b11074a8234fa89dab3caa26602cb74c19beb0e3dafa90d9a54c95": {
+    "ts": 1797108384.2616215,
+    "url": "https://m.antaranews.com/amp/berita/5917355/himki-dorong-2027-jadi-tahun-peningkatan-produktivitas-industri",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 24,
+      "label": "HILIR",
+      "alasan": "Pernyataan resmi asosiasi industri furnitur (HIMKI) mengenai peningkatan produktivitas sektor industri pengolahan."
+    }
+  },
+  "976dff310406681085a128c42a880931d1fcc58c2587ccced465499fa45f67a8": {
+    "ts": 1797108384.2616386,
+    "url": "https://tvtabalong.com/kabar-baik-petani-karet-21-ribu-bibit-disalurkan-50-hektare-kebun-diremajakan",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 26,
+      "label": "BUKAN_HILIR",
+      "alasan": "Berita hulu perkebunan terkait penyaluran bibit dan peremajaan kebun karet di tingkat petani oleh Dinas Pertanian."
+    }
+  },
+  "68e16e0325b1ce07ddb4f7c0e69b8fdb2beb414aa7008babff0d5c513b22eaa0": {
+    "ts": 1797108384.2616556,
+    "url": "https://demokratis.co.id/kemenperin-modernisasi-industri-agro",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 27,
+      "label": "HILIR",
+      "alasan": "Program resmi Kemenperin (Direktorat Jenderal Industri Agro) dalam menyalurkan restrukturisasi mesin dan modernisasi industri agro."
+    }
+  },
+  "9b187bc40fa3356e8a327274ddee6933361d9e5ff1a78a0303e25fa93522e5b3": {
+    "ts": 1797108384.2616723,
+    "url": "https://beritajatim.com/industri-kakao-gresik-tembus-pasar-dunia-produk-cargil-diekspor-ke-lima-kawasan",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 28,
+      "label": "HILIR",
+      "alasan": "Fokus pada industri pengolahan kakao dan hilirisasi produk bernilai tambah di pabrik (Cargill Gresik) untuk pasar ekspor."
+    }
+  },
+  "c1cc853a3651682a2efcf36c5a3ded1b0042908468f91e89d3de357f1b965759": {
+    "ts": 1797108384.2616892,
+    "url": "https://radargresik.jawapos.com/ekonomi-bisnis/2612120001/cargill-lepas-ekspor-kakao-olahan-dari-pabrik-gresik-perkuat-posisi-indonesia-di-pasar-global",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 29,
+      "label": "HILIR",
+      "alasan": "Seremoni ekspor produk kakao olahan dari pabrik pengolahan, mencerminkan aktivitas hilirisasi industri agro."
+    }
+  },
+  "853fe7b56c233989dcc8182133d87c391e7472182c7061af7789f481749baf14": {
+    "ts": 1797108384.2617054,
+    "url": "https://dimensinews.id/2026/12/11/peluang-kakao-berau-terbuka-lebar-disbun-akui-masih-sulit-gaet-petani-baru",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 30,
+      "label": "BUKAN_HILIR",
+      "alasan": "Membahas peluang pengembangan komoditas hulu perkebunan kakao dan tantangan petani di tingkat daerah (Dinas Perkebunan)."
+    }
+  },
+  "d8e9c7bcaafe1f70ead6f491485923f2523a60cc69e89e23ace6745b9f37bd7f": {
+    "ts": 1797108384.2617216,
+    "url": "https://infogresik.id/dari-gresik-ke-lima-benua-cargill-ekspor-produk-kakao-olahan-ke-pasar-global",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 31,
+      "label": "HILIR",
+      "alasan": "Aktivitas ekspor produk kakao olahan dari fasilitas pabrik pengolahan multinasional ke pasar global."
+    }
+  },
+  "06050e79f45d003033a026b8dab5dc8a177c98dff6881e238743c0f6e176d0da": {
+    "ts": 1797108384.261737,
+    "url": "https://ekbis.sindonews.com/read/1782513/34/nestle-tarik-susu-formula-anak-imbas-penemuan-zat-beracun-1797045147",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 32,
+      "label": "BUKAN_HILIR",
+      "alasan": "Berita penarikan produk (recall) susu formula di luar negeri akibat kontaminasi yang bersifat insidentil/keamanan produk konsumen."
+    }
+  },
+  "4be8c648c661f7041631bcb87427b99ebe56195dc8d407de86ff949c17a9bf18": {
+    "ts": 1797108384.2617521,
+    "url": "https://tribratanews.polri.go.id/article/kementan-siapkan-dapur-susu-indonesia-perkuat-pasokan-susu-program-mbg",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 33,
+      "label": "BUKAN_HILIR",
+      "alasan": "Program hulu peternakan dan penyerapan susu segar oleh Kementerian Pertanian (Kementan)."
+    }
+  },
+  "15321bdfb96c0cd20db36b210fd2ce481621a4d60b66a93232540f8ec508aa90": {
+    "ts": 1797108384.2617671,
+    "url": "https://diskominfotik.lampungprov.go.id/detail-post/wagub-jihan-dorong-pengembangan-sapi-perah-lampung-produktivitas-capai-20-liter-per-ekor",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 34,
+      "label": "BUKAN_HILIR",
+      "alasan": "Berita terkait produktivitas hulu peternakan sapi perah dan uji zuriat di tingkat daerah oleh Pemprov Lampung."
+    }
+  },
+  "4270768cd6dc878b05e1b6add03ed19f396fb5dcf38ae9375c6aa78d757ab784": {
+    "ts": 1797108387.7023609,
+    "url": "https://kompas.id/artikel/menjaga-takaran-adil-rantai-pasok-kopi-dari-ceri-hingga-cangkir",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 35,
+      "label": "BUKAN_HILIR",
+      "alasan": "Berita berfokus pada rantai pasok hulu tingkat petani kopi dan kafe, bukan manufaktur industri pengolahan besar."
+    }
+  },
+  "89a5d989e30ea426ca1993bc386800d355d56ef107148b5f04beb4ca856c158a": {
+    "ts": 1797108387.7023847,
+    "url": "https://suara.com/bisnis/2026/12/12/110500/tarif-ekspor-bakal-dipangkas-kopi-hingga-sepatu-indonesia-berpeluang-masuk-27-negara-uni-eropa",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 36,
+      "label": "HILIR",
+      "alasan": "Membahas perjanjian perdagangan internasional (I-EU CEPA) yang berdampak langsung pada ekspor produk olahan agro dan kapasitas produksi industri."
+    }
+  },
+  "0b7f471de85bfcfec5feb170cec297250bbb8ccb0315812a228336ca2ac388f4": {
+    "ts": 1797108387.7024035,
+    "url": "https://palmoilmagazine.com/cpo-price/2026/12/12/kpbn-inacom-cpo-price-rises-idr-200-to-idr-14800-kg-on-friday-dec-11-rotterdam-cpo-gains-us25-30-tonne",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 37,
+      "label": "HILIR",
+      "alasan": "Memuat data harga tender CPO domestik dan internasional yang menjadi indikator ekonomi utama industri hilir sawit."
+    }
+  },
+  "f92e920d7c9ffb57b1aefe4c22aee881a90dd405be5e437779a14d178f3c8736": {
+    "ts": 1797108387.702421,
+    "url": "https://agricom.id/2026/2457/harga-minyak-sawit-cpo/harga-cpo-kpbn-inacom-jumat-11-desember-2026-naik-rp200-jadi-rp14-800-kg-cpo-rotterdam-menguat-us25-30-ton",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 38,
+      "label": "HILIR",
+      "alasan": "Memuat perkembangan harga tender CPO KPBN Inacom yang menjadi acuan bahan baku industri pengolahan minyak sawit."
+    }
+  },
+  "9782c26b8891c67a0174ac9a52ece226f38c9896c3cd517deae9fbbd812779cb": {
+    "ts": 1797108387.702438,
+    "url": "https://haisawit.co.id/news/detail/olah-limbah-tandan-kosong-sawit-jadi-emulsifier-bahan-peledak-mahasiswa-ugm-raih-juara-ii-dbest-2026",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 39,
+      "label": "BUKAN_HILIR",
+      "alasan": "Merupakan kompetisi inovasi mahasiswa (lomba karya tulis), bukan aktivitas atau kebijakan industri manufaktur nyata."
+    }
+  },
+  "35b9574916b7ad57e2c25a6291dc6077c9a78e35d9c1e324e84fd19e6937f9ba": {
+    "ts": 1797108387.702455,
+    "url": "https://haisawit.co.id/news/detail/mahasiswa-umb-olah-eceng-gondok-dan-tandan-kosong-sawit-jadi-wadah-ikan-ramah-lingkungan",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 40,
+      "label": "BUKAN_HILIR",
+      "alasan": "Merupakan berita prestasi mahasiswa dalam kompetisi inovasi wadah ramah lingkungan, bukan skala industri komersial."
+    }
+  },
+  "7be3deff5bb97e3a3ce2f9f24f7651d5ad92debbed4a665d8657f4e00772b0a1": {
+    "ts": 1797108387.7024713,
+    "url": "https://mediaperkebunan.id/berita/kemendag-sejumlah-produk-sawit-indonesia-ditargetkan-bertarif-0-ke-uni-eropa-mulai-1-januari-2027",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 41,
+      "label": "HILIR",
+      "alasan": "Membahas target ekspor produk turunan kelapa sawit ke Uni Eropa berdasarkan pemaparan pejabat Kementerian Perdagangan."
+    }
+  },
+  "10f29e9235332764ffd0498d0f0c8785678c13269be542c88e88fecb57b715fa": {
+    "ts": 1797108387.7024896,
+    "url": "https://haisawit.co.id/news/detail/mahasiswa-unair-rancang-filter-air-gambut-berbahan-cangkang-sawit-dan-pemantauan-whatsapp-bot",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 42,
+      "label": "BUKAN_HILIR",
+      "alasan": "Merupakan berita kompetisi esai mahasiswa mengenai filter air gambut, bukan aktivitas sektor industri agro."
+    }
+  },
+  "5a19b492c7d69b184127c49dfe7a2ea2317a94b8e0db42a68393b57ac23665e7": {
+    "ts": 1797108387.7025046,
+    "url": "https://mediaperkebunan.id/berita/cpopc-sawit-jadi-tumpuan-ekonomi-indonesia-berperan-penting-di-pasar-global",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 43,
+      "label": "HILIR",
+      "alasan": "Membahas posisi strategis kelapa sawit dan industri pengolahannya dalam perekonomian nasional dan global oleh CPOPC."
+    }
+  },
+  "bb385fcb6a775dc42566b49ffb6891f3fbf9e8ebaf14ed0034fb3949ad0ed3b9": {
+    "ts": 1797108387.7025368,
+    "url": "https://gapki.id/?p=32324",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 44,
+      "label": "HILIR",
+      "alasan": "Asosiasi industri besar (GAPKI) memberikan pandangan resmi terkait RUU Komoditas Strategis dan hilirisasi industri."
+    }
+  },
+  "eeef4ec4309f11a5745ff51658dc90442494c2e70e9292cc968eb7e3303cbaac": {
+    "ts": 1797108387.702558,
+    "url": "https://umbandung.ac.id/kabar_umbdg/berita/seminar-farmasi-um-bandung-ungkap-potensi-kelapa-sawit-dan-limbah-ikan-sebagai-bahan-baku-obat-halal",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 45,
+      "label": "HILIR",
+      "alasan": "Membahas peluang industri farmasi dalam negeri memanfaatkan bahan baku turunan sawit dan limbah ikan terkait kewajiban halal."
+    }
+  },
+  "245097d15a64a02aaaf3f373dba3b407c19b34cefd53645c105351bab3ac06af": {
+    "ts": 1797108387.7025745,
+    "url": "https://investor.id/business/465542/kemenperin-gelontorkan-rp9-miliar-untuk-restrukturisasi-mesin-industri-agro/2",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 46,
+      "label": "HILIR",
+      "alasan": "Secara langsung berkaitan dengan program resmi Kemenperin berupa restrukturisasi mesin untuk sektor industri agro."
+    }
+  },
+  "faeaabac32fbb0800eb3886bf325e761f7f7d34ee938bef2f979699d94bc4d1f": {
+    "ts": 1797108387.7025924,
+    "url": "https://agrofarm.co.id/2026/12/pupuk-indonesia-tancap-gas-perkuat-industri-pupuk-nasional-bangun-pabrik-npk-rp6829-miliar",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 47,
+      "label": "HILIR",
+      "alasan": "Membahas pembangunan pabrik baru NPK oleh BUMN pupuk untuk memperkuat kapasitas produksi industri nasional."
+    }
+  },
+  "1885dba8e40861d818f2493110736b3d51137b4ab69a9b1c42e547abf065b7e8": {
+    "ts": 1797108387.7026086,
+    "url": "https://sawitindonesia.com/sdm-sawit-dituntut-kuasai-teknologi",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 48,
+      "label": "BUKAN_HILIR",
+      "alasan": "Berfokus pada kurikulum pendidikan tinggi perkebunan dan agronomi hulu, bukan industri pengolahan hilir."
+    }
+  },
+  "5d3deb30d025f68c2a74dd414bfba7cc9fa0f5fd261c64ad36b4955d0c0081e1": {
+    "ts": 1797108387.7026231,
+    "url": "https://editorialkaltim.com/kukar-lirik-pengembangan-industri-tapioka",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 49,
+      "label": "BUKAN_HILIR",
+      "alasan": "Berfokus pada rencana pengembangan tingkat kabupaten dan kendala bahan baku petani singkong di tingkat lokal."
+    }
+  },
+  "49b1f7c494260b4a031aa869108a3082fb75430392eaaef0ee580efaf688fcd1": {
+    "ts": 1797108390.457734,
+    "url": "https://pusaranmedia.com/read/54825/bupati-aulia-buka-peluang-investasi-pabrik-tapioka-di-kukar",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 50,
+      "label": "HILIR",
+      "alasan": "Berita membahas pembukaan peluang investasi pembangunan pabrik pengolahan tapioka."
+    }
+  },
+  "2716d1e6f21569919f36333fcc3c6fd217cf9740e1da3ff32399f62d9dbca26b": {
+    "ts": 1797108390.4577565,
+    "url": "https://rasioo.id/2026/12/12/tak-punya-modal-dan-bahan-baku-mahal-pengrajin-tapioka-ciluar-bogor-terus-berguguran",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 51,
+      "label": "BUKAN_HILIR",
+      "alasan": "Fokus pada industri tapioka tradisional skala mikro/kecil yang mengalami kemerosotan jumlah perajin."
+    }
+  },
+  "fcf606e1e2df997896ccf244e086df1a2415260a3880e762e857c8e6058218ae": {
+    "ts": 1797108390.4577737,
+    "url": "https://suaratimur.com/berita/potensi-rumput-laut-sulawesi-selatan-hilirisasi",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 52,
+      "label": "BUKAN_HILIR",
+      "alasan": "Lebih condong membahas potensi hulu komoditas rumput laut dan aktivitas nelayan/penjemuran."
+    }
+  },
+  "1be6779aa331a0f2ec4eec1e6ca1dfcd1f4296f29d77e5970b54afdca3e15715": {
+    "ts": 1797108390.45779,
+    "url": "https://mediakompeten.co.id/kekayaan-indonesia-daya-saing-industri",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 53,
+      "label": "HILIR",
+      "alasan": "Memuat pandangan resmi Ketua Umum HIMKI terkait daya saing industri mebel dan kerajinan."
+    }
+  },
+  "9a3801c77bb496bdd11ad00d0361db470046ce63189b4152b1ab2769675db464": {
+    "ts": 1797108390.4578066,
+    "url": "https://nusantaravoice.com/2026/12/12/alpart-soroti-19-pabrik-rokok-di-madura-desak-bea-cukai-buka-data-pengawasan",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 54,
+      "label": "HILIR",
+      "alasan": "Membahas pengawasan aktivitas produksi dan kepatuhan hukum pada pabrik rokok di Madura."
+    }
+  },
+  "d158565049b8aceae1770527f1b3b3fb4b30a298cabc994f268469b0068fdfb4": {
+    "ts": 1797108390.4578223,
+    "url": "https://limapagi.id/kemenperin-restrukturisasi-mesin-industri-agro",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 55,
+      "label": "HILIR",
+      "alasan": "Memuat program resmi Kemenperin terkait fasilitasi modernisasi mesin bagi perusahaan industri agro."
+    }
+  },
+  "3043ba36ac51c82892e93ddaa8c20ce62029c1707f951ba41e95a909fd129cf0": {
+    "ts": 1797108390.4578373,
+    "url": "https://cwibc.co.id/kemenperin-restrukturisasi-mesin-agro",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 56,
+      "label": "HILIR",
+      "alasan": "Berita resmi Kemenperin mengenai penyaluran dana restrukturisasi mesin untuk perusahaan industri agro."
+    }
+  },
+  "465a85bd965ad73eaf0b8c69d7ce8f392a00eccd6c18361227df48f5bb6ed2b8": {
+    "ts": 1797108390.4578526,
+    "url": "https://teknopedia.teknokrat.ac.id/2026/12/12/jakarta-coffee-week-2026-industri-kopi-tetap-primadona-tren-dan-inovasi-yang-menggugah-2",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 57,
+      "label": "BUKAN_HILIR",
+      "alasan": "Lebih bersifat liputan pameran/festival kopi dan transaksi konsumen, bukan kebijakan atau manufaktur agro utama."
+    }
+  },
+  "dda0f25c5da9d8a56d4ee951b4e1c9fb3feeaff382de845fb8b11974a06ef0cd": {
+    "ts": 1797108390.4578686,
+    "url": "https://infosawit.com/2026/12/12/dbh-sawit-turun-747-dalam-dua-tahun-gubernur-kaltim-desak-pemerintah-pusat-evaluasi-alokasi",
+    "stage": "pass2_relevance",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 58,
+      "label": "BUKAN_HILIR",
+      "alasan": "Membahas alokasi fiskal Dana Bagi Hasil (DBH) pemerintah daerah, bukan operasional pabrik atau hilirisasi sawit."
+    }
+  },
+  "d1bf0aec072641d1c300f619a439beb89c91b085d407a88dc5ec1cfac5509a1c": {
+    "ts": 1797108393.9128613,
+    "url": "https://finance.detik.com/industri/d-8794665/kemenperin-restrukturisasi-mesin-industri-agro-rp-9-m",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "label": "HILIR",
+      "alasan": "Artikel membahas program restrukturisasi mesin dan peralatan resmi dari Kemenperin untuk perusahaan sektor industri agro."
+    }
+  },
+  "d27998e642fa5d149706d5a88fbb6ccb656536e6528e76a56c1861d21083cbc9": {
+    "ts": 1797108393.9128838,
+    "url": "https://jatim.antaranews.com/berita/1130427/kemenperin-fasilitasi-restrukturisasi-mesin-agro-pacu-daya-saing",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "label": "HILIR",
+      "alasan": "Memuat kebijakan resmi Kemenperin terkait bantuan reimbursement mesin bagi 26 perusahaan industri agro."
+    }
+  },
+  "b34119f4680dece5a3f716a2ef4961d228f2e2a207fbf1432954deac2e9637b2": {
+    "ts": 1797108393.9129007,
+    "url": "https://akurat.co/riil/914482/industri-agro-dapat-suntikan-rp9-miliar-ini-3-sektor-penerimanya",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 5,
+      "label": "HILIR",
+      "alasan": "Fokus pada program restrukturisasi mesin Kemenperin untuk meningkatkan produktivitas sektor industri agro nasional."
+    }
+  },
+  "8bb5bfe1c9bc9f6ce68adc24ecbdcbf80c6a9d9a81900c9f708628722e15aa86": {
+    "ts": 1797108393.9129186,
+    "url": "https://investortrust.id/business/125443/kemenperin-salurkan-bantuan-restrukturisasi-mesin-rp9-02-miliar-untuk-26-perusahaan-agro-di-2026",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 6,
+      "label": "HILIR",
+      "alasan": "Secara jelas membahas penyaluran bantuan restrukturisasi mesin oleh Kemenperin kepada 26 perusahaan agro di 2026."
+    }
+  },
+  "1945444655f7322a189b9e733b2a6390c17845771d8be31c6b942dcae94aed08": {
+    "ts": 1797108393.9129364,
+    "url": "https://agrofarm.co.id/2026/12/kemenperin-fasilitasi-restrukturisasi-mesin-26-perusahaan-industri-agro-senilai-rp902-miliar",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 7,
+      "label": "HILIR",
+      "alasan": "Berisi laporan fasilitasi modernisasi peralatan produksi dan restrukturisasi mesin untuk perusahaan industri agro oleh Kemenperin."
+    }
+  },
+  "410b3e44f5e8c38ffc89145ce58c7da2cdf5394e218a38c32b0510678a987944": {
+    "ts": 1797108393.9129527,
+    "url": "https://kompas.id/artikel/polemik-singkong-dan-tapioka-saatnya-benahi-tata-niaga-komoditas",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 14,
+      "label": "HILIR",
+      "alasan": "Meskipun menyinggung petani, artikel ini berfokus utama pada masalah pasokan bahan baku industri tapioka dan penutupan keran impor."
+    }
+  },
+  "f38acbd411412fd808513c468c564126773c860b6955eafdbc416a6792596471": {
+    "ts": 1797108393.9129686,
+    "url": "https://ameks.fajar.co.id/2026/12/12/tim-kemenperin-ri-turun-ke-seram-bagian-timur-tinjau-kawasan-industri-dan-ekosistem-sagu-di-teluk-waru",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 15,
+      "label": "HILIR",
+      "alasan": "Melibatkan peninjauan lapangan oleh tim Kemenperin terkait kawasan industri dan ekosistem pengolahan sagu di daerah."
+    }
+  },
+  "4670354007e4898a51db8ba02ee217efa82ff983e2e3288c673076798b25ac0f": {
+    "ts": 1797108393.9129853,
+    "url": "https://katadata.co.id/berita/industri/6b1cc5558945c/prabowo-klaim-pegang-bukti-dugaan-manipulasi-laporan-perusahaan-kertas-ri",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 19,
+      "label": "HILIR",
+      "alasan": "Membahas dugaan manipulasi data ekspor perdagangan oleh perusahaan industri pulp atau bubur kertas nasional."
+    }
+  },
+  "4428a0ba321abef4dee5bbee9a7a1ac5e226ddd4dcccec9166f444e5b5cd3b10": {
+    "ts": 1797108393.913001,
+    "url": "https://gorontalo.antaranews.com/berita/441343/menperin-usulkan-pembatasan-truk-logistik-saat-nataru-lebih-fleksibel",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 20,
+      "label": "HILIR",
+      "alasan": "Memuat usulan resmi Menteri Perindustrian terkait kelancaran distribusi logistik dan bahan baku industri manufaktur."
+    }
+  },
+  "22d9c04d98e2483f66fcacf12cade459dbc64a40604eae41f6523ae79aa77f73": {
+    "ts": 1797108393.9130163,
+    "url": "https://m.antaranews.com/amp/berita/5917355/himki-dorong-2027-jadi-tahun-peningkatan-produktivitas-industri",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 24,
+      "label": "HILIR",
+      "alasan": "Memuat pernyataan asosiasi industri (HIMKI) mengenai strategi peningkatan produktivitas dan daya saing industri."
+    }
+  },
+  "fde6e6fa1dd927e1445395ce376fae1b7ddefbb23c592c2617cd639ba9d952c5": {
+    "ts": 1797108393.913032,
+    "url": "https://demokratis.co.id/kemenperin-modernisasi-industri-agro",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 27,
+      "label": "HILIR",
+      "alasan": "Membahas program restrukturisasi mesin dan modernisasi peralatan produksi untuk perusahaan industri agro oleh Kemenperin."
+    }
+  },
+  "3cc1002b6856ea27497a51cc1319328cd5d31554cfae20bdf5327015e5511902": {
+    "ts": 1797108393.9130476,
+    "url": "https://beritajatim.com/industri-kakao-gresik-tembus-pasar-dunia-produk-cargil-diekspor-ke-lima-kawasan",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 28,
+      "label": "HILIR",
+      "alasan": "Secara spesifik membahas kegiatan pabrik pengolahan kakao (Cargill di Gresik) yang mengekspor produk olahan bernilai tambah."
+    }
+  },
+  "f31f2348786b0e3005b2ca524971d4335c8c0cf0b8703d0f3edddf4dfe1ae98b": {
+    "ts": 1797108393.9130628,
+    "url": "https://radargresik.jawapos.com/ekonomi-bisnis/2612120001/cargill-lepas-ekspor-kakao-olahan-dari-pabrik-gresik-perkuat-posisi-indonesia-di-pasar-global",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 29,
+      "label": "HILIR",
+      "alasan": "Fokus pada pelepasan ekspor produk kakao olahan dari fasilitas pabrik Cargill sebagai bagian dari hilirisasi industri."
+    }
+  },
+  "3cf550799982d336f1a050073f5810ec34a989e844d9fb1f4bcee563c574ecbe": {
+    "ts": 1797108393.9130785,
+    "url": "https://infogresik.id/dari-gresik-ke-lima-benua-cargill-ekspor-produk-kakao-olahan-ke-pasar-global",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 31,
+      "label": "HILIR",
+      "alasan": "Melaporkan aktivitas ekspor produk kakao olahan (bubuk, lemak, pasta) dari pabrik pengolahan Cargill di Gresik ke pasar global."
+    }
+  },
+  "7f01124c1ec4bed98b48fbc1064e195fc42dd6d3e08c048781891a787471fa31": {
+    "ts": 1797108393.9131067,
+    "url": "https://suara.com/bisnis/2026/12/12/110500/tarif-ekspor-bakal-dipangkas-kopi-hingga-sepatu-indonesia-berpeluang-masuk-27-negara-uni-eropa",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 36,
+      "label": "HILIR",
+      "alasan": "Membahas ratifikasi perjanjian dagang I-EU CEPA yang memberikan fasilitas tarif nol persen bagi ekspor produk olahan Indonesia."
+    }
+  },
+  "00121a97c841851d4bba12de1a63324cde1349b8509e3477872e47266226b41a": {
+    "ts": 1797108397.2365353,
+    "url": "https://palmoilmagazine.com/cpo-price/2026/12/12/kpbn-inacom-cpo-price-rises-idr-200-to-idr-14800-kg-on-friday-dec-11-rotterdam-cpo-gains-us25-30-tonne",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 37,
+      "label": "HILIR",
+      "alasan": "Membahas harga tender komoditas CPO secara nasional dan internasional yang berdampak langsung pada operasional industri pengolahan hilir."
+    }
+  },
+  "3cf543053eed314f7bfa8888c91b16c9c1e4e72479484d6b194759a3e7ae1114": {
+    "ts": 1797108397.2365599,
+    "url": "https://agricom.id/2026/2457/harga-minyak-sawit-cpo/harga-cpo-kpbn-inacom-jumat-11-desember-2026-naik-rp200-jadi-rp14-800-kg-cpo-rotterdam-menguat-us25-30-ton",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 38,
+      "label": "HILIR",
+      "alasan": "Memuat perkembangan harga CPO di bursa tender KPBN Inacom yang menjadi acuan penting bagi pabrik pengolahan kelapa sawit."
+    }
+  },
+  "402f8d103aa3e5e503631a7241ea2fde71f865b045e88c25aa90f0a30d941358": {
+    "ts": 1797108397.2365782,
+    "url": "https://mediaperkebunan.id/berita/kemendag-sejumlah-produk-sawit-indonesia-ditargetkan-bertarif-0-ke-uni-eropa-mulai-1-januari-2027",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 41,
+      "label": "HILIR",
+      "alasan": "Membahas target tarif ekspor produk turunan kelapa sawit ke Uni Eropa yang melibatkan pejabat Kementerian Perdagangan dan asosiasi."
+    }
+  },
+  "0670846621ddcdd15a2c609c1821194a0474909b73aafcf09a15f24600a8aad6": {
+    "ts": 1797108397.236595,
+    "url": "https://mediaperkebunan.id/berita/cpopc-sawit-jadi-tumpuan-ekonomi-indonesia-berperan-penting-di-pasar-global",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 43,
+      "label": "HILIR",
+      "alasan": "Memuat posisi strategis kelapa sawit Indonesia dalam rantai pasok global dan ekspor produk olahan oleh CPOPC."
+    }
+  },
+  "d1bec238087a9a106677ca2df42a4110defdaa6b8fca7dc6684fa041e011332c": {
+    "ts": 1797108397.2366269,
+    "url": "https://gapki.id/?p=32324",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 44,
+      "label": "HILIR",
+      "alasan": "Membahas pandangan resmi GAPKI selaku asosiasi industri dalam RUU Komoditas Strategis terkait hilirisasi dan investasi pabrik."
+    }
+  },
+  "b2897dbac66ccbaa420e4ee85185e3976e462d99af5ab253126c5acf6244972b": {
+    "ts": 1797108397.236648,
+    "url": "https://umbandung.ac.id/kabar_umbdg/berita/seminar-farmasi-um-bandung-ungkap-potensi-kelapa-sawit-dan-limbah-ikan-sebagai-bahan-baku-obat-halal",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 45,
+      "label": "BUKAN_HILIR",
+      "alasan": "Artikel ini merupakan seminar akademik kampus (UM Bandung) tentang bahan baku obat halal tanpa respons langsung dari industri manufaktur."
+    }
+  },
+  "b448dd209a0f7d6dcfa1c0003fb937d1badc1f743015c50879b4dab8b259feee": {
+    "ts": 1797108397.2366662,
+    "url": "https://investor.id/business/465542/kemenperin-gelontorkan-rp9-miliar-untuk-restrukturisasi-mesin-industri-agro/2",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 46,
+      "label": "HILIR",
+      "alasan": "Secara langsung membahas program restrukturisasi mesin industri agro oleh Kemenperin untuk perusahaan manufaktur penerima fasilitas."
+    }
+  },
+  "4e3c546a868b69f305003a2816950f82d08bed1f8419e80cf097fc7f3ef9953c": {
+    "ts": 1797108397.236683,
+    "url": "https://agrofarm.co.id/2026/12/pupuk-indonesia-tancap-gas-perkuat-industri-pupuk-nasional-bangun-pabrik-npk-rp6829-miliar",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 47,
+      "label": "HILIR",
+      "alasan": "Membahas pembangunan pabrik NPK baru oleh anak usaha Pupuk Indonesia yang merupakan investasi langsung sektor industri agro."
+    }
+  },
+  "60adffbbcf82b133f1c0a58f42a03c87286c95a351da4a92a6c34e5226092188": {
+    "ts": 1797108397.2368076,
+    "url": "https://pusaranmedia.com/read/54825/bupati-aulia-buka-peluang-investasi-pabrik-tapioka-di-kukar",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 50,
+      "label": "HILIR",
+      "alasan": "Rubrik RAGU: memuat dampak langsung ke industri/pabrik dalam negeri"
+    }
+  },
+  "595e9fed5e4b5982666b4d90e62eaa6ed3c1f87b58eb582b70a8e2fc9b41a579": {
+    "ts": 1797108397.2368236,
+    "url": "https://mediakompeten.co.id/kekayaan-indonesia-daya-saing-industri",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 53,
+      "label": "HILIR",
+      "alasan": "Memuat pandangan Ketua Umum HIMKI Abdul Sobur mengenai daya saing industri mebel dan kerajinan nasional."
+    }
+  },
+  "e9df1ae0fee4dd8535af59aa407be6db2085cb0ea6a88b5d6c221071da9353e1": {
+    "ts": 1797108397.2368395,
+    "url": "https://nusantaravoice.com/2026/12/12/alpart-soroti-19-pabrik-rokok-di-madura-desak-bea-cukai-buka-data-pengawasan",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 54,
+      "label": "HILIR",
+      "alasan": "Membahas pengawasan aktivitas produksi dan kepatuhan hukum pada 19 pabrik rokok di Madura oleh aliansi pemuda dan bea cukai."
+    }
+  },
+  "c7e1d930b75649d1ccba89cf8a48efbe66dd11e89b99afc336d2f4cb3bc649f9": {
+    "ts": 1797108397.2368538,
+    "url": "https://limapagi.id/kemenperin-restrukturisasi-mesin-industri-agro",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 55,
+      "label": "HILIR",
+      "alasan": "Secara eksplisit membahas fasilitasi modernisasi mesin oleh Kemenperin bagi 26 perusahaan industri agro untuk memperkuat produktivitas."
+    }
+  },
+  "3c178384a91d1a45cd454ec6ee1ecc6517345f28a5beb101b751dcd679ea2152": {
+    "ts": 1797108397.2368684,
+    "url": "https://cwibc.co.id/kemenperin-restrukturisasi-mesin-agro",
+    "stage": "audit_round_1",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 56,
+      "label": "HILIR",
+      "alasan": "Melaporkan penyaluran dana program restrukturisasi mesin oleh Kemenperin kepada 26 perusahaan industri agro manufaktur."
+    }
+  },
+  "3814123b1e6b1f1bc43bb7d5d7bd03272f32f3a2fd1f78fc79a660e37883d5b6": {
+    "ts": 1797108400.902363,
+    "url": "https://finance.detik.com/industri/d-8794665/kemenperin-restrukturisasi-mesin-industri-agro-rp-9-m",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "label": "HILIR",
+      "alasan": "Artikel membahas program restrukturisasi mesin dan peralatan langsung untuk 26 perusahaan industri agro oleh Kemenperin."
+    }
+  },
+  "725964db891516db63855b344eae0c2c36e87e130c27ccd5a6217e36c510d60d": {
+    "ts": 1797108400.9023874,
+    "url": "https://jatim.antaranews.com/berita/1130427/kemenperin-fasilitasi-restrukturisasi-mesin-agro-pacu-daya-saing",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "label": "HILIR",
+      "alasan": "Artikel memuat fasilitas restrukturisasi mesin bagi perusahaan industri agro untuk meningkatkan daya saing manufaktur."
+    }
+  },
+  "bce0c471fbc401ae7667f1d3b43670c690e01f7b3980d509d5174f614b70061f": {
+    "ts": 1797108400.9024057,
+    "url": "https://akurat.co/riil/914482/industri-agro-dapat-suntikan-rp9-miliar-ini-3-sektor-penerimanya",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 5,
+      "label": "HILIR",
+      "alasan": "Artikel secara spesifik membahas program modernisasi teknologi dan restrukturisasi mesin untuk sektor industri agro."
+    }
+  },
+  "ca4430ed30d0e2b5c80b063a993e49b623ae46ea007ec55e11780d47318e77e1": {
+    "ts": 1797108400.9024253,
+    "url": "https://investortrust.id/business/125443/kemenperin-salurkan-bantuan-restrukturisasi-mesin-rp9-02-miliar-untuk-26-perusahaan-agro-di-2026",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 6,
+      "label": "HILIR",
+      "alasan": "Artikel mendokumentasikan penyaluran bantuan restrukturisasi mesin Kemenperin untuk perusahaan industri agro."
+    }
+  },
+  "f276f243fa07752b59b03ade916a8968842680c2e1048321077653ecc9a2c919": {
+    "ts": 1797108400.902443,
+    "url": "https://agrofarm.co.id/2026/12/kemenperin-fasilitasi-restrukturisasi-mesin-26-perusahaan-industri-agro-senilai-rp902-miliar",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 7,
+      "label": "HILIR",
+      "alasan": "Artikel melaporkan dukungan Kemenperin berupa restrukturisasi mesin dan peralatan bagi sektor industri agro."
+    }
+  },
+  "ddee90eec4fe982a1f88516d41986549bd1c07e291c47a9f89d6eee95cbb53bf": {
+    "ts": 1797108400.90246,
+    "url": "https://kompas.id/artikel/polemik-singkong-dan-tapioka-saatnya-benahi-tata-niaga-komoditas",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 14,
+      "label": "HILIR",
+      "alasan": "Artikel membahas tata niaga singkong dan tapioka yang berdampak langsung pada pasokan bahan baku industri pengolahan."
+    }
+  },
+  "ea74288338338ad7ae1d1c77da0ccc81ae6b343308703025a541386f05848533": {
+    "ts": 1797108400.9024765,
+    "url": "https://ameks.fajar.co.id/2026/12/12/tim-kemenperin-ri-turun-ke-seram-bagian-timur-tinjau-kawasan-industri-dan-ekosistem-sagu-di-teluk-waru",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 15,
+      "label": "HILIR",
+      "alasan": "Artikel memuat kunjungan Kemenperin untuk peninjauan kawasan industri dan ekosistem pengolahan sagu di Maluku."
+    }
+  },
+  "bafd890d38db92628e78dba8032bc9d4e6d5640dfe318cb55fc887e34c6075ef": {
+    "ts": 1797108400.9024942,
+    "url": "https://katadata.co.id/berita/industri/6b1cc5558945c/prabowo-klaim-pegang-bukti-dugaan-manipulasi-laporan-perusahaan-kertas-ri",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 19,
+      "label": "HILIR",
+      "alasan": "Artikel menyoroti dugaan manipulasi laporan perdagangan ekspor oleh perusahaan industri pulp atau bubur kertas."
+    }
+  },
+  "459425560d552bf8654bea6f5f548557f777055519b793df728ef0f49d80ab55": {
+    "ts": 1797108400.9025092,
+    "url": "https://gorontalo.antaranews.com/berita/441343/menperin-usulkan-pembatasan-truk-logistik-saat-nataru-lebih-fleksibel",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 20,
+      "label": "HILIR",
+      "alasan": "Artikel memuat usulan Menperin terkait fleksibilitas truk logistik demi kelancaran distribusi bahan baku industri."
+    }
+  },
+  "3f3dba7bf6c2de5bde5ab106ffe603d812c35721777f2111e86da289c2fb2717": {
+    "ts": 1797108400.9025254,
+    "url": "https://m.antaranews.com/amp/berita/5917355/himki-dorong-2027-jadi-tahun-peningkatan-produktivitas-industri",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 24,
+      "label": "HILIR",
+      "alasan": "Artikel memuat pernyataan asosiasi industri HIMKI mengenai peningkatan produktivitas sektor manufaktur kerajinan."
+    }
+  },
+  "fce38977ac4ead5f74d612ac1458e2e6b49abfe0761ba4efd59fd7baa7d38464": {
+    "ts": 1797108400.9025416,
+    "url": "https://demokratis.co.id/kemenperin-modernisasi-industri-agro",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 27,
+      "label": "HILIR",
+      "alasan": "Artikel mengulas program restrukturisasi mesin Kemenperin untuk modernisasi peralatan produksi perusahaan industri agro."
+    }
+  },
+  "bec8f3de1f5a970065a4396694d58d24519d53d6f25dad867cbeedb65452d595": {
+    "ts": 1797108400.902557,
+    "url": "https://beritajatim.com/industri-kakao-gresik-tembus-pasar-dunia-produk-cargil-diekspor-ke-lima-kawasan",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 28,
+      "label": "HILIR",
+      "alasan": "Artikel membahas aktivitas pabrik pengolahan kakao Cargill di Gresik yang melakukan ekspor produk olahan bernilai tambah."
+    }
+  },
+  "1842a27b98c9690d2075901bdac184aa1ec01e74c603fc19d8c53a7102f862ba": {
+    "ts": 1797108400.9025738,
+    "url": "https://radargresik.jawapos.com/ekonomi-bisnis/2612120001/cargill-lepas-ekspor-kakao-olahan-dari-pabrik-gresik-perkuat-posisi-indonesia-di-pasar-global",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 29,
+      "label": "HILIR",
+      "alasan": "Artikel menyoroti seremoni ekspor produk kakao olahan dari fasilitas pabrik Cargill di Gresik sebagai wujud hilirisasi."
+    }
+  },
+  "39639b1f35bb14f31d31c81db0d47c4fbdfb2bb6b5b720023e7a7b9921aee865": {
+    "ts": 1797108400.90259,
+    "url": "https://infogresik.id/dari-gresik-ke-lima-benua-cargill-ekspor-produk-kakao-olahan-ke-pasar-global",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 31,
+      "label": "HILIR",
+      "alasan": "Artikel melaporkan ekspor produk kakao olahan dari pabrik pengolahan Cargill di Gresik ke berbagai pasar global."
+    }
+  },
+  "c992081d40d499ee174e7c293335d6ccc27e20f59149bd44eabd38a2fa44f138": {
+    "ts": 1797108400.9026065,
+    "url": "https://suara.com/bisnis/2026/12/12/110500/tarif-ekspor-bakal-dipangkas-kopi-hingga-sepatu-indonesia-berpeluang-masuk-27-negara-uni-eropa",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 36,
+      "label": "HILIR",
+      "alasan": "Artikel membahas ratifikasi I-EU CEPA yang memberikan pembebasan tarif bea masuk bagi produk olahan ekspor Indonesia ke Uni Eropa."
+    }
+  },
+  "6eb786bcea1caddae41f90d75f8898df9e8e11b4d0e6d5234634bda95872f5f8": {
+    "ts": 1797108404.0966911,
+    "url": "https://palmoilmagazine.com/cpo-price/2026/12/12/kpbn-inacom-cpo-price-rises-idr-200-to-idr-14800-kg-on-friday-dec-11-rotterdam-cpo-gains-us25-30-tonne",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 37,
+      "label": "HILIR",
+      "alasan": "Artikel membahas harga komoditas CPO di pasar domestik dan internasional yang berdampak langsung pada biaya bahan baku industri pengolahan hilir."
+    }
+  },
+  "51aa527569641ebaacb680431c5a817d1c43da1615f6de8a431494e35109d966": {
+    "ts": 1797108404.096715,
+    "url": "https://agricom.id/2026/2457/harga-minyak-sawit-cpo/harga-cpo-kpbn-inacom-jumat-11-desember-2026-naik-rp200-jadi-rp14-800-kg-cpo-rotterdam-menguat-us25-30-ton",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 38,
+      "label": "HILIR",
+      "alasan": "Artikel memuat data harga tender CPO domestik dan internasional yang menjadi acuan penting bagi operasional industri pengolahan kelapa sawit."
+    }
+  },
+  "b96a9407847bea54e6da75a2f0aa90f00d9d46c4a802389e2d8564f8754de1de": {
+    "ts": 1797108404.0967343,
+    "url": "https://mediaperkebunan.id/berita/kemendag-sejumlah-produk-sawit-indonesia-ditargetkan-bertarif-0-ke-uni-eropa-mulai-1-januari-2027",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 41,
+      "label": "HILIR",
+      "alasan": "Artikel membahas ekspor produk turunan kelapa sawit olahan ke Uni Eropa serta kebijakan tarif perdagangan internasional."
+    }
+  },
+  "68e0164774f64beee1c679e0d2e6a2cfab3fe9599782dba709c230ef20f7b6a5": {
+    "ts": 1797108404.0967517,
+    "url": "https://mediaperkebunan.id/berita/cpopc-sawit-jadi-tumpuan-ekonomi-indonesia-berperan-penting-di-pasar-global",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 43,
+      "label": "HILIR",
+      "alasan": "Artikel memuat kontribusi strategis kelapa sawit dalam hilirisasi dan perekonomian global oleh CPOPC."
+    }
+  },
+  "f27900e8606d4a4f30fee53468fcbaf2f1e64f22bb83319d96f35818a9dcd99c": {
+    "ts": 1797108404.0967853,
+    "url": "https://gapki.id/?p=32324",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 44,
+      "label": "HILIR",
+      "alasan": "Artikel melibatkan asosiasi industri GAPKI yang secara resmi mendukung hilirisasi dan RUU terkait sektor komoditas strategis."
+    }
+  },
+  "7a8a7da49620e1d51dc9056f15f97f256a3a6049da0aa93b4c8181af70e057bb": {
+    "ts": 1797108404.0968075,
+    "url": "https://investor.id/business/465542/kemenperin-gelontorkan-rp9-miliar-untuk-restrukturisasi-mesin-industri-agro/2",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 46,
+      "label": "HILIR",
+      "alasan": "Artikel secara langsung membahas program resmi Kemenperin terkait restrukturisasi mesin dan peralatan untuk perusahaan industri agro."
+    }
+  },
+  "dc68e3b98e40a814327cf44d16e0cbef6eeb0008f0872bf995b7930deda41ea2": {
+    "ts": 1797108404.0968254,
+    "url": "https://agrofarm.co.id/2026/12/pupuk-indonesia-tancap-gas-perkuat-industri-pupuk-nasional-bangun-pabrik-npk-rp6829-miliar",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 47,
+      "label": "HILIR",
+      "alasan": "Artikel membahas investasi pembangunan pabrik pengolahan pupuk NPK skala besar oleh BUMN untuk mendukung sektor manufaktur agro."
+    }
+  },
+  "70703a4870db1081bf1a0c158b4f02735e6c0db3efcf0d8c18609d5661d523d3": {
+    "ts": 1797108404.0968437,
+    "url": "https://pusaranmedia.com/read/54825/bupati-aulia-buka-peluang-investasi-pabrik-tapioka-di-kukar",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 50,
+      "label": "BUKAN_HILIR",
+      "alasan": "Artikel ini hanya membahas wacana dan peluang investasi pembukaan pabrik tapioka di tingkat kabupaten yang belum berjalan, bukan aktivitas pabrik hilir yang sudah beroperasi."
+    }
+  },
+  "0e52e49b66d703fe18a643b25456df5520e34a55f8778bc924bf80a3354f383e": {
+    "ts": 1797108404.09686,
+    "url": "https://mediakompeten.co.id/kekayaan-indonesia-daya-saing-industri",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 53,
+      "label": "HILIR",
+      "alasan": "Artikel ditulis oleh Ketua Umum HIMKI yang membahas secara langsung daya saing sektor industri mebel dan kerajinan dalam negeri."
+    }
+  },
+  "792ae2370bc4e0abf26126faab61b2f4e1e05b47827d9ca714a5e215df11ad15": {
+    "ts": 1797108404.0968769,
+    "url": "https://nusantaravoice.com/2026/12/12/alpart-soroti-19-pabrik-rokok-di-madura-desak-bea-cukai-buka-data-pengawasan",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 54,
+      "label": "HILIR",
+      "alasan": "Artikel menyoroti operasional dan pengawasan terhadap 19 pabrik rokok di Madura yang merupakan bagian dari industri hasil tembakau."
+    }
+  },
+  "0ada0404c3c843abb07370444fe57f9dc1a30c3668463fe93922ff0b0371f2e1": {
+    "ts": 1797108404.096892,
+    "url": "https://limapagi.id/kemenperin-restrukturisasi-mesin-industri-agro",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 55,
+      "label": "HILIR",
+      "alasan": "Artikel membahas program Kemenperin dalam memfasilitasi modernisasi mesin bagi 26 perusahaan industri agro."
+    }
+  },
+  "3ce4108666955ce6295c3010fb12271219ad48c99b0dd0e3bc62e4d6b63fb5a6": {
+    "ts": 1797108404.0969076,
+    "url": "https://cwibc.co.id/kemenperin-restrukturisasi-mesin-agro",
+    "stage": "audit_round_2",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 56,
+      "label": "HILIR",
+      "alasan": "Artikel memuat program penyaluran dana restrukturisasi mesin oleh Kemenperin untuk meningkatkan kapasitas produksi 26 perusahaan industri."
+    }
+  },
+  "e36db2a1d5339be1863d96128f7a3fad1a04a342a6ce35049a6d4f90f600d995": {
+    "ts": 1797108407.4679542,
+    "url": "https://finance.detik.com/industri/d-8794665/kemenperin-restrukturisasi-mesin-industri-agro-rp-9-m",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "label": "HILIR",
+      "alasan": "Artikel membahas program restrukturisasi mesin oleh Kemenperin untuk 26 perusahaan sektor industri agro."
+    }
+  },
+  "d3a2544f65529703287290d1e6f1a79f56156450828d4b68447d76da11cc81a6": {
+    "ts": 1797108407.467976,
+    "url": "https://jatim.antaranews.com/berita/1130427/kemenperin-fasilitasi-restrukturisasi-mesin-agro-pacu-daya-saing",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "label": "HILIR",
+      "alasan": "Fokus berita adalah fasilitasi restrukturisasi mesin dan peralatan bagi perusahaan industri agro oleh Kemenperin."
+    }
+  },
+  "b933e70e53b5a8142796166f40b732c0dbfd54988ad87ae65b7a0b9ca716a34d": {
+    "ts": 1797108407.4679935,
+    "url": "https://akurat.co/riil/914482/industri-agro-dapat-suntikan-rp9-miliar-ini-3-sektor-penerimanya",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 5,
+      "label": "HILIR",
+      "alasan": "Artikel membahas program restrukturisasi mesin Kemenperin untuk modernisasi teknologi perusahaan industri agro."
+    }
+  },
+  "5de7992d5dd94c35e540bf6ae41e15ce772563a1880b9d058f6cae6e48c338ba": {
+    "ts": 1797108407.4680107,
+    "url": "https://investortrust.id/business/125443/kemenperin-salurkan-bantuan-restrukturisasi-mesin-rp9-02-miliar-untuk-26-perusahaan-agro-di-2026",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 6,
+      "label": "HILIR",
+      "alasan": "Memuat informasi penyaluran bantuan restrukturisasi mesin Kemenperin untuk 26 perusahaan agro."
+    }
+  },
+  "869b616cfc2fc6d720adc3d4b749cda0c56824de50ca08ef57c7434f1e309441": {
+    "ts": 1797108407.4680276,
+    "url": "https://agrofarm.co.id/2026/12/kemenperin-fasilitasi-restrukturisasi-mesin-26-perusahaan-industri-agro-senilai-rp902-miliar",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 7,
+      "label": "HILIR",
+      "alasan": "Berisi tentang fasilitasi restrukturisasi mesin oleh Kemenperin guna meningkatkan daya saing industri agro."
+    }
+  },
+  "447811aa747a85c4de2b1a9947f56dc67e6cb7f72064f5ee09ec1bdf5c3ef424": {
+    "ts": 1797108407.468044,
+    "url": "https://kompas.id/artikel/polemik-singkong-dan-tapioka-saatnya-benahi-tata-niaga-komoditas",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 14,
+      "label": "HILIR",
+      "alasan": "Meskipun menyinggung petani singkong, fokus utama berita adalah polemik industri tapioka, harga, dan tata niaga hilir."
+    }
+  },
+  "064d9c9db17db2dfc867ad3715ee76936afc2e440d5b43703f93badc2906013f": {
+    "ts": 1797108407.4680605,
+    "url": "https://ameks.fajar.co.id/2026/12/12/tim-kemenperin-ri-turun-ke-seram-bagian-timur-tinjau-kawasan-industri-dan-ekosistem-sagu-di-teluk-waru",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 15,
+      "label": "HILIR",
+      "alasan": "Kunjungan kerja Kemenperin meninjau kawasan industri dan ekosistem pengolahan sagu di Maluku."
+    }
+  },
+  "4700588e13d7bcac94d2361abd325824fee290ba0e37d93f48750b46717aa140": {
+    "ts": 1797108407.468077,
+    "url": "https://katadata.co.id/berita/industri/6b1cc5558945c/prabowo-klaim-pegang-bukti-dugaan-manipulasi-laporan-perusahaan-kertas-ri",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 19,
+      "label": "HILIR",
+      "alasan": "Membahas dugaan manipulasi laporan perdagangan oleh industri pulp atau bubur kertas nasional."
+    }
+  },
+  "248db3e89c26eff010752134893dce4656f878754c05dff1b273a6431aadaf5b": {
+    "ts": 1797108407.4681058,
+    "url": "https://gorontalo.antaranews.com/berita/441343/menperin-usulkan-pembatasan-truk-logistik-saat-nataru-lebih-fleksibel",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 20,
+      "label": "HILIR",
+      "alasan": "Menampilkan kebijakan Menperin terkait usulan fleksibilitas pembatasan truk logistik demi kelancaran bahan baku industri."
+    }
+  },
+  "928b7aaf2c698c4f150f778084dfce939c4fe82517bc698ad15157b83b4ec091": {
+    "ts": 1797108407.4681215,
+    "url": "https://m.antaranews.com/amp/berita/5917355/himki-dorong-2027-jadi-tahun-peningkatan-produktivitas-industri",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 24,
+      "label": "HILIR",
+      "alasan": "Pernyataan asosiasi HIMKI mengenai peningkatan produktivitas dan daya saing industri pengolahan rotan/furnitur."
+    }
+  },
+  "4274dfe330e0f39f71c487375fe1001bbec455a82e122e73b708b0974fe417cf": {
+    "ts": 1797108407.4681377,
+    "url": "https://demokratis.co.id/kemenperin-modernisasi-industri-agro",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 27,
+      "label": "HILIR",
+      "alasan": "Berita mengenai penyaluran dana restrukturisasi mesin oleh Kemenperin untuk modernisasi 26 perusahaan industri agro."
+    }
+  },
+  "fbfe7c8ef19e1b212632f32299858062d784609fea7f2ac77cad8c403f001261": {
+    "ts": 1797108407.468153,
+    "url": "https://beritajatim.com/industri-kakao-gresik-tembus-pasar-dunia-produk-cargil-diekspor-ke-lima-kawasan",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 28,
+      "label": "HILIR",
+      "alasan": "Artikel membahas kegiatan pabrik pengolahan kakao Cargill di Gresik yang mengekspor produk olahan bernilai tambah."
+    }
+  },
+  "7be7514f1045fceb522e84f9b380cd52fe3e60ddd4853b3d21903d1567f2223e": {
+    "ts": 1797108407.4681702,
+    "url": "https://radargresik.jawapos.com/ekonomi-bisnis/2612120001/cargill-lepas-ekspor-kakao-olahan-dari-pabrik-gresik-perkuat-posisi-indonesia-di-pasar-global",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 29,
+      "label": "HILIR",
+      "alasan": "Seremoni ekspor produk kakao olahan dari fasilitas pabrik Cargill di Gresik sebagai wujud hilirisasi."
+    }
+  },
+  "1c49b545d1d22bc839dfaf12467f17bd7f07813e0d28bc7c41753403b6cf51a1": {
+    "ts": 1797108407.4681861,
+    "url": "https://infogresik.id/dari-gresik-ke-lima-benua-cargill-ekspor-produk-kakao-olahan-ke-pasar-global",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 31,
+      "label": "HILIR",
+      "alasan": "Aktivitas ekspor produk kakao olahan (bubuk, lemak, pasta) dari pabrik Cargill Gresik ke pasar global."
+    }
+  },
+  "9faeb82085ae028dfd22a68d3bf81ae9950b1bedbf90cc8d5da4fbb926d7635a": {
+    "ts": 1797108407.4682024,
+    "url": "https://suara.com/bisnis/2026/12/12/110500/tarif-ekspor-bakal-dipangkas-kopi-hingga-sepatu-indonesia-berpeluang-masuk-27-negara-uni-eropa",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 36,
+      "label": "HILIR",
+      "alasan": "Ratifikasi perjanjian I-EU CEPA yang berdampak langsung pada peluang ekspor produk olahan industri seperti kopi dan sawit."
+    }
+  },
+  "b9bc3fe94af5bdd385c42c1ca38a54518ec162293eec919f3df6ddfe1006034d": {
+    "ts": 1797108410.6389587,
+    "url": "https://palmoilmagazine.com/cpo-price/2026/12/12/kpbn-inacom-cpo-price-rises-idr-200-to-idr-14800-kg-on-friday-dec-11-rotterdam-cpo-gains-us25-30-tonne",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 37,
+      "label": "BUKAN_HILIR",
+      "alasan": "Artikel ini membahas fluktuasi harga komoditas CPO mentah di pasar tender dan bursa internasional (Rotterdam), bukan aktivitas pengolahan industri manufaktur hilir."
+    }
+  },
+  "21e39d07dba68bc5e1d8666631314ba53f1dd48b5c2d15e7fd74dd7f26de43f8": {
+    "ts": 1797108410.6389828,
+    "url": "https://agricom.id/2026/2457/harga-minyak-sawit-cpo/harga-cpo-kpbn-inacom-jumat-11-desember-2026-naik-rp200-jadi-rp14-800-kg-cpo-rotterdam-menguat-us25-30-ton",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 38,
+      "label": "BUKAN_HILIR",
+      "alasan": "Artikel ini hanya memuat perkembangan harga tender CPO mentah di KPBN Inacom dan bursa Rotterdam, tidak membahas operasional pabrik pengolahan hilir."
+    }
+  },
+  "29de118399bdd7cbe71f453e60e917325046c39f240d90f3bad8b6a43f8cad14": {
+    "ts": 1797108410.6390016,
+    "url": "https://mediaperkebunan.id/berita/kemendag-sejumlah-produk-sawit-indonesia-ditargetkan-bertarif-0-ke-uni-eropa-mulai-1-januari-2027",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 41,
+      "label": "HILIR",
+      "alasan": "Artikel membahas ekspor produk kelapa sawit dan turunannya (olahan hilir) ke Uni Eropa serta kebijakan tarif perdagangan internasional."
+    }
+  },
+  "f1e28f9c217143a915d2a72c478ade80fdff8245784ee8bd72fafbf0a69c2a20": {
+    "ts": 1797108410.639019,
+    "url": "https://mediaperkebunan.id/berita/cpopc-sawit-jadi-tumpuan-ekonomi-indonesia-berperan-penting-di-pasar-global",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 43,
+      "label": "HILIR",
+      "alasan": "Artikel membahas posisi strategis industri kelapa sawit dan kontribusinya terhadap produksi serta ekspor global oleh lembaga CPOPC."
+    }
+  },
+  "ce7c772f5f9e86100bd77fd6f4c08857a8601f1e0ff32f7ca07e3a79b889bafd": {
+    "ts": 1797108410.6390524,
+    "url": "https://gapki.id/?p=32324",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 44,
+      "label": "HILIR",
+      "alasan": "Artikel memuat pernyataan resmi GAPKI terkait dukungan terhadap RUU Komoditas Strategis yang berkaitan langsung dengan investasi dan hilirisasi industri."
+    }
+  },
+  "8b1e3c92f4a7a86f642359ceb6a32a777b9fc615a2369905833059af89940c9b": {
+    "ts": 1797108410.6390736,
+    "url": "https://investor.id/business/465542/kemenperin-gelontorkan-rp9-miliar-untuk-restrukturisasi-mesin-industri-agro/2",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 46,
+      "label": "HILIR",
+      "alasan": "Artikel secara langsung membahas program resmi Kemenperin terkait restrukturisasi mesin dan peralatan untuk perusahaan industri agro."
+    }
+  },
+  "7296494f58dcc17088040683e3562ec500d780a0950750ee6d0196164d5f76c9": {
+    "ts": 1797108410.6391096,
+    "url": "https://agrofarm.co.id/2026/12/pupuk-indonesia-tancap-gas-perkuat-industri-pupuk-nasional-bangun-pabrik-npk-rp6829-miliar",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 47,
+      "label": "HILIR",
+      "alasan": "Artikel membahas pembangunan pabrik NPK baru oleh anak usaha PT Pupuk Indonesia untuk memperkuat kapasitas produksi industri pupuk nasional."
+    }
+  },
+  "73f43ce631755206606ba2f3e3c8826dd44a5345c600f80e8944af3d1dc7274f": {
+    "ts": 1797108410.6391292,
+    "url": "https://mediakompeten.co.id/kekayaan-indonesia-daya-saing-industri",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 53,
+      "label": "HILIR",
+      "alasan": "Artikel ditulis oleh Ketua Umum HIMKI yang membahas daya saing industri mebel dan kerajinan nasional."
+    }
+  },
+  "75c26322a895a1eaecbedc3bb98184d11163fb230e1ecba90faa1d476e93eeea": {
+    "ts": 1797108410.6391466,
+    "url": "https://nusantaravoice.com/2026/12/12/alpart-soroti-19-pabrik-rokok-di-madura-desak-bea-cukai-buka-data-pengawasan",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 54,
+      "label": "HILIR",
+      "alasan": "Artikel membahas pengawasan aktivitas produksi dan legalitas 19 pabrik rokok di Madura oleh instansi terkait."
+    }
+  },
+  "8ea563b53331e6d1338f90369e4c0f44765e0002febe11034409b8c70db30c11": {
+    "ts": 1797108410.6391704,
+    "url": "https://limapagi.id/kemenperin-restrukturisasi-mesin-industri-agro",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 55,
+      "label": "HILIR",
+      "alasan": "Artikel membahas program fasilitasi modernisasi mesin oleh Kemenperin yang menyasar 26 perusahaan di sektor industri agro."
+    }
+  },
+  "4f35d9b4842c91e3ccce56abe196a006d52cc66f6c12c9c18dc48fe610bfe932": {
+    "ts": 1797108410.6391869,
+    "url": "https://cwibc.co.id/kemenperin-restrukturisasi-mesin-agro",
+    "stage": "audit_round_3",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 56,
+      "label": "HILIR",
+      "alasan": "Artikel membahas penyaluran dana program restrukturisasi mesin oleh Kemenperin untuk meningkatkan produktivitas 26 perusahaan industri agro."
+    }
+  },
+  "55f9d29f48ec7d5a2028a9e2e010c901d0d2161319db223d8afff6f7d64d3372": {
+    "ts": 1797108414.220032,
+    "url": "https://finance.detik.com/industri/d-8794665/kemenperin-restrukturisasi-mesin-industri-agro-rp-9-m",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 3,
+      "label": "HILIR",
+      "alasan": "Artikel membahas program restrukturisasi mesin dan peralatan langsung untuk perusahaan sektor industri agro oleh Kemenperin."
+    }
+  },
+  "42e3a3f337432787b1dc1301a1fdb3060e7c142a9aea13af80e0bb60fa48c789": {
+    "ts": 1797108414.2200532,
+    "url": "https://jatim.antaranews.com/berita/1130427/kemenperin-fasilitasi-restrukturisasi-mesin-agro-pacu-daya-saing",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 4,
+      "label": "HILIR",
+      "alasan": "Artikel membahas fasilitas restrukturisasi mesin bagi 26 perusahaan industri agro guna mendongkrak daya saing manufaktur nasional."
+    }
+  },
+  "6686698a302dab0ab98a5301b698a39c2e3f27f1565dd9ff651fb1ae162a19c9": {
+    "ts": 1797108414.2200718,
+    "url": "https://akurat.co/riil/914482/industri-agro-dapat-suntikan-rp9-miliar-ini-3-sektor-penerimanya",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 5,
+      "label": "HILIR",
+      "alasan": "Artikel menyoroti program modernisasi teknologi melalui restrukturisasi mesin untuk perusahaan di sektor industri agro."
+    }
+  },
+  "85e665146504b2aee46d0189e90af5b3946bea06e07bbe7407bc45cd200796d0": {
+    "ts": 1797108414.220103,
+    "url": "https://investortrust.id/business/125443/kemenperin-salurkan-bantuan-restrukturisasi-mesin-rp9-02-miliar-untuk-26-perusahaan-agro-di-2026",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 6,
+      "label": "HILIR",
+      "alasan": "Artikel mengulas penyaluran bantuan restrukturisasi mesin pabrik dan peralatan untuk perusahaan agro oleh Kemenperin."
+    }
+  },
+  "f685a3d2883d512db30931aeac0154b7a7081383b1b80df985b4357a14431f56": {
+    "ts": 1797108414.2201204,
+    "url": "https://agrofarm.co.id/2026/12/kemenperin-fasilitasi-restrukturisasi-mesin-26-perusahaan-industri-agro-senilai-rp902-miliar",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 7,
+      "label": "HILIR",
+      "alasan": "Artikel memuat informasi resmi Kemenperin mengenai fasilitasi restrukturisasi mesin bagi 26 perusahaan industri agro."
+    }
+  },
+  "cb9f1189c81ade3a3abd9d8f7e697e1ed12e2566946ebe70f0fa2528dd993534": {
+    "ts": 1797108414.220137,
+    "url": "https://kompas.id/artikel/polemik-singkong-dan-tapioka-saatnya-benahi-tata-niaga-komoditas",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 14,
+      "label": "HILIR",
+      "alasan": "Artikel membahas rantai pasok industri tapioka, kebijakan impor, dan dampaknya bagi kelangsungan pabrik pengolahan."
+    }
+  },
+  "245dff4c4d57f81d832e7d53d71dfa94462ab25595514e721eee1aea7f6fc6b0": {
+    "ts": 1797108414.2201543,
+    "url": "https://ameks.fajar.co.id/2026/12/12/tim-kemenperin-ri-turun-ke-seram-bagian-timur-tinjau-kawasan-industri-dan-ekosistem-sagu-di-teluk-waru",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 15,
+      "label": "HILIR",
+      "alasan": "Artikel mendokumentasikan peninjauan langsung Kemenperin ke kawasan industri dan ekosistem pengolahan sagu di daerah."
+    }
+  },
+  "06a7afb03ef8f5103e089c6bcedc5eaf3a8e91bb1de14945d815680ddcbb8d37": {
+    "ts": 1797108414.2201715,
+    "url": "https://katadata.co.id/berita/industri/6b1cc5558945c/prabowo-klaim-pegang-bukti-dugaan-manipulasi-laporan-perusahaan-kertas-ri",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 19,
+      "label": "HILIR",
+      "alasan": "Artikel membahas temuan presiden terkait dugaan manipulasi laporan perdagangan oleh korporasi industri pengolahan pulp atau kertas."
+    }
+  },
+  "d7fffe23f5fbc5566ec478b36df63e8d5f0106945426b325b3c28452fe332236": {
+    "ts": 1797108414.220188,
+    "url": "https://gorontalo.antaranews.com/berita/441343/menperin-usulkan-pembatasan-truk-logistik-saat-nataru-lebih-fleksibel",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 20,
+      "label": "HILIR",
+      "alasan": "Artikel mengulas usulan kebijakan Menperin terkait fleksibilitas logistik truk industri untuk kelancaran bahan baku pabrik."
+    }
+  },
+  "e8791dc8cf96beda3d6431bb091a908584801a5f825cb844005e5a6f97d2848a": {
+    "ts": 1797108414.220204,
+    "url": "https://m.antaranews.com/amp/berita/5917355/himki-dorong-2027-jadi-tahun-peningkatan-produktivitas-industri",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 24,
+      "label": "HILIR",
+      "alasan": "Artikel memuat dorongan asosiasi industri HIMKI untuk meningkatkan produktivitas sektor manufaktur pengolahan kayu dan rotan."
+    }
+  },
+  "0a06d2073e4a6566cc3f343ca3d408e129489cb7e0449626f71cf160271067cb": {
+    "ts": 1797108414.22022,
+    "url": "https://demokratis.co.id/kemenperin-modernisasi-industri-agro",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 27,
+      "label": "HILIR",
+      "alasan": "Artikel membahas penyaluran dana restrukturisasi mesin untuk modernisasi peralatan produksi 26 perusahaan industri agro."
+    }
+  },
+  "895203301cc481ed50af08feb21fb68d11f2aa9bfe756fe97223abcf36cafd8d": {
+    "ts": 1797108414.220236,
+    "url": "https://beritajatim.com/industri-kakao-gresik-tembus-pasar-dunia-produk-cargil-diekspor-ke-lima-kawasan",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 28,
+      "label": "HILIR",
+      "alasan": "Artikel mengulas kiprah pabrik pengolahan kakao Cargill di Gresik dalam memproduksi dan mengekspor produk turunan bernilai tambah."
+    }
+  },
+  "d791c3951468a62d99f9df3ca0fd751bc5cf37849905f194d4c3befd7558679b": {
+    "ts": 1797108414.2202523,
+    "url": "https://radargresik.jawapos.com/ekonomi-bisnis/2612120001/cargill-lepas-ekspor-kakao-olahan-dari-pabrik-gresik-perkuat-posisi-indonesia-di-pasar-global",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 29,
+      "label": "HILIR",
+      "alasan": "Artikel menyoroti seremoni pelepasan ekspor produk kakao olahan dari fasilitas pabrik Cargill di Gresik."
+    }
+  },
+  "943faf63ff93ecb98c94a5c80fbc79e6fa869b0a2a5295262732760eb6446ba8": {
+    "ts": 1797108414.2202673,
+    "url": "https://infogresik.id/dari-gresik-ke-lima-benua-cargill-ekspor-produk-kakao-olahan-ke-pasar-global",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 31,
+      "label": "HILIR",
+      "alasan": "Artikel membahas aktivitas pabrik pengolahan kakao Cargill di Gresik yang mengekspor produk olahan ke berbagai belahan dunia."
+    }
+  },
+  "30499751169072be306cf2ad3c564e21a20e7413722c83182b8fc31317bca702": {
+    "ts": 1797108414.2202835,
+    "url": "https://suara.com/bisnis/2026/12/12/110500/tarif-ekspor-bakal-dipangkas-kopi-hingga-sepatu-indonesia-berpeluang-masuk-27-negara-uni-eropa",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 36,
+      "label": "HILIR",
+      "alasan": "Artikel membahas ratifikasi perjanjian I-EU CEPA yang memberikan pembebasan bea masuk bagi ekspor produk olahan industri dalam negeri ke Uni Eropa."
+    }
+  },
+  "4dc01dbc5f50b5763615cebf2d33b11f9ff915969d3d4a0b69304fdc8dc69fe5": {
+    "ts": 1797108416.8546674,
+    "url": "https://mediaperkebunan.id/berita/kemendag-sejumlah-produk-sawit-indonesia-ditargetkan-bertarif-0-ke-uni-eropa-mulai-1-januari-2027",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 41,
+      "label": "HILIR",
+      "alasan": "Artikel membahas ekspor produk kelapa sawit dan turunannya (hilir) ke Uni Eropa."
+    }
+  },
+  "d7cec147be9dd5e0acc97e1af65b198fa4a062400f7ba98d156f7c0d5d085a5d": {
+    "ts": 1797108416.8546896,
+    "url": "https://mediaperkebunan.id/berita/cpopc-sawit-jadi-tumpuan-ekonomi-indonesia-berperan-penting-di-pasar-global",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 43,
+      "label": "HILIR",
+      "alasan": "Artikel membahas kontribusi industri kelapa sawit dan posisi strategisnya di pasar global."
+    }
+  },
+  "7649d60377f1035911727028a4c3ca2cbea763206d92e6b66cb4321bf7fdfea4": {
+    "ts": 1797108416.8547223,
+    "url": "https://gapki.id/?p=32324",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 44,
+      "label": "HILIR",
+      "alasan": "Pernyataan resmi GAPKI mendukung RUU Komoditas Strategis yang berkaitan langsung dengan hilirisasi industri."
+    }
+  },
+  "abf623ba3b19ecb1976ad24269d42c65e25c89841f524c8a0cdf3f7937f6f9ac": {
+    "ts": 1797108416.854744,
+    "url": "https://investor.id/business/465542/kemenperin-gelontorkan-rp9-miliar-untuk-restrukturisasi-mesin-industri-agro/2",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 46,
+      "label": "HILIR",
+      "alasan": "Membahas program resmi Kemenperin terkait restrukturisasi mesin perusahaan industri agro."
+    }
+  },
+  "53e13a4ba2011d6987c1ad46d33898f189c09ab244183071e797f00c52df1863": {
+    "ts": 1797108416.8547626,
+    "url": "https://agrofarm.co.id/2026/12/pupuk-indonesia-tancap-gas-perkuat-industri-pupuk-nasional-bangun-pabrik-npk-rp6829-miliar",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 47,
+      "label": "HILIR",
+      "alasan": "Membahas pembangunan pabrik NPK baru oleh anak perusahaan BUMN yang memperkuat kapasitas produksi manufaktur."
+    }
+  },
+  "04f03391a5c4e8a6ca31aca1f150a1cde466b4d257c03847861e9dd049b300fa": {
+    "ts": 1797108416.8547795,
+    "url": "https://mediakompeten.co.id/kekayaan-indonesia-daya-saing-industri",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 53,
+      "label": "HILIR",
+      "alasan": "Ditulis oleh Ketua Umum HIMKI yang membahas daya saing industri mebel dan kerajinan dalam negeri."
+    }
+  },
+  "3ec21da6a1a138fd266aaf30f274d812d96ede5915e6c2c5c77716f72a99fe12": {
+    "ts": 1797108416.8547957,
+    "url": "https://nusantaravoice.com/2026/12/12/alpart-soroti-19-pabrik-rokok-di-madura-desak-bea-cukai-buka-data-pengawasan",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 54,
+      "label": "HILIR",
+      "alasan": "Membahas pengawasan aktivitas produksi dan kepatuhan dari pabrik rokok (industri hasil tembakau)."
+    }
+  },
+  "c9448ca5a4b7dee59e64cd462db2e2f753cebe92ce59d20cd689ac200d54b455": {
+    "ts": 1797108416.8548112,
+    "url": "https://limapagi.id/kemenperin-restrukturisasi-mesin-industri-agro",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 55,
+      "label": "HILIR",
+      "alasan": "Secara langsung membahas fasilitasi modernisasi mesin 26 perusahaan industri agro oleh Kemenperin."
+    }
+  },
+  "5040d8c5fd69e253aad21fb4e8c81d8bfe11de7e1e574c6ee5d16ad8a66c5688": {
+    "ts": 1797108416.8548267,
+    "url": "https://cwibc.co.id/kemenperin-restrukturisasi-mesin-agro",
+    "stage": "audit_round_4",
+    "prompt_version": "v2026-11-12-b",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "id": 56,
+      "label": "HILIR",
+      "alasan": "Membahas penyaluran dana restrukturisasi mesin oleh Kemenperin untuk 26 perusahaan industri agro."
+    }
+  },
+  "311fd09807870fdd64c8ba0b7ee9e4d82ee2ddc68c1ad176d92d08092a5039e3": {
+    "ts": 1797108665.8576448,
+    "url": "https://mediaperkebunan.id/berita/kemendag-sejumlah-produk-sawit-indonesia-ditargetkan-bertarif-0-ke-uni-eropa-mulai-1-januari-2027",
+    "stage": "tone",
+    "prompt_version": "v2026-11-18-d",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 16,
+      "hubungan": "K3",
+      "arah": "tidak ada",
+      "alasan": "Berita membahas diplomasi perdagangan dan tarif ekspor produk sawit oleh Kemendag yang berkaitan dengan industri agro tanpa menyebut Kemenperin secara langsung, sehingga dinilai netral (Ne2).",
+      "dasar": "isi",
+      "keyakinan": "tinggi",
+      "asumsi_sementara": [
+        "ASUMSI_A3_KEBIJAKAN_INSTANSI_LAIN_NON_KEMENPERIN"
+      ],
+      "tone": "Netral",
+      "metode": "AI"
+    }
+  },
+  "3b4304783ebc2fd148df521cd52755f3b9903a48c8fb4240d2077888866f2871": {
+    "ts": 1797108665.8642359,
+    "url": "https://mediakompeten.co.id/kekayaan-indonesia-daya-saing-industri",
+    "stage": "tone",
+    "prompt_version": "v2026-11-18-d",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 21,
+      "hubungan": "K3",
+      "arah": "tidak ada",
+      "alasan": "Opini Ketua Umum HIMKI berkaitan dengan daya saing industri manufaktur nasional tanpa menyebut Kemenperin secara langsung maupun memuat serangan terhadap kebijakan Kemenperin, sehingga dinilai netral (Ne2).",
+      "dasar": "isi",
+      "keyakinan": "tinggi",
+      "asumsi_sementara": [
+        "ASUMSI_A3_KEBIJAKAN_INSTANSI_LAIN_NON_KEMENPERIN"
+      ],
+      "tone": "Netral",
+      "metode": "AI"
+    }
+  },
+  "6b424d953255753e52498f936ea0d0f7a922bace8a880e1fa6c287f3d9fc352b": {
+    "ts": 1797108665.8692107,
+    "url": "https://suara.com/bisnis/2026/12/12/110500/tarif-ekspor-bakal-dipangkas-kopi-hingga-sepatu-indonesia-berpeluang-masuk-27-negara-uni-eropa",
+    "stage": "tone",
+    "prompt_version": "v2026-11-18-d",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 15,
+      "hubungan": "K3",
+      "arah": "tidak ada",
+      "alasan": "Pemberitaan mengenai kesepakatan ratifikasi I-EU CEPA oleh Kemendag dan DPR berkaitan dengan produk industri nasional namun tidak menyebut Kemenperin secara langsung, sehingga dinilai netral (Ne2).",
+      "dasar": "isi",
+      "keyakinan": "tinggi",
+      "asumsi_sementara": [
+        "ASUMSI_A3_KEBIJAKAN_INSTANSI_LAIN_NON_KEMENPERIN"
+      ],
+      "tone": "Netral",
+      "metode": "AI"
+    }
+  },
+  "c2160e7b9b5649e068944713c59c3a7397de10926ea57088ce4ee57afca611db": {
+    "ts": 1797108665.871645,
+    "url": "https://agrofarm.co.id/2026/12/pupuk-indonesia-tancap-gas-perkuat-industri-pupuk-nasional-bangun-pabrik-npk-rp6829-miliar",
+    "stage": "tone",
+    "prompt_version": "v2026-11-18-d",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 20,
+      "hubungan": "K2",
+      "arah": "tidak ada",
+      "alasan": "Pejabat Kemenperin hanya disebutkan sebagai bagian kecil dari daftar tamu undangan yang menghadiri peletakan batu pertama pabrik tanpa adanya serangan, sehingga dinilai netral (Ne1).",
+      "dasar": "isi",
+      "keyakinan": "tinggi",
+      "asumsi_sementara": [
+        "ASUMSI_A3_KEBIJAKAN_INSTANSI_LAIN_NON_KEMENPERIN"
+      ],
+      "tone": "Netral",
+      "metode": "AI"
+    }
+  },
+  "f69f805293c434d53956c878af7d270b3a5f39720bd4dfbad17903bf6a4bc8c9": {
+    "ts": 1797108665.8743005,
+    "url": "https://nusantaravoice.com/2026/12/12/alpart-soroti-19-pabrik-rokok-di-madura-desak-bea-cukai-buka-data-pengawasan",
+    "stage": "tone",
+    "prompt_version": "v2026-11-18-d",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 22,
+      "hubungan": "K4",
+      "arah": "tidak ada",
+      "alasan": "Sorotan dan desakan masyarakat ditujukan khusus kepada pengawasan Bea Cukai tanpa melibatkan institusi Kemenperin, sehingga dinilai netral (K4/A3).",
+      "dasar": "isi",
+      "keyakinan": "tinggi",
+      "asumsi_sementara": [
+        "ASUMSI_K4_NETRAL"
+      ],
+      "tone": "Netral",
+      "metode": "AI"
+    }
+  },
+  "7af706dfd210fde597a40836f428af27bda69d59c5cbfd6c6b042144166ca275": {
+    "ts": 1797108708.983644,
+    "url": "https://m.antaranews.com/amp/berita/5917355/himki-dorong-2027-jadi-tahun-peningkatan-produktivitas-industri",
+    "stage": "tone",
+    "prompt_version": "v2026-11-18-d",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 10,
+      "hubungan": "K3",
+      "arah": "tidak ada",
+      "alasan": "Pemberitaan membahas usulan HIMKI terkait penguatan produktivitas industri mebel dan kerajinan tanpa menyebut Kemenperin secara langsung dan tanpa adanya serangan maupun dukungan spesifik (K3, Ne2).",
+      "dasar": "isi",
+      "keyakinan": "tinggi",
+      "asumsi_sementara": [],
+      "tone": "Netral",
+      "metode": "AI"
+    }
+  },
+  "7bc6b0224dd9bd9a5e35e8e2b4a17cae2aa0f653531a824bc78cecb249d14208": {
+    "ts": 1797108708.9845283,
+    "url": "https://ameks.fajar.co.id/2026/12/12/tim-kemenperin-ri-turun-ke-seram-bagian-timur-tinjau-kawasan-industri-dan-ekosistem-sagu-di-teluk-waru",
+    "stage": "tone",
+    "prompt_version": "v2026-11-18-d",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 7,
+      "hubungan": "K1",
+      "arah": "mendukung",
+      "alasan": "Kemenperin menjadi pelaku utama dalam kegiatan peninjauan lapangan kawasan industri dan ekosistem sagu di Seram Bagian Timur untuk mendorong hilirisasi daerah (K1, P1).",
+      "dasar": "isi",
+      "keyakinan": "tinggi",
+      "asumsi_sementara": [
+        "ASUMSI_A4_KATA_NEGATIF_BUKAN_PEMICU"
+      ],
+      "tone": "Positif",
+      "metode": "AI"
+    }
+  },
+  "c83dfd6a84e1630d46c9321ee21ed33b31d25192644807046e850fb233e29fc0": {
+    "ts": 1797108708.9855776,
+    "url": "https://kompas.id/artikel/polemik-singkong-dan-tapioka-saatnya-benahi-tata-niaga-komoditas",
+    "stage": "tone",
+    "prompt_version": "v2026-11-18-d",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 6,
+      "hubungan": "K3",
+      "arah": "tidak ada",
+      "alasan": "Berita menyoroti polemik tata niaga singkong dan pasokan industri tapioka tanpa menyebut Kemenperin secara langsung serta tidak memuat serangan terhadap kebijakan Kemenperin (K3, Ne2).",
+      "dasar": "isi",
+      "keyakinan": "tinggi",
+      "asumsi_sementara": [
+        "ASUMSI_A1_KONDISI_INDUSTRI_NETRAL"
+      ],
+      "tone": "Netral",
+      "metode": "AI"
+    }
+  },
+  "a1ce639eed7d293785cbe54ae6e437e303b6b2a688b3a03ba4d406acbaccc007": {
+    "ts": 1797108708.9878588,
+    "url": "https://mediaperkebunan.id/berita/cpopc-sawit-jadi-tumpuan-ekonomi-indonesia-berperan-penting-di-pasar-global",
+    "stage": "tone",
+    "prompt_version": "v2026-11-18-d",
+    "model": "gemini-flash-latest",
+    "value": {
+      "id": 17,
+      "hubungan": "K3",
+      "arah": "tidak ada",
+      "alasan": "Pernyataan CPOPC mengenai peran strategis dan tantangan industri hilir sawit tidak menyebut Kemenperin secara langsung serta tidak memuat dukungan maupun serangan spesifik (K3, Ne2).",
+      "dasar": "isi",
+      "keyakinan": "tinggi",
+      "asumsi_sementara": [],
+      "tone": "Netral",
+      "metode": "AI"
+    }
+  },
+  "3dfc717f8514b1a022ea575eaed4b148148ee6a8d32f575075a61c8c7934cfce": {
+    "ts": 1797108712.9892797,
+    "url": "https://isu-cache.local/d3bb7eb51cf399e2ca90233da3fe04bfb886343de7bd2f4866220185d8e42404",
+    "stage": "combined_isu_tone",
+    "prompt_version": "v2026-11-18-d",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "tone": "Netral",
+      "hubungan": "K3",
+      "arah": "tidak ada",
+      "alasan": "Berita membahas kegiatan ekspor perusahaan swasta Cargill tanpa menyebut institusi Kemenperin secara langsung.",
+      "outlier_ids": [],
+      "outlier_sigs": [],
+      "keyakinan": "tinggi",
+      "metode": "AI-isu",
+      "from_combined": true,
+      "isu": "Cargill Ekspor Produk Kakao Olahan dari Pabrik Gresik ke Pasar Global"
+    }
+  },
+  "e3b7b69b403af62e78b1070c181ed4e63f63814299ff75e9dcc2eb5de4d883f7": {
+    "ts": 1797108712.9893298,
+    "url": "https://isu-cache.local/e80c2d85fd12e9d0eeb71a1f37e1c5e8b8384df0b68395426a0cd2d5e0d527e6",
+    "stage": "combined_isu_tone",
+    "prompt_version": "v2026-11-18-d",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "tone": "Positif",
+      "hubungan": "K1",
+      "arah": "mendukung",
+      "alasan": "Kemenperin menjadi pelaku utama yang menyalurkan bantuan restrukturisasi mesin untuk industri agro.",
+      "outlier_ids": [],
+      "outlier_sigs": [],
+      "keyakinan": "tinggi",
+      "metode": "AI-isu",
+      "from_combined": true,
+      "isu": "Kemenperin Salurkan Bantuan Restrukturisasi Mesin Rp9,02 Miliar untuk Perusahaan Industri Agro"
+    }
+  },
+  "04b549f8e47585d74662932f22bdacce496c53ddadc8fb8fe09d10ad19893215": {
+    "ts": 1797108712.9893758,
+    "url": "https://isu-cache.local/ce3b248882d0f33e6e69c45908cef2f9dba379f6270b70557cef02b172d38378",
+    "stage": "combined_isu_tone",
+    "prompt_version": "v2026-11-18-d",
+    "model": "gemini-flash-lite-latest",
+    "value": {
+      "tone": "Positif",
+      "hubungan": "K1",
+      "arah": "mendukung",
+      "alasan": "Kemenperin menjadi pelaku utama yang memfasilitasi modernisasi mesin perusahaan industri agro.",
+      "outlier_ids": [],
+      "outlier_sigs": [],
+      "keyakinan": "tinggi",
+      "metode": "AI-isu",
+      "from_combined": true,
+      "isu": "Kemenperin Fasilitasi Restrukturisasi Mesin 26 Perusahaan Industri Agro Senilai Rp9,02 Miliar"
     }
   }
 }
