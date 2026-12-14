@@ -1,5 +1,26 @@
 [
   {
+    "id": "run-20261215-040824",
+    "waktu_display": "15 Des, 04.08",
+    "timestamp": "2026-12-15T04:08:24",
+    "durasi": "54m 16s",
+    "hasil_berita": 32,
+    "status": "Berhasil",
+    "target_date": "2026-12-14",
+    "pemicu": "Terjadwal",
+    "rentang_data": "14 Des 2026",
+    "stats": {
+      "final": 32,
+      "perlu_review": 1,
+      "tanpa_spokesperson": 23,
+      "mentah": 3845,
+      "filter_tgl": 2605,
+      "unik": 168,
+      "noise_dibuang_pct": 99
+    },
+    "log_url": "https://github.com/rizkyrachma/scraping-artikel-news/actions/runs/49382049240"
+  },
+  {
     "id": "run-20261214-035146",
     "waktu_display": "14 Des, 03.51",
     "timestamp": "2026-12-14T03:51:46",
@@ -575,26 +596,5 @@
       "noise_dibuang_pct": 100
     },
     "log_url": "https://github.com/rizkyrachma/scraping-artikel-news/actions/runs/44447231579"
-  },
-  {
-    "id": "run-20261119-035524",
-    "waktu_display": "19 Nov, 03.55",
-    "timestamp": "2026-11-19T03:55:24",
-    "durasi": "39m 48s",
-    "hasil_berita": 27,
-    "status": "Berhasil",
-    "target_date": "2026-11-18",
-    "pemicu": "Terjadwal",
-    "rentang_data": "18 Nov 2026",
-    "stats": {
-      "final": 27,
-      "perlu_review": 0,
-      "tanpa_spokesperson": 26,
-      "mentah": 3453,
-      "filter_tgl": 2095,
-      "unik": 178,
-      "noise_dibuang_pct": 99
-    },
-    "log_url": "https://github.com/rizkyrachma/scraping-artikel-news/actions/runs/44388676615"
   }
 ]
