@@ -38483,5 +38483,575 @@
     "id": 62,
     "label": "HILIR",
     "alasan": "Artikel memuat program prioritas HIMKI dalam mendorong industrialisasi, standardisasi, dan pembiayaan untuk mencapai target ekspor industri mebel dan kerajinan."
+  },
+  "178f18064c29bffcdedf296c3a524c158e971191261a6c8803d2aa9a55edaf7e": {
+    "id": 1,
+    "label": "HILIR",
+    "alasan": "Berita membahas kegiatan pengolahan sabut kelapa menjadi produk bernilai tambah oleh koperasi."
+  },
+  "a5d17868fe9edf83bea5664be3dbe290dfbcaab0bd10d8ab4d90cdde4025385b": {
+    "id": 3,
+    "label": "BUKAN_HILIR",
+    "alasan": "Lebih dominan membahas persiapan hulu penanaman pohon kelapa genjah di kebun oleh PTPN."
+  },
+  "6437971b80f0f7c4ef1a456c1bde42bcb3f16fc8dd62fa9e3b3bc0985f1f81bf": {
+    "id": 4,
+    "label": "HILIR",
+    "alasan": "Berfokus pada fasilitas pengelolaan pabrik sawit (methane capture) untuk menekan emisi."
+  },
+  "a7c28093ede15f68fe861213bedee6e104986e6392b8dcd2e9cead379d314aa9": {
+    "id": 5,
+    "label": "HILIR",
+    "alasan": "Berfokus pada fasilitas pengelolaan pabrik sawit (methane capture) untuk menekan emisi."
+  },
+  "017ea47bbbe54afc2b642ac6853556f4f0765d82e267ff47693c75a892204dbd": {
+    "id": 6,
+    "label": "BUKAN_HILIR",
+    "alasan": "Fokus berita adalah produktivitas kebun dan pengelolaan perkebunan kelapa sawit hulu."
+  },
+  "362f04502b433a3b32384b9eb8e7d8c5d8c2c3af168c7bc133172c21a7476a34": {
+    "id": 7,
+    "label": "HILIR",
+    "alasan": "Berisi penjelasan resmi KBLI terkait industri pengolahan minyak mentah inti kelapa sawit."
+  },
+  "d5545b2c72ee8877a7546d0ec25af3a6773a344b52b67c83db714cea99a522e2": {
+    "id": 8,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita berfokus pada kegiatan dinas perkebunan dan dorongan umum hulu komoditas."
+  },
+  "af8ef00af1c30289358350a6e19e0627d565fb8f9b9d3a5d21f812fe388062bb": {
+    "id": 9,
+    "label": "BUKAN_HILIR",
+    "alasan": "Lebih banyak membahas kebijakan pasokan bahan baku dan dorongan percepatan tanam bagi petani."
+  },
+  "6cfeaa057922279bb8700e62a0a1f1c638b3e5f04a8a5cde8e8f386ae43dedb2": {
+    "id": 10,
+    "label": "BUKAN_HILIR",
+    "alasan": "Fokus utama berita adalah respon pemerintah terhadap harga bahan baku di tingkat petani."
+  },
+  "2af268e87bd527277453328bf8c2f47467ff750ebb3b8088009bee3641fd5585": {
+    "id": 11,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berpusat pada polemik harga bahan baku di tingkat petani singkong dan kesejahteraan petani."
+  },
+  "defbae66cf96a442b9604691055e2938f9a74305d78278bc3dd5def3d57521de": {
+    "id": 12,
+    "label": "BUKAN_HILIR",
+    "alasan": "Pembahasan utama mengenai pembelaan terhadap harga jual petani singkong yang sempat terpuruk."
+  },
+  "3c9314e72ee17185d48b965abf6edaebd9644a7e9cabf391e64189405a090951": {
+    "id": 14,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berfokus pada penjelasan pemerintah mengenai pendapatan dan pola tanam petani singkong."
+  },
+  "4847f39ebc5e149a7486d9313fd46143a416f1471f848c437c5a1c972cfe311d": {
+    "id": 15,
+    "label": "BUKAN_HILIR",
+    "alasan": "Lebih menyoroti pembelaan pemerintah terhadap kesejahteraan petani singkong akibat kenaikan harga bahan baku."
+  },
+  "d828d2d96f2ca8f6762684eb483e6aae6a36d07fed8b5ae9faabb9f0688f2ee3": {
+    "id": 16,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita menyoroti penolakan impor singkong demi melindungi kerugian petani di sektor hulu."
+  },
+  "7a206e8bbf84ae4cb724706bfe8cef548ac39c47dd4bd0312b3269e51a80f003": {
+    "id": 17,
+    "label": "BUKAN_HILIR",
+    "alasan": "Fokus pada pernyataan pemerintah terkait dinamika harga bahan baku dan peningkatan produksi oleh petani."
+  },
+  "c70df5cb9bdb2b2b31b1c086b49e7becfd756d60307defd8b59a5998f7aec936": {
+    "id": 18,
+    "label": "HILIR",
+    "alasan": "Berita ini memuat respons langsung pelaku industri pengolahan tepung tapioka terhadap lonjakan harga bahan baku."
+  },
+  "dae577d5a664d0fc794cfcbdba14842ca73a38e7b1409296742e704b666c28ed": {
+    "id": 19,
+    "label": "HILIR",
+    "alasan": "Meskipun membahas pasokan bahan baku, fokus utamanya adalah tanggapan dan himbauan bagi sektor industri tepung tapioka."
+  },
+  "387876814df04d14dfcb69f8b1cdafdd3e77908e2b327a9b6e94dc63470f75dc": {
+    "id": 20,
+    "label": "HILIR",
+    "alasan": "Memuat pernyataan resmi pemerintah terkait penanganan masalah pasokan dan harga bahan baku bagi industri tepung tapioka."
+  },
+  "747d057c0a615a29b5fdbb44a97f2a0051879fd290b9794c9e1cfcb516068663": {
+    "id": 21,
+    "label": "HILIR",
+    "alasan": "Membahas keluhan sektor industri hilir (tepung tapioka) atas lonjakan harga bahan baku singkong."
+  },
+  "028307c20611d0f02233a0c27cf05c819a21c853995bcab5f47fba4560b00a10": {
+    "id": 22,
+    "label": "HILIR",
+    "alasan": "Fokus pada intervensi pemerintah terhadap keluhan industri pengolahan tapioka terkait harga bahan baku."
+  },
+  "19063cbeec5aa77dc8ee9884a79c55089389e3ab505a1aa0069c841054f6536d": {
+    "id": 23,
+    "label": "HILIR",
+    "alasan": "Secara spesifik membahas dampak kenaikan harga bahan baku terhadap operasional pelaku industri tepung tapioka."
+  },
+  "3ccf06822a9586f2bf794bb448227b8fa2e3875976f8ca39dac7880179fc5c79": {
+    "id": 24,
+    "label": "HILIR",
+    "alasan": "Menyoroti kebijakan pemerintah untuk mengamankan pasokan bahan baku bagi industri pengolahan tapioka."
+  },
+  "2bc602b7bd4cb47a9f1b393b422cc8218a398c0a30ad15b2bc3edd22ecd67f06": {
+    "id": 26,
+    "label": "HILIR",
+    "alasan": "Berisi himbauan resmi kepada sektor industri tepung tapioka untuk menyikapi kenaikan harga bahan baku."
+  },
+  "81d00baf645e3fdb945b8686046a4a0fc157bd8a097c8da464f9e0bf4ea6d07a": {
+    "id": 27,
+    "label": "HILIR",
+    "alasan": "Membahas penolakan opsi impor oleh pemerintah guna melindungi pasokan industri pengolahan dalam negeri."
+  },
+  "330f4347fef2ebb1f156ece40183b2c17f6a72b29556137db568294275c93eb5": {
+    "id": 28,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan berita hulu terkait perencanaan pengembangan lahan perkebunan sagu di tingkat hulu."
+  },
+  "6e6172bd0c0463d19742f172bf36fcd03f434c5a7b67331b7af240028ceff942": {
+    "id": 29,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita ini adalah kegiatan pelatihan pengolahan skala komunitas/desa oleh mahasiswa, bukan industri manufaktur menengah-besar."
+  },
+  "6da9dafb31bf089b42425d99d895046e97c511cfb0b7e24eea9c5005c25d887d": {
+    "id": 30,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan dokumentasi atau artikel teknis mesin cetak pupuk dan limbah, bukan berita sektor industri agro."
+  },
+  "238a3d3b9ba329c878d318b9e548176a7443f4e6eb8403becd3181c1d2597241": {
+    "id": 31,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan aspirasi warga/individu lokal kepada pemerintah daerah, bukan kebijakan atau aktivitas industri hilir."
+  },
+  "79bc0cb8d70085105a95c1fcf8dd09a05a1af28d6f29199af3ed51764572ec4a": {
+    "id": 32,
+    "label": "HILIR",
+    "alasan": "Memuat informasi resmi Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) untuk sektor industri kertas berharga."
+  },
+  "a446025f421936027b0c570013f9b0f2268827eabe0017722f5b0eccf871cb51": {
+    "id": 33,
+    "label": "HILIR",
+    "alasan": "Memuat informasi resmi Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) untuk sektor industri bubur kertas (pulp)."
+  },
+  "99df828fb51bc97bfa7b4e93afdba0709851fcf37324404d9d3522acd1a3963f": {
+    "id": 34,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita ini memuat standar teknis pengujian laboratorium/akademik yang tidak spesifik membahas kinerja atau kebijakan industri agro."
+  },
+  "057983f36a80f2e26d4e0257e2cb6c58da8e1fa12f79a49c89d1af1d9b3e6080": {
+    "id": 35,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel akademik atau referensi tugas akhir/dokumen kampus mengenai minyak atsiri."
+  },
+  "ffad5b4335ccd026368a70c3a7189cc4780eab317cc0b451b85e438318fb26a2": {
+    "id": 36,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita perayaan ulang tahun pusat riset universitas (kegiatan akademis/lembaga riset)."
+  },
+  "260a62f1286facd8c8545df02131e2e845e6d683c7ea826c56567f13865917df": {
+    "id": 37,
+    "label": "HILIR",
+    "alasan": "M membahas klasifikasi baku lapangan usaha (KBLI) untuk industri karet setengah jadi yang masuk sektor pengolahan manufaktur."
+  },
+  "46c6137dc944ddf1d216ca4b61e5f35f9b5ee2a6818cb9b834c67337cda35fe6": {
+    "id": 38,
+    "label": "HILIR",
+    "alasan": "Membahas KBLI industri karet remah (crumb rubber) yang termasuk dalam sektor hilir industri pengolahan agro."
+  },
+  "c185d2037a4485a670ea209e1cea55fedc82b76372e5ac550696dd796dcfd60e": {
+    "id": 39,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita ini membahas industri galangan kapal dan maritim, bukan sektor agro."
+  },
+  "8b8c64db8b8c150eb334a2a4eff2f945067f0468b4da95d6e02789f46ffb9788": {
+    "id": 40,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita ini fokus pada perluasan kebun dan program hulu pertanian/perkebunan (Kementan/Ditjenbun)."
+  },
+  "b28ae19a1c8bae157d3e6d91637ef7ede1c992735eb48029309a67f86f63d4e6": {
+    "id": 41,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan monograf atau buku referensi perpustakaan tentang peningkatan mutu biji kakao di tingkat petani."
+  },
+  "8e472c4140926d966220fe4b4357bab5c398a098dcbf86710f961a7bcdf09095": {
+    "id": 42,
+    "label": "BUKAN_HILIR",
+    "alasan": "Membahas KBLI sektor hulu pertanian kakao (budidaya dan penanaman)."
+  },
+  "891056c2fb6cb66a9f6487cd94ab330f440a6392fce8c87ef1aa3dfce6ed67f7": {
+    "id": 43,
+    "label": "HILIR",
+    "alasan": "Membahas KBLI subgolongan industri kakao, cokelat, dan kembang gula yang masuk dalam sektor manufaktur hilir agro."
+  },
+  "7ba5fb3fad5b7664de9e03cf5f023f39afef970e9fc7addd216106f5129d905b": {
+    "id": 44,
+    "label": "BUKAN_HILIR",
+    "alasan": "Dokumen panduan regulasi investasi/perizinan umum (LKPM OSS) yang bersifat administratif dan non-spesifik."
+  },
+  "982e9265c68d903b8eadf1bf76e85d02539e14c8e086b24211e0a59188daf0c6": {
+    "id": 45,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan panduan wisata edukasi (agrowisata) pengolahan teh di perkebunan."
+  },
+  "57c9e87e7ca80c686e1f03ddc661eda9deae9aa5c41737f8bdcfbe368fbbbcf3": {
+    "id": 46,
+    "label": "HILIR",
+    "alasan": "Membahas permasalahan penyerapan susu peternak lokal oleh Industri Pengolah Susu (IPS) yang berdampak langsung pada rantai pasok industri agro."
+  },
+  "a7e7fec1b8dfbaf85437e467efbd8bb44d0b4311cce7c2a71f38b5348662384d": {
+    "id": 47,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel tips atau edukasi konsumsi produk susu bagi masyarakat umum, bukan berita industri manufaktur."
+  },
+  "3a3c02d2c3a962b62f259069dc6b8e5ecc9f68207963d8497430870e539750fc": {
+    "id": 48,
+    "label": "HILIR",
+    "alasan": "Membahas KBLI subgolongan industri produk susu (pengolahan susu cair, UHT, mentega, yoghurt) yang masuk sektor hilir agro."
+  },
+  "fdcd6d03abb22bc5726efd2f34dfc4611513dacddc6642a7ee1545e275c1868a": {
+    "id": 49,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel merupakan panduan pembuatan sabun rumahan/akademik yang tidak spesifik membahas industri manufaktur skala menengah-besar."
+  },
+  "96ac14dff1618e239b65cbfacf2bba99fc1a322d14dbbef62ad55f6014392f2e": {
+    "id": 50,
+    "label": "HILIR",
+    "alasan": "Memuat data inventarisasi produk dalam negeri dan verifikasi TKDN oleh Kemenperin yang relevan dengan sektor industri."
+  },
+  "4bdb7447006afabda37e65c9f09e7c453fe109c751a2a890be3679815386db0c": {
+    "id": 51,
+    "label": "BUKAN_HILIR",
+    "alasan": "Hanya membahas fluktuasi harga komoditas CPO harian di bursa berjangka tanpa fokus pada manufaktur atau kebijakan industri."
+  },
+  "e89203544e8a41c48c6f20dbc4391b49b03a6edcc10e04c9cc3f5288f7d84fcc": {
+    "id": 52,
+    "label": "HILIR",
+    "alasan": "Fokus pada pengecekan operasional pabrik pengolahan CPO untuk memastikan kelancaran produksi industri."
+  },
+  "661c7049033a894b8145617fa5ebc97c8c6aae1448797bc360411fe7c3169da0": {
+    "id": 53,
+    "label": "BUKAN_HILIR",
+    "alasan": "Membahas hulu perkebunan dan program peremajaan kebun sawit rakyat (PSR)."
+  },
+  "9d51627c8d44d43139b424d529a581318731bd08f2e2e45fec595e56820d066a": {
+    "id": 54,
+    "label": "BUKAN_HILIR",
+    "alasan": "Fokus pada program hulu pertanian dan perkebunan seperti tumpang sari jagung di lahan sawit."
+  },
+  "592eacd3e61c0a42423cff7dec8e448978e921191e0e7604b7ecbbe15e9ff32f": {
+    "id": 55,
+    "label": "HILIR",
+    "alasan": "Membahas perjanjian perdagangan internasional (IEU-CEPA) yang berdampak langsung pada ekspor produk olahan sawit."
+  },
+  "9df3b7ac3885522d9e227e25b3232ccd496db3b347e3c892644ab2ab617d8fb5": {
+    "id": 57,
+    "label": "HILIR",
+    "alasan": "Melibatkan Kementerian Perindustrian dalam satgas pengawasan distribusi minyak goreng sebagai kebijakan sektor agro."
+  },
+  "55c88943f3334e33d365a477cb7cdb40b96536ec38ac7e5576b16bcb0ea15c03": {
+    "id": 59,
+    "label": "BUKAN_HILIR",
+    "alasan": "Membahas koordinasi hulu perkebunan dan program ketahanan pangan di tingkat daerah."
+  },
+  "0dc207ff36d440401e3a2fc06f5989fe9816db720370b09e7aee75310b83b005": {
+    "id": 61,
+    "label": "BUKAN_HILIR",
+    "alasan": "Hanya melaporkan pergerakan harga kontrak berjangka CPO di bursa luar negeri."
+  },
+  "c886d18d843e40bc080925fec479a85ef2723562c12fae06ba4a31865430b91d": {
+    "id": 62,
+    "label": "BUKAN_HILIR",
+    "alasan": "Lebih condong ke praktik agronomi hulu perkebunan dan manajemen limbah kebun."
+  },
+  "b619b57fe6f5e4e4a7888740dab9c04920d1ac5bcb54acddf01d6752216980bd": {
+    "id": 63,
+    "label": "BUKAN_HILIR",
+    "alasan": "Membahas klasifikasi baku lapangan usaha (KBLI) sektor hulu pertanian buah."
+  },
+  "e7ebc59f409c27befc881bf20320dbf932c27d94f6c9ff357cda0824cff4e986": {
+    "id": 64,
+    "label": "BUKAN_HILIR",
+    "alasan": "Fokus pada aksi korporasi perkebunan hulu (Astra Agro) terkait fasilitas penangkapan gas metana di kebun."
+  },
+  "4c76c091071c00fa90b3a344ba0d4e6943bc63442300c3975a70b4d6177ecd0a": {
+    "id": 65,
+    "label": "HILIR",
+    "alasan": "Berita membahas fasilitas methane capture yang dioperasikan perusahaan industri sawit untuk menekan emisi."
+  },
+  "e88a1ea0e869fb6cfa0255b15968fbcd37ace4fc44dc9b5daf2ff5a56bbb9805": {
+    "id": 66,
+    "label": "HILIR",
+    "alasan": "Berita fokus pada pengembangan industri hilir pengolahan kelapa dan peningkatan nilai tambah."
+  },
+  "3b5fc5cb0bc4d12de4e6eb3054693a5a85eb1416d81cb89db20ed30628e3e07b": {
+    "id": 67,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita membahas harga bahan baku di tingkat petani dan anjuran penanaman, masuk ranah hulu pertanian."
+  },
+  "75182e1146010ad1a2f042417579582d45804a9bd8ed53d2b4b6874344696e8a": {
+    "id": 68,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita terkait harga bahan baku singkong di tingkat petani dan seruan penanaman hulu."
+  },
+  "247f75e8d98524d7cc4274cb6c640f3d53b280199c6ffa8976d1fbcd76f63016": {
+    "id": 69,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita membahas kenaikan harga singkong dan pendapatan petani di sektor hulu perkebunan."
+  },
+  "1f0b9ce6db6849ae85fdf55a78ca2e8b52ad9ea5e83d7b82d3d163d9d114c87e": {
+    "id": 70,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita menyoroti harga bahan baku singkong dan percepatan penanaman oleh petani di tingkat hulu."
+  },
+  "cf36bc457d6bae9d081dae1b688ce550323a6b9d43a233dcada9a4432a106eab": {
+    "id": 71,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita berupa referensi KBLI atau direktori hukum/legal, bukan berita aktual sektor industri agro."
+  },
+  "1a01543a889a15f849b5b3864c645fab275b36f4571ed700c458e75685ec5dbf": {
+    "id": 72,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita menyoroti isu lingkungan, alih fungsi hutan, dan ekspansi hulu/pembukaan lahan perkebunan/pulp."
+  },
+  "f204300ea5d47a9876e15120fe5857b80477091621a976364f29022cf586f362": {
+    "id": 73,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita berupa referensi KBLI atau panduan perizinan berusaha, bukan berita aktual sektor industri agro."
+  },
+  "77789926995163cd8a95888bfe2a08a50fe0361cdf0dd7622096469a61d3a650": {
+    "id": 74,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita berupa panduan teknis perizinan dan KBLI OSS-RBA, bukan berita aktual industri."
+  },
+  "fe507d614685d5c6407249d6547280162c6d4c53f7d4e7ead6a3a6e99d05f823": {
+    "id": 75,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita berupa direktori KBLI dan panduan perizinan berusaha, bukan berita aktual industri."
+  },
+  "477396d895f7273ef4e0f6af88de81d40155a93a330365d4ff2d79d36ac65e40": {
+    "id": 76,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita berupa panduan teknis perizinan KBLI OSS-RBA, bukan berita aktual industri agro."
+  },
+  "2ecb03564247d9bb25f209edb89bfa124d697d69d8ea6442180dad8f8a73a447": {
+    "id": 77,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita membahas produktivitas kebun dan hasil panen CPO per hektare di sektor hulu perkebunan."
+  },
+  "bafe37096f00a5601d38f37d25ec43e2717e6ca9c2a1d728130567129c4f86bb": {
+    "id": 1,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kegiatan pengolahan sabut kelapa menjadi produk bernilai tambah oleh koperasi industri."
+  },
+  "a0d8b98a5d8fe5d0fcf7f7b76642e47becf1e309e553b1598aa5e47949519872": {
+    "id": 4,
+    "label": "HILIR",
+    "alasan": "Artikel membahas operasional fasilitas pengolahan industri sawit (methane capture) di pabrik/perusahaan."
+  },
+  "9c1117fac6003b88f9209d0cd2674b4f46c82e5eae0a863c387413bb01e04e6d": {
+    "id": 5,
+    "label": "HILIR",
+    "alasan": "Artikel membahas operasional fasilitas penangkap gas metana di pabrik pengolahan kelapa sawit."
+  },
+  "d4857545aaaab3b310d391b94367154adab873b04682622f77381e88883d66d7": {
+    "id": 7,
+    "label": "HILIR",
+    "alasan": "Artikel merupakan referensi resmi KBLI untuk sektor industri pengolahan minyak mentah inti kelapa sawit (CPKO)."
+  },
+  "779e3922e4a818022d6af54e77d3419bc65e3f892c0569e80fe82d681b9e6a6c": {
+    "id": 18,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel lebih fokus pada permasalahan hulu petani singkong dan harga bahan baku mentah ketimbang operasional pabrik."
+  },
+  "78736ff59e702d0d6bdce16e01b4dde8bf2de53f4f504543bf28a937af325ecf": {
+    "id": 19,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel berfokus pada dinamika harga bahan baku singkong di tingkat petani dan seruan peningkatan produksi hulu."
+  },
+  "7d3967264d7b73a5921efb2ded41c9fdcd8809d91f69470fba6a2b9d5dc67535": {
+    "id": 20,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel membahas lonjakan harga bahan baku singkong di tingkat petani dan kebijakan antisipasi hulu."
+  },
+  "5249c8174830cb25fddabfcf05b6a75a0d6d1b31e7ed9173aff21c50d8827c31": {
+    "id": 21,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel berfokus pada kesejahteraan petani singkong dan harga bahan baku di level hulu."
+  },
+  "6a110276e42e29a0da367b6774e1bc42cab8325d2b9c9aabc8d679f463dd75a1": {
+    "id": 22,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel menyoroti kenaikan harga singkong yang berkaitan langsung dengan kondisi petani di sektor hulu."
+  },
+  "8f2b08961671e75df0142f21d135304c8365d90aadf9c54b06ab9908f6313a1c": {
+    "id": 23,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel membahas dinamika harga bahan baku singkong dan pendapatan petani di sektor hulu."
+  },
+  "d2e0314d9078884f8749b10b1caffe0a1eed0028cb1c09d9a7b7d15de66670b8": {
+    "id": 24,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel berfokus pada dorongan percepatan penanaman singkong untuk mengatasi pasokan di tingkat petani."
+  },
+  "5296627af42688235337a20118d6663054dc9608ad7c7f97476cceafea5991e6": {
+    "id": 26,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel berfokus pada upaya peningkatan produksi singkong dan respons terhadap petani di sektor hulu."
+  },
+  "fdb28a1c33f113d4639d963b0a2dff7dfee080be03c9978d5c3e8f4a4b80e705": {
+    "id": 27,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel membahas dorongan terhadap petani untuk menggenjot produksi singkong di sektor hulu."
+  },
+  "f623e7dfe775b734bde91908a41213c48eafd3162924c2e18400f2b4920c4f49": {
+    "id": 32,
+    "label": "HILIR",
+    "alasan": "Artikel merupakan referensi resmi KBLI untuk sektor industri pengolahan kertas berharga."
+  },
+  "5bd55cba0d818da0250a1466cf6d1b23d63396ee0fb6ebf2cb865025ef4cf14b": {
+    "id": 33,
+    "label": "HILIR",
+    "alasan": "Artikel merupakan referensi resmi KBLI untuk sektor industri manufaktur bubur kertas (pulp)."
+  },
+  "ce441834b3817cf418919a1f6747de998c39d70bff9a9dce7ed2b628593379eb": {
+    "id": 37,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel ini membahas definisi regulasi KBLI untuk karet setengah jadi yang merupakan tahap awal pengolahan di perbatasan hulu-hilir."
+  },
+  "55a8df5ef8751ad70920dd3c93a809823e7996e5762abf5ca4067c26dc7572f7": {
+    "id": 38,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel ini merupakan referensi kode KBLI 22123 untuk industri crumb rubber yang bersifat administratif regulasi semata, bukan berita aktivitas industri hilir."
+  },
+  "b96acbbb9b484b59171f54c0edb63df904f9e9fbeac187cade01c69319eca063": {
+    "id": 43,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel ini hanya memuat rincian teks normatif klasifikasi baku lapangan usaha (KBLI) subgolongan industri kakao dan cokelat."
+  },
+  "c7a3680416c8a4c04c364e53230939dbf37e11f09d956be6e21c64ebbc364660": {
+    "id": 46,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel ini menyoroti masalah kualitas susu peternak lokal di tingkat hulu (petani/peternak) dan pembuangan susu segar, bukan operasional pabrik pengolahan."
+  },
+  "eda7dea3cf7d6ca2f7aeb24832b1265511ed40cee88dc13126c20414adef5a62": {
+    "id": 48,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel ini hanya berupa uraian normatif kode KBLI 1050 mengenai industri produk susu dalam dokumen hukum BPS."
+  },
+  "3c8de1b33a6071c50be9db189c2189aac397299972f13f4244e5437d91b88e54": {
+    "id": 50,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel ini membahas daftar inventarisasi produk dalam negeri (P3DN) secara umum termasuk paving block, tidak spesifik pada sektor industri agro."
+  },
+  "6a05bf15617a198ca899cccb948ea8954d758755bdef6b5f1beb97c6f0936d7e": {
+    "id": 52,
+    "label": "HILIR",
+    "alasan": "Artikel ini membahas peninjauan langsung ke pabrik pengolahan CPO PT Mustika Sembuluh untuk memastikan kelancaran produksi hilir."
+  },
+  "eb4d18b82d360b910ff67e694500c3ba4b03ba135fc4303f602715e63f390981": {
+    "id": 55,
+    "label": "HILIR",
+    "alasan": "Artikel ini membahas perjanjian perdagangan internasional IEU-CEPA yang memberikan fasilitas tarif 0% bagi produk kelapa sawit dan olahannya."
+  },
+  "9eed2b2ddd4e2ab02b77fa66c41785d7e637e0da20f847a758d890ca19d15e9b": {
+    "id": 57,
+    "label": "HILIR",
+    "alasan": "Artikel ini membahas pengawasan distribusi minyak goreng oleh satgas gabungan yang melibatkan Kementerian Perindustrian (Kemenperin)."
+  },
+  "516ac4f00aa7a9f1fade812659d347b52b01dedb6ce5b2dcb895636d092d1756": {
+    "id": 65,
+    "label": "HILIR",
+    "alasan": "Artikel ini melaporkan operasional fasilitas methane capture oleh emiten perkebunan dan industri kelapa sawit PT Astra Agro Lestari."
+  },
+  "ad87ac51d21b79092925f7050f62736419708a8ee21da89a7c5234814aa04915": {
+    "id": 66,
+    "label": "HILIR",
+    "alasan": "Artikel ini membahas strategi hilirisasi kelapa nasional melalui FGD penguatan industri hilir di Kabupaten Indragiri Hilir."
+  },
+  "c320a46e6948cb0118f29e24f5b3de37c5a5008b1bb1b3614ab9ba15af4981cc": {
+    "id": 1,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel ini membahas pemberdayaan koperasi dan pengolahan skala UMKM/desa tanpa menunjukkan skala industri manufaktur agro yang signifikan."
+  },
+  "2d36cec441047ad6781470d5727416e93465655acb4975a1a265b87f1be92a5f": {
+    "id": 4,
+    "label": "BUKAN_HILIR",
+    "alasan": "Fokus berita adalah instalasi fasilitas penangkap gas metana di area perkebunan sawit yang lebih dekat dengan aspek hulu dan lingkungan perkebunan."
+  },
+  "eb892915381ef0285d37547ec86b9061d6fb4d3be0c23b99e4c3075731eca8e5": {
+    "id": 5,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita serupa mengenai pengoperasian methane capture di kawasan perkebunan sawit yang masuk dalam ranah operasional hulu/perkebunan."
+  },
+  "9de9d32d057068c6b8d7ba4e87438690388beb5bd9cd0a00e2b15fee68be23b9": {
+    "id": 7,
+    "label": "HILIR",
+    "alasan": "Merupakan referensi resmi KBLI 10432 untuk Industri Minyak Mentah Inti Kelapa Sawit (CPKO) yang merupakan bagian dari pengolahan industri agro."
+  },
+  "8915fc82ed6af042e93139ad52353002dc0974a41d7ce06874479c8209ed1e10": {
+    "id": 32,
+    "label": "HILIR",
+    "alasan": "Merupakan referensi resmi KBLI 17013 untuk Industri Kertas Berharga yang masuk dalam lingkup industri pengolahan/manufaktur."
+  },
+  "d796e8589e147ef44a20401b217eccf408d532238d84ba0bd90f7a443ea0e774": {
+    "id": 33,
+    "label": "HILIR",
+    "alasan": "Merupakan referensi resmi KBLI 17011 untuk Industri Bubur Kertas (Pulp) yang merupakan bagian dari sektor industri manufaktur."
+  },
+  "3afc9d3ab5733dd0760de7858057f3ddd36614e228f933e7337f3adc82610fe7": {
+    "id": 52,
+    "label": "HILIR",
+    "alasan": "Meskipun melibatkan kunjungan polisi, artikel ini secara langsung membahas operasional pabrik pengolahan CPO milik PT Mustika Sembuluh."
+  },
+  "b131ea778b006d0857cc1945d222b773a8f23bfa564c30f1645b20682b81f097": {
+    "id": 55,
+    "label": "HILIR",
+    "alasan": "Membahas perjanjian perdagangan internasional (IEU-CEPA) dan fasilitas tarif bagi ekspor produk kelapa sawit dan industri turunannya."
+  },
+  "32064f8946946dc40854b85d1a8c8e2f4d93116c626bdbbdb64493866d6077a2": {
+    "id": 57,
+    "label": "HILIR",
+    "alasan": "Melibatkan Kementerian Perindustrian (Kemenperin) dalam pengawasan distribusi minyak goreng yang merupakan komoditas penting industri hilir agro."
+  },
+  "93b2fd502496d7128ff1cbb21950534eb58ab65d32c7b0c54f114ce936f68ab5": {
+    "id": 65,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel ini merupakan duplikasi pemberitaan terkait operasional fasilitas methane capture di perkebunan kelapa sawit yang berada di ranah hulu."
+  },
+  "83570bfa34cc5743f5a3dfca343eff5f5e331a1abcf2e304832bce32fb89b6d5": {
+    "id": 66,
+    "label": "BUKAN_HILIR",
+    "alasan": "Meskipun menyebut hilirisasi, isi berita masih berupa wacana FGD dan penguatan sektor perkebunan rakyat di tingkat kabupaten (hulu)."
+  },
+  "ae0947cd53d9dd49fdffe4d112c3a77c4dffe5f4045c98265994c41298acff42": {
+    "id": 7,
+    "label": "HILIR",
+    "alasan": "Artikel membahas KBLI 10432 mengenai kegiatan pengolahan biji kelapa sawit menjadi minyak mentah inti kelapa sawit (CPKO) yang merupakan sektor industri pengolahan hilir agro."
+  },
+  "b683ca2920bfc49f120c73b3d1db8165969bd7c21fbaff528c1ccd075fa9a3b8": {
+    "id": 32,
+    "label": "HILIR",
+    "alasan": "Artikel memuat KBLI 17013 tentang industri pembuatan kertas berharga, surat berharga, dan prangko yang masuk dalam cakupan sektor industri manufaktur pengolahan kertas."
+  },
+  "92325a03a3f83ec88a5b86694bfcd88c236e603ec42a806c6749c653bfcd8557": {
+    "id": 33,
+    "label": "HILIR",
+    "alasan": "Artikel merinci KBLI 17011 mengenai kegiatan pembuatan bubur kertas (pulp) dari kayu atau serat yang merupakan bagian dari sektor industri pengolahan hasil hutan/agro."
+  },
+  "4322ba637273b134b9fe7681448504bdb3a6f6623b64ebc7d4e2337d97faf535": {
+    "id": 52,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pengecekan langsung aktivitas operasional pabrik pengolahan CPO milik PT Mustika Sembuluh oleh Kapolda Kalteng untuk memastikan kelancaran produksi industri."
+  },
+  "b5077dafdaf0012697e84587fbf4e7b284167490937aa9166b80ddf7425c39ab": {
+    "id": 55,
+    "label": "HILIR",
+    "alasan": "Artikel membahas perjanjian IEU-CEPA yang memberikan fasilitas tarif bea masuk 0% bagi produk kelapa sawit dan turunannya yang berdampak langsung pada ekspor industri pengolahan dalam negeri."
+  },
+  "0b8cdb46b937c59a498583a4d567c9ee8d12193a216de2f8640c3c9427e036f8": {
+    "id": 57,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pembentukan satgas gabungan Polri bersama Kementerian Perindustrian (Kemenperin) untuk mengawasi distribusi dan penjualan minyak goreng sebagai komoditas industri penting."
   }
 }
