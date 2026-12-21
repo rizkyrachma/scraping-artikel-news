@@ -1,34 +1,4 @@
 {
-  "https://news.google.com/articles/CBMiYEFVX3lxTE4zcW1sUEJiZHVYUmx0TUNNc0d2R0EzVlBmZzNoVy1hcFVVV1c1bEcyTnRPbVJqSUk0dU1VZlZHTVI5aGFYQjlvOHFJX3lPRVVELTlvTWZZbVFWZWxNYW1DYw::val_v1": {
-    "ts": 1795292596.57661,
-    "reason": "rejected_target",
-    "validator_version": "v1"
-  },
-  "https://news.google.com/articles/CBMifkFVX3lxTE1STUtkVGpZejVGNDRMYmFtTHdBZDh6YzdwZy1LWU84d3FON0w4R3dja3ljWHNMeU1TTzFHRExKbGtKakNFSDE0cEo3SVYzd0lEeUQya0pIc09VaC1ONWVHUUlfYmE2aU5RR0RZZHktc0FKcGNob3Bkd3BUU2R0QQ::val_v1": {
-    "ts": 1795293650.323327,
-    "reason": "rejected_target",
-    "validator_version": "v1"
-  },
-  "https://news.google.com/articles/CBMihwFBVV95cUxOVjlBMFgwSVpqTHJ1UG1HYk42SDJzck9xLVhQWEt4ZFk4MDdveTlhSEdobEhvZmN1SEY3T2xLWmNjTk1ONTUwckdFV2RBM2x4RkVrNEd1TmJIaEhfNWdSd1gySDhpMnp0UmlZN3hNWEc0Uk5zeERpZmQwcDNhY2V5N2JXeFo3dU0::val_v1": {
-    "ts": 1795293651.5823033,
-    "reason": "rejected_target",
-    "validator_version": "v1"
-  },
-  "https://news.google.com/articles/CBMihgFBVV95cUxOYU5Vbm5heExqTjJiRFpMNVVEbW9IaTVuUURYYS1fR012Y0FKZlhWRTRseDU2R0l1clVmU3pIT0dqa1Zqdkx3LXEyNGpONmdKU3o0a2l4Y2N0ZlBSenZOd1lxdUJnYWtWbkFjcG5FTUctVnJ2UDFrUXMweUY1WHRYcWlPWFdkZw::val_v1": {
-    "ts": 1795293651.9543417,
-    "reason": "rejected_target",
-    "validator_version": "v1"
-  },
-  "https://news.google.com/articles/CBMiZkFVX3lxTE9feU9QZUpfMERheUtMeWl3bEFiNHZnZUZZYnVlNExXa2xoMkhQZGVWSHEyMFd1YTgzVnJOdFhGemw0NXpGMTRBTElMMmQ3XzVJdENDQWRGeUJJaUoyanBheUV0eWc2Zw::val_v1": {
-    "ts": 1795293713.9735882,
-    "reason": "rejected_target",
-    "validator_version": "v1"
-  },
-  "https://news.google.com/articles/CBMiXkFVX3lxTE9DNFFCa0VCRTJ4NU10aW1oM2xqR0laMXlRVGRpUE9wdmU0Ylg1NUhLTV96eUU4dzUxTU5pVEc1VVZuRzBQcl9BV054NW5vcUFpakRtYnBzMFBWWUtOY1E::val_v1": {
-    "ts": 1795293838.118066,
-    "reason": "rejected_target",
-    "validator_version": "v1"
-  },
   "https://news.google.com/articles/CBMiigFBVV95cUxOVVZISVk3OG05YWx3Mll1U3paSW1HV0o0ejdBYVJNUjAtWWxwNXVJTUZrbzZYR1ZfRmxWQkpNQ1dKZ1JhLWpTTVp0UkhsemZwTTRRTmc2QmViSkk5dGZ6cUZQM2ducE5YTWpNdy03QTVGa2VXenVJaVhkS1R1S2pGdzdOb2RnUWpKdkE::val_v1": {
     "ts": 1795378481.351411,
     "reason": "rejected_target",
@@ -4091,6 +4061,51 @@
   },
   "https://news.google.com/articles/CBMieEFVX3lxTFBhMm1QaVRxVXcyVkxFcjlvZk1EaHRPOTYwTWZmS2czYlFhVFpaOGVQbzQ2bm9WdVlkYUZrc3RjcGpTeWFIblFKSlU1d2hQcXdPTXpTbXlDamZpS2xNQ3JRemh4dnE4NkFfZWV0cWs3Y1I4eHRfUmF6Yg::val_v1": {
     "ts": 1797799488.646965,
+    "reason": "rejected_target",
+    "validator_version": "v1"
+  },
+  "https://news.google.com/articles/CBMiZkFVX3lxTE1EeEhhdmNmbWdMWmxOcUJTWjRfczNiSDBOWWFCdUI3RFNRbG9aX0VRUDNYRktSNEl1QWt5VWZJd3JFT20wRDFSWXJRR19scUQ5UnJ0QnRRa1k2WlJibzBwa2F5WDFJdw::val_v1": {
+    "ts": 1797884158.6863358,
+    "reason": "rejected_target",
+    "validator_version": "v1"
+  },
+  "https://news.google.com/articles/CBMib0FVX3lxTE9iY3RmaXo2LTE1T0NSNzM1SWFTZ1RMTUgzNHJTWEdjdWxlYVk0SmFteVl6Q0dQbXJRb0FQelFGbVdPX24wRkpFRUI1TzFNREVCUHlzMklCMzdvZ3g4dGdadnVFNEZwNzlaTjkwNndrSQ::val_v1": {
+    "ts": 1797884160.5126283,
+    "reason": "rejected_target",
+    "validator_version": "v1"
+  },
+  "https://news.google.com/articles/CBMieEFVX3lxTFB1WkJhTmZpcnN3RUxhcVltLXFOSlJqeXh1UURka2dlXy1kdmlQRzFEREszWXhaWEhDd2VjMXlhXzRSNl8tWS1lUmRTZ3N1a1B3eFVLZDRVYXY2c191cHhFZ0xRZGpSSm40T0dpNjRaV2luZ3VhWjFOUQ::val_v1": {
+    "ts": 1797884161.4148936,
+    "reason": "rejected_target",
+    "validator_version": "v1"
+  },
+  "https://news.google.com/articles/CBMib0FVX3lxTE5EakNOM2V3T1FKSVpkbnR4VURtck5zUzd4a2hWYzdjb1U4VWhvQ2dEUUN2ZTZ6LUN4VmVESUE1dFEwT1ZUQVlSeGVpcGp6SVNab0xfY3FXTFFFeWlIQzZma2xEQmhPektJdEN0OUNtQQ::val_v1": {
+    "ts": 1797884161.8791547,
+    "reason": "rejected_target",
+    "validator_version": "v1"
+  },
+  "https://news.google.com/articles/CBMiR0FVX3lxTE1nS0h2cDRfbmE4VC1obDV3cFdac21hd3BvVm9qYVZUd0RMRVliVFJHU3ZqelhNMDBKRFFyb3pfbHhBNGJMM00w::val_v1": {
+    "ts": 1797885579.3143952,
+    "reason": "rejected_target",
+    "validator_version": "v1"
+  },
+  "https://news.google.com/articles/CBMie0FVX3lxTE9yU3h3ZDBsbDFyNktUeGd0ODhsQmQ2MWl2X2Y0R1p5N2VYbllFUjBHd3dlVmJQN0J6RDZSQm1NNlRycFJTdDYwVi1VSkJFdk9zWHA5NTFIeHo0RzZtOEFVTVFPcmZQb3lkcnhLMEVJcEhNRkxiczFISk9PYw::val_v1": {
+    "ts": 1797885842.4174752,
+    "reason": "rejected_target",
+    "validator_version": "v1"
+  },
+  "https://news.google.com/articles/CBMif0FVX3lxTE5YNXFzaEpiWjl5Skw0d0gzbjEtdFJTTElGVzR3aGkzbFgzY1RUNWVlS3d4WjJTVTEzVGIyekt4VWVQSTZRbUpiN2hUQXY5eDloZjhkMlBwTFNNQlZHSHFkSnhMVGFYbU5lN1dJbGFkNjJ4a0RRMHdqcDJjSmVFbmc::val_v1": {
+    "ts": 1797885849.3003707,
+    "reason": "rejected_target",
+    "validator_version": "v1"
+  },
+  "https://news.google.com/articles/CBMiowFBVV95cUxNR0JWNHJKRlBOWWNuRlh0QjFzSEZvUmNoM2ZKV3lsenl1TzdzbWlkc2tfOGhTU0RYdHJrLW5jT19hVm1SSHVSMWlNYmt2Q04zZGJxSXo1N25qMG9GTUxrcmhEWE9OVkxya0ZLbUtUenRVN3IwdkRWb2YzRU82N1NxeTM5eDM0ZGdjNU5ld2wwcjVuSDZkd1R6N0Y3Z014MHg5MU80::val_v1": {
+    "ts": 1797886315.9937363,
+    "reason": "rejected_target",
+    "validator_version": "v1"
+  },
+  "https://news.google.com/articles/CBMieEFVX3lxTE5DbEpqSE13WkNJREhVM2N2M2RCNW1zc0ltOE44RnVsa2Q1ay1lSDU5a1N3YlREcjJGcWYxVjZyM0hEVEUzOXpfZnRfbUkzYUZ5eUpVY3lSaWtEM2Q4b1RyTEZ3ei0xSXMzOEQwNkdPeGxlX1plNHd4Ng::val_v1": {
+    "ts": 1797886333.8041372,
     "reason": "rejected_target",
     "validator_version": "v1"
   }

@@ -1,5 +1,26 @@
 [
   {
+    "id": "run-20261222-041320",
+    "waktu_display": "22 Des, 04.13",
+    "timestamp": "2026-12-22T04:13:20",
+    "durasi": "58m 59s",
+    "hasil_berita": 62,
+    "status": "Berhasil",
+    "target_date": "2026-12-21",
+    "pemicu": "Terjadwal",
+    "rentang_data": "21 Des 2026",
+    "stats": {
+      "final": 62,
+      "perlu_review": 4,
+      "tanpa_spokesperson": 46,
+      "mentah": 4850,
+      "filter_tgl": 3328,
+      "unik": 224,
+      "noise_dibuang_pct": 99
+    },
+    "log_url": "https://github.com/rizkyrachma/scraping-artikel-news/actions/runs/50889019373"
+  },
+  {
     "id": "run-20261221-035730",
     "waktu_display": "21 Des, 03.57",
     "timestamp": "2026-12-21T03:57:30",
@@ -599,18 +620,5 @@
     "rentang_data": "-",
     "catatan": "Exit code 1",
     "log_url": "https://github.com/rizkyrachma/scraping-artikel-news/actions/runs/45328135355"
-  },
-  {
-    "id": "run-20261124-111614",
-    "waktu_display": "24 Nov, 11.16",
-    "timestamp": "2026-11-24T11:16:14",
-    "durasi": "0m 01s",
-    "hasil_berita": 0,
-    "status": "Gagal",
-    "target_date": "2026-11-23",
-    "pemicu": "Terjadwal",
-    "rentang_data": "-",
-    "catatan": "Exit code 1",
-    "log_url": "https://github.com/rizkyrachma/scraping-artikel-news/actions/runs/45325094833"
   }
 ]
