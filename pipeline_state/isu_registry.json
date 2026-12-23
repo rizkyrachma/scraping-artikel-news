@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 04:08:05",
+  "updated_at": "2026-12-24 04:06:18",
   "issues": [
     {
       "isu_id": "rilis_74a1d93a45",
@@ -1122,50 +1122,6 @@
       "tone_metode": "AI-isu"
     },
     {
-      "isu_id": "klaster_7f36785600",
-      "isu": "Rupiah Melemah, Kemenperin Waspadai Kenaikan Biaya Produksi Industri",
-      "sumber_isu": "klaster",
-      "tanggal_awal": "2026-11-25",
-      "tanggal_terakhir": "2026-12-08",
-      "_norm_title": "rupiah melemah kemenperin waspadai kenaikan biaya produksi industri",
-      "tone": "Positif",
-      "tone_alasan": "Kemenperin menjadi pelaku utama yang membahas langkah mitigasi kenaikan biaya produksi, sehingga masuk kategori Positif (P1).",
-      "tone_keyakinan": "tinggi",
-      "evaluated_at": "2026-11-26 04:05:49",
-      "member_count_at_eval": 1,
-      "member_count": 2,
-      "sample_titles": [
-        "Rupiah Melemah, Kemenperin Waspadai Kenaikan Biaya Produksi Industri",
-        "Koreksi Rupiah Dongkrak Biaya Produksi"
-      ],
-      "sample_snippets": [
-        "Rupiah Melemah, Kemenperin Waspadai Kenaikan Biaya Produksi Industri\nKementerian Perindustrian (Kemenperin) mulai mewaspadai pelemahan nilai tukar rupiah terhadap dolar Amerika Serikat (AS).Pasalnya, pelemahan rupiah berpotensi meningkatkan biaya produksi industri manufaktur yang masih bergantung pada bahan baku impor.\nMelansir data Bloomberg, Rabu (25/11/2026), rupiah spot ditutup di level Rp 18.332 per dolar Amerika Serikat (AS), melemah 0,56% dibandingkan dengan penutupan hari sebelumnya.\nMenteri Perindustrian Muhammad Sarmuji mengatakan, dampak pelemahan rupiah terhadap biaya produksi industri sulit dihindari. Hal ini lantaran sejumlah sektor manufaktur masih mengandalkan bahan baku dan komponen dari luar negeri.\n\"Iya, itu agak sulit dihindari memang. Kami akan coba berkoordinasi dengan kementerian lain untuk mitigasi,\" ujar Sarmuji saat ditemui di Kantor Kemenperin, Rabu (25/11/2026).\nSarmuji mengatakan, Kemenperin tengah membahas langkah antisipasi secara internal untuk menghadapi potensi penguatan dolar AS lebih lanjut. Pemerintah juga akan berkoordinasi dengan kementerian terkait untuk menyiapkan langkah mitigasi.\n\"Kita kemarin mendiskusikan, lagi mendiskusikan di internal ",
-        "KONTAN.CO.ID - JAKARTA. Pelemahan nilai tukar rupiah terhadap dolar Amerika Serikat (AS) belakangan ini menambah tekanan bagi industri makanan dan minuman (mamin) nasional.\nPasalnya, industri mamin masih bergantung pada bahan baku impor sehingga pelemahan rupiah berpotensi meningkatkan biaya produksi."
-      ],
-      "matched_articles": [
-        {
-          "id": "5",
-          "title": "Rupiah Melemah, Kemenperin Waspadai Kenaikan Biaya Produksi Industri",
-          "link": "https://id.tradingview.com/news/kontan:90eefd1ef87ea:0/",
-          "canonical_url": "https://id.tradingview.com/news/kontan:90eefd1ef87ea:0",
-          "media_name": "TradingView",
-          "tanggal": "Wed, 25 Nov 2026 08:34:36 GMT",
-          "skor": 1.0
-        },
-        {
-          "id": "1",
-          "title": "Koreksi Rupiah Dongkrak Biaya Produksi",
-          "link": "https://insight.kontan.co.id/news/koreksi-rupiah-dongkrak-biaya-produksi",
-          "canonical_url": "https://insight.kontan.co.id/news/koreksi-rupiah-dongkrak-biaya-produksi",
-          "media_name": "KONTAN",
-          "tanggal": "Mon, 07 Dec 2026 22:20:07 GMT",
-          "skor": 0.5484
-        }
-      ],
-      "tone_hubungan": "K1",
-      "tone_arah": "mendukung"
-    },
-    {
       "isu_id": "klaster_5d95886d60",
       "isu": "Asosiasi Vape Minta Pemerintah Bedakan Produk Rokok Elektronik Legal dan Ilegal",
       "sumber_isu": "klaster",
@@ -1320,111 +1276,6 @@
       ],
       "tone_hubungan": "K3",
       "tone_arah": "tidak ada",
-      "tone_metode": "AI-isu"
-    },
-    {
-      "isu_id": "klaster_920c8ca954",
-      "isu": "Kemenperin Meminta Industri Vape Legal Dilindungi dengan Nilai Investasi Rp 31,8 Triliun",
-      "sumber_isu": "klaster",
-      "tanggal_awal": "2026-12-03",
-      "tanggal_terakhir": "2026-12-08",
-      "_norm_title": "kemenperin minta industri rokok_elektronik legal dilindungi dengan nilai investasi rp 31_8 triliun",
-      "tone": "Positif",
-      "tone_alasan": "Kemenperin aktif menyampaikan data investasi dan meminta perlindungan bagi kelangsungan industri vape legal.",
-      "tone_keyakinan": "tinggi",
-      "evaluated_at": "2026-12-04 03:59:10",
-      "member_count_at_eval": 5,
-      "member_count": 8,
-      "sample_titles": [
-        "Investasi Rp 31,8 Triliun, Kemenperin Minta Industri Vape Legal Dilindungi",
-        "Kemenperin Catat Investasi Industri Rokok Elektronik Rp 31,8 Triliun",
-        "Kemenperin Catat Investasi Rokok Elektronik Rp 31,8 Triliun",
-        "Kemenperin Peringatkan Risiko Gangguan Industri Vape, Investasi Rp31,8 Triliun Jadi Taruhan",
-        "Kemenperin Ungkap Investasi Rokok Elektronik Capai Rp 31,8 T",
-        "Investasi Rokok Elektrik Capai Rp 31,8 Triliun, Kemenperin Minta Industri Legal Dilindungi",
-        "Investasi Vape Tembus Rp31,8 Triliun, Kemenperin Peringatkan Ancaman terhadap 150 Ribu Pekerja",
-        "APVI Minta Industri Rokok Elektronik Legal dan 150.000 Pekerja Dilindungi"
-      ],
-      "sample_snippets": [
-        "Investasi Rp 31,8 Triliun, Kemenperin Minta Industri Vape Legal Dilindungi\nbatampos – Kementerian Perindustrian (Kemenperin) meminta Mahkamah Konstitusi (MK) mempertimbangkan keberlangsungan industri rokok elektrik legal di Indonesia dalam menguji aturan terkait produk tersebut.\nKemenperin menilai rokok elektrik yang diproduksi dan diperdagangkan secara legal tidak bisa disamaratakan dengan produk yang disalahgunakan untuk mengonsumsi narkoba. Kebijakan terhadap sektor ini, menurut Kemenperin, perlu mempertimbangkan perbedaan kategori usaha, keberlangsungan investasi, serta nasib tenaga kerja yang bergantung pada industri tersebut.\nPermintaan itu disampaikan Direktur Jenderal Industri Agro Kemenperin Putu Juli Ardika dalam sidang perkara Nomor 363/PUU-XXIV/2026 di Gedung MK, Rabu (2/12).\n\"Kemenperin mendukung penuh penegakan hukum terhadap penyalahgunaan narkoba, namun meminta hakim MK mempertimbangkan keberlangsungan investasi dan nasib ratusan ribu pekerja di ekosistem industri rokok elektrik legal dalam negeri,\" kata Putu.\nBerdasarkan data Kemenperin, nilai investasi industri rokok elektronik di Indonesia mencapai Rp 31,8 triliun. Angka tersebut tercatat dalam Sistem Informasi I",
-        "Kemenperin Catat Investasi Industri Rokok Elektronik Rp 31,8 Triliun\nInvestasi industri rokok elektronik di Indonesia telah mencapai Rp 31,8 triliun, dengan penyerapan sekitar 150 ribu tenaga kerja di berbagai sektor usaha. Kementerian Perindustrian (Kemenperin) memaparkan data tersebut dalam sidang uji materi Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan di Mahkamah Konstitusi pada Rabu (2/12/2026).\nDilansir dari Detik Finance, total investasi tersebut terdiri dari pembelian mesin senilai Rp 21,2 triliun, modal kerja Rp 8,5 triliun, serta investasi lainnya sebesar Rp 2,1 triliun. Data tersebut disampaikan Direktur Jenderal Industri Agro Kemenperin, Putu Juli Ardika.\nPutu menilai besarnya nilai investasi menunjukkan keyakinan pelaku usaha terhadap kondisi investasi dan peluang pengembangan industri rokok elektronik di Indonesia.\n\"Nilai investasi tersebut mencerminkan komitmen modal dan kepercayaan pelaku usaha terhadap iklim investasi serta prospek industri rokok elektronik di Indonesia,\" ujar Putu Juli Ardika, Direktur Jenderal Industri Agro Kemenperin.\nSelain nilai penanaman modal, Kemenperin mencatat industri tersebut memiliki hubungan usaha dengan berbagai sektor dari hul"
-      ],
-      "matched_articles": [
-        {
-          "id": "3",
-          "title": "Investasi Rp 31,8 Triliun, Kemenperin Minta Industri Vape Legal Dilindungi",
-          "link": "https://batampos.jawapos.com/nasional/2612030026/investasi-rp-318-triliun-kemenperin-minta-industri-vape-legal-dilindungi",
-          "canonical_url": "https://batampos.jawapos.com/nasional/2612030026/investasi-rp-318-triliun-kemenperin-minta-industri-vape-legal-dilindungi",
-          "media_name": "Jawa Pos",
-          "tanggal": "Thu, 03 Dec 2026 10:01:21 GMT",
-          "skor": 0.956
-        },
-        {
-          "id": "11",
-          "title": "Kemenperin Catat Investasi Industri Rokok Elektronik Rp 31,8 Triliun",
-          "link": "https://demokratis.co.id/investasi-industri-rokok-elektronik",
-          "canonical_url": "https://demokratis.co.id/investasi-industri-rokok-elektronik",
-          "media_name": "Demokratis.co.id",
-          "tanggal": "Thu, 03 Dec 2026 08:31:30 GMT",
-          "skor": 1.0
-        },
-        {
-          "id": "12",
-          "title": "Kemenperin Catat Investasi Rokok Elektronik Rp 31,8 Triliun",
-          "link": "https://peradaban.id/investasi-industri-rokok-elektronik",
-          "canonical_url": "https://peradaban.id/investasi-industri-rokok-elektronik",
-          "media_name": "Peradaban.id",
-          "tanggal": "Thu, 03 Dec 2026 08:31:09 GMT",
-          "skor": 1.0
-        },
-        {
-          "id": "15",
-          "title": "Kemenperin Peringatkan Risiko Gangguan Industri Vape, Investasi Rp31,8 Triliun Jadi Taruhan",
-          "link": "https://wartaekonomi.co.id/read652188/kemenperin-peringatkan-risiko-gangguan-industri-vape-investasi-rp318-triliun-jadi-taruhan",
-          "canonical_url": "https://wartaekonomi.co.id/read652188/kemenperin-peringatkan-risiko-gangguan-industri-vape-investasi-rp318-triliun-jadi-taruhan",
-          "media_name": "Warta Ekonomi",
-          "tanggal": "Thu, 03 Dec 2026 06:53:00 GMT",
-          "skor": 0.8899
-        },
-        {
-          "id": "38",
-          "title": "Kemenperin Ungkap Investasi Rokok Elektronik Capai Rp 31,8 T",
-          "link": "https://finance.detik.com/industri/d-8781641/kemenperin-ungkap-investasi-rokok-elektronik-capai-rp-31-8-t",
-          "canonical_url": "https://finance.detik.com/industri/d-8781641/kemenperin-ungkap-investasi-rokok-elektronik-capai-rp-31-8-t",
-          "media_name": "detikFinance",
-          "tanggal": "Thu, 03 Dec 2026 07:57:28 GMT",
-          "skor": 0.7833
-        },
-        {
-          "id": "32",
-          "title": "Investasi Rokok Elektrik Capai Rp 31,8 Triliun, Kemenperin Minta Industri Legal Dilindungi",
-          "link": "https://radartuban.jawapos.com/amp/nasional/2612040011/investasi-rokok-elektrik-capai-rp-318-triliun-kemenperin-minta-industri-legal-dilindungi",
-          "canonical_url": "https://radartuban.jawapos.com/amp/nasional/2612040011/investasi-rokok-elektrik-capai-rp-318-triliun-kemenperin-minta-industri-legal-dilindungi",
-          "media_name": "Radar Tuban",
-          "tanggal": "Fri, 04 Dec 2026 01:22:22 GMT",
-          "skor": 1.0
-        },
-        {
-          "id": "9",
-          "title": "Investasi Vape Tembus Rp31,8 Triliun, Kemenperin Peringatkan Ancaman terhadap 150 Ribu Pekerja",
-          "link": "https://aktual.com/investasi-vape-tembus-rp318-triliun-kemenperin-peringatkan-ancaman-terhadap-150-ribu-pekerja/",
-          "canonical_url": "https://aktual.com/investasi-vape-tembus-rp318-triliun-kemenperin-peringatkan-ancaman-terhadap-150-ribu-pekerja",
-          "media_name": "Aktual.com",
-          "tanggal": "Fri, 04 Dec 2026 09:30:57 GMT",
-          "skor": 0.7064
-        },
-        {
-          "id": "8",
-          "title": "APVI Minta Industri Rokok Elektronik Legal dan 150.000 Pekerja Dilindungi",
-          "link": "https://ekbis.sindonews.com/read/1781123/34/apvi-minta-industri-rokok-elektronik-legal-dan-150000-pekerja-dilindungi-1796739129",
-          "canonical_url": "https://ekbis.sindonews.com/read/1781123/34/apvi-minta-industri-rokok-elektronik-legal-dan-150000-pekerja-dilindungi-1796739129",
-          "media_name": "SINDOnews Ekbis",
-          "tanggal": "Tue, 08 Dec 2026 14:33:42 GMT",
-          "skor": 0.5537
-        }
-      ],
-      "tone_hubungan": "K1",
-      "tone_arah": "mendukung",
       "tone_metode": "AI-isu"
     },
     {
@@ -2122,50 +1973,6 @@
       "tone_metode": "AI-isu"
     },
     {
-      "isu_id": "klaster_6086df14cd",
-      "isu": "AMDATARA Pastikan Peran Pendampingan dan Jembatan dengan Pemerintah Dalam Implementasi Kebijakan",
-      "sumber_isu": "klaster",
-      "tanggal_awal": "2026-12-07",
-      "tanggal_terakhir": "2026-12-08",
-      "_norm_title": "amdatara pastikan peran pendampingan dan jembatan dengan pemerintah dalam implementasi kebijakan",
-      "tone": "Positif",
-      "tone_alasan": "Direktur Industri Minuman Kemenperin menjadi narasumber utama yang memaparkan kebijakan dan regulasi untuk kepentingan eksistensi industri (P1).",
-      "tone_keyakinan": "tinggi",
-      "evaluated_at": "2026-12-08 04:02:37",
-      "member_count_at_eval": 1,
-      "member_count": 2,
-      "sample_titles": [
-        "AMDATARA Pastikan Peran Pendampingan dan Jembatan dengan Pemerintah Dalam Implementasi Kebijakan",
-        "Amdatara Pastikan Peran Pendampingan dalam Implementasi Kebijakan"
-      ],
-      "sample_snippets": [
-        "RADARBANDUNG.ID, BANDUNG — Kepatuhan terhadap regulasi dinilai menjadi salah satu faktor penting dalam memperkuat daya saing industri Air Minum Dalam Kemasan (AMDK).\nSelain memastikan mutu dan keamanan produk, penerapan standar serta pemenuhan kewajiban industri juga menjadi modal untuk menciptakan persaingan usaha yang sehat dan menjaga kepercayaan konsumen.\n“Ketika suatu kebijakan diberlakukan, tantangan kita bukan hanya memahami apa regulasinya, tetapi memastikan seluruh anggota tahu bagaimana memenuhi dan mengimplementasikannya secara benar di lapangan,” kata Ketua Umum Perkumpulan Pengusaha Air Minum Dalam Kemasan Nusantara (AMDATARA) Karyanto Wibowo.\nHal tersebut disampaikan saat Rapat Kerja Daerah (Rakerda) AMDATARA Jawa Barat, DKI Jakarta, dan Banten di Bandung, Rabu (25/11/2026) lalu. Kegiatan yang diikuti hampir 60 perusahaan anggota AMDATARA ini juga dirangkaikan dengan workshop Sistem Informasi Industri Nasional (SIINas).\nTurut hadir dalam rakerda yakni jajaran DPP AMDATARA termasuk Sekretaris Jenderal Edwin Pawitra para wakil ketua umum, dan sekretariat. Direktur Industri Minuman, Hasil Tembakau, dan Bahan Penyegar Kementerian Perindustrian, Merrijantij Punguan Pintari",
-        "Headline\nPrakiraan mengenai puncak musim hujan mesti jadi dasar kewaspadaan akan risiko bencana.\nKEPATUHAN Kepatuhan terhadap regulasi dinilai menjadi salah satu faktor penting dalam memperkuat daya saing industri air minum dalam kemasan (AMDK).\n\"Ketika suatu kebijakan diberlakukan, tantangan kita bukan hanya memahami apa regulasinya, tetapi memastikan seluruh anggota tahu bagaimana memenuhi dan mengimplementasikannya secara benar di lapangan,\" kata Ketua Umum Perkumpulan Pengusaha Air Minum Dalam Kemasan Nusantara (Amdatara) Karyanto Wibowo saat Rapat Kerja Daerah (Rakerda) Amdatara Jawa Barat, DKI Jakarta, dan Banten di Bandung, Rabu (25/11\nKaryanto mengatakan, tantangan industri saat ini tidak hanya terletak pada pemahaman terhadap regulasi, tetapi juga memastikan setiap perusahaan mampu menerapkannya secara tepat dalam kegiatan operasional. Karena itu, asosiasi perlu memperkuat peran dalam mendampingi anggota sekaligus menjembatani kepentingan pemerintah dan pelaku industri. Dia menilai, pemerintah dan industri memiliki kepentingan yang sejalan dalam memastikan produk memenuhi standar mutu dan keamanan serta melindungi konsumen. Di sisi lain, pelaku usaha juga membutuhkan kejel"
-      ],
-      "matched_articles": [
-        {
-          "id": "46",
-          "title": "AMDATARA Pastikan Peran Pendampingan dan Jembatan dengan Pemerintah Dalam Implementasi Kebijakan",
-          "link": "https://www.radarbandung.id/2026/12/07/amdatara-pastikan-peran-pendampingan-dan-jembatan-dengan-pemerintah-dalam-implementasi-kebijakan/",
-          "canonical_url": "https://radarbandung.id/2026/12/07/amdatara-pastikan-peran-pendampingan-dan-jembatan-dengan-pemerintah-dalam-implementasi-kebijakan",
-          "media_name": "Radar Bandung",
-          "tanggal": "Mon, 07 Dec 2026 03:31:41 GMT",
-          "skor": 1.0
-        },
-        {
-          "id": "24",
-          "title": "Amdatara Pastikan Peran Pendampingan dalam Implementasi Kebijakan",
-          "link": "https://mediaindonesia.com/ekonomi/964901/amdatara-pastikan-peran-pendampingan-dalam-implementasi-kebijakan",
-          "canonical_url": "https://mediaindonesia.com/ekonomi/964901/amdatara-pastikan-peran-pendampingan-dalam-implementasi-kebijakan",
-          "media_name": "Media Indonesia",
-          "tanggal": "Mon, 07 Dec 2026 17:37:00 GMT",
-          "skor": 1.0
-        }
-      ],
-      "tone_hubungan": "K1",
-      "tone_arah": "mendukung"
-    },
-    {
       "isu_id": "klaster_ead686c38c",
       "isu": "Amdatara memperkuat kepatuhan dan pendampingan regulasi untuk industri AMDK.",
       "sumber_isu": "klaster",
@@ -2667,155 +2474,24 @@
       "tone_arah": "tidak ada"
     },
     {
-      "isu_id": "klaster_15914c0b57",
-      "isu": "Hilirisasi Kopi dan Tembakau Masih Absen, Ini Alasannya",
-      "sumber_isu": "klaster",
-      "tanggal_awal": "2026-12-08",
-      "tanggal_terakhir": "2026-12-08",
-      "_norm_title": "hilirisasi kopi dan tembakau masih absen ini alasannya",
-      "tone": "Netral",
-      "tone_alasan": "Berita membahas peta jalan hilirisasi komoditas agro oleh Kementerian Investasi/BKPM tanpa menyebut Kemenperin maupun memuat serangan (Ne2).",
-      "tone_keyakinan": "tinggi",
-      "evaluated_at": "2026-12-09 04:13:50",
-      "member_count_at_eval": 1,
-      "member_count": 1,
-      "sample_titles": [
-        "Hilirisasi Kopi dan Tembakau Masih Absen, Ini Alasannya"
-      ],
-      "sample_snippets": [
-        "Liputan6.com, Jakarta - Pemerintah belum memasukkan kopi dan tembakau ke dalam Peta Jalan Hilirisasi 28 Komoditas Strategis meskipun Indonesia memiliki potensi besar pada kedua komoditas tersebut. Pemerintah membuka peluang penambahan komoditas jika pelaku industri mengusulkan kebutuhan penyusunan peta jalan baru.\nDirektur Hilirisasi Perkebunan dan Kehutanan Kementerian Investasi dan Hilirisasi/BKPM Septiria Christina mengatakan pemerintah menyusun prioritas berdasarkan kepastian bahan baku, pohon industri, dan pangsa pasar. Keterbatasan anggaran kajian pada 2025 dan 2026 juga membuat pemerintah mendahulukan komoditas prioritas RPJMN.\n“Kopi serta tembakau belum masuk ke dalam peta jalan 28 komoditas karena dalam proses penyusunannya, BKPM berlandaskan pada kepastian bahan baku, pohon industri, serta pangsa pasar,” kata Septiria di Jakarta, Selasa (8/12/2026).\nAdvertisement\nMeski belum masuk daftar prioritas, pemerintah membuka peluang memperluas cakupan hilirisasi ke komoditas lain. BKPM juga telah mengajukan anggaran untuk mengkaji komoditas di luar daftar yang tersedia saat ini.\nSecara keseluruhan, pemerintah menargetkan hilirisasi 28 komoditas strategis di delapan sektor dapat m"
-      ],
-      "matched_articles": [
-        {
-          "id": "12",
-          "title": "Hilirisasi Kopi dan Tembakau Masih Absen, Ini Alasannya",
-          "link": "https://www.liputan6.com/bisnis/read/8350751/hilirisasi-kopi-dan-tembakau-masih-absen-ini-alasannya",
-          "canonical_url": "https://liputan6.com/bisnis/read/8350751/hilirisasi-kopi-dan-tembakau-masih-absen-ini-alasannya",
-          "media_name": "Liputan6.com",
-          "tanggal": "Tue, 08 Dec 2026 11:48:49 GMT",
-          "skor": 1.0
-        }
-      ],
-      "tone_hubungan": "K3",
-      "tone_arah": "tidak ada"
-    },
-    {
-      "isu_id": "klaster_9c75e6d9bd",
-      "isu": "Kapal Api Luncurkan Varian Baru, Ajak 2.500 Pedagang Kopi Keliling Tumbuh Bersama",
-      "sumber_isu": "klaster",
-      "tanggal_awal": "2026-12-08",
-      "tanggal_terakhir": "2026-12-08",
-      "_norm_title": "kapal api luncurkan varian baru ajak 2 500 pedagang kopi keliling tumbuh bersama",
-      "tone": "Netral",
-      "tone_alasan": "Berita membahas peluncuran produk dan kemitraan PT Kapal Api dengan pedagang keliling tanpa keterkaitan langsung dengan kebijakan atau institusi Kemenperin, sehingga dikategorikan netral (K4).",
-      "tone_keyakinan": "tinggi",
-      "evaluated_at": "2026-12-09 04:13:50",
-      "member_count_at_eval": 1,
-      "member_count": 1,
-      "sample_titles": [
-        "Kapal Api Luncurkan Varian Baru, Ajak 2.500 Pedagang Kopi Keliling Tumbuh Bersama"
-      ],
-      "sample_snippets": [
-        "JAKARTA, iNews.id - Kapal Api meluncurkan varian terbaru Kapal Api Super Instant Black Coffee dengan menggandeng 2.500 pedagang kopi keliling untuk tumbuh bersama. Kolaborasi ini menjadi bagian dari upaya perusahaan memperkuat kemitraan sekaligus membuka peluang bagi para pedagang yang telah menjadi bagian dari perjalanan bisnis Kapal Api selama bertahun-tahun.\nMelalui peluncuran ini, Kapal Api tidak hanya menghadirkan pilihan baru bagi pecinta kopi di Indonesia, tetapi juga memperkuat hubungan dengan para pedagang kopi keliling. Para pedagang tersebut selama ini dianggap turut berperan dalam mendekatkan produk Kapal Api kepada masyarakat.\nProyek PSEL Palembang Diresmikan Presiden Prabowo, Danantara Dinilai Jadi Motor Penggerak Investasi Hijau\nInovasi Produk yang Berjalan Bersama Kemitraan\nVarian terbaru Kapal Api Super Instant Black Coffee dihadirkan sebagai bentuk komitmen perusahaan dalam mengembangkan produk sesuai kebutuhan dan preferensi konsumen Indonesia. Produk ini merupakan kopi hitam instan yang praktis dan dapat disajikan dengan seduhan panas maupun dingin.\nTitiek Soeharto Ajak Pesantren Ikut Perkuat Kemandirian Pangan Nasional\nGroup Brand Manager Kapal Api, Wahyu Timot"
-      ],
-      "matched_articles": [
-        {
-          "id": "13",
-          "title": "Kapal Api Luncurkan Varian Baru, Ajak 2.500 Pedagang Kopi Keliling Tumbuh Bersama",
-          "link": "https://www.inews.id/finance/bisnis/kapal-api-luncurkan-varian-baru-ajak-2500-pedagang-kopi-keliling-tumbuh-bersama",
-          "canonical_url": "https://inews.id/finance/bisnis/kapal-api-luncurkan-varian-baru-ajak-2500-pedagang-kopi-keliling-tumbuh-bersama",
-          "media_name": "iNews.ID",
-          "tanggal": "Tue, 08 Dec 2026 12:33:00 GMT",
-          "skor": 1.0
-        }
-      ],
-      "tone_hubungan": "K4",
-      "tone_arah": "tidak ada"
-    },
-    {
-      "isu_id": "klaster_da3061225c",
-      "isu": "B50 Dorong Lonjakan Kebutuhan, Tapi Produksi Sawit Nasional Melempem",
-      "sumber_isu": "klaster",
-      "tanggal_awal": "2026-12-08",
-      "tanggal_terakhir": "2026-12-08",
-      "_norm_title": "b50 dorong lonjakan kebutuhan tapi produksi sawit nasional melempem",
-      "tone": "Netral",
-      "tone_alasan": "Berita membahas tantangan produksi sawit dan program biodiesel oleh GAPKI tanpa adanya serangan yang diarahkan kepada Kemenperin, sehingga dikategorikan netral (Ne2 + A1).",
-      "tone_keyakinan": "tinggi",
-      "evaluated_at": "2026-12-09 04:13:50",
-      "member_count_at_eval": 1,
-      "member_count": 1,
-      "sample_titles": [
-        "B50 Dorong Lonjakan Kebutuhan, Tapi Produksi Sawit Nasional Melempem"
-      ],
-      "sample_snippets": [
-        "- Lonjakan kebutuhan sawit di Indonesia akibat program B50 tidak diimbangi oleh peningkatan produksi.\n- Akibatnya ruang ekspor semakin terbatas.\n- Daya saing ekspor sawit tertekan kebijakan domestik seperti pungutan ekspor, Domestic Market Obligation (DMO), bea keluar, serta hambatan tarif dan non-tarif di negara tujuan.\nSuara.com - Gabungan Pengusaha Kelapa Sawit Indonesia (GAPKI) mengungkap lonjakan kebutuhan sawit di Indonesia akibat program B50 tidak diimbangi oleh peningkatan produksi.\nProgram B50 atau biodiesel dengan campuran minyak sawit 50 persen telah berlaku sejak 1 Juli lalu dan diresmikan oleh Presiden Prabowo Subianto.\nKetua Umum GAPKI Eddy Martono, dalam rapat pleno penyusunan Rancangan Undang-Undang Komoditas Strategis bersama Badan Legislasi DPR RI, mengatakan di tengah lonjakan kebutuhan pertumbuhan produksi sawit nasional cenderung rendah. Hal ini membuat ruang ekspor semakin terbatas.\n\"Pertumbuhan produksi sawit cenderung rendah. Ada pertumbuhan sedikit tetapi rendah, sementara konsumsi kita terus meningkat. Karena adanya mandatori biodiesel yang terakhir sudah B50, sehingga ruang ekspor semakin terbatas,\" kata Eddy di Kompleks Parlemen, Jakarta pada Selasa (8/1"
-      ],
-      "matched_articles": [
-        {
-          "id": "16",
-          "title": "B50 Dorong Lonjakan Kebutuhan, Tapi Produksi Sawit Nasional Melempem",
-          "link": "https://www.suara.com/bisnis/2026/12/08/154909/b50-dorong-lonjakan-kebutuhan-tapi-produksi-sawit-nasional-melempem",
-          "canonical_url": "https://suara.com/bisnis/2026/12/08/154909/b50-dorong-lonjakan-kebutuhan-tapi-produksi-sawit-nasional-melempem",
-          "media_name": "Suara.com",
-          "tanggal": "Tue, 08 Dec 2026 08:49:09 GMT",
-          "skor": 1.0
-        }
-      ],
-      "tone_hubungan": "K3",
-      "tone_arah": "tidak ada"
-    },
-    {
-      "isu_id": "klaster_457fde3b87",
-      "isu": "Pemprov Jatim dorong percepatan sertifikat industri hijau",
-      "sumber_isu": "klaster",
-      "tanggal_awal": "2026-12-08",
-      "tanggal_terakhir": "2026-12-08",
-      "_norm_title": "pemprov jatim dorong percepatan sertifikat industri hijau",
-      "tone": "Positif",
-      "tone_alasan": "Berita dari Pemprov Jatim memuat program sertifikasi industri hijau yang melibatkan Kemenperin sehingga mendukung eksistensi kebijakan Kemenperin.",
-      "tone_keyakinan": "tinggi",
-      "evaluated_at": "2026-12-09 04:13:50",
-      "member_count_at_eval": 1,
-      "member_count": 1,
-      "sample_titles": [
-        "Pemprov Jatim dorong percepatan sertifikat industri hijau"
-      ],
-      "sample_snippets": [
-        "Surabaya (ANTARA) - Pemerintah Provinsi Jawa Timur mendorong percepatan sertifikat industri hijau di provinsi setempat menyusul masih minimnya jumlah perusahaan yang memiliki sertifikat tersebut.\nKepala Bidang Pemberdayaan Industri Dinas Perindustrian dan Perdagangan Jawa Timur Ria Trianamiki di Surabaya, Selasa, mengatakan dari 870.688 unit usaha di Jawa Timur, baru 32 industri yang bersertifikat industri hijau.\n\"Dari 32 usaha itu hanya 1 yang merupakan industri kecil, mayoritas industri besar,\" katanya di sela kegiatan RESpark Jatim 2026 di Surabaya.\nIa mengatakan, beberapa industri yang sudah menerapkan sertifikat hijau tersebut di antaranya bergerak dalam bidang keramik, semen, kertas, dan air minum dalam kemasan.\n\"Salah satu upaya mendorong sertifikasi industri hijau itu, Pemprov Jatim menjadikannya syarat industri untuk masuk e-katalog pemerintah. Terutama untuk bidang makanan minuman dan tekstil,\" katanya.\nIa mengatakan, sertifikat industri hijau tersebut salah satu tujuannya untuk mendukung penurunan emisi gas rumah kaca yang sedang digalakkan pemerintah pusat.\n\"Dan jika industri memiliki sertifikasi industri hijau tentu akan diberikan kemudahan untuk mendapatkan sertifikas"
-      ],
-      "matched_articles": [
-        {
-          "id": "10",
-          "title": "Pemprov Jatim dorong percepatan sertifikat industri hijau",
-          "link": "https://jatim.antaranews.com/berita/1128599/pemprov-jatim-dorong-percepatan-sertifikat-industri-hijau",
-          "canonical_url": "https://jatim.antaranews.com/berita/1128599/pemprov-jatim-dorong-percepatan-sertifikat-industri-hijau",
-          "media_name": "Antara News jatim",
-          "tanggal": "Tue, 08 Dec 2026 11:33:27 GMT",
-          "skor": 1.0
-        }
-      ],
-      "tone_hubungan": "K3",
-      "tone_arah": "mendukung"
-    },
-    {
       "isu_id": "klaster_c6cefb64e3",
       "isu": "Nestle dan Bunge blokir sawit First Resources akibat dugaan deforestasi",
       "sumber_isu": "klaster",
       "tanggal_awal": "2026-12-08",
-      "tanggal_terakhir": "2026-12-21",
+      "tanggal_terakhir": "2026-12-23",
       "_norm_title": "nestle dan bunge blokir sawit first resources akibat dugaan deforestasi",
       "tone": "Netral",
-      "tone_alasan": "Berita membahas pemblokiran sawit oleh perusahaan swasta global tanpa menyebut atau menyerang Kemenperin.",
+      "tone_alasan": "Berita membahas pemblokiran sawit First Resources oleh perusahaan global Nestle dan Bunge tanpa melibatkan kebijakan atau institusi Kemenperin.",
       "tone_keyakinan": "tinggi",
-      "evaluated_at": "2026-12-09 04:13:57",
-      "member_count_at_eval": 2,
-      "member_count": 4,
+      "evaluated_at": "2026-12-24 04:06:11",
+      "member_count_at_eval": 5,
+      "member_count": 5,
       "sample_titles": [
         "Nestle dan Bunge Blokir Sawit First Resources, Industri Sawit RI Terancam Kehilangan Pasar",
         "Nestle dan Bunge hentikan pembelian minyak sawit dari First Resources",
         "Nestlé dan Bunge Blokir Pasokan Sawit First Resources Terkait Dugaan Deforestasi",
-        "GAPKI Nilai Pemutusan Rantai Pasok First Resources oleh Nestle dan Bunge Tak Signifikan"
+        "GAPKI Nilai Pemutusan Rantai Pasok First Resources oleh Nestle dan Bunge Tak Signifikan",
+        "GAPKI Tegaskan Pemutusan Rantai Pasok First Resources oleh Nestle dan Bunge Tak Ganggu Industri Sawit Nasional"
       ],
       "sample_snippets": [
         "KONTAN - https://www.kontan.co.id/\nIndustri sawit Indonesia kembali mendapat tekanan dari pasar internasional. Dua perusahaan global, Nestle dan Bunge, memasukkan First Resources ke dalam daftar pemasok yang diblokir menyusul dugaan keterkaitan rantai pasok dengan praktik deforestasi.\nPersoalan ini bermula dari laporan Rainforest Action Network (RAN) yang mengklaim menemukan minyak sawit yang diduga terkait deforestasi masuk ke terminal First Resources di Kalimantan. Namun, perusahaan membantah tuduhan tersebut.\nKasus ini menjadi pengingat bahwa standar keberlanjutan dan transparansi rantai pasok semakin menentukan akses industri sawit ke pasar global. Seberapa besar risiko boikot ini bagi industri sawit Indonesia?\n#SawitIndonesia #FirstResources #Nestle #Bunge #Deforestasi #IndustriSawit #EksporSawit #Keberlanjutan #LingkunganHidup #PasarGlobal #ekonomiindonesia",
@@ -2857,6 +2533,15 @@
           "media_name": "HaiSawit",
           "tanggal": "Mon, 21 Dec 2026 04:10:10 GMT",
           "skor": 0.514
+        },
+        {
+          "id": "64",
+          "title": "GAPKI Tegaskan Pemutusan Rantai Pasok First Resources oleh Nestle dan Bunge Tak Ganggu Industri Sawit Nasional",
+          "link": "https://www.agrofarm.co.id/2026/12/gapki-tegaskan-pemutusan-rantai-pasok-first-resources-oleh-nestle-dan-bunge-tak-ganggu-industri-sawit-nasional/",
+          "canonical_url": "https://agrofarm.co.id/2026/12/gapki-tegaskan-pemutusan-rantai-pasok-first-resources-oleh-nestle-dan-bunge-tak-ganggu-industri-sawit-nasional",
+          "media_name": "agrofarm.co.id",
+          "tanggal": "Wed, 23 Dec 2026 15:09:35 GMT",
+          "skor": 0.5444
         }
       ],
       "tone_hubungan": "K4",
@@ -2868,7 +2553,7 @@
       "isu": "Kapolri Meninjau Langsung Alur Distribusi Dan Harga Minyak Goreng di Pasar",
       "sumber_isu": "klaster",
       "tanggal_awal": "2026-12-08",
-      "tanggal_terakhir": "2026-12-20",
+      "tanggal_terakhir": "2026-12-23",
       "_norm_title": "kapolri meninjau langsung alur distribusi dan harga minyak goreng di pasar",
       "tone": "Netral",
       "tone_alasan": "Berita peninjauan distribusi minyak goreng melibatkan Polri dan Kementerian Perdagangan tanpa menyangkut Kemenperin.",
@@ -2905,105 +2590,6 @@
         }
       ],
       "tone_hubungan": "K4",
-      "tone_arah": "tidak ada"
-    },
-    {
-      "isu_id": "klaster_0513367840",
-      "isu": "Indonesia dan Uruguay Mulai Rundingkan CEPA, Ekspor Sawit Dibidik",
-      "sumber_isu": "klaster",
-      "tanggal_awal": "2026-12-08",
-      "tanggal_terakhir": "2026-12-08",
-      "_norm_title": "indonesia dan uruguay mulai rundingkan cepa ekspor sawit dibidik",
-      "tone": "Netral",
-      "tone_alasan": "Berita menyoroti perundingan dagang CEPA oleh Kementerian Perdagangan terkait peluang ekspor industri tanpa menyebut Kemenperin (Ne2).",
-      "tone_keyakinan": "tinggi",
-      "evaluated_at": "2026-12-09 04:13:50",
-      "member_count_at_eval": 1,
-      "member_count": 1,
-      "sample_titles": [
-        "Indonesia dan Uruguay Mulai Rundingkan CEPA, Ekspor Sawit Dibidik"
-      ],
-      "sample_snippets": [
-        "RADARBOJONEGORO.JAWAPOS.COM - Produk Indonesia berpeluang mendapat jalan yang lebih lapang ke Amerika Selatan. Indonesia dan Uruguay baru saja meluncurkan perundingan perjanjian perdagangan, dan negara kecil di kawasan Mercosur itu diproyeksikan menjadi pintu masukmu menuju pasar yang lebih besar.\nRingkasan yang Perlu Kamu Tahu\nIndonesia dan Uruguay resmi meluncurkan perundingan CEPA pada 7 Desember 2026, perundingan perdagangan pertama Indonesia dengan negara anggota Mercosur. Buat eksportir, peluang awalnya ada pada sawit, pasta kakao, alas kaki, dan kendaraan penumpang, meski tarif baru berubah setelah kesepakatan selesai dan berlaku.\nPeluncuran Indonesia-Uruguay Comprehensive Economic Partnership Agreement atau I-U CEPA ditandai penandatanganan Pernyataan Bersama Tingkat Menteri secara daring. Menteri Perdagangan Budi Santoso menandatangani dari Jakarta, sedangkan Wakil Menteri Luar Negeri Uruguay Valeria Csukasi menandatangani dari Montevideo.\nApa yang Sedang Dirundingkan?\nPada tahap awal, kedua negara membahas perdagangan barang beserta ketentuan yang menyertainya. Setelah itu, perundingan dilanjutkan ke perdagangan jasa, investasi, dan bidang lain yang disepakati kedua pihak"
-      ],
-      "matched_articles": [
-        {
-          "id": "19",
-          "title": "Indonesia dan Uruguay Mulai Rundingkan CEPA, Ekspor Sawit Dibidik",
-          "link": "https://radarbojonegoro.jawapos.com/amp/internasional/2612080131/indonesia-dan-uruguay-mulai-rundingkan-cepa-ekspor-sawit-dibidik",
-          "canonical_url": "https://radarbojonegoro.jawapos.com/amp/internasional/2612080131/indonesia-dan-uruguay-mulai-rundingkan-cepa-ekspor-sawit-dibidik",
-          "media_name": "Radar Bojonegoro",
-          "tanggal": "Tue, 08 Dec 2026 12:30:43 GMT",
-          "skor": 1.0
-        }
-      ],
-      "tone_hubungan": "K3",
-      "tone_arah": "tidak ada"
-    },
-    {
-      "isu_id": "klaster_3feb6074d0",
-      "isu": "Indonesia Jajaki Kesepakatan Dagang dengan Uruguay, Peluang bagi Produk Sawit",
-      "sumber_isu": "klaster",
-      "tanggal_awal": "2026-12-08",
-      "tanggal_terakhir": "2026-12-08",
-      "_norm_title": "indonesia jajaki kesepakatan dagang dengan uruguay peluang bagi produk sawit",
-      "tone": "Netral",
-      "tone_alasan": "Berita berfokus pada diplomasi perdagangan oleh Kementerian Perdagangan dengan Uruguay bagi produk industri tanpa menyebut Kemenperin (Ne2).",
-      "tone_keyakinan": "tinggi",
-      "evaluated_at": "2026-12-09 04:13:50",
-      "member_count_at_eval": 1,
-      "member_count": 1,
-      "sample_titles": [
-        "Indonesia Jajaki Kesepakatan Dagang dengan Uruguay, Peluang bagi Produk Sawit"
-      ],
-      "sample_snippets": [
-        "Indonesia Jajaki Kesepakatan Dagang dengan Uruguay, Peluang bagi Produk Sawit\nIndonesia dan Uruguay resmi memulai perundingan Perjanjian Kemitraan Ekonomi Komprehensif atau Indonesia-Uruguay Comprehensive Economic Partnership Agreement (I-U CEPA), pada Senin (7/12).\nMenteri Perdagangan Budi Santoso mengatakan perundingan I-U CEPA membuka babak baru hubungan ekonomi Indonesia dan Uruguay. Pemerintah berharap proses negosiasi dapat segera berjalan dan menghasilkan kesepakatan yang menguntungkan kedua negara.\n“Kami telah menginstruksikan tim perunding Indonesia untuk mempersiapkan diri secara optimal dan bekerja sungguh-sungguh agar proses perundingan dapat segera dimulai dan berjalan konstruktif,” ujar Budi Santoso dalam keterangannya, Senin (8/12).\nPada tahap awal, kedua negara bakal membahas perdagangan barang dan ketentuan. Selanjutnya, kedua negara bakal menyepakati sektor perdagangan jasa, investasi, dan bidang lainnya.\nPria yang diakrab Busan itu berharap I-U CEPA dapat membuka peluang usaha yang lebih luas bagi pelaku bisnis Indonesia dan Uruguay, termasuk usaha mikro, kecil, dan menengah (UMKM). Peluang itu diharapkan muncul melalui peningkatan akses pasar bagi produk unggula"
-      ],
-      "matched_articles": [
-        {
-          "id": "18",
-          "title": "Indonesia Jajaki Kesepakatan Dagang dengan Uruguay, Peluang bagi Produk Sawit",
-          "link": "https://katadata.co.id/berita/industri/6b17d40f29981/indonesia-jajaki-kesepakatan-dagang-dengan-uruguay-peluang-bagi-produk-sawit",
-          "canonical_url": "https://katadata.co.id/berita/industri/6b17d40f29981/indonesia-jajaki-kesepakatan-dagang-dengan-uruguay-peluang-bagi-produk-sawit",
-          "media_name": "Katadata.co.id",
-          "tanggal": "Tue, 08 Dec 2026 09:55:00 GMT",
-          "skor": 1.0
-        }
-      ],
-      "tone_hubungan": "K3",
-      "tone_arah": "tidak ada"
-    },
-    {
-      "isu_id": "klaster_cfef3f71ba",
-      "isu": "GAPKI Tawarkan 8 Langkah Mitigasi EUDR Bagi Industri Sawit",
-      "sumber_isu": "klaster",
-      "tanggal_awal": "2026-12-08",
-      "tanggal_terakhir": "2026-12-08",
-      "_norm_title": "gapki tawarkan 8 langkah mitigasi eudr bagi industri sawit",
-      "tone": "Netral",
-      "tone_alasan": "Berita memuat langkah mitigasi EUDR oleh GAPKI dalam acara Kementerian Pertanian tanpa menyerang Kemenperin, sehingga dikategorikan netral (Ne2).",
-      "tone_keyakinan": "tinggi",
-      "evaluated_at": "2026-12-09 04:13:50",
-      "member_count_at_eval": 1,
-      "member_count": 1,
-      "sample_titles": [
-        "GAPKI Tawarkan 8 Langkah Mitigasi EUDR Bagi Industri Sawit"
-      ],
-      "sample_snippets": [
-        "Jakarta, SAWIT INDONESIA – Gabungan Pengusaha Kelapa Sawit Indonesia (GAPKI) meminta pelaku industri sawit bersiap menghadapi Regulasi Bebas Deforestasi Uni Eropa (European Union Deforestation Regulation/EUDR). Sebab, aturan ini tidak akan lagi ditunda dan akan berlaku mulai 30 Desember 2026.\nKetua Bidang Perdagangan Luar Negeri GAPKI, Dr. Mohamad Fadhil Hasan, mengatakan EUDR sudah dua dilakukan penundanaan tetapi Komisi Eropa menegaskan aturan ini akan berjalan mulai akhir Desember 2026.\n“EUDR sudah dua kali ditunda, tetapi Komisi Eropa menegaskan tidak ada penundaan lagi. Tanggal 30 Desember 2026 wajib berlaku bagi operator besar dan menengah,” ujar Fadhil dalam sesi dialog panel Sosialisasi Persyaratan EUDR yang digelar Direktorat Jenderal Perkebunan, Kementerian Pertanian, di Jakarta, Kamis (3/12/2026).\nMenurutnya, waktu persiapan kini tinggal hitungan minggu. Selanjutnya, produk sawit yang masuk ke pasar Uni Eropa (UE) sejak tanggal tersebut harus disertai data lengkap, sehingga kontrak dan data untuk pengapalan akhir tahun perlu dipastikan dari sekarang.\nDalam presentasinya, dijelaskan Fadhil menjelaskan, bahwa secara hukum EUDR memang mengatur importir yang membawa produk s"
-      ],
-      "matched_articles": [
-        {
-          "id": "29",
-          "title": "GAPKI Tawarkan 8 Langkah Mitigasi EUDR Bagi Industri Sawit",
-          "link": "https://sawitindonesia.com/gapki-tawarkan-8-langkah-mitigasi-eudr-bagi-industri-sawit",
-          "canonical_url": "https://sawitindonesia.com/gapki-tawarkan-8-langkah-mitigasi-eudr-bagi-industri-sawit",
-          "media_name": "Sawit Indonesia",
-          "tanggal": "Tue, 08 Dec 2026 05:46:29 GMT",
-          "skor": 1.0
-        }
-      ],
-      "tone_hubungan": "K3",
       "tone_arah": "tidak ada"
     },
     {
@@ -3145,261 +2731,6 @@
       "tone_hubungan": "K3",
       "tone_arah": "tidak ada",
       "tone_metode": "AI-isu"
-    },
-    {
-      "isu_id": "klaster_312518a68d",
-      "isu": "Ketum Gapki Ungkap Pelemahan Rupiah Justru Bebani Biaya Pupuk Kebun Sawit hingga 40 Persen, Cadangan Devisa BI Naik Jadi US$147,9 Miliar",
-      "sumber_isu": "klaster",
-      "tanggal_awal": "2026-12-08",
-      "tanggal_terakhir": "2026-12-08",
-      "_norm_title": "ketum gapki ungkap pelemahan rupiah justru bebani biaya pupuk kebun sawit hingga 40 persen cadangan devisa bi naik jadi usd 147_9 miliar",
-      "tone": "Netral",
-      "tone_alasan": "Berita membahas dampak pelemahan nilai tukar rupiah terhadap biaya produksi perkebunan sawit tanpa ada keterlibatan atau sorotan terhadap Kemenperin (Ne2).",
-      "tone_keyakinan": "tinggi",
-      "evaluated_at": "2026-12-09 04:13:50",
-      "member_count_at_eval": 1,
-      "member_count": 1,
-      "sample_titles": [
-        "Ketum Gapki Ungkap Pelemahan Rupiah Justru Bebani Biaya Pupuk Kebun Sawit hingga 40 Persen, Cadangan Devisa BI Naik Jadi US$147,9 Miliar"
-      ],
-      "sample_snippets": [
-        "JAKARTA, SAWIT INDONESIA — Gabungan Pengusaha Kelapa Sawit Indonesia (Gapki) berharap pemerintah dan otoritas moneter terus menjaga stabilitas nilai tukar rupiah. Pasalnya, pelemahan mata uang Garuda berisiko mengerek ongkos produksi perkebunan dan pabrik kelapa sawit secara signifikan, terutama untuk pengadaan pupuk serta suku cadang (spare parts) mesin yang masih berpatokan pada dolar Amerika Serikat (AS).\nPada pembukaan perdagangan Senin (7/12/2026) pukul 09.05 WIB, nilai tukar rupiah tercatat menguat tipis 0,14 persen atau 26 poin ke posisi Rp18.394 per dolar AS. Meski bergerak menguat terbatas, Ketua Umum Gapki, Eddy Martono, menegaskan bahwa fluktuasi dan pelemahan rupiah justru membebani arus kas pelaku usaha di sektor hulu maupun pengolahan.\n“Rupiah stabil itu sangat diharapkan, sebab dengan tidak stabilnya rupiah justru menyulitkan industri sawit, karena biaya pasti akan naik, utamanya pupuk dan spare parts,” ujar Eddy, Senin (7/12/2026).\nEddy meluruskan anggapan bahwa pelaku usaha sawit selalu diuntungkan ketika dolar AS menguat karena kenaikan nilai penerimaan ekspor dalam rupiah. Menurutnya, keuntungan dari selisih kurs tersebut tergerus oleh tingginya porsi biaya produ"
-      ],
-      "matched_articles": [
-        {
-          "id": "22",
-          "title": "Ketum Gapki Ungkap Pelemahan Rupiah Justru Bebani Biaya Pupuk Kebun Sawit hingga 40 Persen, Cadangan Devisa BI Naik Jadi US$147,9 Miliar",
-          "link": "https://sawitindonesia.com/ketum-gapki-ungkap-pelemahan-rupiah-justru-bebani-biaya-pupuk-kebun-sawit-hingga-40-persen-cadangan-devisa-bi-naik-jadi-us-147-9-miliar",
-          "canonical_url": "https://sawitindonesia.com/ketum-gapki-ungkap-pelemahan-rupiah-justru-bebani-biaya-pupuk-kebun-sawit-hingga-40-persen-cadangan-devisa-bi-naik-jadi-us-147-9-miliar",
-          "media_name": "Sawit Indonesia",
-          "tanggal": "Tue, 08 Dec 2026 04:01:16 GMT",
-          "skor": 1.0
-        }
-      ],
-      "tone_hubungan": "K3",
-      "tone_arah": "tidak ada"
-    },
-    {
-      "isu_id": "klaster_d313828586",
-      "isu": "Industri mamin tertekan dan terjepit daya beli menjelang momentum Nataru",
-      "sumber_isu": "klaster",
-      "tanggal_awal": "2026-12-08",
-      "tanggal_terakhir": "2026-12-08",
-      "_norm_title": "industri mamin tertekan dan terjepit daya beli menjelang momentum nataru",
-      "tone": "Netral",
-      "tone_alasan": "Isu berkaitan dengan kondisi industri makanan dan minuman namun tidak menyebut institusi Kemenperin secara langsung maupun menyerangnya.",
-      "tone_keyakinan": "tinggi",
-      "evaluated_at": "2026-12-09 04:13:57",
-      "member_count_at_eval": 2,
-      "member_count": 2,
-      "sample_titles": [
-        "Industri Mamin Tertekan, Nataru 2026/2027Jadi Penentu Nasib Penjualan Akhir Tahun!",
-        "Momentum Nataru di Depan Mata, Industri Mamin Masih Terjepit Daya Beli"
-      ],
-      "sample_snippets": [
-        "Industri Mamin Tertekan, Nataru 2026/2027Jadi Penentu Nasib Penjualan Akhir Tahun!\nMomentum Natal 2026 dan Tahun Baru 2027 (Nataru 2026/2027) diharapkan menjadi penopang kinerja industri makanan dan minuman (mamin), khususnya subsektor minuman yang mengalami kontraksi pada November 2026. Lonjakan mobilitas masyarakat dan kebutuhan konsumsi selama libur akhir tahun menjadi peluang bagi pelaku industri untuk meningkatkan penjualan.\nExecutive Director Institute for Development of Economics and Finance (INDEF) Esther Sri Astuti menilai Nataru berpotensi memberikan tambahan dorongan terhadap aktivitas produksi dan pendapatan industri mamin pada kuartal IV.\n\"Secara historis, Nataru kerap memberi tambahan dorongan aktivitas produksi dan pendapatan sektor mamin di kuartal IV, meski umumnya tidak sebesar momen Lebaran,\" ujar Esther kepada Warta Ekonomi, Selasa (8/12/2026).\nMenurutnya, peningkatan perjalanan masyarakat selama libur akhir tahun dapat membuka peluang penyerapan stok produk mamin, terutama di jalur wisata dan daerah tujuan perantauan.\nSelain itu, kebutuhan makanan dan minuman untuk perayaan Natal, pergantian tahun, hingga acara kumpul keluarga berpotensi meningkatkan permintaan",
-        "Momentum Natal 2026 dan Tahun Baru 2027 (Nataru) berpotensi mendongkrak konsumsi masyarakat sekaligus mendorong kinerja industri makanan dan minuman (mamin). Namun, peluang tersebut dibayangi tekanan daya beli yang berpotensi menahan laju belanja rumah tangga.\nExecutive Director Institute for Development of Economics and Finance (INDEF) Esther Sri Astuti menilai peningkatan mobilitas masyarakat selama libur akhir tahun dapat membuka peluang bagi industri mamin untuk meningkatkan penjualan.\n\"Lonjakan perjalanan liburan dan acara kumpul keluarga biasanya memicu belanja makanan, minuman, serta kebutuhan pokok,\" ujar Esther kepada Warta Ekonomi, Selasa (8/12/2026).\nMenurutnya, pergerakan masyarakat selama periode liburan juga membuka peluang penyerapan stok produk mamin, terutama di jalur wisata dan daerah tujuan perantauan. Kebutuhan konsumsi untuk perayaan Natal dan pergantian tahun turut menjadi pendorong permintaan.\nSelain itu, pola konsumsi musiman selama Nataru berpotensi memberikan tambahan dorongan bagi aktivitas produksi dan pendapatan industri mamin pada kuartal IV.\nMeski demikian, Esther mengingatkan bahwa peningkatan permintaan tersebut belum tentu mampu mendorong pertumbuh"
-      ],
-      "matched_articles": [
-        {
-          "id": "2",
-          "title": "Industri Mamin Tertekan, Nataru 2026/2027Jadi Penentu Nasib Penjualan Akhir Tahun!",
-          "link": "https://wartaekonomi.co.id/read653274/industri-mamin-tertekan-nataru-20262027jadi-penentu-nasib-penjualan-akhir-tahun",
-          "canonical_url": "https://wartaekonomi.co.id/read653274/industri-mamin-tertekan-nataru-20262027jadi-penentu-nasib-penjualan-akhir-tahun",
-          "media_name": "Warta Ekonomi",
-          "tanggal": "Tue, 08 Dec 2026 09:21:00 GMT",
-          "skor": 0.3959
-        },
-        {
-          "id": "3",
-          "title": "Momentum Nataru di Depan Mata, Industri Mamin Masih Terjepit Daya Beli",
-          "link": "https://wartaekonomi.co.id/read653199/momentum-nataru-di-depan-mata-industri-mamin-masih-terjepit-daya-beli",
-          "canonical_url": "https://wartaekonomi.co.id/read653199/momentum-nataru-di-depan-mata-industri-mamin-masih-terjepit-daya-beli",
-          "media_name": "Warta Ekonomi",
-          "tanggal": "Tue, 08 Dec 2026 05:07:00 GMT",
-          "skor": 0.3959
-        }
-      ],
-      "tone_hubungan": "K3",
-      "tone_arah": "tidak ada",
-      "tone_metode": "AI-isu"
-    },
-    {
-      "isu_id": "klaster_8c11e75c63",
-      "isu": "Embun Pagi 8 Desember 2026",
-      "sumber_isu": "klaster",
-      "tanggal_awal": "2026-12-08",
-      "tanggal_terakhir": "2026-12-08",
-      "_norm_title": "embun pagi 8 desember 2026",
-      "tone": "Netral",
-      "tone_alasan": "Analisis pasar pulp dan kertas serta regulasi Kementerian Kehutanan mengenai pencabutan izin konsesi tidak berkaitan dengan Kemenperin.",
-      "tone_keyakinan": "tinggi",
-      "evaluated_at": "2026-12-09 04:13:50",
-      "member_count_at_eval": 1,
-      "member_count": 1,
-      "sample_titles": [
-        "Embun Pagi 8 Desember 2026"
-      ],
-      "sample_snippets": [
-        "Embun Pagi 8 Desember 2026\nSupply shock mengangkat harga BHKP kembali di atas USD600/ton. Harga BHKP China ditutup di USD611/ton pada akhir November, tertinggi sejak Agustus 2024, didorong oleh sisi pasokan sementara permintaan China tetap lemah. Kenaikan harga USD20/ton dari Suzano dan kenaikan harga global USD50/ton dari APP menyiratkan sekitar USD650/ton jika bertahan. Dengan sedikit pasokan baru sebelum ramp up OKI II dan Sucuriú, kami meyakini harga dapat bertahan di atas USD600/ton hingga 1H27, meski untuk saat ini kami mempertahankan asumsi FY27F di USD550/ton.\nSupply shock mengangkat harga BHKP kembali di atas USD600/ton. Harga BHKP China ditutup di USD611/ton pada akhir November, tertinggi sejak Agustus 2024, didorong oleh sisi pasokan sementara permintaan China tetap lemah. Kenaikan harga USD20/ton dari Suzano dan kenaikan harga global USD50/ton dari APP menyiratkan sekitar USD650/ton jika bertahan. Dengan sedikit pasokan baru sebelum ramp-up OKI II dan Sucuriú, kami meyakini harga dapat bertahan di atas USD600/ton hingga 1H27, meski untuk saat ini kami mempertahankan asumsi FY27F di USD550/ton.\nRamp-up IKK, bukan pulp, yang menopang pertumbuhan EBITDA FY27F. Ekspor kerta"
-      ],
-      "matched_articles": [
-        {
-          "id": "6",
-          "title": "Embun Pagi 8 Desember 2026",
-          "link": "https://sekuritas.miraeasset.co.id/id/news/research/embun-pagi-8-desember-2026",
-          "canonical_url": "https://sekuritas.miraeasset.co.id/id/news/research/embun-pagi-8-desember-2026",
-          "media_name": "Mirae Asset Indonesia",
-          "tanggal": "Tue, 08 Dec 2026 00:59:39 GMT",
-          "skor": 1.0
-        }
-      ],
-      "tone_hubungan": "K4",
-      "tone_arah": "tidak ada"
-    },
-    {
-      "isu_id": "klaster_4155f300da",
-      "isu": "Kemenkeu Amankan 1,7 Miliar Batang Rokok Ilegal Sepanjang 2026",
-      "sumber_isu": "klaster",
-      "tanggal_awal": "2026-12-08",
-      "tanggal_terakhir": "2026-12-08",
-      "_norm_title": "kemenkeu amankan 1 7 miliar batang rokok ilegal sepanjang 2026",
-      "tone": "Netral",
-      "tone_alasan": "Berita mengenai penindakan rokok ilegal oleh Kementerian Keuangan tidak berkaitan langsung dengan Kemenperin, sehingga dinilai netral.",
-      "tone_keyakinan": "tinggi",
-      "evaluated_at": "2026-12-09 04:13:50",
-      "member_count_at_eval": 1,
-      "member_count": 1,
-      "sample_titles": [
-        "Kemenkeu Amankan 1,7 Miliar Batang Rokok Ilegal Sepanjang 2026"
-      ],
-      "sample_snippets": [
-        "Kemenkeu Amankan 1,7 Miliar Batang Rokok Ilegal Sepanjang 2026\nKementerian Keuangan (Kemenkeu) mengamankan 1,7 miliar batang rokok ilegal sepanjang 2026 melalui penindakan terhadap peredaran produk tembakau tanpa memenuhi ketentuan cukai. Langkah tersebut dilakukan untuk melindungi industri hasil tembakau yang patuh terhadap kewajiban negara dan menjaga persaingan usaha tetap sehat, dilansir dari Money.\nWakil Menteri Keuangan Nurkholisoh Ibnu Aman menyampaikan capaian tersebut dalam Economic Review 2026 dan Outlook 2027 di Gedung Dhanapala, Jakarta Pusat, Selasa (8/12/2026).\nBerdasarkan data Kemenkeu, jumlah rokok ilegal yang berhasil ditindak meningkat 79,8 persen dibandingkan periode yang sama tahun sebelumnya. Sementara itu, frekuensi penindakan mencapai 17.108 kali atau bertambah 6,1 persen dibandingkan 2025.\nNurkholisoh menjelaskan bahwa peredaran rokok ilegal memberikan tekanan terhadap produsen yang menjalankan kewajiban pembayaran cukai. Produk tanpa kewajiban tersebut dapat menciptakan persaingan yang tidak seimbang di industri hasil tembakau.\n\"Ada rokok ilegal misalnya tahun ini sampai 1,7 miliar batang yang diamankan karena setiap batang rokok ilegal itu adalah pesaing i"
-      ],
-      "matched_articles": [
-        {
-          "id": "23",
-          "title": "Kemenkeu Amankan 1,7 Miliar Batang Rokok Ilegal Sepanjang 2026",
-          "link": "https://cwibc.co.id/kemenkeu-amankan-rokok-ilegal-2026",
-          "canonical_url": "https://cwibc.co.id/kemenkeu-amankan-rokok-ilegal-2026",
-          "media_name": "cwibc.co.id",
-          "tanggal": "Tue, 08 Dec 2026 07:26:08 GMT",
-          "skor": 1.0
-        }
-      ],
-      "tone_hubungan": "K4",
-      "tone_arah": "tidak ada"
-    },
-    {
-      "isu_id": "klaster_e8327b7862",
-      "isu": "APVI minta industri rokok elektrik legal dan pekerja dilindungi dalam sidang MK",
-      "sumber_isu": "klaster",
-      "tanggal_awal": "2026-12-08",
-      "tanggal_terakhir": "2026-12-08",
-      "_norm_title": "apvi minta industri rokok_elektronik legal dan pekerja dilindungi dalam sidang mk",
-      "tone": "Netral",
-      "tone_alasan": "Permintaan dan apresiasi asosiasi ditujukan kepada lembaga negara terkait uji materi UU Kesehatan tanpa menyebut Kemenperin.",
-      "tone_keyakinan": "tinggi",
-      "evaluated_at": "2026-12-09 04:13:57",
-      "member_count_at_eval": 2,
-      "member_count": 2,
-      "sample_titles": [
-        "APVI Minta Industri Rokok Elektrik Legal dan 150 Ribu Pekerja Dilindungi",
-        "APVI Minta Industri Rokok Elektronik Legal dan 150 Ribu Pekerja Dilindungi"
-      ],
-      "sample_snippets": [
-        "APVI Minta Industri Rokok Elektrik Legal dan 150 Ribu Pekerja Dilindungi\nAKURAT.CO Asosiasi Personal Vaporizer Indonesia (APVI) mengapresiasi pandangan sejumlah pihak, khususnya lembaga negara, dalam persidangan uji materi Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan di Mahkamah Konstitusi yang disampaikan pada Rabu (2/12/2026) pekan lalu.\nTerutama terkait pentingnya mempertimbangkan keberlangsungan tenaga kerja di industri rokok elektrik dan penguatan pengawasan, agar penanganan penyalahgunaan narkotika secara tepat sasaran.\nKetua Umum APVI, Budiyanto Imam Suyanto, mengapresiasi perhatian Komisi VII DPR RI dan Kementerian Perindustrian yang telah memberikan pandangan mengenai pentingnya mempertimbangkan keberlangsungan industri.\nAPVI juga mengapresiasi penjelasan BNN bahwa sampel penyalahgunaan narkotika berasal dari penindakan, bukan sampel acak di pasar, serta penegasan Polri bahwa temuan tersebut tidak dapat digeneralisasi terhadap seluruh produk rokok elektrik.\nIa mengatakan, APVI mendukung upaya pemerintah dalam memberantas narkotika dan mencegah penggunaan produk untuk individu yang belum berusia 21 tahun.\nNamun, penyalahgunaan narkotika melalui rokok elektrik tidak s",
-        "APVI Minta Industri Rokok Elektronik Legal dan 150 Ribu Pekerja Dilindungi\njpnn.com, JAKARTA - Ketua Umum Asosiasi Personal Vaporizer Indonesia (APVI) Budiyanto Imam Suyanto mengapresiasi pandangan sejumlah pihak, khususnya lembaga negara, dalam persidangan uji materi Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan di Mahkamah Konstitusi (MK) pada pekan lalu, Selasa (2/12).\nDia mengapresiasi perhatian Komisi VII DPR RI dan Kementerian Perindustrian yang telah memberikan pandangan mengenai pentingnya mempertimbangkan keberlangsungan industri.\nAPVI juga mengapresiasi penjelasan BNN bahwa sampel penyalahgunaan narkotika berasal dari penindakan, bukan sampel acak di pasar, serta penegasan Polri bahwa temuan tersebut tidak dapat digeneralisasi terhadap seluruh produk rokok elektronik.\nAPVI menegaskan dukungan terhadapupaya pemerintah dalam memberantas narkotika dan mencegah penggunaan produk untuk individu yang belum berusia 21 tahun.\nNamun, menurut Budiyanto, penyalahgunaan narkotika melalui rokok elektronik tidak semestinya digeneralisasi terhadap seluruh produk yang beredar secara legal.\nAPVI juga mendorong kerja sama dengan BNN dan Polri untuk meningkatkan pengawasan serta mence"
-      ],
-      "matched_articles": [
-        {
-          "id": "9",
-          "title": "APVI Minta Industri Rokok Elektrik Legal dan 150 Ribu Pekerja Dilindungi",
-          "link": "https://akurat.co/hukum/913250/apvi-minta-industri-rokok-elektrik-legal-dan-150-ribu-pekerja-dilindungi",
-          "canonical_url": "https://akurat.co/hukum/913250/apvi-minta-industri-rokok-elektrik-legal-dan-150-ribu-pekerja-dilindungi",
-          "media_name": "Akurat.co",
-          "tanggal": "Tue, 08 Dec 2026 10:14:18 GMT",
-          "skor": 1.0
-        },
-        {
-          "id": "7",
-          "title": "APVI Minta Industri Rokok Elektronik Legal dan 150 Ribu Pekerja Dilindungi",
-          "link": "https://www.jpnn.com/news/apvi-minta-industri-rokok-elektronik-legal-dan-150-ribu-pekerja-dilindungi",
-          "canonical_url": "https://jpnn.com/news/apvi-minta-industri-rokok-elektronik-legal-dan-150-ribu-pekerja-dilindungi",
-          "media_name": "JPNN.com",
-          "tanggal": "Tue, 08 Dec 2026 11:53:10 GMT",
-          "skor": 1.0
-        }
-      ],
-      "tone_hubungan": "K3",
-      "tone_arah": "tidak ada",
-      "tone_metode": "AI-isu"
-    },
-    {
-      "isu_id": "klaster_c2416e6c8c",
-      "isu": "Negara Ambil Alih Lahan Riau Andalan Pulp and Paper, Siapa yang Menjamin Nasib Ribuan Pekerja?",
-      "sumber_isu": "klaster",
-      "tanggal_awal": "2026-12-08",
-      "tanggal_terakhir": "2026-12-08",
-      "_norm_title": "negara ambil alih lahan riau andalan pulp and paper siapa yang menjamin nasib ribuan pekerja",
-      "tone": "Netral",
-      "tone_alasan": "Berita membahas pengambilalihan konsesi lahan dan tanggapan Kadin secara umum tanpa menyerang Kemenperin secara spesifik, sehingga dikategorikan netral (Ne2 + A2).",
-      "tone_keyakinan": "tinggi",
-      "evaluated_at": "2026-12-09 04:13:50",
-      "member_count_at_eval": 1,
-      "member_count": 1,
-      "sample_titles": [
-        "Negara Ambil Alih Lahan Riau Andalan Pulp and Paper, Siapa yang Menjamin Nasib Ribuan Pekerja?"
-      ],
-      "sample_snippets": [
-        "KONTAN - https://www.kontan.co.id/\nPemerintah mengambil alih pengelolaan konsesi PT Riau Andalan Pulp and Paper (RAPP) seluas 338.536 hektare di Riau setelah pencabutan izin PBPH. Namun, kebijakan ini memunculkan tantangan baru terkait keberlangsungan ekosistem industri pulp dan kertas.\nKadin Indonesia mengingatkan bahwa penguasaan lahan oleh negara tidak otomatis menggantikan investasi, teknologi, tenaga kerja, jaringan pemasok, dan akses pasar yang telah dibangun perusahaan selama puluhan tahun.\nBagaimana pemerintah menjaga produktivitas aset tersebut? Siapa yang menjamin nasib pekerja dan UMKM? Dan apakah kerja sama dengan swasta menjadi solusi agar pengambilalihan konsesi tidak justru menjadi beban baru bagi negara?\n#RAPP #KadinIndonesia #KonsesiHutan #InvestasiIndonesia #PencabutanIzin #EkonomiDaerah #LapanganKerja #IndustriPulpAndPaper #UMKM #EkonomiIndonesi\n#kontantv #kontan #kontannews\n_________________________________________"
-      ],
-      "matched_articles": [
-        {
-          "id": "5",
-          "title": "Negara Ambil Alih Lahan Riau Andalan Pulp and Paper, Siapa yang Menjamin Nasib Ribuan Pekerja?",
-          "link": "https://tv.kontan.co.id/video/WXTYu6-AyLQ",
-          "canonical_url": "https://tv.kontan.co.id/video/WXTYu6-AyLQ",
-          "media_name": "Kontan TV",
-          "tanggal": "Tue, 08 Dec 2026 00:18:44 GMT",
-          "skor": 1.0
-        }
-      ],
-      "tone_hubungan": "K3",
-      "tone_arah": "tidak ada"
-    },
-    {
-      "isu_id": "klaster_4a93aba6b0",
-      "isu": "Terlepas dari Impor BBM Solar, RI Hemat Rp170 Triliun",
-      "sumber_isu": "klaster",
-      "tanggal_awal": "2026-12-08",
-      "tanggal_terakhir": "2026-12-08",
-      "_norm_title": "terlepas dari impor bbm solar ri hemat rp 170 triliun",
-      "tone": "Netral",
-      "tone_alasan": "Fokus berita adalah kebijakan energi dan mandatori biodiesel oleh Kemenko Bidang Hilirisasi dan Energi serta Kementerian ESDM tanpa melibatkan Kemenperin.",
-      "tone_keyakinan": "tinggi",
-      "evaluated_at": "2026-12-09 04:13:50",
-      "member_count_at_eval": 1,
-      "member_count": 1,
-      "sample_titles": [
-        "Terlepas dari Impor BBM Solar, RI Hemat Rp170 Triliun"
-      ],
-      "sample_snippets": [
-        "Terlepas dari Impor BBM Solar, RI Hemat Rp170 Triliun\nJakarta, CNBC Indonesia - Penerapan mandatori pencampuran biodiesel 50% (B50) yang berlaku secara nasional sejak Juli 2026 berhasil membebaskan Indonesia dari ketergantungan impor Bahan Bakar Minyak (BBM) jenis solar sekaligus menghemat devisa negara hingga Rp 170 triliun.\nMenteri Koordinator Bidang Hilirisasi dan Energi sekaligus Menteri ESDM Bahlil Lahadalia menjelaskan kebutuhan solar nasional tercatat mencapai sekitar 39 juta kiloliter (kl) per tahun.\nDengan beroperasinya proyek Refinery Development Master Plan (RDMP) Kilang Balikpapan, kapasitas produksi solar murni di dalam negeri meningkat dari sebelumnya 16 juta kl menjadi sekitar 20 juta kl, sehingga kebutuhan domestik terpenuhi sepenuhnya setelah dicampur dengan fatty acid methyl ester (FAME) berbasis minyak sawit mentah (crude palm oil/CPO) dalam program B50.\n\"Dulunya kapasitas produksi Solar kita itu hanya 16 juta kilo liter. Dengan RDMP yang kita bangun di Kalimantan Timur, sabotase juga itu RDMP-nya itu, karena ini terkait dengan importir itu sekarang kita kapasitas produksi kita itu kurang lebih sekitar 20 juta kilo liter. Jadi untuk pertama kalinya dengan B50 ini"
-      ],
-      "matched_articles": [
-        {
-          "id": "14",
-          "title": "Terlepas dari Impor BBM Solar, RI Hemat Rp170 Triliun",
-          "link": "https://www.cnbcindonesia.com/news/20261208115942-4-791934/terlepas-dari-impor-bbm-solar-ri-hemat-rp170-triliun",
-          "canonical_url": "https://cnbcindonesia.com/news/20261208115942-4-791934/terlepas-dari-impor-bbm-solar-ri-hemat-rp170-triliun",
-          "media_name": "CNBC Indonesia",
-          "tanggal": "Tue, 08 Dec 2026 05:20:02 GMT",
-          "skor": 1.0
-        }
-      ],
-      "tone_hubungan": "K4",
-      "tone_arah": "tidak ada"
     },
     {
       "isu_id": "klaster_dcd28c92e0",
@@ -6845,17 +6176,18 @@
       "isu": "DSI Bakal Tetapkan Fee Pencatatan Ekspor, Petani dan GAPKI Berikan Tanggapan",
       "sumber_isu": "klaster",
       "tanggal_awal": "2026-12-14",
-      "tanggal_terakhir": "2026-12-14",
+      "tanggal_terakhir": "2026-12-23",
       "_norm_title": "dsi bakal tetapkan fee pencatatan ekspor petani dan gapki berikan tanggapan",
       "tone": "Netral",
       "tone_alasan": "Berita membahas rencana PT Danantara Sumberdaya Indonesia dan tanggapan asosiasi tanpa melibatkan Kemenperin.",
       "tone_keyakinan": "tinggi",
       "evaluated_at": "2026-12-15 04:08:21",
       "member_count_at_eval": 2,
-      "member_count": 2,
+      "member_count": 3,
       "sample_titles": [
         "DSI Bakal Tetapkan Fee Pencatatan Ekspor, Gapki Harap Tak Bebani Petani Sawit",
-        "Jelang DSI Beroperasi, Petani Sawit: Tak Perlu Takut, Hanya Catat Transaksi Ekspor"
+        "Jelang DSI Beroperasi, Petani Sawit: Tak Perlu Takut, Hanya Catat Transaksi Ekspor",
+        "GAPKI Dorong Penyesuaian Fee Ekspor DSI"
       ],
       "sample_snippets": [
         "DSI Bakal Tetapkan Fee Pencatatan Ekspor, Gapki Harap Tak Bebani Petani Sawit\nGabungan Pengusaha Kelapa Sawit Indonesia (Gapki) tengah menegosiasikan besaran biaya atau fee yang diusulkan PT Danantara Sumberdaya Indonesia (DSI) untuk pencatatan ekspor.\nKetua Umum Gapki Eddy Martono meminta agar besaran biaya tersebut tidak menambah beban pelaku usaha hingga akhirnya berdampak",
@@ -6879,6 +6211,15 @@
           "media_name": "TradingView",
           "tanggal": "Mon, 14 Dec 2026 13:01:07 GMT",
           "skor": 0.485
+        },
+        {
+          "id": "57",
+          "title": "GAPKI Dorong Penyesuaian Fee Ekspor DSI",
+          "link": "https://www.suar.id/kelapa-sawit/gapki-dorong-penyesuaian-fee-ekspor-dsi/",
+          "canonical_url": "https://suar.id/kelapa-sawit/gapki-dorong-penyesuaian-fee-ekspor-dsi",
+          "media_name": "suar.id",
+          "tanggal": "Wed, 23 Dec 2026 12:32:47 GMT",
+          "skor": 0.6082
         }
       ],
       "tone_hubungan": "K4",
@@ -7474,19 +6815,20 @@
       "isu": "Menperin Muhammad Sarmuji mendorong sinergi lintas kementerian untuk mengatasi kelangkaan dan lonjakan harga tepung tapioka bagi IKM.",
       "sumber_isu": "klaster",
       "tanggal_awal": "2026-12-15",
-      "tanggal_terakhir": "2026-12-15",
+      "tanggal_terakhir": "2026-12-23",
       "_norm_title": "kemenperin muhammad sarmuji mendorong sinergi lintas kementerian untuk mengatasi kelangkaan dan lonjakan harga tepung tapioka bagi ikm",
       "tone": "Positif",
       "tone_alasan": "Menperin menunjukkan keberpihakan dan langkah strategis dalam mencari solusi atas kesulitan bahan baku yang dihadapi industri kecil.",
       "tone_keyakinan": "tinggi",
       "evaluated_at": "2026-12-16 04:03:06",
       "member_count_at_eval": 4,
-      "member_count": 4,
+      "member_count": 5,
       "sample_titles": [
         "Harga Tepung Tapioka Meroket, Menperin Desak Jaminan Pasokan untuk Industri Kecil",
         "Industri Kerupuk-Bakso Tercekik Mahal",
         "Kemenperin Perkuat Sinergi Atasi Kelangkaan Tepung Tapioka",
-        "Menperin Sebut Industri Kerupuk-Bakso Tercekik Mahal & Langka Tapioka"
+        "Menperin Sebut Industri Kerupuk-Bakso Tercekik Mahal & Langka Tapioka",
+        "Kronologi Heboh Krisis Harga Tepung Tapioka, Industri Meradang"
       ],
       "sample_snippets": [
         "IDXChannel - Kementerian Perindustrian (Kemenperin) mendorong penguatan sinergi kementerian dan lembaga (K/L) untuk mengatasi kelangkaan tepung tapioka yang memicu lonjakan harga. Sejak awal tahun, harga tepung tapioka sudah meroket hingga 187,5 persen dari Rp8.000 per kilogram (kg) menjadi Rp18.000-Rp23.000 per kg.\nMenteri Perindustrian, Muhammad Sarmuji menekankan pentingnya ketersediaan stok, kelancaran distribusi, dan harga bahan baku yang sesuai dengan kebutuhan industri kecil. Melambungnya harga tapioka tersebut menekan pelaku industri kecil, terutama produsen kerupuk, pentol, dan bakso yang bergantung pada tapioka sebagai bahan baku utama.\n\"Kelangkaan dan tingginya harga tepung tapioka ini memukul industri kecil, seperti industri kerupuk, pentol, dan bakso. Demikian juga industri-industri yang menggunakan tepung tapioka sebagai bahan pendukung, seperti industri kertas dan lainnya,\" ujar Sarmuji dalam keterangan resmi, Selasa (15/12/2026).\nSelain harga tepung, biaya pengadaan karung berkapasitas 25 kg juga meningkat dari sekitar Rp180.000 pada awal 2026 menjadi Rp575.000 pada awal Desember 2026. Angka tersebut mencerminkan kenaikan sekitar 219,4 persen.\nSarmuji menegaskan, pe",
@@ -7528,6 +6870,15 @@
           "media_name": "CNN Indonesia",
           "tanggal": "Tue, 15 Dec 2026 03:20:28 GMT",
           "skor": 0.9404
+        },
+        {
+          "id": "14",
+          "title": "Kronologi Heboh Krisis Harga Tepung Tapioka, Industri Meradang",
+          "link": "https://www.cnbcindonesia.com/news/20261223000138-4-796546/kronologi-heboh-krisis-harga-tepung-tapioka-industri-meradang",
+          "canonical_url": "https://cnbcindonesia.com/news/20261223000138-4-796546/kronologi-heboh-krisis-harga-tepung-tapioka-industri-meradang",
+          "media_name": "CNBC Indonesia",
+          "tanggal": "Wed, 23 Dec 2026 01:15:00 GMT",
+          "skor": 0.433
         }
       ],
       "tone_hubungan": "K1",
@@ -8343,17 +7694,17 @@
     },
     {
       "isu_id": "klaster_912af01944",
-      "isu": "Pemerintah menetapkan target penerimaan cukai minuman berpemanis dalam kemasan sebesar Rp1,7 triliun pada APBN 2027.",
+      "isu": "Target Cukai Rokok dan Minuman Berpemanis 2027 Ditetapkan dan Dipangkas Pemerintah",
       "sumber_isu": "klaster",
       "tanggal_awal": "2026-12-17",
-      "tanggal_terakhir": "2026-12-21",
-      "_norm_title": "pemerintah menetapkan target penerimaan cukai minuman berpemanis dalam kemasan sebesar rp 1_7 triliun pada apbn 2027",
+      "tanggal_terakhir": "2026-12-23",
+      "_norm_title": "target cukai rokok dan minuman berpemanis 2027 ditetapkan dan dipangkas pemerintah",
       "tone": "Netral",
-      "tone_alasan": "Kebijakan cukai merupakan ranah Kementerian Keuangan dan tidak memuat pernyataan yang mendukung maupun menyerang Kemenperin.",
+      "tone_alasan": "Berita membahas kebijakan target penerimaan cukai dan DJBC (Kementerian Keuangan) tanpa melibatkan Kemenperin.",
       "tone_keyakinan": "tinggi",
-      "evaluated_at": "2026-12-22 04:13:18",
-      "member_count_at_eval": 9,
-      "member_count": 9,
+      "evaluated_at": "2026-12-24 04:06:11",
+      "member_count_at_eval": 14,
+      "member_count": 14,
       "sample_titles": [
         "Ada Pungutan Minuman Berpemanis, Target Setoran Cukai Rp237 T di 2027",
         "APBN 2027 Targetkan Penerimaan Cukai Rp237,26 Triliun, Termasuk MBDK",
@@ -8363,7 +7714,10 @@
         "Cukai Minuman Manis 2027 Ditarget Rp1,7 Triliun, Anjlok 77,6%",
         "Minuman Berpemanis Kena Cukai pada 2027, Pemerintah Pede Dapat Rp1,7 T",
         "Pemerintah Bidik Penerimaan dari Cukai Minuman Manis Rp1,7 Triliun pada 2027",
-        "Pemerintah Targetkan Cukai MBDK Rp1,7 Triliun di APBN 2027"
+        "Pemerintah Targetkan Cukai MBDK Rp1,7 Triliun di APBN 2027",
+        "DJBC Tetap Kejar Target Cukai 2027 Meski Penerimaan Turun",
+        "Meski Target Cukai Rokok 2027 Dipangkas, Kontribusinya Masih 94,6 Persen",
+        "Pemerintah Incar Rp224 Triliun dari Cukai Rokok di 2027"
       ],
       "sample_snippets": [
         "Ada Pungutan Minuman Berpemanis, Target Setoran Cukai Rp237 T di 2027\nJakarta, CNBC Indonesia - Pemerintah Indonesia telah menetapkan target penerimaan cukai senilai Rp 237,26 triliun pada 2027.\nNilai itu sebagaimana tertuang dalam Pasal 4 ayat 6 Undang-Undang (UU) Nomor 26 Tahun 2026 tentang APBN Tahun Anggaran 2027, dan lebih rendah dibanding target APBN 2026 untuk cukai Rp 243,53 triliun.\n\"Jumlah besarannya direncanakan sebesar Rp237.261.290.000.000,\" sebagaimana dikutip dari UU APBN 2027, Kamis (17/12/2026).\nPendapatan cukai itu pun disebut berasal dari pengenaan atas barang kena cukai yang meliputi:\na. hasil tembakau;\nb. minuman yang mengandung etil alkohol;\nc. etil alkohol atau etanol; dan\nd. minuman berpemanis dalam kemasan.\nSebelumnya, Direktorat Jenderal Bea dan Cukai (DJBC) Kementerian Keuangan menargetkan pemberlakuan cukai Minuman Berpemanis Dalam Kemasan (MBDK) mulai semester II-2027.\nPada Oktober 2026 yang lalu, DJBC menegaskan masih menyiapkan aturan pelaksanaan serta membahas besaran tarif cukai tersebut.\nDirektur Jenderal Bea dan Cukai Kementerian Keuangan Djaka Budi Utama mengatakan, pengenaan cukai MBDK telah tercantum dalam Undang-Undang Anggaran Pendapatan dan ",
@@ -8450,9 +7804,54 @@
           "media_name": "Head Topics",
           "tanggal": "Mon, 21 Dec 2026 10:56:00 GMT",
           "skor": 0.6655
+        },
+        {
+          "id": "40",
+          "title": "DJBC Tetap Kejar Target Cukai 2027 Meski Penerimaan Turun",
+          "link": "https://cwibc.co.id/djbc-target-cukai-2027",
+          "canonical_url": "https://cwibc.co.id/djbc-target-cukai-2027",
+          "media_name": "cwibc.co.id",
+          "tanggal": "Wed, 23 Dec 2026 09:25:59 GMT",
+          "skor": 0.584
+        },
+        {
+          "id": "32",
+          "title": "Meski Target Cukai Rokok 2027 Dipangkas, Kontribusinya Masih 94,6 Persen",
+          "link": "https://radarsurabayabisnis.jawapos.com/perbankan-keuangan/2612230002/meski-target-cukai-rokok-2027-dipangkas-kontribusinya-masih-946-persen",
+          "canonical_url": "https://radarsurabayabisnis.jawapos.com/perbankan-keuangan/2612230002/meski-target-cukai-rokok-2027-dipangkas-kontribusinya-masih-946-persen",
+          "media_name": "Radar Surabaya Bisnis",
+          "tanggal": "Wed, 23 Dec 2026 08:50:59 GMT",
+          "skor": 0.5103
+        },
+        {
+          "id": "31",
+          "title": "Pemerintah Incar Rp224 Triliun dari Cukai Rokok di 2027",
+          "link": "https://www.cnbcindonesia.com/news/20261223085151-4-796602/pemerintah-incar-rp224-triliun-dari-cukai-rokok-di-2027",
+          "canonical_url": "https://cnbcindonesia.com/news/20261223085151-4-796602/pemerintah-incar-rp224-triliun-dari-cukai-rokok-di-2027",
+          "media_name": "CNBC Indonesia",
+          "tanggal": "Wed, 23 Dec 2026 02:30:35 GMT",
+          "skor": 0.6361
+        },
+        {
+          "id": "39",
+          "title": "Target Cukai Rokok 2027 Dipangkas Jadi Rp224,64 Triliun, Terendah dalam Lima Tahun",
+          "link": "https://www.kabarbisnis.com/read/28138534/target-cukai-rokok-2027-dipangkas-jadi-rp224-64-triliun-terendah-dalam-lima-tahun",
+          "canonical_url": "https://kabarbisnis.com/read/28138534/target-cukai-rokok-2027-dipangkas-jadi-rp224-64-triliun-terendah-dalam-lima-tahun",
+          "media_name": "kabarbisnis.com",
+          "tanggal": "Wed, 23 Dec 2026 02:52:01 GMT",
+          "skor": 0.6301
+        },
+        {
+          "id": "33",
+          "title": "Target Penerimaan 2027 Dipangkas, Bea Cukai Tetap Dituntut Maksimal",
+          "link": "https://www.liputan6.com/bisnis/read/8359267/target-penerimaan-2027-dipangkas-bea-cukai-tetap-dituntut-maksimal",
+          "canonical_url": "https://liputan6.com/bisnis/read/8359267/target-penerimaan-2027-dipangkas-bea-cukai-tetap-dituntut-maksimal",
+          "media_name": "Liputan6.com",
+          "tanggal": "Wed, 23 Dec 2026 09:21:27 GMT",
+          "skor": 0.6211
         }
       ],
-      "tone_hubungan": "K3",
+      "tone_hubungan": "K4",
       "tone_arah": "tidak ada",
       "tone_metode": "AI-isu"
     },
@@ -9802,7 +9201,7 @@
       "isu": "Presiden Prabowo: Pembangunan Bendungan dan B50 Bukti Kerja Pemerintah Wujudkan Indonesia Makmur",
       "sumber_isu": "klaster",
       "tanggal_awal": "2026-12-19",
-      "tanggal_terakhir": "2026-12-20",
+      "tanggal_terakhir": "2026-12-23",
       "_norm_title": "presiden prabowo pembangunan bendungan dan b50 bukti kerja pemerintah wujudkan indonesia makmur",
       "tone": "Netral",
       "tone_alasan": "Berita mengangkat pidato Presiden terkait capaian implementasi B50 dan bendungan oleh pemerintah secara umum tanpa menyebut Kemenperin secara spesifik (Ne2).",
@@ -10078,19 +9477,21 @@
       "isu": "2 Menteri Prabowo Bikin Rencana Bangun Papua Sampai Pabrik Bermunculan",
       "sumber_isu": "klaster",
       "tanggal_awal": "2026-12-21",
-      "tanggal_terakhir": "2026-12-21",
+      "tanggal_terakhir": "2026-12-23",
       "_norm_title": "2 menteri prabowo bikin rencana bangun papua sampai pabrik bermunculan",
       "tone": "Positif",
       "tone_alasan": "Menperin M. Sarmuji menjadi narasumber utama yang menjelaskan strategi pembangunan hub industri sagu dan penguatan IKM di Papua untuk kepentingan eksistensi lembaga (P1).",
       "tone_keyakinan": "tinggi",
       "evaluated_at": "2026-12-22 04:12:34",
       "member_count_at_eval": 1,
-      "member_count": 1,
+      "member_count": 2,
       "sample_titles": [
-        "2 Menteri Prabowo Bikin Rencana Bangun Papua Sampai Pabrik Bermunculan"
+        "2 Menteri Prabowo Bikin Rencana Bangun Papua Sampai Pabrik Bermunculan",
+        "Prabowo Mau Bangun Industri Sagu di Papua untuk Pangkas Pengangguran"
       ],
       "sample_snippets": [
-        "2 Menteri Prabowo Bikin Rencana Bangun Papua Sampai Pabrik Bermunculan\nJakarta, CNBC Indonesia - Wakil Presiden RI Andi Amran Sulaiman mengungkapkan pemerintah tengah menyiapkan pengembangan industri sagu di Papua sebagai bagian dari percepatan pembangunan dan peningkatan kesejahteraan masyarakat setempat.\nPapua diketahui memiliki potensi lahan sagu yang mencapai 3,9 juta hektare. Pemerintah berencana mengembangkan potensi tersebut menjadi industri pengolahan agar komoditas sagu memiliki nilai tambah ekonomi.\nAmran mengatakan, pembangunan industri sagu tersebut telah mendapatkan arahan langsung dari Presiden Prabowo Subianto. Bahkan, anggaran untuk pembangunan industri tersebut disebut telah disiapkan pemerintah.\n\"Kita, insyaallah, anggarannya oleh Bapak Presiden sudah disiapkan membangun industri sagu,\" ujar Amran dalam konferensi pers usai rapat percepatan pembangunan Papua di kompleks Istana Wakil Presiden RI, Jakarta, Senin (21/12/2026).\nMenurut Amran, pengembangan industri dan perkebunan di Papua akan mengutamakan keterlibatan masyarakat asli Papua. Selain sagu, pemerintah juga mendorong pengembangan komoditas perkebunan seperti kakao dan kopi dengan menempatkan masyarakat set"
+        "2 Menteri Prabowo Bikin Rencana Bangun Papua Sampai Pabrik Bermunculan\nJakarta, CNBC Indonesia - Wakil Presiden RI Andi Amran Sulaiman mengungkapkan pemerintah tengah menyiapkan pengembangan industri sagu di Papua sebagai bagian dari percepatan pembangunan dan peningkatan kesejahteraan masyarakat setempat.\nPapua diketahui memiliki potensi lahan sagu yang mencapai 3,9 juta hektare. Pemerintah berencana mengembangkan potensi tersebut menjadi industri pengolahan agar komoditas sagu memiliki nilai tambah ekonomi.\nAmran mengatakan, pembangunan industri sagu tersebut telah mendapatkan arahan langsung dari Presiden Prabowo Subianto. Bahkan, anggaran untuk pembangunan industri tersebut disebut telah disiapkan pemerintah.\n\"Kita, insyaallah, anggarannya oleh Bapak Presiden sudah disiapkan membangun industri sagu,\" ujar Amran dalam konferensi pers usai rapat percepatan pembangunan Papua di kompleks Istana Wakil Presiden RI, Jakarta, Senin (21/12/2026).\nMenurut Amran, pengembangan industri dan perkebunan di Papua akan mengutamakan keterlibatan masyarakat asli Papua. Selain sagu, pemerintah juga mendorong pengembangan komoditas perkebunan seperti kakao dan kopi dengan menempatkan masyarakat set",
+        "Jakarta, CNN Indonesia --\nPresiden Prabowo Subianto memerintahkan pembangunan industri sagu di Papua untuk mengolah potensi komoditas lokal sekaligus membuka lapangan kerja bagi masyarakat setempat.\nPapua diketahui memiliki potensi lahan sagu mencapai 3,9 juta hektare, sementara jumlah pengangguran di wilayah tersebut tercatat sekitar 134 ribu orang.\nWakil Presiden Andi Amran Sulaiman mengatakan pembangunan industri tersebut harus melibatkan masyarakat lokal agar mereka menjadi bagian dari penggerak ekonomi di daerahnya, bukan sekadar penonton.\n\"Potensi sagu di sana ada 3,9 juta hektare. Insyaallah Bapak Presiden (Prabowo) sudah perintahkan bangun industrinya. Tapi industri bukan lagi bahwa libatkan penduduk lokal. Tenaga kerja, ada pengangguran di sana 134 ribu orang. Kalau ini bergerak semua, itu pengangguran tidak cukup, harus ditambah dari luar. Tetapi kita selesaikan dulu persoalan di Papua,\" kata Amran dalam konferensi pers di kediamannya, Jakarta Selatan, Rabu (23/12).\nMenurut Amran, pengembangan industri harus berjalan seiring dengan pelibatan masyarakat dalam pengelolaan komoditas lokal. Ia mencontohkan kopi dan sagu yang merupakan milik masyarakat setempat, sehingga pemba"
       ],
       "matched_articles": [
         {
@@ -10101,6 +9502,15 @@
           "media_name": "CNBC Indonesia",
           "tanggal": "Mon, 21 Dec 2026 07:30:00 GMT",
           "skor": 1.0
+        },
+        {
+          "id": "18",
+          "title": "Prabowo Mau Bangun Industri Sagu di Papua untuk Pangkas Pengangguran",
+          "link": "https://www.cnnindonesia.com/ekonomi/20261223131822-532-1442245/prabowo-mau-bangun-industri-sagu-di-papua-untuk-pangkas-pengangguran",
+          "canonical_url": "https://cnnindonesia.com/ekonomi/20261223131822-532-1442245/prabowo-mau-bangun-industri-sagu-di-papua-untuk-pangkas-pengangguran",
+          "media_name": "CNN Indonesia",
+          "tanggal": "Wed, 23 Dec 2026 07:46:43 GMT",
+          "skor": 0.4551
         }
       ],
       "tone_hubungan": "K1",
@@ -10252,22 +9662,27 @@
     },
     {
       "isu_id": "klaster_3d9bee437d",
-      "isu": "Bangli Siapkan Sentra Industri-Akademi Komunitas Bambu",
+      "isu": "Kemenperin Dorong Pengembangan Ekosistem Industri Bambu di Bangli Bali",
       "sumber_isu": "klaster",
       "tanggal_awal": "2026-12-21",
-      "tanggal_terakhir": "2026-12-21",
-      "_norm_title": "bangli siapkan sentra industri akademi komunitas bambu",
+      "tanggal_terakhir": "2026-12-23",
+      "_norm_title": "kemenperin dorong pengembangan ekosistem industri bambu di bangli bali",
       "tone": "Positif",
-      "tone_alasan": "Plt Dirjen Industri Agro Kemenperin menjadi narasumber utama yang memaparkan program Akademi Komunitas Bambu dan data industri untuk eksistensi lembaga (P1).",
+      "tone_alasan": "Kemenperin menjadi narasumber dan pelaku utama dalam program pengembangan industri bambu di Bangli untuk hilirisasi.",
       "tone_keyakinan": "tinggi",
-      "evaluated_at": "2026-12-22 04:12:34",
-      "member_count_at_eval": 1,
-      "member_count": 1,
+      "evaluated_at": "2026-12-24 04:06:11",
+      "member_count_at_eval": 5,
+      "member_count": 5,
       "sample_titles": [
-        "Bangli Siapkan Sentra Industri-Akademi Komunitas Bambu"
+        "Bangli Siapkan Sentra Industri-Akademi Komunitas Bambu",
+        "Kemenperin Dorong Bali Jadi Pusat Pengembangan Industri Bambu Berkelanjutan",
+        "Kemenperin Dorong Bambu Bali Naik Kelas Jadi Produk Industri Bernilai Tinggi",
+        "Kemenperin Garap Industri Bambu di Bali, Bangun Akademi Komunitas",
+        "Kemenperin Kembangkan Ekosistem Industri Bambu di Bangli"
       ],
       "sample_snippets": [
-        "POSMERDEKA.COM, BANGLI – Pemkab Bangli menjalin kerja sama dengan PT Trisakti Purwosari Makmur (TSPM) melalui program CSR untuk mengembangkan industri bambu sekaligus membangun Bamboo Community Academy (Akademi Komunitas Bambu) di kawasan Kayuambua. Kerja sama ditandai penandatanganan Nota Kesepahaman (MoU) di Kantor Bupati Bangli, Senin (21/12/2026). Kegiatan ini dihadiri Bupati Sang Nyoman Sedana Arta, Plt Direktur Jenderal Industri Agro Kementerian Perindustrian (Kemenperin), Andi Rizaldi, jajaran perangkat daerah, perwakilan PT TSPM, serta Bambu Village Trust.\nSedana Arta mengapresiasi dukungan Kemenperin RI dan PT TSPM. Selain potensi pertanian seperti bawang merah, jeruk kintamani, dan kopi arabika kintamani, jelasnya, Bangli memiliki kekayaan berbagai jenis bambu serta kawasan hutan bambu berdaya tarik wisata, seperti di Desa Penglipuran. Potensi ini perlu dioptimalkan melalui budidaya dan pengolahan berkelanjutan.\n“Ke depan, Bangli sangat layak memiliki sentra industri bambu. Kita memiliki berbagai jenis bambu yang tumbuh di Bali, bahkan berpotensi mengembangkan varietas dari berbagai daerah di Indonesia,” terangnya.\nLebih jauh diutarakan, Akademi Komunitas Bambu di Kayuamb"
+        "POSMERDEKA.COM, BANGLI – Pemkab Bangli menjalin kerja sama dengan PT Trisakti Purwosari Makmur (TSPM) melalui program CSR untuk mengembangkan industri bambu sekaligus membangun Bamboo Community Academy (Akademi Komunitas Bambu) di kawasan Kayuambua. Kerja sama ditandai penandatanganan Nota Kesepahaman (MoU) di Kantor Bupati Bangli, Senin (21/12/2026). Kegiatan ini dihadiri Bupati Sang Nyoman Sedana Arta, Plt Direktur Jenderal Industri Agro Kementerian Perindustrian (Kemenperin), Andi Rizaldi, jajaran perangkat daerah, perwakilan PT TSPM, serta Bambu Village Trust.\nSedana Arta mengapresiasi dukungan Kemenperin RI dan PT TSPM. Selain potensi pertanian seperti bawang merah, jeruk kintamani, dan kopi arabika kintamani, jelasnya, Bangli memiliki kekayaan berbagai jenis bambu serta kawasan hutan bambu berdaya tarik wisata, seperti di Desa Penglipuran. Potensi ini perlu dioptimalkan melalui budidaya dan pengolahan berkelanjutan.\n“Ke depan, Bangli sangat layak memiliki sentra industri bambu. Kita memiliki berbagai jenis bambu yang tumbuh di Bali, bahkan berpotensi mengembangkan varietas dari berbagai daerah di Indonesia,” terangnya.\nLebih jauh diutarakan, Akademi Komunitas Bambu di Kayuamb",
+        "IDXChannel - Kementerian Perindustrian (Kemenperin) mendorong pengembangan ekosistem industri bambu di Kabupaten Bangli, Provinsi Bali, sebagai upaya meningkatkan nilai tambah sumber daya alam lokal. Langkah ini dilakukan melalui sinergi pemerintah daerah dan pelaku usaha untuk menjadikan Bali sebagai salah satu pusat pengembangan industri bambu berkelanjutan.\nMenteri Perindustrian, Muhammad Sarmuji mengatakan, pengembangan industri agro nasional difokuskan pada hilirisasi sumber daya hayati bernilai tambah tinggi dan berkelanjutan. Kebijakan tersebut sejalan dengan penguatan industri hijau dan bioekonomi berbasis potensi lokal.\nSebagai bagian dari upaya tersebut, Kemenperin mengawal penandatanganan nota kesepahaman (MoU) antara Pemerintah Kabupaten Bangli dan PT Tri Sakti Purwosari Makmur (KT&G TSPM Indonesia). Kerja sama ini mencakup program tanggung jawab sosial perusahaan (CSR) untuk pengembangan industri bambu dan pembangunan Bamboo Community Academy atau Akademi Komunitas Bambu (AKB).\nPenandatanganan dilakukan oleh Bupati Bangli Sang Nyoman Sedana Arta dan perwakilan manajemen KT&G TSPM Indonesia, disaksikan Plt. Direktur Jenderal Industri Agro Kemenperin Andi Rizaldi di Bang"
       ],
       "matched_articles": [
         {
@@ -10278,10 +9693,47 @@
           "media_name": "Pos Merdeka",
           "tanggal": "Mon, 21 Dec 2026 12:31:58 GMT",
           "skor": 1.0
+        },
+        {
+          "id": "8",
+          "title": "Kemenperin Dorong Bali Jadi Pusat Pengembangan Industri Bambu Berkelanjutan",
+          "link": "https://www.idxchannel.com/economics/kemenperin-dorong-bali-jadi-pusat-pengembangan-industri-bambu-berkelanjutan",
+          "canonical_url": "https://idxchannel.com/economics/kemenperin-dorong-bali-jadi-pusat-pengembangan-industri-bambu-berkelanjutan",
+          "media_name": "IDX Channel",
+          "tanggal": "Wed, 23 Dec 2026 07:30:00 GMT",
+          "skor": 0.3797
+        },
+        {
+          "id": "2",
+          "title": "Kemenperin Dorong Bambu Bali Naik Kelas Jadi Produk Industri Bernilai Tinggi",
+          "link": "https://wartaekonomi.co.id/read656730/kemenperin-dorong-bambu-bali-naik-kelas-jadi-produk-industri-bernilai-tinggi",
+          "canonical_url": "https://wartaekonomi.co.id/read656730/kemenperin-dorong-bambu-bali-naik-kelas-jadi-produk-industri-bernilai-tinggi",
+          "media_name": "Warta Ekonomi",
+          "tanggal": "Wed, 23 Dec 2026 07:00:00 GMT",
+          "skor": 0.3793
+        },
+        {
+          "id": "9",
+          "title": "Kemenperin Garap Industri Bambu di Bali, Bangun Akademi Komunitas",
+          "link": "https://www.industry.co.id/read/161121/kemenperin-garap-industri-bambu-di-bali-bangun-akademi-komunitas",
+          "canonical_url": "https://industry.co.id/read/161121/kemenperin-garap-industri-bambu-di-bali-bangun-akademi-komunitas",
+          "media_name": "Industry.co.id",
+          "tanggal": "Wed, 23 Dec 2026 09:30:00 GMT",
+          "skor": 0.6645
+        },
+        {
+          "id": "3",
+          "title": "Kemenperin Kembangkan Ekosistem Industri Bambu di Bangli",
+          "link": "https://cwibc.co.id/kemenperin-industri-bambu-bangli",
+          "canonical_url": "https://cwibc.co.id/kemenperin-industri-bambu-bangli",
+          "media_name": "cwibc.co.id",
+          "tanggal": "Wed, 23 Dec 2026 07:32:56 GMT",
+          "skor": 0.4115
         }
       ],
       "tone_hubungan": "K1",
-      "tone_arah": "mendukung"
+      "tone_arah": "mendukung",
+      "tone_metode": "AI-isu"
     },
     {
       "isu_id": "klaster_172e8b3e96",
@@ -10601,19 +10053,20 @@
       "isu": "HIMKI menargetkan ekspor mebel Indonesia mencapai US$6 miliar pada 2031 melalui optimalisasi pasar Amerika Serikat.",
       "sumber_isu": "klaster",
       "tanggal_awal": "2026-12-21",
-      "tanggal_terakhir": "2026-12-21",
+      "tanggal_terakhir": "2026-12-23",
       "_norm_title": "himki menargetkan ekspor mebel indonesia mencapai usd 6 miliar pada 2031 melalui optimalisasi pasar amerika serikat",
       "tone": "Netral",
       "tone_alasan": "Berita memuat target dan strategi asosiasi industri mebel tanpa menyebutkan keterlibatan atau kebijakan spesifik dari Kemenperin.",
       "tone_keyakinan": "tinggi",
       "evaluated_at": "2026-12-22 04:13:18",
       "member_count_at_eval": 4,
-      "member_count": 4,
+      "member_count": 5,
       "sample_titles": [
         "Amendemen ART Jadi Momentum Pertumbuhan Industri Indonesia",
         "Bos Pengusaha Mebel Ingin RI \"Rebut Kekuasaan\" Vietnam &China",
         "HIMKI Siapkan 6 Jurus, Bidik Ekspor Mebel US$6 Miliar",
-        "Industri Mebel Indonesia Bidik Ekspor US$6 Miliar pada 2031 Lewat Peluang Pasar AS"
+        "Industri Mebel Indonesia Bidik Ekspor US$6 Miliar pada 2031 Lewat Peluang Pasar AS",
+        "Diplomasi Miami Dan Kebangkitan Industri Mebel Indonesia"
       ],
       "sample_snippets": [
         "Amendemen ART Jadi Momentum Pertumbuhan Industri Indonesia\nPenulis : Abdul Sobur *) 21 Des 2026 | 19:05 WIB\nKetua Umum Himpunan Industri Mebel dan Kerajinan Indonesia (HIMKI), Abdul Sobur, di Jakarta pada Kamis (5/3/2026). (B-Universe Photo/Erfan Ma\nJAKARTA,investor.id -Perubahan lanskap perdagangan global tidak selalu harus dipandang sebagai ancaman. Bagi negara yang mampu membaca perubahan secara tepat, menyiapkan kapasitas industrinya, dan mengambil langkah strategis, perubahan tersebut justru dapat menjadi momentum pertumbuhan ekonomi.\nPenandatanganan amendemen Agreement on Reciprocal Trade (ART) antara Indonesia dan Amerika Serikat pada 15 Desember 2026 di Miami merupakan perkembangan penting bagi masa depan industri berorientasi ekspor Indonesia, termasuk sektor mebel dan kerajinan. Keberhasilan pemerintah mengamankan batas atas tarif tambahan sebesar 18% memberikan landasan bagi peningkatan kepastian usaha di tengah dinamika perdagangan internasional.\nHIMKI menyampaikan apresiasi kepada tim negosiasi Indonesia yang dipimpin Menteri Koordinator Bidang Perekonomian Airlangga Hartarto beserta seluruh jajaran pemerintah yang terlibat. Memperjuangkan kepentingan ekonomi nasional ",
@@ -10655,6 +10108,15 @@
           "media_name": "Head Topics",
           "tanggal": "Mon, 21 Dec 2026 13:24:10 GMT",
           "skor": 0.8247
+        },
+        {
+          "id": "58",
+          "title": "Diplomasi Miami Dan Kebangkitan Industri Mebel Indonesia",
+          "link": "https://maklumat.id/diplomasi-miami-kebangkitan-industri-mebel-indonesia/",
+          "canonical_url": "https://maklumat.id/diplomasi-miami-kebangkitan-industri-mebel-indonesia",
+          "media_name": "Maklumat ID",
+          "tanggal": "Tue, 22 Dec 2026 22:00:03 GMT",
+          "skor": 0.3977
         }
       ],
       "tone_hubungan": "K3",
@@ -10807,22 +10269,28 @@
     },
     {
       "isu_id": "klaster_2d9295f950",
-      "isu": "ETILO Soroti Dampak Larangan Aditif Tembakau dan Desak Kajian Ilmiah",
+      "isu": "Rencana Pengaturan Bahan Tambahan Tembakau Dikaji dari Aspek Hukum dan Ekonomi",
       "sumber_isu": "klaster",
       "tanggal_awal": "2026-12-22",
-      "tanggal_terakhir": "2026-12-22",
-      "_norm_title": "etilo soroti dampak larangan aditif tembakau dan minta kajian ilmiah",
+      "tanggal_terakhir": "2026-12-23",
+      "_norm_title": "rencana pengaturan bahan tambahan tembakau dikaji dari aspek hukum dan ekonomi",
       "tone": "Netral",
-      "tone_alasan": "Berita menyoroti rencana larangan bahan aditif tembakau oleh pihak lain tanpa melibatkan atau menyerang Kemenperin secara langsung.",
+      "tone_alasan": "Isu berkaitan dengan kebijakan industri tembakau namun tidak menyebut institusi Kemenperin secara langsung maupun menyerangnya.",
       "tone_keyakinan": "tinggi",
-      "evaluated_at": "2026-12-23 04:07:57",
-      "member_count_at_eval": 4,
-      "member_count": 4,
+      "evaluated_at": "2026-12-24 04:06:11",
+      "member_count_at_eval": 10,
+      "member_count": 10,
       "sample_titles": [
         "ETILO Soroti Dampak Larangan Aditif bagi Industri Tembakau",
         "ETILO Soroti Dampak Larangan Aditif Tembakau bagi Industri Kretek",
         "Kajian ETILO: Pelarangan Zat Aditif Tembakau Perlu Berbasis Bukti Ilmiah",
-        "Pengaturan Bahan Aditif Tembakau Perlu Berbasis Kajian Ilmiah"
+        "Pengaturan Bahan Aditif Tembakau Perlu Berbasis Kajian Ilmiah",
+        "Aturan Aditif Tembakau Dikaji dari Sisi Hukum dan Ekonomi",
+        "Aturan Zat Aditif Rokok Tak Sederhana, Ada Cengkih hingga Petani",
+        "Industri Rokok Bernilai Rp700 Triliun Dibayangi Rencana Pengetatan Zat Aditif",
+        "Industri Rokok Kretek dan Rencana Pelarangan Zat Aditif",
+        "Pakar Minta Aturan Aditif Tembakau Pertimbangkan Dampak Industri",
+        "Rencana Larangan Zat Aditif Rokok Dikaji, Ini Dampaknya bagi Industri Tembakau"
       ],
       "sample_snippets": [
         "Metapos.id, Jakarta – Rencana pelarangan bahan tambahan atau zat aditif pada produk tembakau dalam aturan turunan Peraturan Pemerintah (PP) Nomor 28 Tahun 2024 menjadi perhatian pelaku industri hasil tembakau (IHT). Kebijakan tersebut dinilai perlu mempertimbangkan kajian ilmiah, kepastian hukum, serta dampaknya terhadap ekosistem industri nasional.\nHal tersebut mengemuka dalam diskusi media yang digelar ETILO di Jakarta, Selasa (22/12/2026). Dalam kesempatan itu, ETILO memaparkan kajian berbasis literatur ilmiah mengenai penggunaan bahan aditif pada produk tembakau dan praktik pengaturannya di sejumlah negara.\nGuru Besar Sekolah Farmasi Institut Teknologi Bandung (ITB), Prof. Dr. Rahmana Emran Kartasasmita, mengatakan pengaturan bahan aditif perlu mempertimbangkan karakteristik produk tembakau di setiap negara. Indonesia memiliki kekhususan melalui produk rokok kretek yang menggunakan cengkih sebagai salah satu komponen utamanya.\nMenurutnya, regulasi dari Amerika Serikat maupun Uni Eropa tidak dapat diadopsi secara langsung tanpa kajian khusus, meskipun mekanisme pelaporan dan evaluasi ilmiahnya dapat menjadi referensi.\n“Pengaturan harus didasarkan pada bukti ilmiah, melalui penil",
@@ -10864,6 +10332,60 @@
           "media_name": "Media Indonesia",
           "tanggal": "Tue, 22 Dec 2026 14:17:00 GMT",
           "skor": 0.7969
+        },
+        {
+          "id": "60",
+          "title": "Aturan Aditif Tembakau Dikaji dari Sisi Hukum dan Ekonomi",
+          "link": "https://centralbatam.co.id/aturan-aditif-tembakau-indonesia",
+          "canonical_url": "https://centralbatam.co.id/aturan-aditif-tembakau-indonesia",
+          "media_name": "CentralBatam",
+          "tanggal": "Wed, 23 Dec 2026 06:33:35 GMT",
+          "skor": 0.3859
+        },
+        {
+          "id": "63",
+          "title": "Aturan Zat Aditif Rokok Tak Sederhana, Ada Cengkih hingga Petani",
+          "link": "https://www.merdeka.com/peristiwa/read/8359390/aturan-zat-aditif-rokok-tak-sederhana-ada-cengkih-hingga-petani",
+          "canonical_url": "https://merdeka.com/peristiwa/read/8359390/aturan-zat-aditif-rokok-tak-sederhana-ada-cengkih-hingga-petani",
+          "media_name": "Merdeka",
+          "tanggal": "Wed, 23 Dec 2026 06:39:33 GMT",
+          "skor": 0.3905
+        },
+        {
+          "id": "61",
+          "title": "Industri Rokok Bernilai Rp700 Triliun Dibayangi Rencana Pengetatan Zat Aditif",
+          "link": "https://www.rctiplus.com/news/detail/okezone/5543347/industri-rokok-bernilai-rp700-triliun-dibayangi-rencana-pengetatan-zat-aditif",
+          "canonical_url": "https://rctiplus.com/news/detail/okezone/5543347/industri-rokok-bernilai-rp700-triliun-dibayangi-rencana-pengetatan-zat-aditif",
+          "media_name": "RCTI+",
+          "tanggal": "Wed, 23 Dec 2026 03:02:16 GMT",
+          "skor": 0.3848
+        },
+        {
+          "id": "38",
+          "title": "Industri Rokok Kretek dan Rencana Pelarangan Zat Aditif",
+          "link": "https://cwibc.co.id/industri-rokok-kretek-zat-aditif",
+          "canonical_url": "https://cwibc.co.id/industri-rokok-kretek-zat-aditif",
+          "media_name": "cwibc.co.id",
+          "tanggal": "Wed, 23 Dec 2026 06:21:47 GMT",
+          "skor": 0.3758
+        },
+        {
+          "id": "59",
+          "title": "Pakar Minta Aturan Aditif Tembakau Pertimbangkan Dampak Industri",
+          "link": "https://www.limapagi.id/aturan-aditif-industri-tembakau",
+          "canonical_url": "https://limapagi.id/aturan-aditif-industri-tembakau",
+          "media_name": "Limapagi",
+          "tanggal": "Wed, 23 Dec 2026 06:20:56 GMT",
+          "skor": 0.5596
+        },
+        {
+          "id": "34",
+          "title": "Rencana Larangan Zat Aditif Rokok Dikaji, Ini Dampaknya bagi Industri Tembakau",
+          "link": "https://www.medcom.id/ekonomi/bisnis/1bVznEXb-rencana-larangan-zat-aditif-rokok-dikaji-ini-dampaknya-bagi-industri-tembakau",
+          "canonical_url": "https://medcom.id/ekonomi/bisnis/1bVznEXb-rencana-larangan-zat-aditif-rokok-dikaji-ini-dampaknya-bagi-industri-tembakau",
+          "media_name": "Medcom.id",
+          "tanggal": "Wed, 23 Dec 2026 00:28:53 GMT",
+          "skor": 0.4992
         }
       ],
       "tone_hubungan": "K3",
@@ -10875,19 +10397,21 @@
       "isu": "Industri Rokok Kretek Terancam, Aturan Baru Mengintai Nasib 550 Ribu Pekerja",
       "sumber_isu": "klaster",
       "tanggal_awal": "2026-12-22",
-      "tanggal_terakhir": "2026-12-22",
+      "tanggal_terakhir": "2026-12-23",
       "_norm_title": "industri rokok kretek terancam aturan baru mengintai nasib 550 ribu pekerja",
       "tone": "Netral",
       "tone_alasan": "Permintaan kajian aturan kepada pemerintah secara umum terkait zat aditif tanpa menyerang Kemenperin secara langsung, sehingga dinilai netral (Ne2 + A2).",
       "tone_keyakinan": "tinggi",
       "evaluated_at": "2026-12-23 04:07:31",
       "member_count_at_eval": 1,
-      "member_count": 1,
+      "member_count": 2,
       "sample_titles": [
-        "Industri Rokok Kretek Terancam, Aturan Baru Mengintai Nasib 550 Ribu Pekerja"
+        "Industri Rokok Kretek Terancam, Aturan Baru Mengintai Nasib 550 Ribu Pekerja",
+        "Pakar Minta Aturan Aditif Rokok Pertimbangkan Industri Kretek"
       ],
       "sample_snippets": [
-        "- Larangan zat aditif berpotensi mengguncang ekosistem industri kretek Rp700 triliun.\n- Industri kretek menguasai 97% pasar rokok dan menyerap 550.000 tenaga kerja.\n- Pemerintah diminta mengkaji risiko ilmiah, hukum, dan dampak ekonomi sebelum melarang.\nSuara.com - Rencana pelarangan bahan tambahan atau zat aditif pada produk tembakau berpotensi menjadi ancaman baru bagi industri hasil tembakau (IHT) nasional. Pasalnya, kebijakan turunan Peraturan Pemerintah (PP) Nomor 28 Tahun 2024 tersebut dikhawatirkan berdampak terhadap rantai ekonomi industri kretek yang selama ini menjadi tulang punggung pasar rokok Indonesia.\nDampaknya bukan hanya dirasakan produsen rokok, tetapi juga berpotensi merembet ke petani tembakau, petani cengkih, buruh pabrik, pedagang ritel hingga penerimaan negara dari cukai.\nGuru Besar Sekolah Farmasi ITB, Prof. Dr. Rahmana Emran Kartasasmita, menilai pemerintah perlu berhati-hati dalam merumuskan aturan tersebut. Menurutnya, karakteristik produk tembakau Indonesia berbeda dengan Amerika Serikat maupun Uni Eropa, terutama karena rokok kretek menggunakan cengkih sebagai salah satu komponen utamanya.\nDia menilai pelarangan zat aditif tidak seharusnya dilakukan sec"
+        "- Larangan zat aditif berpotensi mengguncang ekosistem industri kretek Rp700 triliun.\n- Industri kretek menguasai 97% pasar rokok dan menyerap 550.000 tenaga kerja.\n- Pemerintah diminta mengkaji risiko ilmiah, hukum, dan dampak ekonomi sebelum melarang.\nSuara.com - Rencana pelarangan bahan tambahan atau zat aditif pada produk tembakau berpotensi menjadi ancaman baru bagi industri hasil tembakau (IHT) nasional. Pasalnya, kebijakan turunan Peraturan Pemerintah (PP) Nomor 28 Tahun 2024 tersebut dikhawatirkan berdampak terhadap rantai ekonomi industri kretek yang selama ini menjadi tulang punggung pasar rokok Indonesia.\nDampaknya bukan hanya dirasakan produsen rokok, tetapi juga berpotensi merembet ke petani tembakau, petani cengkih, buruh pabrik, pedagang ritel hingga penerimaan negara dari cukai.\nGuru Besar Sekolah Farmasi ITB, Prof. Dr. Rahmana Emran Kartasasmita, menilai pemerintah perlu berhati-hati dalam merumuskan aturan tersebut. Menurutnya, karakteristik produk tembakau Indonesia berbeda dengan Amerika Serikat maupun Uni Eropa, terutama karena rokok kretek menggunakan cengkih sebagai salah satu komponen utamanya.\nDia menilai pelarangan zat aditif tidak seharusnya dilakukan sec",
+        "Pakar Minta Aturan Aditif Rokok Pertimbangkan Industri Kretek\nRencana pembatasan bahan tambahan dalam produk tembakau melalui aturan turunan Peraturan Pemerintah Nomor 28 Tahun 2024 perlu memperhitungkan dampaknya terhadap industri kretek nasional. Kebijakan tersebut berkaitan dengan ekosistem ekonomi yang memiliki nilai hampir Rp 700 triliun dan menyerap sekitar 550.000 tenaga kerja langsung, dilansir dari Money. Besarnya kontribusi industri hasil tembakau (IHT) membuat penyusunan regulasi membutuhkan pertimbangan menyeluruh.\nDampaknya tidak hanya berkaitan dengan perusahaan rokok, tetapi juga menyentuh sektor pertanian, perdagangan, tenaga kerja, serta penerimaan negara. Pakar Hukum Tata Negara Universitas Islam Negeri (UIN) Sunan Kalijaga Yogyakarta, Gugun El Guyanie, menilai karakteristik produksi kretek Indonesia harus menjadi bagian penting dalam penyusunan ketentuan mengenai bahan tambahan. Mayoritas pelaku usaha tembakau nasional menjalankan kegiatan bisnis di segmen tersebut.\nMenurut Gugun, perubahan formulasi produk maupun mekanisme produksi berpotensi memengaruhi kebutuhan bahan baku lokal, terutama tembakau dan cengkih. Karena itu, konsekuensi ekonomi perlu dihitung seb"
       ],
       "matched_articles": [
         {
@@ -10898,6 +10422,15 @@
           "media_name": "Suara.com",
           "tanggal": "Tue, 22 Dec 2026 08:24:14 GMT",
           "skor": 1.0
+        },
+        {
+          "id": "62",
+          "title": "Pakar Minta Aturan Aditif Rokok Pertimbangkan Industri Kretek",
+          "link": "https://beritajejaring.co.id/aturan-aditif-industri-rokok-kretek",
+          "canonical_url": "https://beritajejaring.co.id/aturan-aditif-industri-rokok-kretek",
+          "media_name": "BeritaJejaring.co.id",
+          "tanggal": "Wed, 23 Dec 2026 06:23:46 GMT",
+          "skor": 0.4749
         }
       ],
       "tone_hubungan": "K3",
@@ -10953,17 +10486,18 @@
       "isu": "Kementerian Perindustrian mengembangkan potensi sagu Papua untuk kebutuhan industri farmasi dan pengeboran minyak.",
       "sumber_isu": "klaster",
       "tanggal_awal": "2026-12-22",
-      "tanggal_terakhir": "2026-12-22",
+      "tanggal_terakhir": "2026-12-23",
       "_norm_title": "kementerian perindustrian mengembangkan potensi sagu papua untuk kebutuhan industri farmasi dan pengeboran minyak",
       "tone": "Positif",
       "tone_alasan": "Menperin menjadi narasumber utama yang memaparkan rencana strategis pengembangan industri berbasis komoditas lokal untuk kepentingan eksistensi lembaga.",
       "tone_keyakinan": "tinggi",
       "evaluated_at": "2026-12-23 04:07:57",
       "member_count_at_eval": 2,
-      "member_count": 2,
+      "member_count": 3,
       "sample_titles": [
         "Kemenperin Bidik Sagu Papua untuk Industri Farmasi hingga Pengeboran Sumur Minyak",
-        "Menperin: Sagu Papua Berpotensi Dikembangkan untuk Farmasi hingga Proses Pengeboran Minyak"
+        "Menperin: Sagu Papua Berpotensi Dikembangkan untuk Farmasi hingga Proses Pengeboran Minyak",
+        "Potensi Sagu Papua 3,9 Juta Hektare, Pemerintah Dorong Pembangunan Industri Sagu"
       ],
       "sample_snippets": [
         "JAKARTA, KOMPAS.com - Kementerian Perindustrian mendapat tugas dari Wakil Presiden (Wapres) Andi Amran Sulaiman untuk mengembangkan industri di Papua pasca kerusuhan.\n\"Khusus untuk Papua, kami diberikan tugas, ada beberapa kawasan industri di sana seperti Sorong dan Fakfak dan Bintuni yang perlu kita percepat realisasinya, saat ini masih belum optimal, baru sekitar ya 20-an persen itu bisa dilakukan, itu akan kita percepat,\" ucap Menteri Perindustrian (Menperin) Muhammad Sarmuji saat konferensi pers di Kantor Sekertariat Wakil Presiden (Satwapres) Jakarta, Senin (21/12/2026).\nSelain itu, Kemenperin juga diminta fokus untuk industrialisasi sagu yang menjadi komoditas terkuat di Papua.\nSejauh ini, kata Sarmuji, Kemenperin sudah pernah mengadakan forum bisnis sagu.\nDalam forum itu, diketahui bahwa sagu tidak hanya bisa diolah sebagai pangan, namun juga bahan farmasi, menjadi perekat zat kimia untuk obat.\nPenggunaan sagu disebut terbukti mampu meningkatkan efektivitas dan efisiensi waktu penyerapan zat kimia ke tubuh.\nKemudian, sagu juga disebut dapat digunakan dalam proses driling atau pengeboran sumur minyak.\n\"Sumur Pertamina sudah diujicobakan, ada dua sumur sudah diujicobakan, dan ",
@@ -10987,6 +10521,15 @@
           "media_name": "Kompas.tv",
           "tanggal": "Mon, 21 Dec 2026 18:53:00 GMT",
           "skor": 0.7445
+        },
+        {
+          "id": "30",
+          "title": "Potensi Sagu Papua 3,9 Juta Hektare, Pemerintah Dorong Pembangunan Industri Sagu",
+          "link": "https://fr.tradingview.com/news/kontan:9e1f9b80587ea:0/",
+          "canonical_url": "https://fr.tradingview.com/news/kontan:9e1f9b80587ea:0",
+          "media_name": "TradingView",
+          "tanggal": "Wed, 23 Dec 2026 05:33:43 GMT",
+          "skor": 0.4791
         }
       ],
       "tone_hubungan": "K1",
@@ -11154,19 +10697,22 @@
       "isu": "Biodiesel B50 Tak Gerus Ekspor Sawit, Pemerintah Klaim Produksi CPO Tembus 60 Juta Ton",
       "sumber_isu": "klaster",
       "tanggal_awal": "2026-12-22",
-      "tanggal_terakhir": "2026-12-22",
+      "tanggal_terakhir": "2026-12-23",
       "_norm_title": "biodiesel b50 tak gerus ekspor sawit pemerintah klaim produksi cpo tembus 60 juta ton",
       "tone": "Netral",
       "tone_alasan": "Berita membahas kinerja industri sawit dan hilirisasi agro oleh Kemenko Perekonomian tanpa menyebut Kemenperin secara langsung.",
       "tone_keyakinan": "tinggi",
       "evaluated_at": "2026-12-23 04:07:31",
       "member_count_at_eval": 1,
-      "member_count": 1,
+      "member_count": 3,
       "sample_titles": [
-        "Biodiesel B50 Tak Gerus Ekspor Sawit, Pemerintah Klaim Produksi CPO Tembus 60 Juta Ton"
+        "Biodiesel B50 Tak Gerus Ekspor Sawit, Pemerintah Klaim Produksi CPO Tembus 60 Juta Ton",
+        "Airlangga sebut B50 butuh tambahan pasokan CPO hingga 4 juta ton",
+        "RI Butuh Tambahan 4 Juta Ton Minyak Sawit Buat B50 Tahun 2027"
       ],
       "sample_snippets": [
-        "sawitsetara.co – Kekhawatiran bahwa peningkatan mandatori biodiesel akan menggerus pasokan dan ekspor minyak kelapa sawit mentah (Crude Palm Oil/CPO) Indonesia terbantahkan oleh perkembangan kinerja industri sawit nasional. Pemerintah mengklaim, peningkatan bauran biodiesel dari B35 menjadi B40 hingga penerapan B50 justru berjalan beriringan dengan kenaikan ekspor produk turunan kelapa sawit.\nKementerian Koordinator (Kemenko) Bidang Perekonomian mencatat, peningkatan mandat biodiesel dari B35 pada 2024 menjadi B40 pada 2025 mendorong tambahan kebutuhan Fatty Acid Methyl Ester (FAME) sekitar 2–3 juta kiloliter. Kondisi tersebut sempat memunculkan kekhawatiran terhadap ketersediaan bahan baku sawit untuk memenuhi kebutuhan domestik.\nNamun, pada periode yang sama, ekspor produk turunan kelapa sawit juga mengalami peningkatan sekitar 2–3 juta kiloliter. Pola serupa diklaim terjadi ketika Indonesia beralih menuju B50 pada Juli 2026. Volume dan nilai ekspor produk turunan sawit tetap menunjukkan peningkatan.\nPlt. Deputi Bidang Koordinasi Industri, Ketenagakerjaan, dan Pariwisata Kemenko Perekonomian, Dida Gardera, mengatakan produksi kelapa sawit nasional meningkat dari sekitar 50 juta t"
+        "sawitsetara.co – Kekhawatiran bahwa peningkatan mandatori biodiesel akan menggerus pasokan dan ekspor minyak kelapa sawit mentah (Crude Palm Oil/CPO) Indonesia terbantahkan oleh perkembangan kinerja industri sawit nasional. Pemerintah mengklaim, peningkatan bauran biodiesel dari B35 menjadi B40 hingga penerapan B50 justru berjalan beriringan dengan kenaikan ekspor produk turunan kelapa sawit.\nKementerian Koordinator (Kemenko) Bidang Perekonomian mencatat, peningkatan mandat biodiesel dari B35 pada 2024 menjadi B40 pada 2025 mendorong tambahan kebutuhan Fatty Acid Methyl Ester (FAME) sekitar 2–3 juta kiloliter. Kondisi tersebut sempat memunculkan kekhawatiran terhadap ketersediaan bahan baku sawit untuk memenuhi kebutuhan domestik.\nNamun, pada periode yang sama, ekspor produk turunan kelapa sawit juga mengalami peningkatan sekitar 2–3 juta kiloliter. Pola serupa diklaim terjadi ketika Indonesia beralih menuju B50 pada Juli 2026. Volume dan nilai ekspor produk turunan sawit tetap menunjukkan peningkatan.\nPlt. Deputi Bidang Koordinasi Industri, Ketenagakerjaan, dan Pariwisata Kemenko Perekonomian, Dida Gardera, mengatakan produksi kelapa sawit nasional meningkat dari sekitar 50 juta t",
+        "kan itu ada kebutuhan terhadap FAME sekitar 20 juta (ton). Jadi dan itu ada kebutuhan tambahan untuk CPO-nya antara 3 sampai 4 juta\nJakarta (ANTARA) - Menteri Koordinator Bidang Perekonomian Airlangga Hartarto menyampaikan implementasi kebijakan biodiesel 50 persen (B50) akan membutuhkan tambahan pasokan minyak kelapa sawit mentah (crude palm oil/CPO) sekitar 3-4 juta ton.\nSelain itu, dibutuhkan fatty acid methyl ester (FAME) untuk mendukung implementasi kebijakan itu sekitar 20 juta ton.\n“Kan itu ada kebutuhan terhadap FAME sekitar 20 juta (ton). Jadi dan itu ada kebutuhan tambahan untuk CPO-nya antara 3 sampai 4 juta,” kata Airlangga saat ditemui di kantornya, Jakarta, Rabu.\nAirlangga menyampaikan hal tersebut setelah melakukan rapat dengan Menteri Koordinator Hilirisasi dan Transisi Energi yang sekaligus menjabat Menteri Energi dan Sumber Daya Mineral (ESDM) Bahlil Lahadalia di Kantor Kementerian ESDM pada Selasa kemarin (22/12).\nMeski demikian, Airlangga memastikan kebijakan B50 akan mulai diterapkan pada 2027.\nTerkait pendanaannya, ia menjelaskan bahwa pemerintah akan memanfaatkan dana Badan Pengelola Dana Perkebunan (BPDP) untuk mendukung implementasi B50.\nMenurut dia, keters"
       ],
       "matched_articles": [
         {
@@ -11177,6 +10723,24 @@
           "media_name": "sawitsetara.co",
           "tanggal": "Tue, 22 Dec 2026 05:32:39 GMT",
           "skor": 1.0
+        },
+        {
+          "id": "45",
+          "title": "Airlangga sebut B50 butuh tambahan pasokan CPO hingga 4 juta ton",
+          "link": "https://www.antaranews.com/berita/5935331/airlangga-sebut-b50-butuh-tambahan-pasokan-cpo-hingga-4-juta-ton",
+          "canonical_url": "https://antaranews.com/berita/5935331/airlangga-sebut-b50-butuh-tambahan-pasokan-cpo-hingga-4-juta-ton",
+          "media_name": "ANTARA News",
+          "tanggal": "Wed, 23 Dec 2026 16:33:54 GMT",
+          "skor": 0.5409
+        },
+        {
+          "id": "46",
+          "title": "RI Butuh Tambahan 4 Juta Ton Minyak Sawit Buat B50 Tahun 2027",
+          "link": "https://www.cnbcindonesia.com/news/20261223192641-4-796931/ri-butuh-tambahan-4-juta-ton-minyak-sawit-buat-b50-tahun-2027",
+          "canonical_url": "https://cnbcindonesia.com/news/20261223192641-4-796931/ri-butuh-tambahan-4-juta-ton-minyak-sawit-buat-b50-tahun-2027",
+          "media_name": "CNBC Indonesia",
+          "tanggal": "Wed, 23 Dec 2026 14:10:01 GMT",
+          "skor": 0.5122
         }
       ],
       "tone_hubungan": "K3",
@@ -11232,19 +10796,21 @@
       "isu": "Mendag Tambah Syarat Baru Ekspor Sawit, Berlaku 1 Maret 2027",
       "sumber_isu": "klaster",
       "tanggal_awal": "2026-12-22",
-      "tanggal_terakhir": "2026-12-22",
+      "tanggal_terakhir": "2026-12-23",
       "_norm_title": "mendag tambah syarat baru ekspor sawit berlaku 1 maret 2027",
       "tone": "Netral",
       "tone_alasan": "Berita membahas kebijakan ekspor dan aturan Mendag tanpa keterlibatan atau penyebutan institusi Kemenperin.",
       "tone_keyakinan": "tinggi",
       "evaluated_at": "2026-12-23 04:07:31",
       "member_count_at_eval": 1,
-      "member_count": 1,
+      "member_count": 2,
       "sample_titles": [
-        "Mendag Tambah Syarat Baru Ekspor Sawit, Berlaku 1 Maret 2027"
+        "Mendag Tambah Syarat Baru Ekspor Sawit, Berlaku 1 Maret 2027",
+        "Ekspor Produk Turunan Kelapa Sawit Wajib Menjalani Verifikasi oleh Surveyor Mulai Maret 2027 Berdasarkan Ketentuan Ekspor yang Direvisi"
       ],
       "sample_snippets": [
-        "Mendag Tambah Syarat Baru Ekspor Sawit, Berlaku 1 Maret 2027\nJakarta, CNBC Indonesia - Menteri Perdagangan Budi Santoso mengungkapkan adanya tambahan persyaratan untuk ekspor minyak sawit mentah atau Crude Palm Oil (CPO). Mulai 1 Maret 2027, eksportir sawit diwajibkan melengkapi dokumen Laporan Surveyor (LS) sebelum melakukan ekspor.\nKetentuan ini menjadi salah satu perubahan dalam aturan ekspor komoditas strategis, yakni batu bara, CPO, dan paduan besi (ferroalloy) yang akan mulai diterapkan pada 1 Januari 2027 melalui mekanisme ekspor satu pintu.\nBudi mengatakan, pemerintah saat ini masih mempersiapkan berbagai kebutuhan untuk menerapkan persyaratan tambahan tersebut, termasuk kesiapan lembaga surveyor. Hal ini dilakukan agar kebijakan baru tidak mengganggu kelancaran kegiatan ekspor sawit.\n\"Kemudian untuk kelapa sawit, persetujuan ekspor, dan nanti akan ada LS, laporan surveyor mulai 1 Maret 2027. Ini adalah tambahan persyaratan yang sekarang sedang kita persiapkan, kesiapan dari surveyor, lembaganya, dan juga kalau untuk regulasinya saya pikir nggak ada masalah, tapi kita mempersiapkan agar nanti tidak mengganggu kelancaran ekspor. Jadi semua dipersiapkan dengan baik, dan ekspo"
+        "Mendag Tambah Syarat Baru Ekspor Sawit, Berlaku 1 Maret 2027\nJakarta, CNBC Indonesia - Menteri Perdagangan Budi Santoso mengungkapkan adanya tambahan persyaratan untuk ekspor minyak sawit mentah atau Crude Palm Oil (CPO). Mulai 1 Maret 2027, eksportir sawit diwajibkan melengkapi dokumen Laporan Surveyor (LS) sebelum melakukan ekspor.\nKetentuan ini menjadi salah satu perubahan dalam aturan ekspor komoditas strategis, yakni batu bara, CPO, dan paduan besi (ferroalloy) yang akan mulai diterapkan pada 1 Januari 2027 melalui mekanisme ekspor satu pintu.\nBudi mengatakan, pemerintah saat ini masih mempersiapkan berbagai kebutuhan untuk menerapkan persyaratan tambahan tersebut, termasuk kesiapan lembaga surveyor. Hal ini dilakukan agar kebijakan baru tidak mengganggu kelancaran kegiatan ekspor sawit.\n\"Kemudian untuk kelapa sawit, persetujuan ekspor, dan nanti akan ada LS, laporan surveyor mulai 1 Maret 2027. Ini adalah tambahan persyaratan yang sekarang sedang kita persiapkan, kesiapan dari surveyor, lembaganya, dan juga kalau untuk regulasinya saya pikir nggak ada masalah, tapi kita mempersiapkan agar nanti tidak mengganggu kelancaran ekspor. Jadi semua dipersiapkan dengan baik, dan ekspo",
+        "Menteri Perdagangan (“Menteri”) telah menerbitkan Peraturan Menteri Perdagangan No. 37 Tahun 2026 tentang Perubahan atas Peraturan Menteri Perdagangan No. 16 Tahun 2026 tentang Kebijakan dan Pengaturan Ekspor Komoditas Sumber Daya Alam Strategis Kelapa Sawit (“Permendag 16/2026”).[1] Amandemen tersebut memperbolehkan pelaku usaha untuk tetap mengekspor produk turunan kelapa sawit, sepanjang BUMN Ekspor bertindak sebagai pemilik atau perantara tunggal.[2]\n......\nSubscribe to read more legal analysis.\nHukumonline Pro Intelligence\nPlatform AI hukum terpercaya sebagai solusi komprehensif riset Anda\n*Syarat dan ketentuan berlaku"
       ],
       "matched_articles": [
         {
@@ -11255,6 +10821,15 @@
           "media_name": "CNBC Indonesia",
           "tanggal": "Tue, 22 Dec 2026 04:31:32 GMT",
           "skor": 1.0
+        },
+        {
+          "id": "12",
+          "title": "Ekspor Produk Turunan Kelapa Sawit Wajib Menjalani Verifikasi oleh Surveyor Mulai Maret 2027 Berdasarkan Ketentuan Ekspor yang Direvisi",
+          "link": "https://pro.hukumonline.com/a/lt6b2b53a32126c/ekspor-produk-turunan-kelapa-sawit-wajib-menjalani-verifikasi-oleh-surveyor-mulai-maret-2027-berdasarkan-ketentuan-ekspor-yang-direvisi",
+          "canonical_url": "https://pro.hukumonline.com/a/lt6b2b53a32126c/ekspor-produk-turunan-kelapa-sawit-wajib-menjalani-verifikasi-oleh-surveyor-mulai-maret-2027-berdasarkan-ketentuan-ekspor-yang-direvisi",
+          "media_name": "Hukumonline",
+          "tanggal": "Wed, 23 Dec 2026 05:21:16 GMT",
+          "skor": 0.4794
         }
       ],
       "tone_hubungan": "K4",
@@ -11358,6 +10933,940 @@
       ],
       "tone_hubungan": "K1",
       "tone_arah": "mendukung"
+    },
+    {
+      "isu_id": "klaster_6c83a9fffd",
+      "isu": "BPOM Sebut Bebelac Tak Termasuk Produk Susu yang Ditarik",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-23",
+      "tanggal_terakhir": "2026-12-23",
+      "_norm_title": "bpom sebut bebelac tak termasuk produk susu yang ditarik",
+      "tone": "Netral",
+      "tone_alasan": "Berita membahas klarifikasi keamanan produk susu oleh BPOM, yang merupakan instansi lain di luar lingkup Kemenperin (A3).",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-24 04:06:00",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "BPOM Sebut Bebelac Tak Termasuk Produk Susu yang Ditarik"
+      ],
+      "sample_snippets": [
+        "tirto.id - Isu potensi cemaran toksin cereulide pada produk susu kembali beredar di media sosial dan dikaitkan dengan keamanan Bebelac di Indonesia. Namun, berdasarkan keterangan Badan Pengawas Obat dan Makanan (BPOM) RI pada Januari 2026, Bebelac tidak termasuk produk yang terdampak maupun diperintahkan untuk ditarik dari peredaran.\nBPOM menyebut penarikan produk di Indonesia hanya mencakup S-26 Promil Gold pHPro 1 untuk bayi usia 0–6 bulan dengan dua nomor bets, yakni 51530017C2 dan 51540017A1.\nBerdasarkan hasil pengujian BPOM terhadap sampel dari kedua bets tersebut, toksin cereulide tidak terdeteksi. Meski demikian, penarikan tetap dilakukan sebagai langkah kehati-hatian untuk melindungi konsumen.\nDengan demikian, informasi mengenai potensi cemaran pada produk dengan nomor bets tertentu tidak dapat digeneralisasi sebagai masalah keamanan seluruh produk susu atau merek lain.\nNomor bets merupakan identitas kelompok produksi yang digunakan untuk menelusuri bahan baku dan proses produksi suatu produk. Identifikasi hingga nomor bets memungkinkan otoritas keamanan pangan menentukan produk yang perlu ditarik secara lebih spesifik.\nDanone Indonesia selaku produsen Bebelac juga menyatak"
+      ],
+      "matched_articles": [
+        {
+          "id": "43",
+          "title": "BPOM Sebut Bebelac Tak Termasuk Produk Susu yang Ditarik",
+          "link": "https://tirto.id/bpom-sebut-bebelac-tak-termasuk-produk-susu-yang-ditarik-ie6m",
+          "canonical_url": "https://tirto.id/bpom-sebut-bebelac-tak-termasuk-produk-susu-yang-ditarik-ie6m",
+          "media_name": "Tirto.id",
+          "tanggal": "Wed, 23 Dec 2026 07:29:00 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K4",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_a40f34657a",
+      "isu": "Penuhi Nutrisi Anak, AceKid Luncurkan Susu Formula Berbahan Susu Segar",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-23",
+      "tanggal_terakhir": "2026-12-23",
+      "_norm_title": "penuhi nutrisi anak acekid luncurkan susu formula berbahan susu segar",
+      "tone": "Netral",
+      "tone_alasan": "Artikel mengulas peluncuran produk susu formula dan forum bisnis Tiongkok-Indonesia yang dihadiri KADIN tanpa kaitan langsung dengan Kemenperin.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-24 04:06:00",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Penuhi Nutrisi Anak, AceKid Luncurkan Susu Formula Berbahan Susu Segar"
+      ],
+      "sample_snippets": [
+        "MOMSMONEY.ID - Moms, untuk memenuhi kebutuhan nutrisi anak, jangan sembarangan pilih susu formula, ya. Perhatikan kandungan gizinya dan juga komposisi bahan yang digunakan.\nMerek susu formula anak dari perusahaan nutrisi asal Tiongkok, FEIHE membawa inovasi penggunaan susu sapi segar sebagai bahan utama produk susu formula.\nSelain penggunaan susu segar, produk tersebut diformulasikan tanpa tambahan sukrosa, maltodekstrin, maupun perisa sintetik. Komposisinya juga dilengkapi vitamin, mineral, DHA, ARA, kolin, serta prebiotik galaktooligosakarida (GOS).\nMelalui teknologi one-step fresh, susu sapi segar diolah langsung menjadi susu bubuk dalam satu tahap tanpa melalui proses rekonstitusi susu bubuk.\nFEIHE mengklaim, inovasi tersebut menjadi yang pertama di Indonesia untuk kategori susu formula pertumbuhan berbahan susu sapi segar yang sumber bahan bakunya dapat ditelusuri hingga peternakan asal.\nBaca Juga: Jangan Asal Pilih Susu Anak, Ini 5 Hal yang Perlu Diperhatikan Orang Tua!\nDari sisi proses produksi, FEIHE mengandalkan rantai pasok terintegrasi yang mencakup peternakan hingga fasilitas pengolahan. Susu segar yang diperoleh dari peternakan didinginkan hingga suhu 0–4 derajat Celsi"
+      ],
+      "matched_articles": [
+        {
+          "id": "44",
+          "title": "Penuhi Nutrisi Anak, AceKid Luncurkan Susu Formula Berbahan Susu Segar",
+          "link": "https://momsmoney.kontan.co.id/news/penuhi-nutrisi-anak-acekid-luncurkan-susu-formula-berbahan-susu-segar",
+          "canonical_url": "https://momsmoney.kontan.co.id/news/penuhi-nutrisi-anak-acekid-luncurkan-susu-formula-berbahan-susu-segar",
+          "media_name": "kontan.co.id",
+          "tanggal": "Wed, 23 Dec 2026 08:48:11 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K4",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_3e94bc6ede",
+      "isu": "Video: Warga RI Doyan Mamin Berkeju, Produsen Keju Tambah Jenis Produk",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-23",
+      "tanggal_terakhir": "2026-12-23",
+      "_norm_title": "video warga ri doyan mamin berkeju produsen keju tambah jenis produk",
+      "tone": "Netral",
+      "tone_alasan": "Berita mengulas prospek bisnis produsen keju swasta secara umum tanpa menyebutkan institusi atau kebijakan Kemenperin.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-24 04:06:00",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Video: Warga RI Doyan Mamin Berkeju, Produsen Keju Tambah Jenis Produk"
+      ],
+      "sample_snippets": [
+        "Video: Warga RI Doyan Mamin Berkeju, Produsen Keju Tambah Jenis Produk\nJakarta, CNBC Indonesia- Produsen keju olahan premium lokal, WINCHeez optimistis terhadap prospek industri keju Indonesia dengan market size mencapai Rp 14 Triliun. Pertumbuhan pasar dan permintaan keju dari segmen ritel maupun UMKM dan sektor bisnis yang terus bertumbuh menjadi peluang bagi industri keju lokal\nPresident Director PT Bangun Rasaguna Lestari (WINCheez), Nakim Hardja mencatat tren pertumbuhan permintaan keju ditopang masih kuatnya daya beli masyarakat serta peningkatan pendapatan masyarakat serta perumahan tren inovasi kuliner Indonesia.\nBagi WINCheez, sektor usaha kuliner menjadi target pasar yang menyerap produksi keju WINCheez mulai dari bakery, kafe, restoran hingga UMKM makanan dan minuman. Selain itu pasar tradisional terkait toko bahan kue juga menjadi segmen pasar bagi keju produksi WINCheez.\nSeperti apa prospek dan tantangan pengembangan bisnis keju lokal? Selengkapnya simak dialog Bunga Cinka dengan President Director PT Bangun Rasaguna Lestari (WINCheez), Nakim Hardja dalam Closing Bell, CNBC Indonesia"
+      ],
+      "matched_articles": [
+        {
+          "id": "1",
+          "title": "Video: Warga RI Doyan Mamin Berkeju, Produsen Keju Tambah Jenis Produk",
+          "link": "https://www.cnbcindonesia.com/market/20261223153400-19-796836/video-warga-ri-doyan-mamin-berkeju-produsen-keju-tambah-jenis-produk",
+          "canonical_url": "https://cnbcindonesia.com/market/20261223153400-19-796836/video-warga-ri-doyan-mamin-berkeju-produsen-keju-tambah-jenis-produk",
+          "media_name": "CNBC Indonesia",
+          "tanggal": "Wed, 23 Dec 2026 11:10:01 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K4",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_613e230e8a",
+      "isu": "RI Naikkan Campuran Biodiesel Wajib B50 ke B60 dan B70 pada 2028",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-23",
+      "tanggal_terakhir": "2026-12-23",
+      "_norm_title": "ri naikkan campuran biodiesel wajib b50 ke b60 dan b70 pada 2028",
+      "tone": "Netral",
+      "tone_alasan": "Isu berkaitan dengan kebijakan energi nasional terkait biodiesel dan sawit tanpa menyebut Kemenperin secara langsung.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-24 04:06:11",
+      "member_count_at_eval": 2,
+      "member_count": 2,
+      "sample_titles": [
+        "RI Naikkan Campuran Biodiesel Wajib B50 ke B60 dan B70 pada 2028",
+        "RI To Upgrade Mandatory B50 To B60 And B70 Blending In 2028"
+      ],
+      "sample_snippets": [
+        "JAKARTA — Presiden Prabowo Subianto memerintahkan pemerintah memasukkan campuran biodiesel wajib B70 pada 2028, sehingga porsi biodiesel dalam bahan bakar diesel naik menjadi 70%. Pemerintah sebelumnya meluncurkan program B50 pada 1 Juli 2026, dengan B60 semula direncanakan sebagai tahap berikutnya.\nInisiatif baru ini diperkirakan makin meningkatkan permintaan minyak sawit dalam negeri sebagai bahan baku utama biodiesel. Menurut Kementerian Koordinator Bidang Perekonomian, transisi dari B35 ke B40 pada 2024–2025 menaikkan permintaan fatty acid methyl esters (FAME) sekitar 2–3 miliar liter.\nEkspor belum tentu menyusut\nNamun pemerintah meyakini perluasan program biodiesel tidak otomatis mengurangi ekspor minyak sawit. Setelah B40 dan kemudian B50 diberlakukan, naiknya konsumsi dalam negeri diikuti oleh kenaikan pengiriman ekspor. Menurut kementerian, produksi minyak sawit Indonesia naik sekitar 10–15% dalam dua tahun terakhir.\nHilirisasi diperluas\nSeiring pengembangan bioenergi, pemerintah mendorong hilirisasi minyak sawit dan memperluas ragam produk bernilai tambah. Jumlah turunan sawit meningkat dari sekitar 50 menjadi lebih dari 200. Sektor sawit saat ini menyumbang sekitar 3,5% d",
+        "JAKARTA — Indonesian President Prabowo Subianto has instructed the government to introduce mandatory B70 biodiesel blending by 2028, increasing the biodiesel share in diesel fuel to 70%. The government previously launched its B50 program on 1 July 2026, with B60 initially planned as the next step.\nThe new initiative is expected to further increase domestic demand for palm oil as the primary feedstock for biodiesel production. According to Indonesia’s Coordinating Ministry for Economic Affairs, the transition from B35 to B40 in 2024–2025 increased demand for fatty acid methyl esters (FAME) by around 2–3 billion litres.\nExports not necessarily reduced\nHowever, the government believes that expanding the biodiesel program will not necessarily reduce palm oil exports. Following the introduction of B40 and subsequently B50, rising domestic consumption was accompanied by an increase in export shipments. According to the ministry, Indonesia’s palm oil production has increased by around 10–15% over the past two years.\nDownstream processing expanded\nAlongside bioenergy development, the Indonesian government is promoting downstream palm oil processing and expanding the range of value-added pr"
+      ],
+      "matched_articles": [
+        {
+          "id": "52",
+          "title": "RI Naikkan Campuran Biodiesel Wajib B50 ke B60 dan B70 pada 2028",
+          "link": "https://gapki.id/news/2026/12/23/ri-naikkan-campuran-biodiesel-b50-ke-b60-dan-b70-2028/",
+          "canonical_url": "https://gapki.id/news/2026/12/23/ri-naikkan-campuran-biodiesel-b50-ke-b60-dan-b70-2028",
+          "media_name": "Gabungan Pengusaha Kelapa Sawit Indonesia (GAPKI)",
+          "tanggal": "Wed, 23 Dec 2026 02:00:00 GMT",
+          "skor": 0.7646
+        },
+        {
+          "id": "54",
+          "title": "RI To Upgrade Mandatory B50 To B60 And B70 Blending In 2028",
+          "link": "https://gapki.id/en/news/2026/12/23/indonesia-b70-biodiesel-blending-2028/",
+          "canonical_url": "https://gapki.id/en/news/2026/12/23/indonesia-b70-biodiesel-blending-2028",
+          "media_name": "Gabungan Pengusaha Kelapa Sawit Indonesia (GAPKI)",
+          "tanggal": "Wed, 23 Dec 2026 03:00:00 GMT",
+          "skor": 0.7646
+        }
+      ],
+      "tone_hubungan": "K3",
+      "tone_arah": "tidak ada",
+      "tone_metode": "AI-isu"
+    },
+    {
+      "isu_id": "klaster_0ecc1e68eb",
+      "isu": "Penggunaan Biodiesel B50: Solusi atau Tantangan Baru?",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-23",
+      "tanggal_terakhir": "2026-12-23",
+      "_norm_title": "penggunaan biodiesel b50 solusi atau tantangan baru",
+      "tone": "Netral",
+      "tone_alasan": "Isu kebijakan mandatori biodiesel dan tantangannya berkaitan dengan industri sawit tanpa menyebut Kemenperin secara langsung, sehingga netral.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-24 04:06:00",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Penggunaan Biodiesel B50: Solusi atau Tantangan Baru?"
+      ],
+      "sample_snippets": [
+        "Peningkatan mandatori biodiesel dari B40 menjadi B50 merupakan upaya pemerintah Indonesia memperkuat ketahanan energi nasional. Kebijakan ini dilakukan dengan meningkatkan pemanfaatan minyak sawit domestik sebagai bahan baku biodiesel, sehingga menekan ketergantungan pasokan solar impor.\nPemerintah mulai memberlakukan B50 pada Juli 2026. Namun, implementasinya masih melalui proses transisi di sejumlah titik distribusi. Pemanfaatan jenis biodiesel ini dapat menjadi solusi pemenuhan kebutuhan energi dalam negeri, tetapi di sisi lain juga membuka tantangan baru bagi industri.\nApa Itu Biodiesel B50?\nBiodiesel B50 merupakan bahan bakar campuran yang terdiri dari 50% biodiesel dan 50% solar fosil.\nKomponen biodiesel yang digunakan dalam program mandatori di Indonesia adalah Fatty Acid Methyl Ester (FAME), yaitu bahan bakar nabati yang dihasilkan melalui pengolahan minyak nabati, terutama minyak kelapa sawit atau Crude Palm Oil (CPO).\nPenggunaan biodiesel di Indonesia telah melalui beberapa tahap peningkatan campuran, mulai dari B35, kemudian B40, hingga B50.\nPerbedaan ketiganya terletak pada proporsi FAME dan solar fosil yang terkandung dalam bahan bakar. Berikut perbandingan komposisiny"
+      ],
+      "matched_articles": [
+        {
+          "id": "53",
+          "title": "Penggunaan Biodiesel B50: Solusi atau Tantangan Baru?",
+          "link": "https://pgnlng.co.id/berita/wawasan/biodiesel-b50/",
+          "canonical_url": "https://pgnlng.co.id/berita/wawasan/biodiesel-b50",
+          "media_name": "PGN LNG Indonesia",
+          "tanggal": "Wed, 23 Dec 2026 04:52:20 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K3",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_0abc35a401",
+      "isu": "Kemenperin Pulihkan dan Salurkan Bantuan Mesin bagi IKM Terdampak Bencana di Sumut",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-23",
+      "tanggal_terakhir": "2026-12-23",
+      "_norm_title": "kemenperin pulihkan dan salurkan bantuan mesin bagi ikm terdampak bencana di sumut",
+      "tone": "Positif",
+      "tone_alasan": "Kemenperin menjadi pelaku utama dalam program pemulihan dan penyaluran bantuan mesin bagi IKM di Sumatera Utara.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-24 04:06:11",
+      "member_count_at_eval": 2,
+      "member_count": 2,
+      "sample_titles": [
+        "Kemenperin Pulihkan 397 IKM Sumut Pascabencana Banjir",
+        "Kemenperin Salurkan Bantuan Mesin dan Peralatan bagi 397 Industri Kecil Terdampak Bencana di Sumut"
+      ],
+      "sample_snippets": [
+        "INDUSTRY.co.id - Jakarta – Kementerian Perindustrian (Kemenperin) mempercepat pemulihan industri kecil yang terdampak banjir dan tanah longsor di Sumatera Utara (Sumut) pada 2025. Sebanyak 397 pelaku industri kecil di delapan kabupaten/kota mendapat bantuan mesin dan peralatan produksi agar dapat kembali menjalankan usahanya.\nBantuan tersebut menjadi bagian dari upaya pemerintah menghidupkan kembali aktivitas ekonomi masyarakat setelah bencana merusak tempat usaha, mesin produksi, hingga menghambat akses bahan baku dan pemasaran.\nWakil Menteri Perindustrian (Wamenperin) Faisol Riza mengatakan, pemulihan pascabencana tidak cukup hanya dengan membangun kembali infrastruktur yang rusak. Pemerintah juga perlu memastikan kapasitas produksi pelaku industri kecil dapat segera pulih sehingga masyarakat kembali memperoleh penghasilan.\n“Oleh karena itu, pemulihan pascabencana tidak hanya mencakup pembangunan kembali infrastruktur fisik, tetapi juga pemulihan kapasitas produksi dan menghidupkan kembali aktivitas ekonomi masyarakat,” ujar Faisol dalam keterangannya, Rabu (23/12).\nPenyerahan bantuan secara simbolis dilakukan Faisol pada Kamis (17/12) di Politeknik Teknologi Kimia Industri (PTKI",
+        "JAKARTA, (tubasmedia.com) – Kementerian Perindustrian (Kemenperin) terus memperkuat sinergi dengan pemerintah daerah dalam mempercepat pemulihan industri kecil yang terdampak bencana banjir dan tanah longsor di Sumatera Utara (Sumut) pada tahun 2025. Salah satu langkah konkret yang dilakukan adalah penyaluran bantuan mesin dan peralatan produksi kepada 397 pelaku industri kecil yang tersebar di delapan kabupaten/kota.\nWakil Menteri Perindustrian (Wamenperin) Faisol Riza menyampaikan bahwa bencana alam tersebut telah menyebabkan terganggunya aktivitas industri kecil, mulai dari kerusakan tempat usaha, hilangnya mesin dan peralatan produksi, hingga terhambatnya akses terhadap bahan baku dan pasar. Kondisi ini turut memengaruhi mata pencaharian masyarakat.\n“Oleh karena itu, pemulihan pascabencana tidak hanya mencakup pembangunan kembali infrastruktur fisik, tetapi juga pemulihan kapasitas produksi dan menghidupkan kembali aktivitas ekonomi masyarakat,” ujar Wamenperin, Rabu (23/12).\nPada Kamis (17/12), Wamenperin menyerahkan secara simbolis bantuan mesin dan peralatan kepada industri kecil yang terdampak bencana di wilayah Sumut.\nKegiatan yang dilaksanan di Politeknik Teknologi Kimia "
+      ],
+      "matched_articles": [
+        {
+          "id": "10",
+          "title": "Kemenperin Pulihkan 397 IKM Sumut Pascabencana Banjir",
+          "link": "https://www.industry.co.id/read/161116/kemenperin-pulihkan-397-ikm-sumut-pascabencana-banjir",
+          "canonical_url": "https://industry.co.id/read/161116/kemenperin-pulihkan-397-ikm-sumut-pascabencana-banjir",
+          "media_name": "Industry.co.id",
+          "tanggal": "Wed, 23 Dec 2026 08:05:00 GMT",
+          "skor": 0.4924
+        },
+        {
+          "id": "6",
+          "title": "Kemenperin Salurkan Bantuan Mesin dan Peralatan bagi 397 Industri Kecil Terdampak Bencana di Sumut",
+          "link": "https://tubasmedia.com/kemenperin-salurkan-bantuan-mesin-dan-peralatan-bagi-397-industri-kecil-terdampak-bencana-di-sumut/",
+          "canonical_url": "https://tubasmedia.com/kemenperin-salurkan-bantuan-mesin-dan-peralatan-bagi-397-industri-kecil-terdampak-bencana-di-sumut",
+          "media_name": "Tubas Media",
+          "tanggal": "Wed, 23 Dec 2026 07:35:19 GMT",
+          "skor": 0.4924
+        }
+      ],
+      "tone_hubungan": "K1",
+      "tone_arah": "mendukung",
+      "tone_metode": "AI-isu"
+    },
+    {
+      "isu_id": "klaster_e3aa8c340f",
+      "isu": "Kemenperin mengawal dan memperkuat pengembangan ekosistem industri bambu berkelanjutan di Bangli dan Bali melalui sinergi kolaborasi.",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-23",
+      "tanggal_terakhir": "2026-12-23",
+      "_norm_title": "kemenperin mengawal dan memperkuat pengembangan ekosistem industri bambu berkelanjutan di bangli dan bali melalui sinergi kolaborasi",
+      "tone": "Positif",
+      "tone_alasan": "Kemenperin menjadi pelaku utama dalam kegiatan pengawalan dan penguatan pengembangan industri bambu yang mendukung eksistensi institusi.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-24 04:06:11",
+      "member_count_at_eval": 3,
+      "member_count": 3,
+      "sample_titles": [
+        "Kemenperin Kawal Pengembangan Industri Bambu Berkelanjutan di Bangli",
+        "Kemenperin Kawal Sinergi Pengembangan Industri Bambu Berkelanjutan di Bali",
+        "Kemenperin Perkuat Industri Bambu di Bali"
+      ],
+      "sample_snippets": [
+        "Kementerian Perindustrian (Kemenperin) terus mendorong percepatan pengembangan industri berbasis sumber daya alam lokal untuk meningkatkan nilai tambah ekonomi, memperkuat daya saing industri nasional, serta mendukung pembangunan industri berkelanjutan. Salah satu langkah yang dilakukan adalah memperkuat kolaborasi antara pemerintah daerah dan pelaku usaha dalam membangun ekosistem industri bambu di Kabupaten Bangli, Bali.\nMenteri Perindustrian Muhammad Sarmuji menyampaikan bahwa kebijakan pengembangan industri agro nasional diarahkan pada hilirisasi sumber daya hayati yang memiliki nilai tambah tinggi dan berkelanjutan. Kebijakan tersebut sejalan dengan strategi pengembangan sektor manufaktur nasional yang berorientasi pada penguatan industri hijau dan bioekonomi berbasis potensi daerah.\nSebagai bentuk dukungan terhadap kebijakan tersebut, Kemenperin mengawal penandatanganan nota kesepahaman (Memorandum of Understanding/MoU) antara Pemerintah Kabupaten Bangli dan PT Tri Sakti Purwosari Makmur (KT&G TSPM Indonesia). Kerja sama ini mencakup pelaksanaan program tanggung jawab sosial perusahaan (Corporate Social Responsibility/CSR) dalam pengembangan industri bambu serta pembangunan B",
+        "JAKARTA, (tubasmedia.com) – Kementerian Perindustrian (Kemenperin) fokus mengakselerasi pengembangan industri berbasis potensi sumber daya alam lokal guna meningkatkan nilai tambah ekonomi, memperkuat daya saing industri nasional, serta mewujudkan pembangunan industri yang berkelanjutan.\nSalah satu upaya tersebut diwujudkan melalui sinergi antara pemerintah daerah dan pelaku usaha dalam pengembangan ekosistem industri bambu di Kabupaten Bangli, Bali.\nMenteri Perindustrian Muhammad Sarmuji dalam keterangannya menyampaikan bahwa kebijakan pengembangan industri agro nasional difokuskan pada hilirisasi sumber daya hayati bernilai tambah tinggi dan berkelanjutan.\nLangkah ini sejalan dengan arah pengembangan sektor manufaktur nasional yang mengedepankan penguatan industri hijau dan bioekonomi berbasis potensi lokal.\nDalam mendukung kebijakan tersebut, Kemenperin mengawal penandatanganan nota kesepahaman (Memorandum of Understanding/MoU) antara Pemerintah Kabupaten Bangli dan PT Tri Sakti Purwosari Makmur (KT&G TSPM Indonesia) mengenai pelaksanaan program tanggung jawab sosial perusahaan (Corporate Social Responsibility/CSR) untuk pengembangan industri bambu dan pembangunan Bamboo Communi"
+      ],
+      "matched_articles": [
+        {
+          "id": "5",
+          "title": "Kemenperin Kawal Pengembangan Industri Bambu Berkelanjutan di Bangli",
+          "link": "https://www.klikers.id/read/klik-news/kemenperin-kawal-pengembangan-industri-bambu-berkelanjutan-di-bangli/",
+          "canonical_url": "https://klikers.id/read/klik-news/kemenperin-kawal-pengembangan-industri-bambu-berkelanjutan-di-bangli",
+          "media_name": "klikers.id",
+          "tanggal": "Wed, 23 Dec 2026 03:38:43 GMT",
+          "skor": 0.9175
+        },
+        {
+          "id": "4",
+          "title": "Kemenperin Kawal Sinergi Pengembangan Industri Bambu Berkelanjutan di Bali",
+          "link": "https://tubasmedia.com/kemenperin-kawal-sinergi-pengembangan-industri-bambu-berkelanjutan-di-bali/",
+          "canonical_url": "https://tubasmedia.com/kemenperin-kawal-sinergi-pengembangan-industri-bambu-berkelanjutan-di-bali",
+          "media_name": "Tubas Media",
+          "tanggal": "Wed, 23 Dec 2026 07:35:19 GMT",
+          "skor": 0.9175
+        },
+        {
+          "id": "7",
+          "title": "Kemenperin Perkuat Industri Bambu di Bali",
+          "link": "https://ekonomi.tvrinews.com/berita/t7yygy1-kemenperin-perkuat-industri-bambu-di-bali",
+          "canonical_url": "https://ekonomi.tvrinews.com/berita/t7yygy1-kemenperin-perkuat-industri-bambu-di-bali",
+          "media_name": "TVRI News",
+          "tanggal": "Wed, 23 Dec 2026 03:45:00 GMT",
+          "skor": 0.5065
+        }
+      ],
+      "tone_hubungan": "K1",
+      "tone_arah": "mendukung",
+      "tone_metode": "AI-isu"
+    },
+    {
+      "isu_id": "klaster_27bcbd7054",
+      "isu": "Ekspor Tekstil Indonesia Target USD15 M 2027",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-23",
+      "tanggal_terakhir": "2026-12-23",
+      "_norm_title": "ekspor tekstil indonesia target usd15 m 2027",
+      "tone": "Positif",
+      "tone_alasan": "Kemenperin menjadi pelaku utama yang memaparkan strategi target ekspor dan revitalisasi industri tekstil, masuk dalam indikator Positif P1.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-24 04:06:00",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Ekspor Tekstil Indonesia Target USD15 M 2027"
+      ],
+      "sample_snippets": [
+        "Kemenperin Dorong Ekspor Tekstil dan Produk Tekstil Tembus USD15 Miliar pada 2027, Revitalisasi Pabrik Jadi Kunci\nEkoin.co – Kementerian Perindustrian (Kemenperin) menargetkan nilai ekspor tekstil dan produk tekstil (TPT) nasional menembus USD15 miliar pada 2027, naik dari realisasi tahun ini yang diperkirakan berada di kisaran USD12,8 miliar. Target tersebut disampaikan dalam rapat koordinasi strategi hilirisasi industri manufaktur yang digelar di Jakarta pada Selasa. Pemerintah menyebut revitalisasi mesin produksi dan efisiensi energi pabrik sebagai dua kunci utama untuk mengejar target ambisius itu.\nRevitalisasi Pabrik dan Insentif Fiskal\nDirektur Jenderal Industri Agro dan Kimia Kemenperin menjelaskan, pemerintah akan memberikan insentif fiskal berupa keringanan bea masuk impor mesin tekstil generasi baru bagi pabrik yang bersedia melakukan modernisasi lini produksi. Program ini menyasar sekitar 400 pabrik tekstil skala menengah yang selama ini masih menggunakan mesin berusia di atas 15 tahun, sehingga tingkat efisiensi produksinya tertinggal dibanding kompetitor regional seperti Vietnam dan Bangladesh.\nSelain insentif mesin, pemerintah juga mendorong penggunaan energi terbaruk"
+      ],
+      "matched_articles": [
+        {
+          "id": "56",
+          "title": "Ekspor Tekstil Indonesia Target USD15 M 2027",
+          "link": "https://www.ekoin.co/ekobis/ekonomi/kemenperin-dorong-ekspor-tekstil-dan-produk-tekstil-tembus-usd15-miliar-pada-2027-revitalisasi-pabrik-jadi-kunci/",
+          "canonical_url": "https://ekoin.co/ekobis/ekonomi/kemenperin-dorong-ekspor-tekstil-dan-produk-tekstil-tembus-usd15-miliar-pada-2027-revitalisasi-pabrik-jadi-kunci",
+          "media_name": "Ekoin.co",
+          "tanggal": "Wed, 23 Dec 2026 07:23:00 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K1",
+      "tone_arah": "mendukung"
+    },
+    {
+      "isu_id": "klaster_1d9b83ddbd",
+      "isu": "IEU-CEPA Berlaku 2027, Kopi dan Kakao RI Bisa Bebas Tarif",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-23",
+      "tanggal_terakhir": "2026-12-23",
+      "_norm_title": "ieu cepa berlaku 2027 kopi dan kakao ri bisa bebas tarif",
+      "tone": "Netral",
+      "tone_alasan": "Berita membahas perjanjian dagang IEU-CEPA dan Menteri Perdagangan tanpa melibatkan Kemenperin, sehingga dinilai netral.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-24 04:06:00",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "IEU-CEPA Berlaku 2027, Kopi dan Kakao RI Bisa Bebas Tarif"
+      ],
+      "sample_snippets": [
+        "IEU-CEPA Berlaku 2027, Kopi dan Kakao RI Bisa Bebas Tarif\nRabu, 23 Desember 2026 | 14:33 WIB\nMenteri Perdagangan Budi Santoso optimistis perjanjian dagang Indonesia-Uni Eropa atau Indonesia-European Union Comprehensive Economic Partnership Agreement (IEU-CEPA) yang mulai berlaku pada 1 Januari 2027 dapat meningkatkan ekspor Indonesia ke pasar Eropa.\nPerjanjian ini membuka peluang tarif bea masuk nol persen bagi komoditas unggulan Indonesia, termasuk kopi dan kakao, sehingga diharapkan memperkuat daya saing produk nasional, memperluas akses pasar Uni Eropa, serta mendorong pertumbuhan perdagangan Indonesia di pasar global.\n#IEUCEPA #IndonesiaUniEropa #EksporIndonesia #PerdaganganInternasional #BudiSantoso #KopiIndonesia #KakaoIndonesia #PasarEropa #EkonomiIndonesia #BeritasatuSiang #Beritasatu\nIKUTI UPDATE BERITA INI\nBERITA TERKAIT\nBERITA LAINNYA\nB-FILES"
+      ],
+      "matched_articles": [
+        {
+          "id": "41",
+          "title": "IEU-CEPA Berlaku 2027, Kopi dan Kakao RI Bisa Bebas Tarif",
+          "link": "https://www.beritasatu.com/multimedia/3050764/ieu-cepa-berlaku-2027-kopi-dan-kakao-ri-bisa-bebas-tarif",
+          "canonical_url": "https://beritasatu.com/multimedia/3050764/ieu-cepa-berlaku-2027-kopi-dan-kakao-ri-bisa-bebas-tarif",
+          "media_name": "BeritaSatu.com",
+          "tanggal": "Wed, 23 Dec 2026 07:33:34 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K4",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_4532591400",
+      "isu": "Pemerintah Target Persiapan Studi Kelayakan Industri Sagu di Papua Rampung Januari 2027",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-23",
+      "tanggal_terakhir": "2026-12-23",
+      "_norm_title": "pemerintah target persiapan studi kelayakan industri sagu di papua rampung januari 2027",
+      "tone": "Netral",
+      "tone_alasan": "Berita membahas rapat penyusunan studi kelayakan pembangunan Papua oleh Wapres tanpa menyebut Kemenperin.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-24 04:06:11",
+      "member_count_at_eval": 2,
+      "member_count": 2,
+      "sample_titles": [
+        "Pemerintah Target Persiapan Studi Kelayakan Industri Sagu di Papua Rampung Januari 2027",
+        "Wapres Amran targetkan pra-studi kelayakan Papua rampung Januari"
+      ],
+      "sample_snippets": [
+        "Pemerintah menjelaskan kelanjutan dari rencana pembangunan Papua lewat industri sagu. Nantinya, persiapan studi kelayakan atau pra feasibility study (Pra FS) akan dirampungkan paling lambat Januari 2027.\nSebelumnya, pemerintah menyebut potensi lahan sagu yang akan digarap seluas 3,9 juta hektare.\n“Tim sudah bekerja, kami target pra-FS maksimal satu bulan sudah selesai. Dan itu Januari, paling lambat akhir Januari (2027) sudah selesai, itu target kita. Karena Bapak Presiden sudah perintahkan bergerak cepat,” kata Amran usai rapat di Istana Wakil Presiden, Jakarta pada Rabu (23/12).\nAmran menjelaskan saat ini sudah ada tim akselerasi percepatan pembangunan Papua. Ia mendapat arahan bahwa pendekatan yang dilakukan di Papua haruslah berbasis kesejahteraan.\nSebelumnya, Amran juga menjelaskan bahwa rencana tersebut sudah dikomunikasikan dengan Presiden Prabowo Subianto.\n\"Khusus Papua, ada potensi yang akan kita garap di sana adalah ada sagu luasnya 3,9 juta hektare. Kita bangun industri nanti,\" kata Wapres Amran usai rapat soal Papua di Istana Wapres, Jakarta, Senin (21/12).\nSelain membangun industri sagu, pemerintah akan mengembangkan komoditas lain seperti kakao dan kopi. Amran menyebu",
+        "Wapres Amran targetkan pra-studi kelayakan Papua rampung Januari\nWakil Presiden (Wapres) Andi Amran Sulaiman (kanan) memimpin rapat mengenai penyusunan studi kelayakan pembangunan Papua di Istana Wapres, Jakarta, Rabu (23/12/2026). ANTARA FOTO/Fauzan.\n\"Tim sudah bekerja, kami target pra-FS (feasibility study) maksimal satu bulan sudah selesai, dan itu Januari, paling lambat akhir Januari sudah selesai. Itu target kita, karena Bapak Presiden sudah perintahkan bergerak cepat,\" kata Amran seusai memimpin rapat penyusunan studi kelayakan percepatan pembangunan Papua di Istana Wakil Presiden, Jakarta, Rabu.\nAmran mengatakan penyusunan dokumen tersebut merupakan tindak lanjut atas perintah Presiden Prabowo Subianto untuk mempercepat tahapan pembangunan di Papua.\nRapat tersebut digelar setelah Amran bertemu dengan sejumlah ekonom di kediaman pribadinya, Jakarta, pada Rabu pagi. Pertemuan dengan para ekonom dimulai pukul 06.00 WIB, sedangkan rapat di Istana Wapres berlangsung sekitar pukul 10.00 WIB.\nBaca juga: Wapres Amran lanjut pimpin rapat kembali bahas Papua bersama KEPP OKP\nRapat di Istana Wapres melibatkan Komite Eksekutif Percepatan Pembangunan Otonomi Khusus Papua (KEPP OKP), Waki"
+      ],
+      "matched_articles": [
+        {
+          "id": "16",
+          "title": "Pemerintah Target Persiapan Studi Kelayakan Industri Sagu di Papua Rampung Januari 2027",
+          "link": "https://kumparan.com/kumparanbisnis/pemerintah-target-persiapan-studi-kelayakan-industri-sagu-di-papua-rampung-januari-2027-28otlL4HxD9",
+          "canonical_url": "https://kumparan.com/kumparanbisnis/pemerintah-target-persiapan-studi-kelayakan-industri-sagu-di-papua-rampung-januari-2027-28otlL4HxD9",
+          "media_name": "Kumparan.com",
+          "tanggal": "Wed, 23 Dec 2026 10:30:00 GMT",
+          "skor": 0.7245
+        },
+        {
+          "id": "27",
+          "title": "Wapres Amran targetkan pra-studi kelayakan Papua rampung Januari",
+          "link": "https://m.antaranews.com/amp/berita/5934503/wapres-amran-targetkan-pra-studi-kelayakan-papua-rampung-januari",
+          "canonical_url": "https://m.antaranews.com/amp/berita/5934503/wapres-amran-targetkan-pra-studi-kelayakan-papua-rampung-januari",
+          "media_name": "ANTARA News",
+          "tanggal": "Wed, 23 Dec 2026 09:25:36 GMT",
+          "skor": 0.7245
+        }
+      ],
+      "tone_hubungan": "K4",
+      "tone_arah": "tidak ada",
+      "tone_metode": "AI-isu"
+    },
+    {
+      "isu_id": "klaster_277f0fe803",
+      "isu": "Pemerintah Dorong Pengembangan Industri Lokal untuk Atasi Pengangguran di Papua",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-23",
+      "tanggal_terakhir": "2026-12-23",
+      "_norm_title": "pemerintah dorong pengembangan industri lokal untuk atasi pengangguran di papua",
+      "tone": "Netral",
+      "tone_alasan": "Pemberitaan membahas langkah Wakil Presiden menekan pengangguran di Papua tanpa menyebut Kemenperin secara langsung.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-24 04:06:11",
+      "member_count_at_eval": 5,
+      "member_count": 5,
+      "sample_titles": [
+        "134 Ribu Orang Nganggur di Papua, Amran Mau Manfaatkan Sagu dan Kopi",
+        "Amran Optimistis Pembangunan Industri Bisa Pangkas Pengangguran Papua",
+        "Industri Sagu Digarap, Pengangguran Papua Bisa Terserap",
+        "Wapres Amran: Industri Sagu dan Kopi Bisa Serap 134 Ribu Pengangguran di Papua",
+        "Wapres optimistis industri sagu atasi masalah pengangguran di Papua"
+      ],
+      "sample_snippets": [
+        "Jakarta -\nWakil Presiden (Wapres) Andi Amran Sulaiman menyebut terdapat sekitar 134 ribu pengangguran di Papua. Pemerintah akan mendorong pembangunan industri di wilayah tersebut sekaligus membuka peluang kerja bagi masyarakat lokal.\nMenurutnya, Papua punya potensi sumber daya alam yang besar, salah satunya sagu dengan potensi lahan mencapai 3,9 juta hektare (ha). Ia menuturkan, Presiden telah memerintahkan pembangunan industri untuk mengembangkan potensi tersebut.\n\"Tenaga kerja ada pengangguran di sana 134 ribu orang. Kalau ini bergerak semua, itu (mengurangi) pengangguran tidak cukup. Harus ditambah dari luar. Tetapi kita selesaikan dulu persoalan ini di Papua,\" ujar Amran, kata dia di kediamannya, Kalibata, Jakarta Selatan, Rabu (23/12/2026)\nDengan sumber daya alam yang kaya, pemerintah ingin masyarakat Papua bukan jadi penonton. Tetapi, terlibat langsung dalam pengembangan, sehingga sumber daya manusia yang terserap juga dari warga lokal.\nMisalnya, kata Amran, penciptaan lapangan kerja bisa melalui pengembangan komoditas kopi dan sagu.\n\"Kita libatkan, bukan jadi penonton. Contoh kopi, mereka yang punya. Kita tanam kopi, miliknya mereka. Kemudian sagu, dia punya sagu. Kita tingg",
+        "- Amran menyebut pembangunan industri secara bertahap dapat mengurangi pengangguran di Papua.\n- Komoditas kopi, kakao, ubi, singkong, dan sagu menjadi potensi yang akan dikembangkan.\n- Ekonom dan akademisi dilibatkan untuk mempercepat pembangunan, investasi, serta pendekatan kesejahteraan di Papua.\nJakarta, IDN Times - Wakil Presiden RI, Andi Amran Sulaiman mengaku optimistis, angka pengangguran di Papua bisa berkurang drastis dengan membangun industri. Ia menyebut, Presiden RI, Prabowo Subianto sudah menyetujui anggaran untuk membangun industri secara bertahap.\n\"Anggarannya sudah disetujui oleh Bapak Presiden untuk membangun industri. Sudah disetujui, uangnya sudah ada, kita bangun secara bertahap,\" kata dia usai menggelar rapat keempat yang membahas isu Papua di Istana Wakil Presiden, Jakarta Pusat, Rabu (23/12/2026).\n- 1. Bangun industri perkebunan Amran mengatakan, pemerintah berupaya menyejahterakan masyarakat Papua dengan membangun industri perkebunan, khusus komoditas kopi, kakao, ubi, hingga singkong. Papua dinilai punya potensi alam yang sangat besar. Sekitar 3,95 hektare lahan bisa dimanfaatkan untuk mengembangkan industri ini. \"Kemudian berikutnya kita bangun kesejahtera"
+      ],
+      "matched_articles": [
+        {
+          "id": "17",
+          "title": "134 Ribu Orang Nganggur di Papua, Amran Mau Manfaatkan Sagu dan Kopi",
+          "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8810602/134-ribu-orang-nganggur-di-papua-amran-mau-manfaatkan-sagu-dan-kopi",
+          "canonical_url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8810602/134-ribu-orang-nganggur-di-papua-amran-mau-manfaatkan-sagu-dan-kopi",
+          "media_name": "detikFinance",
+          "tanggal": "Wed, 23 Dec 2026 05:49:52 GMT",
+          "skor": 0.6856
+        },
+        {
+          "id": "42",
+          "title": "Amran Optimistis Pembangunan Industri Bisa Pangkas Pengangguran Papua",
+          "link": "https://www.idntimes.com/business/economy/amran-optimistis-pengangguran-di-papua-berkurang-drastis-00-jkxzp-6tv179",
+          "canonical_url": "https://idntimes.com/business/economy/amran-optimistis-pengangguran-di-papua-berkurang-drastis-00-jkxzp-6tv179",
+          "media_name": "IDN Times",
+          "tanggal": "Wed, 23 Dec 2026 13:54:55 GMT",
+          "skor": 0.6388
+        },
+        {
+          "id": "23",
+          "title": "Industri Sagu Digarap, Pengangguran Papua Bisa Terserap",
+          "link": "https://www.liputan6.com/bisnis/read/8359148/industri-sagu-digarap-pengangguran-papua-bisa-terserap",
+          "canonical_url": "https://liputan6.com/bisnis/read/8359148/industri-sagu-digarap-pengangguran-papua-bisa-terserap",
+          "media_name": "Liputan6.com",
+          "tanggal": "Wed, 23 Dec 2026 07:12:51 GMT",
+          "skor": 0.6159
+        },
+        {
+          "id": "29",
+          "title": "Wapres Amran: Industri Sagu dan Kopi Bisa Serap 134 Ribu Pengangguran di Papua",
+          "link": "https://mediaindonesia.com/ekonomi/970608/wapres-amran-industri-sagu-dan-kopi-bisa-serap-134-ribu-pengangguran-di-papua",
+          "canonical_url": "https://mediaindonesia.com/ekonomi/970608/wapres-amran-industri-sagu-dan-kopi-bisa-serap-134-ribu-pengangguran-di-papua",
+          "media_name": "Media Indonesia",
+          "tanggal": "Wed, 23 Dec 2026 07:13:00 GMT",
+          "skor": 0.6856
+        },
+        {
+          "id": "19",
+          "title": "Wapres optimistis industri sagu atasi masalah pengangguran di Papua",
+          "link": "https://www.antaranews.com/berita/5933978/wapres-optimistis-industri-sagu-atasi-masalah-pengangguran-di-papua",
+          "canonical_url": "https://antaranews.com/berita/5933978/wapres-optimistis-industri-sagu-atasi-masalah-pengangguran-di-papua",
+          "media_name": "ANTARA News",
+          "tanggal": "Wed, 23 Dec 2026 04:35:53 GMT",
+          "skor": 0.6171
+        }
+      ],
+      "tone_hubungan": "K4",
+      "tone_arah": "tidak ada",
+      "tone_metode": "AI-isu"
+    },
+    {
+      "isu_id": "klaster_c05a316249",
+      "isu": "Pemerintah Siapkan Strategi Akselerasi Pembangunan Papua Lewat Industri Sagu dan Infrastruktur",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-23",
+      "tanggal_terakhir": "2026-12-23",
+      "_norm_title": "pemerintah siapkan strategi akselerasi pembangunan papua lewat industri sagu dan infrastruktur",
+      "tone": "Netral",
+      "tone_alasan": "Berita membahas langkah pemerintah pusat dan Wapres dalam pembangunan Papua tanpa menyebut Kemenperin.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-24 04:06:11",
+      "member_count_at_eval": 5,
+      "member_count": 5,
+      "sample_titles": [
+        "Amran Gaspol Bangun Papua, Siapkan Jalan Rp4,4 Triliun hingga Industri Sagu dan Kopi",
+        "Potensi Sagu Papua 3,9 Juta Hektare, Industri Pengolahan Disiapkan",
+        "Prabowo Perintahkan Amran Bangun Industri Sagu di Papua, Potensi Lahan Capai 3,9 Juta Hektare",
+        "Wapres Amran Bicara Strategi Prabowo Bangun Papua: Industri Sagu, Kopi hingga Investasi Rp4,4 T",
+        "Wapres Andi Amran Sulaiman Ungkap Rencana Papua: Industri Sagu 3,9 Juta Ha & Jalan Rp4,4 Triliun"
+      ],
+      "sample_snippets": [
+        "Amran Gaspol Bangun Papua, Siapkan Jalan Rp4,4 Triliun hingga Industri Sagu dan Kopi\n- Biro Wakil Sekretariat Presiden\nJakarta, VIVA - Wakil Presiden RI Andi Amran Sulaiman mulai mengakselerasi pembangunan Papua dengan menyiapkan sejumlah program infrastruktur, industrialisasi komoditas lokal, hingga pembentukan kelompok kerja (Pokja) bersama para ekonom. Langkah tersebut dilakukan untuk mempercepat peningkatan kesejahteraan masyarakat sekaligus mendorong investasi di wilayah Papua.\nUpaya percepatan itu dibahas Amran bersama sekitar 20 ekonom Indonesia dalam pertemuan di kediamannya di Kalibata, Jakarta Selatan, Rabu, 23 Desember 2026. Pertemuan yang dimulai sejak pagi tersebut membahas sejumlah strategi pembangunan Papua, mulai dari pendekatan kesejahteraan, pembangunan infrastruktur, hilirisasi, hingga percepatan realisasi investasi.\nAmran mengatakan, masukan dari para ekonom diperlukan agar program pembangunan yang telah mendapat persetujuan Presiden Prabowo Subianto dapat berjalan lebih terarah dan memberikan manfaat langsung kepada masyarakat.\n\"Kita ingin masukan, luar biasa masukan dari beliau-beliau, ada 20 ekonom Indonesia hadir dan memberikan masukan yang positif untuk neg",
+        "JAKARTA – Pemerintah menyiapkan pembangunan industri pengolahan sagu di Papua untuk mengoptimalkan potensi lahan sagu seluas 3,9 juta hektare. Pengembangan industri tersebut diharapkan dapat menarik investasi, memperkuat hilirisasi, membuka lapangan kerja, serta meningkatkan kesejahteraan masyarakat setempat.\nWakil Presiden (Wapres) Andi Amran Sulaiman mengatakan, Presiden Prabowo Subianto telah memberikan arahan untuk membangun industri pengolahan sagu di Papua. Menurutnya, pengembangan komoditas tersebut harus melibatkan masyarakat lokal agar manfaat ekonomi dapat dirasakan langsung oleh penduduk setempat.\n\"Ada sagu. Potensi sagu di sana ada 3,9 juta hektare. Insyaallah Bapak Presiden sudah perintahkan bangun industrinya,\" kata Amran dalam konferensi pers, Rabu (23/12/2026).\nAmran menegaskan, masyarakat Papua tidak boleh hanya menjadi penonton dalam pengembangan industri berbasis potensi daerah. Sebaliknya, mereka harus terlibat sebagai pemilik sekaligus penggerak kegiatan ekonomi.\nDia mengungkapkan, saat ini terdapat sekitar 134 ribu pengangguran di Papua. Karena itu, pembangunan industri pengolahan sagu diharapkan mampu menciptakan lapangan kerja baru dan mendorong aktivitas ek"
+      ],
+      "matched_articles": [
+        {
+          "id": "22",
+          "title": "Amran Gaspol Bangun Papua, Siapkan Jalan Rp4,4 Triliun hingga Industri Sagu dan Kopi",
+          "link": "https://www.viva.co.id/berita/nasional/1952499-amran-gaspol-bangun-papua-siapkan-jalan-rp44-triliun-hingga-industri-sagu-dan-kopi",
+          "canonical_url": "https://viva.co.id/berita/nasional/1952499-amran-gaspol-bangun-papua-siapkan-jalan-rp44-triliun-hingga-industri-sagu-dan-kopi",
+          "media_name": "VIVA.co.id",
+          "tanggal": "Wed, 23 Dec 2026 05:22:23 GMT",
+          "skor": 0.7675
+        },
+        {
+          "id": "25",
+          "title": "Potensi Sagu Papua 3,9 Juta Hektare, Industri Pengolahan Disiapkan",
+          "link": "https://economy.okezone.com/read/2026/12/23/320/3261608/potensi-sagu-papua-3-9-juta-hektare-industri-pengolahan-disiapkan",
+          "canonical_url": "https://economy.okezone.com/read/2026/12/23/320/3261608/potensi-sagu-papua-3-9-juta-hektare-industri-pengolahan-disiapkan",
+          "media_name": "economy.okezone.com",
+          "tanggal": "Wed, 23 Dec 2026 08:50:39 GMT",
+          "skor": 0.8626
+        },
+        {
+          "id": "26",
+          "title": "Prabowo Perintahkan Amran Bangun Industri Sagu di Papua, Potensi Lahan Capai 3,9 Juta Hektare",
+          "link": "https://wartaekonomi.co.id/read656797/prabowo-perintahkan-amran-bangun-industri-sagu-di-papua-potensi-lahan-capai-39-juta-hektare",
+          "canonical_url": "https://wartaekonomi.co.id/read656797/prabowo-perintahkan-amran-bangun-industri-sagu-di-papua-potensi-lahan-capai-39-juta-hektare",
+          "media_name": "Warta Ekonomi",
+          "tanggal": "Wed, 23 Dec 2026 07:41:00 GMT",
+          "skor": 0.8626
+        },
+        {
+          "id": "20",
+          "title": "Wapres Amran Bicara Strategi Prabowo Bangun Papua: Industri Sagu, Kopi hingga Investasi Rp4,4 T",
+          "link": "https://www.kompas.tv/video/709290/wapres-amran-bicara-strategi-prabowo-bangun-papua-industri-sagu-kopi-hingga-investasi-rp4-4-t",
+          "canonical_url": "https://kompas.tv/video/709290/wapres-amran-bicara-strategi-prabowo-bangun-papua-industri-sagu-kopi-hingga-investasi-rp4-4-t",
+          "media_name": "Kompas.tv",
+          "tanggal": "Wed, 23 Dec 2026 04:48:00 GMT",
+          "skor": 0.6902
+        },
+        {
+          "id": "24",
+          "title": "Wapres Andi Amran Sulaiman Ungkap Rencana Papua: Industri Sagu 3,9 Juta Ha & Jalan Rp4,4 Triliun",
+          "link": "https://radarkudus.jawapos.com/nasional/2612230019/wapres-andi-amran-sulaiman-ungkap-rencana-papua-industri-sagu-39-juta-ha-jalan-rp44-triliun",
+          "canonical_url": "https://radarkudus.jawapos.com/nasional/2612230019/wapres-andi-amran-sulaiman-ungkap-rencana-papua-industri-sagu-39-juta-ha-jalan-rp44-triliun",
+          "media_name": "Radar Kudus",
+          "tanggal": "Wed, 23 Dec 2026 02:29:47 GMT",
+          "skor": 0.7675
+        }
+      ],
+      "tone_hubungan": "K4",
+      "tone_arah": "tidak ada",
+      "tone_metode": "AI-isu"
+    },
+    {
+      "isu_id": "klaster_ff9617a6d4",
+      "isu": "Amran Punya Strategi Agar Warga Papua Untung dari Industri Sagu",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-23",
+      "tanggal_terakhir": "2026-12-23",
+      "_norm_title": "amran punya strategi agar warga papua untung dari industri sagu",
+      "tone": "Netral",
+      "tone_alasan": "Berita membahas arahan Wakil Presiden terkait pengembangan industri sagu di Papua yang berkaitan dengan program dan kebijakan sektor industri, namun tidak menyebut atau melibatkan Kemenperin secara langsung.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-24 04:06:00",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Amran Punya Strategi Agar Warga Papua Untung dari Industri Sagu"
+      ],
+      "sample_snippets": [
+        "Liputan6.com, Jakarta - Wakil Presiden (Wapres) Andi Amran Sulaiman menekankan pengembangan industri sagu di Papua harus melibatkan industri kecil dan menengah (IKM) serta masyarakat lokal, bukan sekadar membangun pabrik berskala besar, agar warga bisa terlibat langsung dalam produksi sekaligus merasakan manfaat ekonominya.\nPesan tersebut disampaikan dalam rapat penyusunan studi kelayakan pembangunan industri sagu di Papua, yang digelar di Ruang Rapat Enggano, Gedung II Lantai 1, Sekretariat Wakil Presiden, Jakarta, Rabu (23/12/2026).\n\"Bisa enggak (yang) kelola itu keluarga? (Skala) yang kecil, bukan satu dusun. Dia kelola, tiga orang kelola,\" ujar Amran.\nAdvertisement\nDia mengarahkan agar pengembangan industri sagu dilakukan melalui pola klaster yang mengintegrasikan industri berskala besar dengan IKM.\n\"Setiap klaster akan dibentuk berdasarkan komoditas dan produk yang dikembangkan, dengan mempertimbangkan potensi serta karakteristik wilayah setempat. Dalam skema yang dibahas, setiap IKM direncanakan mengelola lahan rata-rata sekitar 200 hektare,\" papar Amran.\nMenurut dia, pola pengelolaan berskala kecil dengan melibatkan keluarga akan membuka ruang partisipasi yang lebih luas bag"
+      ],
+      "matched_articles": [
+        {
+          "id": "21",
+          "title": "Amran Punya Strategi Agar Warga Papua Untung dari Industri Sagu",
+          "link": "https://www.liputan6.com/news/read/8359515/amran-punya-strategi-agar-warga-papua-untung-dari-industri-sagu",
+          "canonical_url": "https://liputan6.com/news/read/8359515/amran-punya-strategi-agar-warga-papua-untung-dari-industri-sagu",
+          "media_name": "Liputan6.com",
+          "tanggal": "Wed, 23 Dec 2026 15:40:16 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K3",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_073ba8414e",
+      "isu": "Berita Terbaru Industri Sagu Hari Ini",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-23",
+      "tanggal_terakhir": "2026-12-23",
+      "_norm_title": "berita terbaru industri sagu hari ini",
+      "tone": "Netral",
+      "tone_alasan": "Berita membahas industri sagu oleh Wapres dan tokoh lain tanpa keterkaitan langsung dengan Kemenperin, sehingga dikategorikan netral.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-24 04:06:00",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Berita Terbaru Industri Sagu Hari Ini"
+      ],
+      "sample_snippets": [
+        "Headline\nKardinal Suharyo ajak masyarakat membangun kehidupan lebih manusiawi di tengah berbagai persoalan bangsa.\nWakil Presiden Andi Amran Sulaiman menargetkan industri sagu di Papua dapat mengatasi masalah pengangguran dan melibatkan Orang Asli Papua (OAP).\nCopyright @ 2026 Media Group - mediaindonesia. All Rights Reserved"
+      ],
+      "matched_articles": [
+        {
+          "id": "28",
+          "title": "Berita Terbaru Industri Sagu Hari Ini",
+          "link": "https://mediaindonesia.com/tag/industri-sagu",
+          "canonical_url": "https://mediaindonesia.com/tag/industri-sagu",
+          "media_name": "Media Indonesia",
+          "tanggal": "Wed, 23 Dec 2026 14:30:50 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K4",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_f7b623f5c3",
+      "isu": "Ekspor 10.000 Ton Bungkil Sawit ke Turki, PalmCo Bidik Pasar Pakan Ternak Global",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-23",
+      "tanggal_terakhir": "2026-12-23",
+      "_norm_title": "ekspor 10 000 ton bungkil sawit ke turki palmco bidik pasar pakan_ternak global",
+      "tone": "Netral",
+      "tone_alasan": "Berita mengenai ekspor bungkil sawit oleh PalmCo berkaitan dengan industri kelapa sawit yang berada dalam lingkup pembinaan Kemenperin, namun tanpa menyebut institusi atau narasumber Kemenperin secara langsung.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-24 04:06:00",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Ekspor 10.000 Ton Bungkil Sawit ke Turki, PalmCo Bidik Pasar Pakan Ternak Global"
+      ],
+      "sample_snippets": [
+        "Belawan – Indonesia memiliki peluang besar meningkatkan nilai ekonomi industri kelapa sawit melalui pemanfaatan produk turunannya. Salah satunya bungkil inti sawit atau Palm Kernel Meal (PKM), yang digunakan sebagai bahan baku pakan ternak dan memiliki pasar di sejumlah negara.\nPeluang tersebut dimanfaatkan Sub Holding PTPN III (Persero), PT Perkebunan Nusantara IV (Persero) dengan memperluas pasar ekspor PKM ke Turki. Perusahaan melepas pengiriman sebanyak 10.000 metrik ton melalui Pelabuhan Belawan, Sumatera Utara, Selasa (22/12/2026), dengan nilai transaksi mencapai USD 1,58 juta atau setara Rp28,91 miliar.\nPengiriman ini merupakan ekspor kedua PalmCo ke kawasan Timur Tengah dan sekitarnya setelah sebelumnya mengirimkan 5.000 ton PKM ke Arab Saudi melalui Pelabuhan Dumai, Riau, pada November 2026.\nData Departemen Pertanian Amerika Serikat (USDA) memperkirakan produksi bungkil inti sawit Indonesia mencapai sekitar 6,41 juta ton pada tahun pemasaran 2025/2026, atau sekitar 58 persen dari produksi global. Besarnya produksi tersebut menunjukkan potensi ekonomi PKM sebagai produk turunan industri kelapa sawit Indonesia.\nDirektur Utama PTPN IV PalmCo Jatmiko K. Santosa mengatakan, pen"
+      ],
+      "matched_articles": [
+        {
+          "id": "55",
+          "title": "Ekspor 10.000 Ton Bungkil Sawit ke Turki, PalmCo Bidik Pasar Pakan Ternak Global",
+          "link": "https://investigasibhayangkara.com/ekspor-10-000-ton-bungkil-sawit-ke-turki-palmco-bidik-pasar-pakan-ternak-global/",
+          "canonical_url": "https://investigasibhayangkara.com/ekspor-10-000-ton-bungkil-sawit-ke-turki-palmco-bidik-pasar-pakan-ternak-global",
+          "media_name": "investigasi bhayangkara indonesia",
+          "tanggal": "Wed, 23 Dec 2026 11:13:59 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K3",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_76292f3328",
+      "isu": "Olah Hasil Samping Sawit Jadi Pakan Ternak, Potensi Ekonomi Capai Rp30,56 Miliar",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-23",
+      "tanggal_terakhir": "2026-12-23",
+      "_norm_title": "olah hasil samping sawit jadi pakan_ternak potensi ekonomi capai rp 30_56 miliar",
+      "tone": "Netral",
+      "tone_alasan": "Berita membahas kinerja ekspor hasil samping sawit oleh PTPN IV PalmCo tanpa menyebut Kemenperin, sehingga dikategorikan tidak berkaitan.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-24 04:06:00",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Olah Hasil Samping Sawit Jadi Pakan Ternak, Potensi Ekonomi Capai Rp30,56 Miliar"
+      ],
+      "sample_snippets": [
+        "Olah Hasil Samping Sawit Jadi Pakan Ternak, Potensi Ekonomi Capai Rp30,56 Miliar\nAKURAT.CO Subholding perkebunan PT Perkebunan Nusantara IV (Persero) atau PalmCo mencatat peningkatan nilai tambah ekonomi (added value).\nTercatat sebesar USD1,72 juta atau setara Rp30,56 miliar sepanjang 2026 dari optimalisasi hasil samping pengolahan kelapa sawit berupa bungkil inti sawit (palm kernel meal/PKM) untuk bahan baku pakan ternak global.\nCapaian tersebut ditopang melalui skema ekspor langsung ke berbagai negara, termasuk pelepasan 10.000 metrik ton PKM perdana ke Turki melalui Pelabuhan Belawan, Sumatera Utara, Selasa (22/12/2026), dengan nilai transaksi mencapai USD1,58 juta atau sekitar Rp28,91 miliar.\nPengiriman melalui kapal MT Rex Avex ini menyusul ekspor 5.000 ton ke Arab Saudi via Pelabuhan Dumai, Riau, pada November lalu, melengkapi pasar eksisting seperti Belanda.\nBaca Juga: PTPN IV PalmCo Rampungkan Sertifikasi Antisuap ISO 37001 di 7 Regional\nDirektur Utama PTPN IV PalmCo, Jatmiko K. Santosa, menjelaskan bahwa perluasan tujuan ekspor ke pasar non-tradisional menjadi kunci untuk mendongkrak daya saing sekaligus mengurangi ketergantungan komoditas sawit pada negara pembeli tertent"
+      ],
+      "matched_articles": [
+        {
+          "id": "47",
+          "title": "Olah Hasil Samping Sawit Jadi Pakan Ternak, Potensi Ekonomi Capai Rp30,56 Miliar",
+          "link": "https://www.akurat.co/riil/917212/olah-hasil-samping-sawit-jadi-pakan-ternak-potensi-ekonomi-capai-rp30-56-miliar",
+          "canonical_url": "https://akurat.co/riil/917212/olah-hasil-samping-sawit-jadi-pakan-ternak-potensi-ekonomi-capai-rp30-56-miliar",
+          "media_name": "Akurat.co",
+          "tanggal": "Wed, 23 Dec 2026 06:53:26 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K4",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_268dca40d9",
+      "isu": "Astra Agro Lestari Olah Limbah Sawit Jadi Biogas, Targetkan Penurunan Emisi 30 Persen pada 2030",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-23",
+      "tanggal_terakhir": "2026-12-23",
+      "_norm_title": "astra agro lestari olah limbah sawit jadi biogas targetkan penurunan emisi 30 persen pada 2030",
+      "tone": "Netral",
+      "tone_alasan": "Topik terkait sektor/program kerja Kemenperin tanpa dukungan atau serangan jelas (indikator Ne2).",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-24 04:06:00",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Astra Agro Lestari Olah Limbah Sawit Jadi Biogas, Targetkan Penurunan Emisi 30 Persen pada 2030"
+      ],
+      "sample_snippets": [
+        "RIAU, KOMPAS.TV - PT Astra Agro Lestari Tbk memanfaatkan limbah hasil pengolahan kelapa sawit menjadi energi terbarukan berupa biogas melalui penerapan teknologi methane capture untuk menangkap gas metana dari limbah cair atau Palm Oil Mill Effluent (POME).\nSalah satu penerapan teknologi tersebut dilakukan di PT Kimia Tirta Utama, anak usaha Astra Agro Lestari yang mengelola perkebunan kelapa sawit di Kabupaten Siak, Riau.\nDirektur Astra Agro Lestari, Bandung Sahari, mengatakan proses produksi minyak sawit menghasilkan dua jenis limbah, yakni limbah padat dan limbah cair.\nDalam pengelolaan limbah cair, terdapat gas metana yang menjadi salah satu penyumbang emisi dari kegiatan produksi minyak sawit.\n\"Jadi dalam produksi minyak sawit itu ada dua jenis limbah yang kemudian dihasilkan, limbah padat dan limbah cair. Limbah cair yang kemudian kita sebut dengan POME, dan itu menghasilkan gas yang namanya gas metan,\" ujar Bandung di Riau, Jumat (18/12/2026), seperti dilaporkan jurnalis KompasTV, Kiki Rozhaki.\nBandung menyebut gas metana berkontribusi sekitar 60 hingga 70 persen terhadap emisi yang dihasilkan dalam produksi minyak sawit.\nOleh karena itu, pemasangan teknologi methane capture"
+      ],
+      "matched_articles": [
+        {
+          "id": "51",
+          "title": "Astra Agro Lestari Olah Limbah Sawit Jadi Biogas, Targetkan Penurunan Emisi 30 Persen pada 2030",
+          "link": "https://www.kompas.tv/regional/709208/astra-agro-lestari-olah-limbah-sawit-jadi-biogas-targetkan-penurunan-emisi-30-persen-pada-2030?page=all",
+          "canonical_url": "https://kompas.tv/regional/709208/astra-agro-lestari-olah-limbah-sawit-jadi-biogas-targetkan-penurunan-emisi-30-persen-pada-2030?page=all",
+          "media_name": "Kompas.tv",
+          "tanggal": "Tue, 22 Dec 2026 17:30:00 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K3",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_4399fefcf2",
+      "isu": "GAPKI: Kelapa Sawit Sumbang Devisa Terbesar Kedua, 2026 Tembus Rp700 T",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-23",
+      "tanggal_terakhir": "2026-12-23",
+      "_norm_title": "gapki kelapa sawit sumbang devisa terbesar kedua 2026 tembus rp 700 t",
+      "tone": "Netral",
+      "tone_alasan": "Berita memuat pernyataan asosiasi sawit (GAPKI) mengenai kontribusi devisa tanpa melibatkan Kemenperin secara langsung.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-24 04:06:00",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "GAPKI: Kelapa Sawit Sumbang Devisa Terbesar Kedua, 2026 Tembus Rp700 T"
+      ],
+      "sample_snippets": [
+        "- GAPKI menyebut kelapa sawit tetap menjadi penyumbang devisa terbesar kedua Indonesia setelah batubara, dengan nilai hampir Rp700 triliun sepanjang 2026.\n- Sekjen GAPKI mengklaim tudingan sawit merusak habitat dan memicu karhutla merupakan propaganda perang dagang; ia menyebut hanya 3 persen sawit terdampak kebakaran akibat El Nino.\n- GAPKI menilai industri sawit tetap beroperasi saat krisis 1998 dan pandemi 2020, menopang devisa, bantuan sembako, serta ekonomi lokal dan nasional.\nSemarang, IDN Times - Gabungan Asosiasi Pengusaha Kelapa Sawit Indonesia (GAPKI) menyebutkan komoditas kelapa sawit sejak bertahun-tahun tetap menjadi produk yang menyumbang nilai devisa terbesar kedua setelah batubara.\nBahkan sepanjang tahun ini komoditas kelapa sawit mampu menyumbangkan total devisa negara mencapai Rp700 triliun.\n\"Kelapa sawit ini dari tahun ke tahun tetap menjadi alat penyumbang devisa kedua terbesar di Indonesia setelah batubara. Tahun ini nilainya menembus hampir Rp700 triliun,\" tutur Sekjen GAPKI, M Hadi Sugeng saat berbicara dalam pelaksanaan workshop jurnalistik sawit yang diinisiasi PWI dan GAPKI di Hotel Novotel Semarang, Rabu (23/12/2026).\nWalaupun selama ini tanaman kelapa sa"
+      ],
+      "matched_articles": [
+        {
+          "id": "11",
+          "title": "GAPKI: Kelapa Sawit Sumbang Devisa Terbesar Kedua, 2026 Tembus Rp700 T",
+          "link": "https://jateng.idntimes.com/news/jawa-tengah/gapki-kelapa-sawit-sumbang-devisa-terbesar-kedua-2026-tembus-rp700-t-00-l4nr2-hm33kl",
+          "canonical_url": "https://jateng.idntimes.com/news/jawa-tengah/gapki-kelapa-sawit-sumbang-devisa-terbesar-kedua-2026-tembus-rp700-t-00-l4nr2-hm33kl",
+          "media_name": "IDN Times Jateng",
+          "tanggal": "Wed, 23 Dec 2026 10:01:03 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K4",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_b09dd7416a",
+      "isu": "Bareskrim Polri Tahan Tersangka Kasus Dugaan Under Invoicing Ekspor Sawit",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-23",
+      "tanggal_terakhir": "2026-12-23",
+      "_norm_title": "bareskrim polri tahan tersangka kasus dugaan under invoicing ekspor sawit",
+      "tone": "Netral",
+      "tone_alasan": "Berita mengenai penahanan tersangka kasus under invoicing ekspor sawit oleh Bareskrim Polri tanpa menyebut institusi Kemenperin.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-24 04:06:00",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Bareskrim Polri Tahan Tersangka Kasus Dugaan Under Invoicing Ekspor Sawit"
+      ],
+      "sample_snippets": [
+        "Tribratanews.polri.go.id – Jakarta. Direktorat Tindak Pidana Tertentu (Dittipidter) Bareskrim Polri menahan Direktur Utama PT Mitra Mentari Sentosa (MMS), Whu Zeng Xie, atas dugaan manipulasi data ekspor minyak turunan sawit melalui modus under invoicing. Penahanan dilakukan setelah dia ditetapkan sebagai tersangka pada Rabu (24/6/26).\nKasubdit I Dittipidter Bareskrim Polri, Kombes Pol. Setyo K Heriyatno, mengatakan penahanan dilakukan untuk kepentingan penyidikan sekaligus mempercepat pengungkapan perkara yang saat ini masih terus dikembangkan.\n“Tersangka Direktur Utama PT Mitra Mentari Sentosa (MMS), saudara Mr. Whu Zeng Xie, telah dilakukan penahanan untuk kepentingan penyidikan,” jelas Kombes Pol. Setyo, Jumat (26/6/26).\nMenurut Kombes Pol. Setyo, penyidik menemukan indikasi praktik under invoicing atau pencantuman nilai ekspor lebih rendah dari nilai sebenarnya dalam dokumen ekspor. Dugaan pelanggaran tersebut berkaitan dengan ekspor minyak turunan sawit yang seharusnya tunduk pada ketentuan pembatasan ekspor, wajib memiliki Persetujuan Ekspor (PE), dan dikenakan bea keluar.\n“Dugaan praktik under invoicing ini berpotensi menimbulkan kerugian negara karena adanya ketidaksesuaia"
+      ],
+      "matched_articles": [
+        {
+          "id": "48",
+          "title": "Bareskrim Polri Tahan Tersangka Kasus Dugaan Under Invoicing Ekspor Sawit",
+          "link": "https://tribratanews.polri.go.id/article/bareskrim-polri-tahan-tersangka-kasus-dugaan-under-invoicing-ekspor-sawit",
+          "canonical_url": "https://tribratanews.polri.go.id/article/bareskrim-polri-tahan-tersangka-kasus-dugaan-under-invoicing-ekspor-sawit",
+          "media_name": "Tribratanews",
+          "tanggal": "Tue, 22 Dec 2026 21:47:48 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K4",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_25161aee07",
+      "isu": "Bea Cukai Soroti Peralihan Konsumen ke Rokok Murah",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-23",
+      "tanggal_terakhir": "2026-12-23",
+      "_norm_title": "bea cukai soroti peralihan konsumen ke rokok murah",
+      "tone": "Netral",
+      "tone_alasan": "Sorotan peralihan konsumen rokok disampaikan oleh Ditjen Bea Cukai Kementerian Keuangan tanpa melibatkan Kemenperin.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-24 04:06:00",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Bea Cukai Soroti Peralihan Konsumen ke Rokok Murah"
+      ],
+      "sample_snippets": [
+        "Bloomberg Technoz, Jakarta - Direktorat Jenderal Bea Cukai Kementerian Keuangan (Ditjen Bea Cukai Kemenkeu) menyoroti fenomena peralihan konsumen ke rokok dengan harga lebih murah atau downtrading masyarakat.\nDirektur Komunikasi dan Bimbingan Pengguna Jasa Ditjen Bea Cukai Nirwala Dwi Heryanto mengatakan pelemahan daya beli menjadi salah satu penyebab utama konsumen beralih ke produk rokok yang lebih murah.\n\"Kalau downtrading itu kan penyebab utamanya turunnya daya beli masyarakat,\" kata Nirwala kepada awak media di Gedung Ditjen Bea Cukai, Jakarta, Rabu (23/12/2026).\nDia menjelaskan, pengenaan cukai pada produk hasil tembakau bertujuan membuat rokok semakin tidak terjangkau (less affordable). Selain cukai, harga rokok juga dibebani pajak rokok yang menjadi penerimaan pemerintah daerah serta Pajak Pertambahan Nilai Hasil Tembakau (PPN HT).\nOleh karena itu, menurutnya tekanan daya beli dan pungutan terhadap produk rokok dapat dirasakan konsumen secara bersamaan. Namun, kebijakan cukai tetap diperlukan untuk menjalankan fungsi pengendalian konsumsi."
+      ],
+      "matched_articles": [
+        {
+          "id": "36",
+          "title": "Bea Cukai Soroti Peralihan Konsumen ke Rokok Murah",
+          "link": "https://www.bloombergtechnoz.com/detail-news/131534/bea-cukai-soroti-peralihan-konsumen-ke-rokok-murah",
+          "canonical_url": "https://bloombergtechnoz.com/detail-news/131534/bea-cukai-soroti-peralihan-konsumen-ke-rokok-murah",
+          "media_name": "Bloomberg Technoz",
+          "tanggal": "Wed, 23 Dec 2026 10:30:00 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K4",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_79353642fe",
+      "isu": "Pembahasan Layer Baru Cukai Rokok Menggantung",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-23",
+      "tanggal_terakhir": "2026-12-23",
+      "_norm_title": "pembahasan layer baru cukai rokok menggantung",
+      "tone": "Netral",
+      "tone_alasan": "Artikel membahas kebijakan cukai rokok dan target pendapatan negara oleh DJBC Kementerian Keuangan tanpa melibatkan Kemenperin.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-24 04:06:00",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Pembahasan Layer Baru Cukai Rokok Menggantung"
+      ],
+      "sample_snippets": [
+        "Pembahasan Layer Baru Cukai Rokok Menggantung\nJAKARTA, investortrust.id - Direktorat Jenderal Bea dan Cukai (DJBC) memastikan hingga saat ini belum ada pembahasan lebih lanjut terkait rencana penerapan layer baru cukai rokok. Kepastian tersebut disampaikan langsung oleh Direktur Komunikasi dan Bimbingan Pengguna Jasa DJBC Nirwala Dwi Heryanto saat ditemui di kantornya, Jakarta, Rabu (23/12/2026).\nMenurut Nirwala, wacana mengenai penambahan layer baru tersebut belakangan sudah tidak lagi dibahas. \"Sampai saat ini mungkin belum ya, belum dibicarakan lagi,\" ujarnya.\nIa menambahkan, pihak DJBC juga belum dapat memastikan apakah kebijakan penambahan layer baru cukai rokok akan diterapkan pada 2027 mendatang. Kendati demikian, Nirwala menegaskan bahwa pihaknya tetap siap mendukung apa pun keputusan kebijakan yang nantinya ditetapkan oleh pemerintah.\n\"Mau nambah oke, tetapi belakangan ini kan memang sudah enggak dibahas lagi,\" imbuhnya.\nCukai hasil tembakau\nDi sisi lain, pemerintah telah resmi menetapkan target pendapatan dari cukai hasil tembakau dalam Peraturan Presiden (Perpres) Nomor 115 Tahun 2026 tentang Rincian Anggaran Pendapatan dan Belanja Negara (APBN) 2027 sebesar Rp 224,64 tr"
+      ],
+      "matched_articles": [
+        {
+          "id": "37",
+          "title": "Pembahasan Layer Baru Cukai Rokok Menggantung",
+          "link": "https://investortrust.id/macro/126526/pembahasan-layer-baru-cukai-rokok-menggantung",
+          "canonical_url": "https://investortrust.id/macro/126526/pembahasan-layer-baru-cukai-rokok-menggantung",
+          "media_name": "InvestorTrust",
+          "tanggal": "Wed, 23 Dec 2026 10:01:00 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K4",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_b91ac47c7c",
+      "isu": "Pengusaha Rokok Sumenep Sampaikan Kendala Perpajakan dalam Dialog bersama KPP Pratama Pamekasan",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-23",
+      "tanggal_terakhir": "2026-12-23",
+      "_norm_title": "pengusaha rokok sumenep sampaikan kendala perpajakan dalam dialog bersama kpp pratama pamekasan",
+      "tone": "Netral",
+      "tone_alasan": "Berita membahas dialog perpajakan antara pengusaha rokok dan KPP Pratama Pamekasan (Direktorat Jenderal Pajak) tanpa keterkaitan atau penyebutan Kemenperin, sehingga dinilai Netral.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-24 04:06:00",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Pengusaha Rokok Sumenep Sampaikan Kendala Perpajakan dalam Dialog bersama KPP Pratama Pamekasan"
+      ],
+      "sample_snippets": [
+        "Media Center, Rabu (23/12) Sejumlah pengusaha rokok di Kabupaten Sumenep menyampaikan kendala dan aspirasi terkait kewajiban perpajakan dalam Dialog Perpajakan bersama Kantor Pelayanan Pajak (KPP) Pratama Pamekasan di Kecamatan Ganding, Selasa (22/12/2026). Forum tersebut menjadi ruang komunikasi dua arah bagi pelaku industri hasil tembakau untuk menyampaikan persoalan usaha dan memperoleh penjelasan langsung dari otoritas pajak.\nKepala KPP Pratama Pamekasan, Wahyudi, menyampaikan bahwa dialog tersebut merupakan salah satu upaya Direktorat Jenderal Pajak (DJP) mempererat komunikasi dengan wajib pajak, khususnya pelaku usaha industri hasil tembakau. Melalui pertemuan langsung, KPP ingin membuka ruang bagi wajib pajak untuk menyampaikan berbagai persoalan dan dinamika perpajakan yang mereka hadapi.\nDalam kegiatan tersebut, para pengusaha mendapat kesempatan menyampaikan keluhan, kendala, saran, dan pandangan terkait pelaksanaan kewajiban perpajakan. Berbagai masukan itu menjadi bahan bagi KPP Pratama Pamekasan untuk memahami kondisi serta kebutuhan wajib pajak di lapangan.\nDialog berlangsung terbuka dan interaktif. Peserta aktif menyampaikan persoalan yang berkaitan dengan kegiatan u"
+      ],
+      "matched_articles": [
+        {
+          "id": "35",
+          "title": "Pengusaha Rokok Sumenep Sampaikan Kendala Perpajakan dalam Dialog bersama KPP Pratama Pamekasan",
+          "link": "https://sumenepkab.go.id/berita/baca/pengusaha-rokok-sumenep-sampaikan-kendala-perpajakan-dalam-dialog-bersama-kpp-pratama-pamekasan",
+          "canonical_url": "https://sumenepkab.go.id/berita/baca/pengusaha-rokok-sumenep-sampaikan-kendala-perpajakan-dalam-dialog-bersama-kpp-pratama-pamekasan",
+          "media_name": "Website | Kabupaten Sumenep",
+          "tanggal": "Wed, 23 Dec 2026 08:21:21 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K4",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_1858ae44f3",
+      "isu": "Petani dan Pengusaha Kelapa Sawit Lampung Apresiasi Pemerintah Buka Kembali Ekspor Migor dan CPO",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-23",
+      "tanggal_terakhir": "2026-12-23",
+      "_norm_title": "petani dan pengusaha kelapa sawit lampung apresiasi pemerintah buka kembali ekspor migor dan cpo",
+      "tone": "Netral",
+      "tone_alasan": "Kebijakan ekspor CPO diapresiasi kepada pemerintah secara umum tanpa menyebut institusi Kemenperin, sehingga masuk kategori netral.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-24 04:06:00",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Petani dan Pengusaha Kelapa Sawit Lampung Apresiasi Pemerintah Buka Kembali Ekspor Migor dan CPO"
+      ],
+      "sample_snippets": [
+        "Tribratanews.polri.go.id - Lampung. Sejumlah petani kelapa sawit di Lampung mengucapkan terimakasih kepada Presiden RI Ir. H. Joko Widodo, atas dibukanya kembali ekspor minyak goreng dan crude palm oil (CPO) pada Senin tanggal 23 Mei 2022 mendatang. Minggu, (22/5/22).\nAsosiasi pabrik CPO kelapa sawit Kabupaten Mesuji menjelaskan, dirinya sangat senang atas kebijakan yang telah diberikan pemerintah melalui Presiden RI.\n\"Kami sangat senang mendengarnya, karena telah dibukanya kembali ekspor untuk pengiriman minyak goreng dan CPO ke berbagai negara,\" jelasnya.\nAsosiasi pabrik CPO kelapa sawit Kabupaten Mesuji menambahkan, menurutnya kebijakan yang diberikan Presiden RI adalah merupakan salah satu penopang kehidupan untuk keluarga nya. Kebijakan tersebut setidaknya dapat memulihkan ekonomi baik untuk keluarga maupun untuk negara.\n\"Kita ketahui beberapa yang lalu larangan ekspor membuat penghasilan kami menurun. Tapi dengan adanya kebijakan ini, tentunya secara perlahan dapat meningkatkan kembali kesejahteraan para petani kelapa sawit di Lampung,\" tambah Asosiasi pabrik CPO kelapa sawit Kabupaten Mesuji.\nHal sama dikatakan petani dari Tulangbawang. Dirinya sangat mengapresiasi seluruh p"
+      ],
+      "matched_articles": [
+        {
+          "id": "13",
+          "title": "Petani dan Pengusaha Kelapa Sawit Lampung Apresiasi Pemerintah Buka Kembali Ekspor Migor dan CPO",
+          "link": "https://tribratanews.polri.go.id/article/petani-dan-pengusaha-kelapa-sawit-lampung-apresiasi-pemerintah-buka-kembali-ekspor-migor-dan-cpo",
+          "canonical_url": "https://tribratanews.polri.go.id/article/petani-dan-pengusaha-kelapa-sawit-lampung-apresiasi-pemerintah-buka-kembali-ekspor-migor-dan-cpo",
+          "media_name": "Tribratanews",
+          "tanggal": "Wed, 23 Dec 2026 10:19:20 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K3",
+      "tone_arah": "tidak ada"
+    },
+    {
+      "isu_id": "klaster_894675ae32",
+      "isu": "Ini Penyebab RI Sampai Ketergantungan Impor Tapioka",
+      "sumber_isu": "klaster",
+      "tanggal_awal": "2026-12-23",
+      "tanggal_terakhir": "2026-12-23",
+      "_norm_title": "ini penyebab ri sampai ketergantungan impor tapioka",
+      "tone": "Netral",
+      "tone_alasan": "Berita menyoroti ketergantungan impor tapioka serta masalah pasokan singkong yang melibatkan Bapanas dan BGN, tanpa menyebut Kemenperin.",
+      "tone_keyakinan": "tinggi",
+      "evaluated_at": "2026-12-24 04:06:00",
+      "member_count_at_eval": 1,
+      "member_count": 1,
+      "sample_titles": [
+        "Ini Penyebab RI Sampai Ketergantungan Impor Tapioka"
+      ],
+      "sample_snippets": [
+        "Ini Penyebab RI Sampai Ketergantungan Impor Tapioka\nJakarta, CNBC Indonesia - Indonesia ternyata masih mengandalkan pasokan tepung tapioka dari luar negeri, meskipun memiliki potensi produksi singkong sebagai bahan baku utamanya. Ketergantungan ini terlihat dari tren impor yang terus meningkat dalam beberapa tahun terakhir.\nBerdasarkan data Badan Pusat Statistik (BPS) dan Satu Data Perdagangan yang diolah CNBC Indonesia, impor tapioka dan substitusinya dengan kode HS 19030000 mencapai 2.467 ton pada 2022. Jumlahnya meningkat menjadi 2.914 ton pada 2023, kemudian 3.357 ton pada 2024 dan mencapai 4.115 ton pada 2025.\nTren tersebut masih berlanjut pada 2026. Sepanjang Januari-Oktober, impor tercatat mencapai 4.086 ton atau tumbuh 19,31% dibandingkan periode yang sama tahun sebelumnya. Angka ini sudah setara 99,3% dari total impor sepanjang 2025.\nDari sisi pemasok, China mendominasi impor tapioka Indonesia dengan volume 2.601 ton atau sekitar 63,7% dari total impor Januari-Oktober 2026. Taiwan menyusul dengan 970 ton, Singapura 309 ton, dan Thailand 185 ton.\nKetergantungan tersebut menjadi catatan di tengah upaya pemerintah memperkuat produksi dalam negeri. Apalagi, persoalan pasokan s"
+      ],
+      "matched_articles": [
+        {
+          "id": "15",
+          "title": "Ini Penyebab RI Sampai Ketergantungan Impor Tapioka",
+          "link": "https://www.cnbcindonesia.com/news/20261222234002-4-796545/ini-penyebab-ri-sampai-ketergantungan-impor-tapioka",
+          "canonical_url": "https://cnbcindonesia.com/news/20261222234002-4-796545/ini-penyebab-ri-sampai-ketergantungan-impor-tapioka",
+          "media_name": "CNBC Indonesia",
+          "tanggal": "Wed, 23 Dec 2026 00:50:00 GMT",
+          "skor": 1.0
+        }
+      ],
+      "tone_hubungan": "K4",
+      "tone_arah": "tidak ada"
     }
   ]
 }
