@@ -1,15 +1,16 @@
 {
   "metadata": {
-    "last_updated": "2026-12-25",
-    "last_updated_display": "Jumat, 25 Desember 2026",
+    "last_updated": "2026-12-26",
+    "last_updated_display": "Sabtu, 26 Desember 2026",
     "earliest_date": "2026-08-06",
-    "total_articles": 2974,
+    "total_articles": 2977,
     "tone_summary": {
       "Positif": 1542,
-      "Netral": 1114,
+      "Netral": 1117,
       "Negatif": 318
     },
     "calendar_counts": {
+      "2026-12-26": 3,
       "2026-12-25": 18,
       "2026-12-24": 45,
       "2026-12-23": 64,
@@ -107,6 +108,12 @@
       "2026-08-06": 9
     },
     "daily_tones": {
+      "2026-12-26": {
+        "count": 3,
+        "pos": 0,
+        "net": 3,
+        "neg": 0
+      },
       "2026-12-25": {
         "count": 18,
         "pos": 0,
@@ -682,11 +689,11 @@
   "commodities": [
     {
       "name": "Kelapa Sawit & CPO",
-      "count": 801
+      "count": 802
     },
     {
       "name": "Hasil Tembakau",
-      "count": 575
+      "count": 576
     },
     {
       "name": "Makanan & Minuman",
@@ -713,11 +720,11 @@
       "count": 99
     },
     {
-      "name": "Kayu & Furnitur",
-      "count": 89
+      "name": "Kelapa & Olahan",
+      "count": 90
     },
     {
-      "name": "Kelapa & Olahan",
+      "name": "Kayu & Furnitur",
       "count": 89
     },
     {
@@ -780,6 +787,60 @@
     }
   ],
   "recent_articles": [
+    {
+      "id": "art_d9fc8f55d4820138",
+      "title": "Hiliriasasi Bikin Ekspor Kelapa RI Bisa Naik 300% Tapi Terkendala Ini!",
+      "link": "https://www.cnbcindonesia.com/news/20261217104837-8-795013/hiliriasasi-bikin-ekspor-kelapa-ri-bisa-naik-300-tapi-terkendala-ini",
+      "media": "CNBC Indonesia",
+      "tone": "Netral",
+      "date": "2026-12-26",
+      "datetime": "2026-12-26T15:34:41",
+      "time": "15:34",
+      "date_display": "Sabtu, 26 Desember 2026",
+      "spokesperson": "",
+      "unit": "-",
+      "commodity": "Kelapa & Olahan",
+      "has_review": false,
+      "review_text": "",
+      "isu": "Video: RI \"Raja Kelapa Dunia\" Tapi Hilirisasi Terkendala Masalah Ini!",
+      "alasan_tone": "Berita menyoroti hilirisasi kelapa dan tantangan rantai pasok bersama ICC tanpa menyebut Kemenperin secara langsung."
+    },
+    {
+      "id": "art_5c02e6760a72d30f",
+      "title": "BPDP Siapkan Dana Rp 40 T Untuk Program B50 Di 2027",
+      "link": "https://rm.id/baca-berita/ekonomi-bisnis/340872/butuh-tambahan-4-juta-ton-cpo-bpdp-siapkan-dana-rp-40-t-untuk-program-b50-di-2027",
+      "media": "RM.ID",
+      "tone": "Netral",
+      "date": "2026-12-26",
+      "datetime": "2026-12-26T06:34:41",
+      "time": "06:34",
+      "date_display": "Sabtu, 26 Desember 2026",
+      "spokesperson": "",
+      "unit": "-",
+      "commodity": "Kelapa Sawit & CPO",
+      "has_review": false,
+      "review_text": "",
+      "isu": "Pemerintah Lanjutkan Program B50 hingga 2027 – Dana Rp40 T & Dampaknya untuk Industri Sawit",
+      "alasan_tone": "Isu kebijakan program mandatori biodiesel melibatkan Kemenko Perekonomian tanpa menyebut Kemenperin secara langsung, sehingga bernilai Netral (Ne2 + A3)."
+    },
+    {
+      "id": "art_2e7593d854ef8346",
+      "title": "Rencana Larangan Bahan Tambahan: Ini Kajian Ilmiah dan Dampaknya bagi Industri Hasil Tembakau",
+      "link": "https://www.tvonenews.com/berita/485601-rencana-larangan-bahan-tambahan-kajian-ilmiah-dan-dampaknya-bagi-industri-hasil-tembakau",
+      "media": "tvOneNews",
+      "tone": "Netral",
+      "date": "2026-12-26",
+      "datetime": "2026-12-26T03:34:41",
+      "time": "03:34",
+      "date_display": "Sabtu, 26 Desember 2026",
+      "spokesperson": "",
+      "unit": "-",
+      "commodity": "Hasil Tembakau",
+      "has_review": false,
+      "review_text": "",
+      "isu": "Rencana Pengaturan Bahan Tambahan Tembakau Dikaji dari Aspek Hukum dan Ekonomi",
+      "alasan_tone": "Isu berkaitan dengan kebijakan industri tembakau namun tidak menyebut institusi Kemenperin secara langsung maupun menyerangnya."
+    },
     {
       "id": "art_f827d23eb8f50855",
       "title": "Rencana Larangan Bahan Tambahan: Ini Kajian Ilmiah dan Dampaknya bagi Industri Hasil Tembakau",
@@ -2525,67 +2586,23 @@
       "review_text": "",
       "isu": "Pemerintah Dorong Pengembangan Industri Lokal untuk Atasi Pengangguran di Papua",
       "alasan_tone": "Pemberitaan membahas langkah Wakil Presiden menekan pengangguran di Papua tanpa menyebut Kemenperin secara langsung."
-    },
-    {
-      "id": "art_4c48feae13fc8ce2",
-      "title": "Awasi Distribusi Minyak Goreng, Polri Gandeng Kemenperin dan Kemendag",
-      "link": "https://tribratanews.polri.go.id/article/awasi-distribusi-minyak-goreng-polri-gandeng-kemenperin-dan-kemendag",
-      "media": "Tribratanews",
-      "tone": "Netral",
-      "date": "2026-12-23",
-      "datetime": "2026-12-23T14:01:56",
-      "time": "14:01",
-      "date_display": "Rabu, 23 Desember 2026",
-      "spokesperson": "",
-      "unit": "-",
-      "commodity": "Kelapa Sawit & CPO",
-      "has_review": false,
-      "review_text": "",
-      "isu": "Kapolri Meninjau Langsung Alur Distribusi Dan Harga Minyak Goreng di Pasar",
-      "alasan_tone": "Berita peninjauan distribusi minyak goreng melibatkan Polri dan Kementerian Perdagangan tanpa menyangkut Kemenperin."
-    },
-    {
-      "id": "art_28f222558d724517",
-      "title": "Kemenperin Dorong Bambu Bali Naik Kelas Jadi Produk Industri Bernilai Tinggi",
-      "link": "https://wartaekonomi.co.id/read656730/kemenperin-dorong-bambu-bali-naik-kelas-jadi-produk-industri-bernilai-tinggi",
-      "media": "Warta Ekonomi",
-      "tone": "Positif",
-      "date": "2026-12-23",
-      "datetime": "2026-12-23T14:00:00",
-      "time": "14:00",
-      "date_display": "Rabu, 23 Desember 2026",
-      "spokesperson": "",
-      "unit": "-",
-      "commodity": "Lainnya",
-      "has_review": false,
-      "review_text": "",
-      "isu": "Kemenperin Dorong Pengembangan Ekosistem Industri Bambu di Bangli Bali",
-      "alasan_tone": "Kemenperin menjadi narasumber dan pelaku utama dalam program pengembangan industri bambu di Bangli untuk hilirisasi."
-    },
-    {
-      "id": "art_3b8491f8569c4572",
-      "title": "Olah Hasil Samping Sawit Jadi Pakan Ternak, Potensi Ekonomi Capai Rp30,56 Miliar",
-      "link": "https://www.akurat.co/riil/917212/olah-hasil-samping-sawit-jadi-pakan-ternak-potensi-ekonomi-capai-rp30-56-miliar",
-      "media": "Akurat.co",
-      "tone": "Netral",
-      "date": "2026-12-23",
-      "datetime": "2026-12-23T13:53:26",
-      "time": "13:53",
-      "date_display": "Rabu, 23 Desember 2026",
-      "spokesperson": "",
-      "unit": "-",
-      "commodity": "Kelapa Sawit & CPO",
-      "has_review": false,
-      "review_text": "",
-      "isu": "Olah Hasil Samping Sawit Jadi Pakan Ternak, Potensi Ekonomi Capai Rp30,56 Miliar",
-      "alasan_tone": "Berita membahas kinerja ekspor hasil samping sawit oleh PTPN IV PalmCo tanpa menyebut Kemenperin, sehingga dikategorikan tidak berkaitan."
     }
   ],
   "recent_days": [
     {
+      "fileDate": "2026-12-26",
+      "tglDisplay": "Sabtu, 26 Des 2026",
+      "isNew": true,
+      "count": 3,
+      "countStr": "3 berita",
+      "pos": 0,
+      "net": 3,
+      "neg": 0
+    },
+    {
       "fileDate": "2026-12-25",
       "tglDisplay": "Jumat, 25 Des 2026",
-      "isNew": true,
+      "isNew": false,
       "count": 18,
       "countStr": "18 berita",
       "pos": 0,
@@ -2710,16 +2727,6 @@
       "countStr": "18 berita",
       "pos": 9,
       "net": 9,
-      "neg": 0
-    },
-    {
-      "fileDate": "2026-12-12",
-      "tglDisplay": "Sabtu, 12 Des 2026",
-      "isNew": false,
-      "count": 24,
-      "countStr": "24 berita",
-      "pos": 11,
-      "net": 13,
       "neg": 0
     }
   ]
