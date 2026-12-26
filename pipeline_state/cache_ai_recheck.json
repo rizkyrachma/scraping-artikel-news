@@ -38695,9 +38695,9 @@
     "alasan": "Merupakan panduan wisata edukasi (agrowisata) pengolahan teh di perkebunan."
   },
   "57c9e87e7ca80c686e1f03ddc661eda9deae9aa5c41737f8bdcfbe368fbbbcf3": {
-    "id": 46,
+    "id": 9,
     "label": "HILIR",
-    "alasan": "Membahas permasalahan penyerapan susu peternak lokal oleh Industri Pengolah Susu (IPS) yang berdampak langsung pada rantai pasok industri agro."
+    "alasan": "Membahas penyerapan susu segar oleh Industri Pengolah Susu (IPS) serta kualitas bahan baku industri."
   },
   "a7e7fec1b8dfbaf85437e467efbd8bb44d0b4311cce7c2a71f38b5348662384d": {
     "id": 47,
@@ -46635,9 +46635,9 @@
     "alasan": "Meskipun terkait Kemenperin, sektor yang dibahas adalah otomotif (mobil), bukan sektor industri agro."
   },
   "6e8163ddb65a36aac57cacb137e6d1c6ac30f317e305cccb68b90626937262bf": {
-    "id": 6,
+    "id": 3,
     "label": "HILIR",
-    "alasan": "Membahas pembangunan industri sagu skala besar untuk hilirisasi dan peningkatan nilai tambah."
+    "alasan": "Berfokus pada pembangunan industri sagu untuk memberikan nilai tambah ekonomi."
   },
   "cca09327ffad2cf4e31d73ed1e95d271f7240cfb8922cdda1b17a3829e871f5f": {
     "id": 7,
@@ -46835,9 +46835,9 @@
     "alasan": "Membahas pasokan bahan baku industri tapioka dan dampaknya terhadap sektor pengolahan dalam negeri."
   },
   "9c07bdaff4b357f5c6bbdca29be42df601ed580f60f73e84381735d45b638e19": {
-    "id": 48,
+    "id": 13,
     "label": "HILIR",
-    "alasan": "Membahas dampak regulasi pemerintah terhadap kelangsungan industri hasil tembakau (IHT)."
+    "alasan": "Membahas dampak regulasi/kebijakan pemerintah (PP 28/2024) terhadap kelangsungan industri hasil tembakau."
   },
   "8d0dc676bf32f573582c2ab88ce96134a05b73ef06254037b17915a5666aab83": {
     "id": 49,
@@ -47163,5 +47163,105 @@
     "id": 49,
     "label": "HILIR",
     "alasan": "Artikel membahas strategi ekspansi pasar dan jaringan distribusi oleh perusahaan manufaktur air minum dalam kemasan (PT Sariguna Primatirta Tbk/CLEO)."
+  },
+  "0878b565a700ff979a226338c7f2c0c8eefa3309e711943b1ba8338feef11679": {
+    "id": 1,
+    "label": "HILIR",
+    "alasan": "Berita membahas hilirisasi kelapa dan nilai ekspor produk olahan."
+  },
+  "c670d26798aa1bc7cf6c41b911c91568887fd78bcf9886665eeffccc36a0dded": {
+    "id": 2,
+    "label": "HILIR",
+    "alasan": "Fokus berita adalah kebijakan pemerintah terkait investasi dan pembangunan industri pengolahan sagu di Papua."
+  },
+  "28923f5569929d96d777428cc29c2dd0ea75b3e28ed51678d68651310df3d8d0": {
+    "id": 4,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita membahas budidaya hulu dan aktivitas petani rumput laut di tingkat lokal."
+  },
+  "ced7fef0a61a1c1c16c84401e970e8b42156cf9af831d7f0da4e064b3c3c478b": {
+    "id": 5,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita internasional mengenai stok bursa pulp di Tiongkok tanpa kaitan langsung dengan kebijakan industri agro dalam negeri."
+  },
+  "05d40db2113be9f076240c65dd8360fc4a6a4125d98b287f46dfb11ed687be4f": {
+    "id": 6,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berfokus pada perluasan lahan dan pengembangan hulu komoditas kakao di tingkat kabupaten."
+  },
+  "383d425260b60fdd623240a85800c63c33209cc2a3502801ee8a180c4318a236": {
+    "id": 7,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita mengenai pelantikan pengurus organisasi petani (HKTI) dan fokus pada kesejahteraan petani."
+  },
+  "0352ef0257352c23a2e7ee43f1e600d9013e3a27f6cd10c88b608db1509b01e5": {
+    "id": 8,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita tentang pelantikan HKTI dan potensi perkebunan di tingkat hulu."
+  },
+  "ad77983f4f022e77c25ba4b007f2897d5ff8b883d7c24d940b3483be938db478": {
+    "id": 10,
+    "label": "HILIR",
+    "alasan": "Membahas kebutuhan pasokan CPO untuk program mandatori biodiesel (B50) yang berdampak langsung pada industri sawit."
+  },
+  "6b46ef55d0c6154f140bd817655509ddd4016dc9bddff7323b10de9dc36438ae": {
+    "id": 11,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita penanaman bibit sorgum di tingkat hulu (lahan pertanian) untuk bioenergi."
+  },
+  "aa153e99e5d9b1f1f92afb53d2262c49809b659003e22ccc3bfd319966500826": {
+    "id": 12,
+    "label": "HILIR",
+    "alasan": "Membahas kinerja makro dan ekspor sektor industri manufaktur pengolahan nasional."
+  },
+  "b45c6fe8dedd9cfe5e230f0eb6fdeb2abd2db20330bd801d321ce9019e594ac4": {
+    "id": 14,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita mengenai industri sawit di luar negeri (Brasil) yang berada di luar cakupan pembinaan Ditjen Industri Agro Kemenperin RI."
+  },
+  "32cec93a07a019897ee0823649dec64ec85a36159c820be1f08355336eda5e95": {
+    "id": 1,
+    "label": "HILIR",
+    "alasan": "Artikel membahas hilirisasi produk kelapa untuk meningkatkan nilai tambah dan ekspor industri pengolahan dalam negeri."
+  },
+  "baca78075e26cc366be29548fecf20144b4ecc6e7094e0cbeb527bf7c3cf79bd": {
+    "id": 2,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kebijakan strategis pemerintah terkait investasi dan hilirisasi sagu secara nasional."
+  },
+  "989b75f55cd1b7aae52e8263c7d6484c86e33068f38b6759b36a8d80eb150d5a": {
+    "id": 10,
+    "label": "HILIR",
+    "alasan": "Artikel membahas program mandatori biodiesel (B50) yang langsung berdampak pada penyerapan industri pengolahan sawit."
+  },
+  "f00b807ca373217e8d1c0dd7a8300079f625926171cbdc9f29ad8387cdcbc9b1": {
+    "id": 12,
+    "label": "BUKAN_HILIR",
+    "alasan": "Dinilai oleh AI"
+  },
+  "db6098ca1351e308116d7893fda60ce49085c9689921a359821619379d22c15c": {
+    "id": 1,
+    "label": "HILIR",
+    "alasan": "Artikel secara spesifik membahas kebijakan hilirisasi industri pengolahan kelapa dan peningkatan nilai tambah ekspor produk olahan."
+  },
+  "1e7adc9d6124e0a10fe3cc9e854c2a6992dfa61a61b7d521d72351e1d343d09e": {
+    "id": 2,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel lebih berfokus pada agenda pemerintahan terkait investasi hulu dan perluasan lahan perkebunan sagu seluas 3,9 juta hektare di Papua."
+  },
+  "5d670dd3f7c2a600be1684267114943172cb6cbb08e7e4d2f235e15633bcbb12": {
+    "id": 10,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kebijakan strategis nasional mandatori biodiesel (B50) yang berdampak langsung pada penyerapan industri pengolahan CPO dalam negeri."
+  },
+  "13d8a1aec0e5f57ffa0f590ba671ad7293b3fbc671cdead8764271fa614e0188": {
+    "id": 1,
+    "label": "HILIR",
+    "alasan": "Artikel secara spesifik membahas hilirisasi kelapa untuk meningkatkan nilai tambah produk olahan dan ekspor manufaktur kelapa dalam negeri."
+  },
+  "81c4f38a567ac60cbce3973dec0603c73ac0b9e427e7d61c38bae484049ee9dd": {
+    "id": 10,
+    "label": "HILIR",
+    "alasan": "Program mandatori biodiesel (B50) dan penyerapan CPO berdampak langsung terhadap operasional industri pengolahan hilir kelapa sawit di dalam negeri."
   }
 }
