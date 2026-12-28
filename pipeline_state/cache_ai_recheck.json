@@ -47698,5 +47698,2245 @@
     "id": 52,
     "label": "HILIR",
     "alasan": "Artikel membahas ekspansi operasional 34 pabrik dan kapasitas produksi perusahaan air minum dalam kemasan (AMDK) di sektor industri agro."
+  },
+  "e77e2041076048dc00fd246f89d9742819863ff44365697806b3b019e7d73990": {
+    "id": 1,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita berupa publikasi artikel ilmiah dan kegiatan pengabdian masyarakat/pelatihan tingkat lokal non-industri manufaktur."
+  },
+  "fcace54b8dc5cca88c0cdacda9cda061591c40012a0ff1da9b2c82945bcc4e19": {
+    "id": 2,
+    "label": "HILIR",
+    "alasan": "Membahas rencana investasi dan pembangunan 10 fasilitas pabrik pengolahan industri sagu di Papua."
+  },
+  "e26827adf423736fd7a00d83c599fcbbc3947f746943fd2f253d0d0dc09db921": {
+    "id": 3,
+    "label": "HILIR",
+    "alasan": "Membahas alokasi anggaran pemerintah untuk pembangunan 10 pabrik industri pengolahan sagu di Papua guna meningkatkan nilai tambah."
+  },
+  "686fd343ccd59bd23f161fa5a384df4b29d109c0cc87b3d8f54b2b98865b11f3": {
+    "id": 4,
+    "label": "HILIR",
+    "alasan": "Menyoroti rencana pemerintah membangun 10 pabrik pengolahan industri sagu di Papua."
+  },
+  "c8af9cdd48d772b3db2c07b91ec1df94efcd3691a57835a5379d33ece9fd3338": {
+    "id": 5,
+    "label": "HILIR",
+    "alasan": "Membahas percepatan studi kelayakan dan penyediaan anggaran pembangunan 10 pabrik pengolahan sagu di Papua."
+  },
+  "06d27804eeb834afe228eff394616f6aa803b9dc5e19eaf24d59019d588fd9e6": {
+    "id": 6,
+    "label": "HILIR",
+    "alasan": "Berfokus pada hilirisasi sagu melalui rencana pembangunan 10 pabrik pengolahan sagu di Papua."
+  },
+  "1de764c2cb3aadfcd25e1cdeff9442baea8538906d7fb4a67c84954e5d76ce9c": {
+    "id": 7,
+    "label": "BUKAN_HILIR",
+    "alasan": "Fokus pada program hulu perkebunan berupa penanaman bibit pohon kelapa seluas 1.000 hektare oleh Kementan/Pemkab."
+  },
+  "7b0c1e4aaf05a58400a51102ad69b9da0c881cd690b02bce9116fb649e319d39": {
+    "id": 8,
+    "label": "BUKAN_HILIR",
+    "alasan": "Hanya memuat opini akademisi/guru besar mengenai agribisnis dan kebun kelapa tanpa kebijakan atau respons resmi Kemenperin/industri."
+  },
+  "acf2829eddd83d8a76c85b2248eb183ab2a797a277a7805d15535a6beff386b1": {
+    "id": 9,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan publikasi riset/jurnal ilmiah akademis universitas mengenai degradasi biomassa batang sawit."
+  },
+  "1a69c4c2b672204c87e908f7037f10e386491ea116230a4257872ecbd655bd0b": {
+    "id": 10,
+    "label": "BUKAN_HILIR",
+    "alasan": "Isi cuplikan teks tidak relevan dengan industri (noise/konten media sosial biota laut)."
+  },
+  "840aa6b5ed3d1d4891cb041eb1f1c3aeee334310c49db390c0535563f22d9506": {
+    "id": 11,
+    "label": "HILIR",
+    "alasan": "Membahas kebijakan impor dan neraca komoditas bahan baku industri olahan pangan (tepung tapioka)."
+  },
+  "ee6ea6a9d680db1c0f1c3a1d53f18decca9a55024a2a35ca726ec5c943b11e53": {
+    "id": 12,
+    "label": "HILIR",
+    "alasan": "Mengangkat pernyataan Menteri Perindustrian terkait kelangkaan pasokan bahan baku industri olahan tepung tapioka dan kebijakan impor."
+  },
+  "22a59e97c8cba09015d07ab193879d305b03ea0e1041e5fca77384544bf24900": {
+    "id": 13,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel opini umum terkait swasembada beras dan kedaulatan pangan tanpa kaitan langsung dengan industri manufaktur agro."
+  },
+  "da393316323f5d3eccbb83391477abf7c75a305b8767aa2f9947d7a65a9c3435": {
+    "id": 14,
+    "label": "BUKAN_HILIR",
+    "alasan": "Fokus pada potensi hulu lahan tanaman sagu sebagai lumbung pangan tanpa pembahasan spesifik manufaktur/pabrik pengolahan."
+  },
+  "3f0a6050ce6f8283c7b2cb6f22fbc95238e86df5edadb82eefdf4f5f40b89370": {
+    "id": 15,
+    "label": "HILIR",
+    "alasan": "Membahas skema investasi dan keterlibatan sektor swasta dalam pembangunan industri manufaktur pengolahan sagu di Papua."
+  },
+  "75e2c3868b822eaeb5bac8104269352aff018b3fbef6c2f38b569d78253dd2c5": {
+    "id": 16,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita lebih berfokus pada aktivitas panen di tingkat warga dan pariwisata lokal, bukan pada fasilitas manufaktur industri pengolahan."
+  },
+  "978593a99b41fe3f17e17b21a8388ce5e0fc6cbf2bde85671340353e1dceffc0": {
+    "id": 17,
+    "label": "HILIR",
+    "alasan": "Fokus berita adalah evaluasi dan percepatan operasional pabrik pengolahan sagu di Papua."
+  },
+  "222ddd688310a6b7c83082be1b07a565b9b5deea0cd3f0212136eb63bef3dca6": {
+    "id": 18,
+    "label": "HILIR",
+    "alasan": "Membahas alokasi anggaran APBN untuk pembangunan fasilitas industri pengolahan sagu."
+  },
+  "7a8a5302251a4691751f30f03d291469901bd8361d31d1f00f3b910f70c7f21d": {
+    "id": 19,
+    "label": "BUKAN_HILIR",
+    "alasan": "Hanya memuat foto dan narasi kegiatan panen serta pengolahan tradisional di tingkat masyarakat."
+  },
+  "f5d842ffaddbaec008e745a670c1466b1ecc4020e15625a066fe0efc31fa0db9": {
+    "id": 20,
+    "label": "HILIR",
+    "alasan": "Berisi rencana konkret pemerintah membangun 10 pabrik industri sagu untuk hilirisasi potensi daerah."
+  },
+  "cb91396082c44eaf7b86ff127885ad1e6ab280bc1bb71dbbed165faccb8e728d": {
+    "id": 21,
+    "label": "HILIR",
+    "alasan": "Memuat kebijakan pemerintah terkait pendirian kluster industri dan 10 pabrik pengolahan sagu."
+  },
+  "a8bd53c1730ecd3b9253e951be594619be6077cee58b0f9b21fa7784d72e7569": {
+    "id": 22,
+    "label": "HILIR",
+    "alasan": "Membahas peninjauan langsung pembangunan fasilitas produksi dan pabrik sagu di wilayah setempat."
+  },
+  "93161fd570170a35ae7715ff44244f6c939aab104867f6e26aff79a6e62cf114": {
+    "id": 23,
+    "label": "HILIR",
+    "alasan": "Fokus pada rencana strategis pembangunan 10 pabrik industri pengolahan sagu di Papua."
+  },
+  "50471157284990cae1741052ba36230ae5a13ed6a9f85820ee5cd7b6d2d5b577": {
+    "id": 24,
+    "label": "HILIR",
+    "alasan": "Memuat rapat resmi pemerintah mengenai studi kelayakan dan konsep kluster industri pengolahan sagu."
+  },
+  "b1030bdf00d07d30e586206d93a2e61281da985071061849bcbef9fe9a5f9e95": {
+    "id": 25,
+    "label": "HILIR",
+    "alasan": "Membahas sumber pendanaan APBN untuk proyek pembangunan industri pengolahan sagu."
+  },
+  "dfe193ec06fa178280037d29fd83f9e43d15a3c3581a473cc190ce7b4e0e7113": {
+    "id": 26,
+    "label": "HILIR",
+    "alasan": "Berfokus pada industrialisasi pangan lokal melalui pembangunan infrastruktur industri pengolahan."
+  },
+  "3cbf890395471589dfb6422beb942cd5e3a7d3ca2744fe3aab761c39e11c82be": {
+    "id": 27,
+    "label": "HILIR",
+    "alasan": "Membahas pembiayaan negara untuk proyek pembangunan kluster industri pengolahan sagu."
+  },
+  "e7757a5f8ec5eed940ef01da2b66e3423a909e54bd0eaed5b77788a7ea90cbc3": {
+    "id": 28,
+    "label": "BUKAN_HILIR",
+    "alasan": "Lebih bersifat pernyataan umum kepala negara mengenai potensi lumbung pangan dan ketahanan pangan nasional di sektor hulu."
+  },
+  "f76a98232314081cf94acc64538b92d364d41c9777664d977dc39167dbcf2bec": {
+    "id": 30,
+    "label": "BUKAN_HILIR",
+    "alasan": "Bersifat makro dan politis mengenai ketahanan pangan nasional tanpa membahas langsung aktivitas pabrik atau manufaktur."
+  },
+  "95dfd86985e6245e1cc1e654bb69ec7b1ae372602a67470f57ddb9de91c172cf": {
+    "id": 31,
+    "label": "HILIR",
+    "alasan": "Secara spesifik membahas rencana percepatan pembangunan 10 pabrik industri pengolahan sagu."
+  },
+  "a16aba19887d5f55ca86bc1393e9d7b8b31a5539e4714b5baa2d49bb98e297d1": {
+    "id": 32,
+    "label": "HILIR",
+    "alasan": "Berita berkaitan langsung dengan rencana pemerintah membangun pabrik pengolahan sagu di Papua."
+  },
+  "becf8c3f5a064bd30dcf3686331648fb92d91f7958f5e90f94e490d900e5c730": {
+    "id": 33,
+    "label": "HILIR",
+    "alasan": "Fokus pada rencana pembangunan fasilitas industri pabrik sagu di Papua oleh pemerintah."
+  },
+  "deba80f833c7c76356545af786836ebe75755d080083dc282d9b61f557c7836b": {
+    "id": 34,
+    "label": "HILIR",
+    "alasan": "Membahas pendanaan APBN untuk pembangunan pabrik pengolahan sagu di Papua."
+  },
+  "5192833c4bfb0814af1ffeca0ade8f8f8d4be42c2569ac47d51023620f786d1d": {
+    "id": 35,
+    "label": "HILIR",
+    "alasan": "Membahas peluang investasi sektor swasta untuk pembangunan pabrik sagu."
+  },
+  "0a29cb13a3aee4cd8404a7570a5646b1ef5d97f953ae7589aabb87915ed178b6": {
+    "id": 36,
+    "label": "BUKAN_HILIR",
+    "alasan": "Lebih fokus pada penyediaan lahan budidaya dan pembinaan hulu pertanian/kebun di Papua."
+  },
+  "bc9a8ae13cdcad147242d21122be57d9167f691405131f63abc0032d64f629d6": {
+    "id": 37,
+    "label": "HILIR",
+    "alasan": "Membahas evaluasi pabrik pengolahan sagu yang mangkrak serta rencana pembangunan pabrik baru."
+  },
+  "794ad1bbd81199825289bd7eb26ba021bc469e4846bc06e64526eea96f5319c8": {
+    "id": 38,
+    "label": "HILIR",
+    "alasan": "Fokus pada rapat pemerintah terkait pembangunan pabrik pengolahan sagu."
+  },
+  "d34d093f513b01c22de27389b8a7dc6dc9d6204284494f29cbb9c8bdf4805414": {
+    "id": 40,
+    "label": "HILIR",
+    "alasan": "Membahas rencana investasi pembangunan 10 pabrik industri pengolahan sagu."
+  },
+  "4b5da9bcceffcb785044dea674a8385f10d6670e9169bcb1504a97583fdcab54": {
+    "id": 41,
+    "label": "HILIR",
+    "alasan": "Memuat agenda pendirian pabrik pengolahan sagu sebagai bagian dari hilirisasi."
+  },
+  "0b439034167fe104586d226a85c32b267cf8fcaa2c59f64c88a286e4b210051d": {
+    "id": 42,
+    "label": "HILIR",
+    "alasan": "Berfokus pada rencana pembangunan 10 pabrik industri sagu di Papua."
+  },
+  "c3b9adef0fd670306533b84d5335c354f857631eafa97fcf86dc6113a2e062bc": {
+    "id": 43,
+    "label": "HILIR",
+    "alasan": "Mencakup rencana pembangunan 10 pabrik industri pengolahan sagu di wilayah Papua."
+  },
+  "e990397ed240ce8ac4d06d474e8063f3c93f5009ffba5b3f48126d21ff4286e7": {
+    "id": 44,
+    "label": "BUKAN_HILIR",
+    "alasan": "Lebih condong pada peninjauan kondisi tanaman hulu dan infrastruktur umum daerah."
+  },
+  "86da1346c87507e30b74aa0f7ab00e7f595e0ba17460669a3408daefe89cfee9": {
+    "id": 46,
+    "label": "BUKAN_HILIR",
+    "alasan": "Lebih condong pada peninjauan kondisi tanaman hulu dan infrastruktur umum daerah."
+  },
+  "26f051edc53d8ef9ced3439fe897a5515144033ef92475ba2ba1e719eca35b96": {
+    "id": 47,
+    "label": "HILIR",
+    "alasan": "Agenda peninjauan langsung terkait potensi dan pengembangan industri sagu."
+  },
+  "f5d7404135fdd886712d6f1de2dc01856affba5ad008ea3eca823f3e2d94ffd3": {
+    "id": 48,
+    "label": "BUKAN_HILIR",
+    "alasan": "Lebih berfokus pada potensi ladang sagu hulu dan visi lumbung pangan dunia secara makro."
+  },
+  "da41a6ec4552605b1bc2021b940a3c091ebd02e87796a2147feb00559dba4400": {
+    "id": 49,
+    "label": "HILIR",
+    "alasan": "Berita membahas rencana pemerintah membangun 10 pabrik industri pengolahan sagu di Papua."
+  },
+  "2fe0f9c2ffaaf69fca9c8f1af4b1858b441115b92dc1994fd0ee3ff008e0faff": {
+    "id": 50,
+    "label": "HILIR",
+    "alasan": "Fokus berita pada rencana pembangunan industri pengolahan pabrik sagu di Papua."
+  },
+  "3282e9d8302bbde33c8910d6387de2c3b1f9c54c8cef3dc1594d842bf7581100": {
+    "id": 51,
+    "label": "HILIR",
+    "alasan": "Memuat kebijakan pemerintah terkait pembangunan fasilitas pabrik pengolahan sagu."
+  },
+  "257682519840e446b1b1f59a2aaa1ef64c1cbb091378c3df7575bf734a32ab1d": {
+    "id": 52,
+    "label": "BUKAN_HILIR",
+    "alasan": "Lebih fokus pada potensi hulu lahan sagu dan ketahanan pangan secara umum tanpa membahas detail industri pengolahan."
+  },
+  "861093348ccb7653fedda8a2c929ab7b194ed924d1b34d0f2c7a7f340b29ce19": {
+    "id": 53,
+    "label": "HILIR",
+    "alasan": "Menyoroti target pembangunan 10 pabrik sagu dan pengembangan industri pengolahan di Papua."
+  },
+  "741325705da1dfab5effe9c7089fd68aa8a5871baeedafce76a21cea21c8ef2c": {
+    "id": 54,
+    "label": "BUKAN_HILIR",
+    "alasan": "Lebih menekankan aspek produktivitas pangan di hulu dan potensi lahan perkebunan."
+  },
+  "c7cbff9ee46122ce97b9ef5a2d766c913378f6b71d39279f3d1e76fe89a46c52": {
+    "id": 55,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berfokus pada pembukaan akses infrastruktur jalan dan produktivitas pangan secara makro."
+  },
+  "d686be0847a163182b15011e0208f271c50923f1aa7eb4b1ad9891bfacd28cdb": {
+    "id": 56,
+    "label": "HILIR",
+    "alasan": "Meskipun membahas potensi lahan, berita secara spesifik menyebutkan persiapan pengolahan skala besar."
+  },
+  "6bf9d1af52ae56943ea88b3e9fc725e5e4f496ac57149ede58f62f6f050aaf0e": {
+    "id": 57,
+    "label": "HILIR",
+    "alasan": "Agenda peninjauan langsung terkait produksi sagu dan fasilitas pengolahan di daerah."
+  },
+  "51b3cf503d32540b3ffb021c9a7ddce235f74c6f3add1392dd7bcd7850f39a0c": {
+    "id": 58,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita umum mengenai kebijakan swasembada pangan dan tingkat desa di sektor hulu."
+  },
+  "cf53dbb29e37794f3c1ba14f958a4335c0368e1b1f674d4a77032ca15b458c80": {
+    "id": 59,
+    "label": "HILIR",
+    "alasan": "Membahas pembiayaan APBN dan keterlibatan swasta untuk pembangunan 10 pabrik pengolahan sagu."
+  },
+  "55ecb16bd728850c5d4716e7200c5ae8a7c53e5bcae356529b3e7489809dda59": {
+    "id": 60,
+    "label": "HILIR",
+    "alasan": "Secara spesifik membahas evaluasi pabrik pengolahan sagu yang mangkrak milik Inhutani."
+  },
+  "8b819ad84502e6b29acd8f2202d0e09839532054fb11b81d6a163cfd5a98b0c7": {
+    "id": 61,
+    "label": "HILIR",
+    "alasan": "Agenda peninjauan operasional dan produksi pabrik sagu di Papua."
+  },
+  "18b28ca802b9e38e62c6b9c1ed2f82fe13dfccd66c5ebe11f43a9edebbb10e58": {
+    "id": 62,
+    "label": "HILIR",
+    "alasan": "Memuat rencana strategis pembangunan 10 pabrik pengolahan sagu di Papua untuk hilirisasi."
+  },
+  "7c30ca65f89268a2310aa672b1debb5af2271de1159adee5bd744505f19ea6b3": {
+    "id": 63,
+    "label": "HILIR",
+    "alasan": "Secara tegas menyebutkan rencana pembangunan 10 pabrik industri sagu baru."
+  },
+  "b8b32e17f30bb9ee4374b6a7cfe323400b8346487d47d58c20850d5a20035b12": {
+    "id": 64,
+    "label": "HILIR",
+    "alasan": "Berfokus pada pembangunan 10 pabrik pengolahan industri sagu oleh pemerintah dan swasta."
+  },
+  "e453e7ae11d5e76451639217187fb92f589f07aa593c140980cb0263e428fbf2": {
+    "id": 65,
+    "label": "HILIR",
+    "alasan": "Membahas keterlibatan swasta dalam pembangunan ekonomi dan industri pengolahan di Papua."
+  },
+  "06b557e90537428473707d8e7965961f7cdf85ea7389ec1c684aed2517d5cca6": {
+    "id": 66,
+    "label": "HILIR",
+    "alasan": "Memuat rencana konkret pemerintah membangun 10 pabrik industri sagu di Papua."
+  },
+  "b2792a2cb006bf057bba169e2766ecf7bfe0e971e7f31a270361f47bbd8ba396": {
+    "id": 67,
+    "label": "BUKAN_HILIR",
+    "alasan": "Lebih condong ke arah potensi hulu/lahan pertanian dan ketahanan pangan secara umum."
+  },
+  "4a9e421aea27d108896bc53b05c2f9c443460848e620315391e5bfb45a741ae9": {
+    "id": 68,
+    "label": "HILIR",
+    "alasan": "Secara eksplisit membahas penyiapan pembangunan 10 pabrik pengolahan sagu."
+  },
+  "e340b6ac99197b89380fcd4efd1a2b430aa204500152cbdc408370ed51e05730": {
+    "id": 69,
+    "label": "BUKAN_HILIR",
+    "alasan": "Menyoroti aspek ketahanan pangan nasional dan geopolitik makro, bukan operasional pabrik."
+  },
+  "41d627814e0203f56bdac81c3f86f1d7ae0636d33fc9b68f814f207cc06752f7": {
+    "id": 70,
+    "label": "BUKAN_HILIR",
+    "alasan": "Fokus pada peningkatan produksi komoditas mentah dan ketahanan pangan nasional."
+  },
+  "ab7c9f08f21f7bb7b20176b1cfe6ba8f80750d1d443e95d5680ec654440f4427": {
+    "id": 71,
+    "label": "HILIR",
+    "alasan": "Membahas peninjauan langsung terhadap produksi dan pembangunan infrastruktur industri terkait."
+  },
+  "2bc82409d4f22b2c7d3bebfd788d5bf056f27239e7ef9b995854712d67910b05": {
+    "id": 72,
+    "label": "HILIR",
+    "alasan": "Memuat rapat resmi pemerintah mengenai konsep dan studi kelayakan kluster industri sagu."
+  },
+  "f4769ccb77039eb71c591b2814397ed5b96fd1f7ace41504e024f4bc64c3f44f": {
+    "id": 73,
+    "label": "HILIR",
+    "alasan": "Secara langsung membahas pembangunan 10 pabrik sagu yang anggarannya telah disetujui."
+  },
+  "0d92d468107207ea70b5d0a2e2760e04f151431cc11e9391296c3f190cb76191": {
+    "id": 74,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita pariwisata lokal/kafe yang memanfaatkan lahan tanaman, bukan aktivitas pabrik kertas."
+  },
+  "3094a8dc132f621186a6255d9871cff10b77e07ca738f74283fbf9c4878d5256": {
+    "id": 75,
+    "label": "HILIR",
+    "alasan": "Membahas sistem operasional pabrik kertas skala multinasional (PT RAPP)."
+  },
+  "a2eb8e7c7937b2e947526bfbfd3e01fc05759a9d719e271cc8b36bbf8551f2b5": {
+    "id": 76,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita publikasi jurnal ilmiah/akademik dari luar negeri yang tidak relevan langsung dengan industri agro dalam negeri."
+  },
+  "b908091288f0e66e29c381c35fbfe76937ca1a5e5d9530256fe5ec0dda3cd92a": {
+    "id": 77,
+    "label": "HILIR",
+    "alasan": "Membahas kebijakan tarif ekspor dan target kinerja industri mebel nasional bersama HIMKI."
+  },
+  "86738ce84f31707a410dfeb807e26c95ee4f138e9344a45e9ee13d66d82cc740": {
+    "id": 78,
+    "label": "HILIR",
+    "alasan": "Membahas sinergi asosiasi industri mebel (HIMKI) dan kunjungan ke fasilitas produksi industri kerajinan."
+  },
+  "16f994e96e640c313a78fe1f2cf12a929724faeb86befdc1a5c8c663cabd6fd7": {
+    "id": 79,
+    "label": "HILIR",
+    "alasan": "Berita membahas inovasi produk parfum lokal, kualitas, dan pentingnya pengujian laboratorium untuk daya saing industri."
+  },
+  "3fd7983570833861b4ed5085439e35d3d8dc2491b8b86a17679566bd1b708594": {
+    "id": 80,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita membahas harga komoditas mentah karet di tingkat bursa/petani (hulu)."
+  },
+  "31d813e5263c27545753d64f273325f8bce43497c395e1615c02730317e33272": {
+    "id": 81,
+    "label": "HILIR",
+    "alasan": "Berita membahas aturan pemeriksaan kepatuhan cukai dan dokumen untuk pabrik hasil tembakau."
+  },
+  "1803d94721511fe10a548df5c165625ee946c38da9d55187e4dd8b8bbb07c19e": {
+    "id": 82,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita berupa opini pengamat/penulis mengenai urgensi kenaikan cukai rokok tanpa respons langsung dari industri."
+  },
+  "c100ca1fe687768109f7b979aded8e5cf7cc1fa14b4acdd32b30325055ef3779": {
+    "id": 83,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita mengenai kegiatan praktik lapangan mahasiswa pertanian (pendidikan/hulu)."
+  },
+  "807ba82e099a73fb1d6420549a7be9c4b3b1b3a33af468ae5f3cbd346c4d7992": {
+    "id": 84,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita fokus pada perluasan area tanam dan produktivitas petani kakao di tingkat hulu perkebunan."
+  },
+  "d5550ba2b921360e9d7722ff2c52d8c631b5dc1b8960331382a765a46c4abc6e": {
+    "id": 85,
+    "label": "HILIR",
+    "alasan": "Berita membahas evaluasi dan pemulihan fasilitas produksi pabrik teh pascakebakaran."
+  },
+  "fd739f9bbfc899973871b9d91133c0ce855f3a205868eb9a48a0ce27d705ebc4": {
+    "id": 86,
+    "label": "HILIR",
+    "alasan": "Berita mengangkat kisah sukses pengolahan kopi lokal yang menembus pasar ekspor global."
+  },
+  "d40f72c5d3d5eb9b23f68f6de0b2e7c394d200ba84f14f78629c8d804266c3b4": {
+    "id": 87,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita berfokus pada program budidaya dan penanaman bibit kopi di tingkat petani/hulu."
+  },
+  "0a11a4e83ab32657a9c9a76b4ecc37c3082284094545dabd074cf7b50fdfe9fb": {
+    "id": 88,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel berupa jurnal akademik studi kasus kemitraan petani kopi di hulu."
+  },
+  "d9bf28c2daddc96520c362d4d6a019275537ac2c8e8490212760cf72a8b54f05": {
+    "id": 89,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita terkait bantuan mesin untuk industri kecil/UMKM (IKMA), bukan binaan Ditjen Industri Agro."
+  },
+  "cda03fdc6bf5e22a50fa38b0facfe2086470487341f9e444acbe48b720823e3c": {
+    "id": 90,
+    "label": "HILIR",
+    "alasan": "Berita membahas kebijakan hilirisasi biodiesel B50 dan dampaknya terhadap pasokan serta kebutuhan CPO industri dalam negeri."
+  },
+  "36b5c1f2370c5d4a0364804bdbd96b03cbc6fbbf478b9aa3f04191b45e0c87ff": {
+    "id": 92,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita membahas kondisi hulu perkebunan kelapa sawit dan tenaga kerja di Malaysia."
+  },
+  "3eda6a9c5bf2a9924e60cc99e94efe85bfb419e0d35a124845f8d8563e9d82cc": {
+    "id": 93,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita membahas proyeksi produksi dan harga komoditas mentah CPO akibat faktor cuaca/hulu."
+  },
+  "d4c63ee0e8347f794105d708a88ca08ac07d2f7ec1e7f8b448ab21d120329602": {
+    "id": 94,
+    "label": "HILIR",
+    "alasan": "Berita membahas kebijakan pemerintah terkait kuota dan pungutan ekspor CPO serta produk turunannya ke pasar internasional."
+  },
+  "dd3bcbd23b62729876401eebd8f680dacf46172fa93ac55f4d849441c03bbf15": {
+    "id": 95,
+    "label": "HILIR",
+    "alasan": "Membahas program hilirisasi B50 dan peningkatan kapasitas produksi FAME di industri pengolahan sawit."
+  },
+  "5922120d8a7a86fe394c0f60922d4a6e3705bcaf657e87b69dc076fb8f8cea8a": {
+    "id": 96,
+    "label": "HILIR",
+    "alasan": "Membahas kinerja ekonomi dan pergerakan harga CPO sebagai produk utama industri agro."
+  },
+  "49765216ea0846df6c142569a9f718e98a211db1d1332476e611178e468c1af4": {
+    "id": 97,
+    "label": "HILIR",
+    "alasan": "Membahas pergerakan harga CPO di bursa komoditas yang memengaruhi kinerja ekonomi sektor agro."
+  },
+  "46c3fa084c2e75d6a01f980582e0a7028429c9e630e494bcb27ad928dded5355": {
+    "id": 98,
+    "label": "HILIR",
+    "alasan": "Membahas harga pasar internasional dan domestik produk olahan CPO."
+  },
+  "9c85a1523890090d43246ab32e2ed2d346564b0fface65b5c8ec5e60626c47b2": {
+    "id": 99,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan gagasan inovasi dari kalangan akademisi/mahasiswa, bukan aktivitas industri manufaktur atau kebijakan."
+  },
+  "e1b15dc48189241d667f2c3b107b257b2c508af3842d8e80c0961eb488c83dcd": {
+    "id": 100,
+    "label": "HILIR",
+    "alasan": "Membahas kinerja ekspor produk sawit dan proyeksi harga pasar produk olahan."
+  },
+  "69cbf1f0967c8daab2df80086c34dc2e05d485b2c7adb6f7aac10ec66edf64a1": {
+    "id": 101,
+    "label": "HILIR",
+    "alasan": "Membahas pemanfaatan limbah hasil pengolahan pabrik kelapa sawit menjadi energi biogas."
+  },
+  "feec0872f19c4814fb00844e1891fb661f41dfa3b0db3ff4068b24daa2fd4b2a": {
+    "id": 102,
+    "label": "HILIR",
+    "alasan": "Kebijakan pemerintah terkait insentif pungutan ekspor produk sawit dan standar ISPO."
+  },
+  "1d1951076b16dc4c20aad317a972442e9e73eb4e486f8f0f53a2ca8f81686dac": {
+    "id": 103,
+    "label": "HILIR",
+    "alasan": "Kebijakan tarif pungutan ekspor untuk produk CPO, CPKO, dan turunannya ke Uni Eropa."
+  },
+  "3051692de78a297da214c5236cde458f4121273f1331cbcac01c2f918522f4a2": {
+    "id": 104,
+    "label": "HILIR",
+    "alasan": "Kebijakan pemerintah mengenai pungutan ekspor produk sawit dan program biosolar."
+  },
+  "f1804a10457d8e51ec203b0b933f68e54b6992b7bb7b65bb03d283cc57c6504f": {
+    "id": 105,
+    "label": "BUKAN_HILIR",
+    "alasan": "Fokus pada kinerja hulu perkebunan, produksi tandan buah segar (TBS), dan produktivitas lahan."
+  },
+  "ef30f674831c692dcfb28eb16ac924cf77ecc0248d4e4a43264ab628da5b666b": {
+    "id": 106,
+    "label": "BUKAN_HILIR",
+    "alasan": "Membahas digitalisasi pada operasional hulu perkebunan, bukan pada lini produksi pabrik."
+  },
+  "8178fad766fde6ec86f323cfd1436eecaf09097bc74c72330d8e9dff353bd2df": {
+    "id": 107,
+    "label": "HILIR",
+    "alasan": "Membahas teknis komponen mesin dan perawatan pada pabrik pengolahan kelapa sawit."
+  },
+  "f2c3d340a032bc0349c87009cbab5b466e5054045e19acc5eae104949a0e337b": {
+    "id": 108,
+    "label": "BUKAN_HILIR",
+    "alasan": "Terkait penertiban kawasan hutan, denda administratif, dan legalitas lahan perkebunan (hulu)."
+  },
+  "e2b105b1d1ff8cdd82bc139f2052a84d0d8d945fd7e2881113810327616ab44b": {
+    "id": 109,
+    "label": "HILIR",
+    "alasan": "Membahas efisiensi mesin pengolahan dan rendemen minyak pada proses produksi di pabrik."
+  },
+  "5b6650226d5c85287b4b6fa42fb2d7ea6ff1232775db5a8f74c676f93539824e": {
+    "id": 110,
+    "label": "HILIR",
+    "alasan": "Membahas penyediaan komponen teknis dan suku cadang untuk operasional mesin di pabrik pengolahan kelapa sawit."
+  },
+  "5f44b747407352f8770fa9170ff1df38ff9fc9031e41ee67fdf15b1935491221": {
+    "id": 111,
+    "label": "HILIR",
+    "alasan": "Kebijakan revisi aturan pemerintah terkait pungutan ekspor produk olahan sawit dalam kerangka perjanjian dagang internasional."
+  },
+  "cdd5c1bac341f326721d2ada24f82f50afb70409a06ce1403c3d00b217f97f8b": {
+    "id": 112,
+    "label": "HILIR",
+    "alasan": "Informasi mengenai spesifikasi alat produksi (arm digester) yang digunakan dalam proses manufaktur pengolahan sawit."
+  },
+  "bcb50c38042fdb89d4882deaad9f791e64eb6cb2d0380baeb6fead2aac8fa168": {
+    "id": 113,
+    "label": "HILIR",
+    "alasan": "Kebijakan insentif tarif ekspor produk industri sawit ke pasar Eropa berdasarkan ratifikasi perjanjian IEU-CEPA."
+  },
+  "395ad1797a220543f80b3d39bf2cc32cdae1d7781b8f19ce76c8873e5ad3daca": {
+    "id": 114,
+    "label": "BUKAN_HILIR",
+    "alasan": "Fokus pada penyediaan bahan baku di tingkat hulu pertanian dan program kemitraan petani oleh Kementerian Pertanian."
+  },
+  "26d2dc0fb50a40b705d37840ca5af3a87964fac3b3727aaad2d85d5dc1a20036": {
+    "id": 115,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita ekonomi makro mengenai pertumbuhan ekonomi dan investasi umum di wilayah Batam, tidak spesifik ke industri agro."
+  },
+  "253b84ad6bac5375f5f189acbb9e0c4b2f8f3b72f828dd75a03a707362de7b64": {
+    "id": 116,
+    "label": "HILIR",
+    "alasan": "Riset teknologi untuk mendeteksi cemaran pada proses pengolahan minyak sawit guna memenuhi standar kualitas produk industri."
+  },
+  "8972cba0e84e97bf58efff843c6b5f70e5fba8087d398f39d0d5a7f65e1a6177": {
+    "id": 117,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita mengenai aktivitas otoritas sawit Malaysia (MPOB) yang tidak berdampak langsung pada industri manufaktur dalam negeri."
+  },
+  "e4bd20c26907596f66ea8a8439107ae6e889917d8cdf1e4dbd823a07400ef8cc": {
+    "id": 118,
+    "label": "HILIR",
+    "alasan": "Menyajikan data kinerja produksi dan ekspor produk olahan industri sawit nasional (CPO dan PKO)."
+  },
+  "19ad582861af919eea367f8eca5423ce2d9519174807afa657df74d81f48cd56": {
+    "id": 119,
+    "label": "BUKAN_HILIR",
+    "alasan": "Konten edukasi investasi komoditas umum untuk pembaca ritel, bukan fokus pada kebijakan atau operasional industri manufaktur."
+  },
+  "f27c4d4058bf6126c6d1cf73b529a18dd30746cfd991d4495d2ecf5f74df7a16": {
+    "id": 120,
+    "label": "HILIR",
+    "alasan": "Membahas beban biaya ekspor industri sawit dengan menyertakan respons resmi dari asosiasi industri (GAPKI)."
+  },
+  "a5875a347fd143d088d8e580e41f3b0595de4b3e3b62c232194e7c5c2a25f609": {
+    "id": 121,
+    "label": "HILIR",
+    "alasan": "Membahas persiapan implementasi mandatori biodiesel B50 yang merupakan produk hilirisasi industri sawit."
+  },
+  "f90037a4128dd221337de69b1f8e0e6094ebf97470e45b0c719dde1c980281a1": {
+    "id": 122,
+    "label": "BUKAN_HILIR",
+    "alasan": "Fokus utama pada kebijakan harga BBM subsidi dan asumsi ekonomi makro pemerintah."
+  },
+  "9a3a9b48166671dfb424f3cef95fc2e9edceeeb36d7845b583c4679ff51d3d41": {
+    "id": 123,
+    "label": "BUKAN_HILIR",
+    "alasan": "Fokus pada isu hulu perkebunan seperti ekspansi lahan, kebakaran hutan, dan keberlanjutan di tingkat petani."
+  },
+  "aa72cdce398114a58697a63b87b7da25e001024520919f4cfb6c5a8113ac4e86": {
+    "id": 124,
+    "label": "HILIR",
+    "alasan": "Koordinasi antara Menteri Perdagangan dengan asosiasi industri (GAPKI) mengenai kebijakan pasokan dan perdagangan sawit nasional."
+  },
+  "677b82ee31c6ce4dcdcd3924822b1403706ca02b6bd0adab0b17263e7a90f75e": {
+    "id": 125,
+    "label": "HILIR",
+    "alasan": "Membahas pendirian anak usaha baru yang bergerak di sektor industri pengolahan kelapa."
+  },
+  "1a242cf46ea2c3d871448ab735eecfea0dbdbcbdbd93ce338a95053cb4dc79e7": {
+    "id": 126,
+    "label": "HILIR",
+    "alasan": "Membahas kontribusi ekonomi dan upaya menjaga citra positif industri kelapa sawit nasional."
+  },
+  "9d8e92649d43758477f07f238e50b9fcab1800adb17b4f28aede632dffcea750": {
+    "id": 127,
+    "label": "BUKAN_HILIR",
+    "alasan": "Fokus pada peningkatan produksi pertanian hulu melalui hibah alat mesin pertanian dan budidaya."
+  },
+  "fd0a5062c6537931c5f546603931cecec26225d3251db9633b74aa28b83bb355": {
+    "id": 128,
+    "label": "HILIR",
+    "alasan": "Rencana pembangunan 10 pabrik pengolahan sagu sebagai upaya hilirisasi komoditas lokal."
+  },
+  "59d15acb350e983f738c2d877510910018353523c204409fde96a7eff5c531ea": {
+    "id": 129,
+    "label": "HILIR",
+    "alasan": "Fokus pada pembangunan infrastruktur industri berupa 10 pabrik pengolahan sagu di Papua."
+  },
+  "91ea333a077cf01f3a667be977f4f1982b062e30ff2245d1b429f8c3f4066d82": {
+    "id": 130,
+    "label": "HILIR",
+    "alasan": "Peninjauan langsung terhadap fasilitas industri dan proses produksi pengolahan sagu."
+  },
+  "13a741b8502826912429daf028fa5070f244f1e2f240d0b49859ec19ed24133a": {
+    "id": 131,
+    "label": "BUKAN_HILIR",
+    "alasan": "Membahas target investasi nasional secara makro dan tidak spesifik pada sektor industri agro."
+  },
+  "87557738310f7cb92c1b0b27b813b4989f22295bc3441d05c809e347738f8cee": {
+    "id": 132,
+    "label": "HILIR",
+    "alasan": "Evaluasi terhadap pabrik pengolahan sagu dan percepatan pembangunan fasilitas industri baru."
+  },
+  "32eb1620bac078317f9d293ffd9670ad8bc4c830b374b4766e095dc52afd86fc": {
+    "id": 133,
+    "label": "HILIR",
+    "alasan": "Membahas kepemilikan dan operasional pabrik pengolahan sagu oleh masyarakat lokal."
+  },
+  "5f8f05f038c4a4dd45fbc7a1ca6ab76acd1058b3e4ac72a9dda951d9598540e0": {
+    "id": 134,
+    "label": "HILIR",
+    "alasan": "Melibatkan asosiasi industri (HIMKI) dalam pengembangan daya saing industri mebel dan furnitur."
+  },
+  "3ed28c8bbba386cea3357d283c630ab415337efe3700d483fc0a724c6fe34528": {
+    "id": 135,
+    "label": "HILIR",
+    "alasan": "Sinergi dengan asosiasi industri (HIMKI) untuk memperkuat ekosistem dan ekspor industri mebel."
+  },
+  "fd6937fbed1eb9ecea6aa54a43ab198af5dd4f9a26292bdf3229f99bd01ceb70": {
+    "id": 136,
+    "label": "HILIR",
+    "alasan": "Upaya penguatan industri mebel Jepara melalui koordinasi dengan asosiasi industri terkait."
+  },
+  "faa23a655f4b13cddbca4277ece76104e60f5a89003119c123ef84bfa667a5ba": {
+    "id": 137,
+    "label": "BUKAN_HILIR",
+    "alasan": "Fokus pada pemulihan industri kecil (UKM) yang merupakan ranah pembinaan Ditjen IKMA, bukan Ditjen IA."
+  },
+  "b740b37b862d783a362774ecbcf6b87fdaba4c5b01139d8bc0a2374e7111cd49": {
+    "id": 138,
+    "label": "BUKAN_HILIR",
+    "alasan": "Fokus pada pemulihan industri kecil (UKM) pascabencana yang bukan merupakan binaan utama Ditjen Industri Agro."
+  },
+  "35f1a697f1004eaa74be514435a7a17f57544cb848c9b3bbcc5b5f729470e7a7": {
+    "id": 2,
+    "label": "HILIR",
+    "alasan": "Membahas rencana pembangunan pabrik pengolahan sagu sebagai langkah hilirisasi komoditas lokal di Papua."
+  },
+  "a5720e85dd0fd44fedb3a420c1d1100487d793349d2427a1dfc072dd9cb0579a": {
+    "id": 3,
+    "label": "HILIR",
+    "alasan": "Membahas rencana pembangunan pabrik pengolahan sagu sebagai langkah hilirisasi komoditas lokal di Papua."
+  },
+  "cdc7cdd6224b70a8e6d79d0e4d7bb3d48dc1a1dd9a52280fae55d5e638297a0f": {
+    "id": 4,
+    "label": "HILIR",
+    "alasan": "Membahas rencana pembangunan pabrik pengolahan sagu sebagai langkah hilirisasi komoditas lokal di Papua."
+  },
+  "171d7c205546639c0220f49e4e87bbdc26ea786468bb4625c286d8378bc29fce": {
+    "id": 5,
+    "label": "HILIR",
+    "alasan": "Membahas rencana pembangunan pabrik pengolahan sagu sebagai langkah hilirisasi komoditas lokal di Papua."
+  },
+  "0e4c72757b08efd8e524ef41cdcdab9a457bb9617f56ae2b3492e01206fc2914": {
+    "id": 6,
+    "label": "HILIR",
+    "alasan": "Membahas rencana pembangunan pabrik pengolahan sagu sebagai langkah hilirisasi komoditas lokal di Papua."
+  },
+  "1e483b23d6298f138bfcd6bad00e056be00e45236362f48fd32621e58afebd2e": {
+    "id": 11,
+    "label": "HILIR",
+    "alasan": "Membahas kebijakan impor produk olahan tapioka yang berdampak langsung pada ketersediaan bahan baku industri makanan."
+  },
+  "96f5f7571e70337e267448d66a8eabdb37d873d0c69e01119bde8448c13736fd": {
+    "id": 12,
+    "label": "HILIR",
+    "alasan": "Membahas krisis bahan baku industri tapioka dengan pernyataan resmi dari Menteri Perindustrian mengenai kelangkaan stok."
+  },
+  "a85ee0558a20dcca2cc825525d67c9c5fbe975ec5495dcdae66b7bc3f8f5b147": {
+    "id": 15,
+    "label": "HILIR",
+    "alasan": "Membahas peluang investasi swasta dalam pembangunan pabrik pengolahan sagu di Papua."
+  },
+  "7417c3893060a378d1dcae7f4e315c13687879e3929f364793abab076a9a0bff": {
+    "id": 17,
+    "label": "HILIR",
+    "alasan": "Membahas evaluasi operasional terhadap pabrik pengolahan sagu yang sudah ada di wilayah Sorong."
+  },
+  "c3a8b76b60108c975627db633451861b48ecd21de443ffcfc2e731decbdf33d1": {
+    "id": 18,
+    "label": "HILIR",
+    "alasan": "Membahas alokasi anggaran APBN untuk pembangunan infrastruktur pabrik industri sagu di Papua."
+  },
+  "18ba6a27b3f23cddff30268fdbdf3f874bbf43e08f1fbbe118326a8512b7aecb": {
+    "id": 20,
+    "label": "HILIR",
+    "alasan": "Membahas rencana pembangunan pabrik pengolahan sagu sebagai langkah hilirisasi komoditas lokal di Papua."
+  },
+  "65ae55bd26f8c20ed82c8b5e9f92db1d027cdb6e35e1617f573ba83a04403361": {
+    "id": 21,
+    "label": "HILIR",
+    "alasan": "Membahas rencana pembangunan pabrik pengolahan sagu sebagai langkah hilirisasi komoditas lokal di Papua."
+  },
+  "c81f67fba84ab512d30d49263c686c5db6f3bbf6b839dbbceff9c7157b3512c8": {
+    "id": 22,
+    "label": "HILIR",
+    "alasan": "Membahas rencana pembangunan pabrik pengolahan sagu sebagai langkah hilirisasi komoditas lokal di Papua."
+  },
+  "9f8020dc0c0b643417386716b00b67d4c37048ace6d2f50457ab281e6ffddfe8": {
+    "id": 23,
+    "label": "HILIR",
+    "alasan": "Membahas rencana pembangunan pabrik pengolahan sagu sebagai langkah hilirisasi komoditas lokal di Papua."
+  },
+  "1e9b9eff97467203bbfa7364d6520eee32918ed1a38a2f1e8407ee6e75d2eea3": {
+    "id": 24,
+    "label": "HILIR",
+    "alasan": "Membahas rencana pembangunan pabrik pengolahan sagu sebagai langkah hilirisasi komoditas lokal di Papua."
+  },
+  "e79de03748869004a07ed2b51eb703990e470ae890fbd320fa0f83e8434da881": {
+    "id": 25,
+    "label": "HILIR",
+    "alasan": "Membahas pendanaan APBN untuk pembangunan industri pengolahan sagu di Papua yang merupakan ranah manufaktur agro."
+  },
+  "2b3eaa98b90b29753d0e6c1a398b612848e80112ac1cf1b4ae09f8c777a61b75": {
+    "id": 26,
+    "label": "HILIR",
+    "alasan": "Fokus pada industrialisasi pangan lokal melalui pembangunan pabrik pengolahan sagu di dalam negeri."
+  },
+  "f1f7fd6d945fa136a6f42d1b350f5804f36ba6843a6a24e53efe3988dbbdc5f6": {
+    "id": 27,
+    "label": "HILIR",
+    "alasan": "Membahas rencana pembangunan 10 pabrik sagu sebagai proyek hilirisasi komoditas agro di Papua."
+  },
+  "e301ee222025fb11ffa252b24c4b5873ca7f1d9f5d43ffaeae1b1147b56a1c2d": {
+    "id": 31,
+    "label": "HILIR",
+    "alasan": "Menyebutkan rencana pembangunan 10 pabrik industri untuk mengolah potensi lahan sagu menjadi produk bernilai tambah."
+  },
+  "f100c92ae26db8b7766f71b7ce9a7eb1700aaf0c820fc6913268caa40bb603bb": {
+    "id": 32,
+    "label": "HILIR",
+    "alasan": "Membahas pendirian 10 pabrik sagu sebagai bagian dari proses pembangunan ekonomi industri di wilayah Papua."
+  },
+  "71907c831a05d859c8eba83ae145451752cd65505c8a32983b7f61d1b6e8c168": {
+    "id": 33,
+    "label": "HILIR",
+    "alasan": "Rencana pembangunan pabrik industri sagu merupakan langkah hilirisasi untuk meningkatkan perekonomian daerah."
+  },
+  "0e837c2de4da23329cbd186cff51eff4ea667e35fff0e2a16035ece21618f3d4": {
+    "id": 34,
+    "label": "HILIR",
+    "alasan": "Membahas alokasi anggaran APBN untuk pembangunan fisik 10 pabrik pengolahan sagu di Papua."
+  },
+  "82b9b7aa69d915caae676e356199eb906d8bfbc2d5d52dc3ce3958a28ff27e68": {
+    "id": 35,
+    "label": "HILIR",
+    "alasan": "Membahas peluang investasi swasta dalam pembangunan pabrik pengolahan sagu yang merupakan sektor industri manufaktur agro."
+  },
+  "dc57acfdba78f58d70c7ea8e6360c70c7524455c21c67b935d0a928209ccb980": {
+    "id": 37,
+    "label": "HILIR",
+    "alasan": "Membahas evaluasi dan percepatan operasional pabrik pengolahan sagu yang mangkrak (aset industri)."
+  },
+  "81697af3e0749fbc65a3afb09ce77431c24cdba5ab79fc534d3ddbcab613523b": {
+    "id": 38,
+    "label": "HILIR",
+    "alasan": "Fokus pada pembangunan 10 pabrik pengolahan sagu untuk meningkatkan nilai tambah komoditas bagi masyarakat."
+  },
+  "f4d52073fe6d3c78204974d9bc6a5625984a852625a37ebef4653a60024816db": {
+    "id": 40,
+    "label": "HILIR",
+    "alasan": "Menegaskan pembangunan pabrik industri pengolahan untuk mengolah hasil pertanian sagu menjadi produk hilir."
+  },
+  "48c61437e6e550bf1a1089e5dc5ff22a045dc2c0d8ff951a42c0208ea1b37f6c": {
+    "id": 41,
+    "label": "HILIR",
+    "alasan": "Membahas pembentukan kluster industri sagu dan pembangunan 10 pabrik pengolahan di Papua."
+  },
+  "f749c45852824a034e5194cc763a33740ef456809699a4f271dec7372e313557": {
+    "id": 42,
+    "label": "HILIR",
+    "alasan": "Rencana pembangunan 10 pabrik sagu merupakan implementasi kebijakan hilirisasi industri pangan lokal."
+  },
+  "4ed686f41b9a39da1634692f61a1a8968730cc3322bc5c45132ab830e2821a8c": {
+    "id": 43,
+    "label": "HILIR",
+    "alasan": "Membahas pembangunan infrastruktur industri berupa pabrik pengolahan dan laboratorium pendukung industri sagu."
+  },
+  "de49e322c8b95c52470bc5204423c29ac90ecd01a2768ab09591c8603c4e30e9": {
+    "id": 47,
+    "label": "HILIR",
+    "alasan": "Kunjungan kerja Wapres bertujuan meninjau potensi industri dan percepatan pembangunan pabrik pengolahan sagu."
+  },
+  "af9aef58a31bf042a123551be502e290c2e23d7177282e7f62e34696ce57c57b": {
+    "id": 49,
+    "label": "HILIR",
+    "alasan": "Membahas rencana konkret pembangunan 10 pabrik industri pengolahan sagu di Papua sebagai langkah hilirisasi."
+  },
+  "9fc25b38ad36668718816647b2ad1b798d36846bd1289b2215383bb7b5b8130d": {
+    "id": 50,
+    "label": "HILIR",
+    "alasan": "Fokus pada pembangunan industri pengolahan sagu untuk mengoptimalkan potensi komoditas lokal menjadi produk bernilai tambah."
+  },
+  "ef09980184ec567b735cc54a765f5a5ffd2607194e889379fc3a467f2c759ac6": {
+    "id": 51,
+    "label": "HILIR",
+    "alasan": "Membahas penyiapan 10 pabrik pengolahan sagu di Papua untuk memperkuat ekonomi melalui sektor manufaktur pangan."
+  },
+  "f171681538be6d9179a68904147fa0b9e05baf9bedf6e6cbd85f54daf4016077": {
+    "id": 53,
+    "label": "HILIR",
+    "alasan": "Menargetkan pembangunan pabrik pengolahan sebagai tindak lanjut arahan Presiden untuk hilirisasi komoditas sagu."
+  },
+  "5aad25f34916e970fc59ccddde0d09d51a829b6ce2725e980d34dca15038dc97": {
+    "id": 56,
+    "label": "HILIR",
+    "alasan": "Presiden secara spesifik menyiapkan pengolahan sagu skala besar (industri) untuk memperkuat ketahanan pangan nasional."
+  },
+  "9c76076f56ae124849d2318e33e3032697edd1db9c22601bc77accb9cf64b2d2": {
+    "id": 57,
+    "label": "HILIR",
+    "alasan": "Meskipun menyebut fasilitas umum, agenda utama adalah meninjau langsung kondisi produksi dan industri pengolahan sagu."
+  },
+  "a021877232a688202ac40877fbfde3584aec94ea9859bc98bca709421110a855": {
+    "id": 59,
+    "label": "HILIR",
+    "alasan": "Membahas alokasi anggaran APBN dan peluang swasta untuk pembangunan fisik pabrik pengolahan sagu di Papua."
+  },
+  "e8b1042d90de5ce18125bd4f1f5235cc0f1f24c84d82b409aaa6ffed76354b89": {
+    "id": 60,
+    "label": "HILIR",
+    "alasan": "Membahas evaluasi dan percepatan operasional pabrik pengolahan sagu (Pabrik Sagu Kais) yang sebelumnya mangkrak."
+  },
+  "4f2c1e6e81d417d1bf2fe76b2793c5d00a0a1d7fdaf5484da11ae4a2349f40ba": {
+    "id": 61,
+    "label": "HILIR",
+    "alasan": "Kunjungan kerja Wapres yang secara spesifik bertujuan meninjau pabrik pengolahan sagu di wilayah Papua."
+  },
+  "da9727bb6c2bca4c04fb581238ac7b957d9ea1a5fd7abd5c27def7e19ad88ef9": {
+    "id": 62,
+    "label": "HILIR",
+    "alasan": "Pemerintah merencanakan pembangunan 10 pabrik pengolahan sagu sebagai tahap awal menjadikan Indonesia lumbung pangan."
+  },
+  "b0a49dff908d5bcbbcb9afd0b3084b4b732c734166e1d581fa190471b452b4f2": {
+    "id": 63,
+    "label": "HILIR",
+    "alasan": "Mengungkapkan rencana pembangunan 10 pabrik industri sagu baru yang merupakan ranah pengolahan hilir."
+  },
+  "beef62d63b8ba94352ea09d36a286e7f4cd289df707949ec62fa54634df3d8c0": {
+    "id": 64,
+    "label": "HILIR",
+    "alasan": "Membahas persiapan konsep dan studi kelayakan kluster industri sagu yang melibatkan pembangunan pabrik."
+  },
+  "b8714bc1af2224df829cfe6bdd8555bc850c92468c6e982c3bfc2c22deafec00": {
+    "id": 65,
+    "label": "HILIR",
+    "alasan": "Terkait dengan koordinasi kementerian teknis dalam mendukung pembangunan kluster industri pengolahan sagu di Papua."
+  },
+  "0537738c1e74330a6fe5fd3bfd300af230faf68b90aa16d8299069d673c2c996": {
+    "id": 66,
+    "label": "HILIR",
+    "alasan": "Menegaskan arahan Presiden untuk membangun 10 pabrik industri sagu dengan anggaran yang sudah disiapkan."
+  },
+  "7a28507c39decec5682869cd4afa1b533294cd515be82a0d54c2b6080a01d151": {
+    "id": 68,
+    "label": "HILIR",
+    "alasan": "Menyiapkan pembangunan 10 pabrik pengolahan sagu untuk mengonversi potensi lahan menjadi produk industri."
+  },
+  "c50fbf8fa60e73968ce4b206873c6f5929ac3a81063ca9720e9e758384eaf168": {
+    "id": 71,
+    "label": "HILIR",
+    "alasan": "Membahas rencana peninjauan produksi sagu di Papua yang berkaitan dengan pengembangan komoditas agro daerah."
+  },
+  "3b7867cbd21731c06e9b554f2392b1c38f2bbe91b400d26ec486e72a64403a63": {
+    "id": 72,
+    "label": "HILIR",
+    "alasan": "Membahas persiapan konsep dan studi kelayakan kluster industri sagu yang merupakan bagian dari hilirisasi agro."
+  },
+  "cecb8fcbb1484e84f303ae7fb4e8c1ce464f83ca577bd10bb0dd195eb3c2bbbf": {
+    "id": 73,
+    "label": "HILIR",
+    "alasan": "Membahas rencana pembangunan 10 pabrik pengolahan sagu di Papua sebagai bentuk nyata industrialisasi agro."
+  },
+  "3e1681c67e737b60db000554db06db2512ebc351e31e074559923b5d35aab2f8": {
+    "id": 75,
+    "label": "BUKAN_HILIR",
+    "alasan": "Hanya berisi laporan kegiatan magang dan seminar hasil mahasiswa universitas tanpa membahas kebijakan atau operasional industri secara makro."
+  },
+  "a0e08a2d1a1bf4ef3e6eb8c2df9ee663327c363b10ef1e2a0bca768e11a171a7": {
+    "id": 77,
+    "label": "HILIR",
+    "alasan": "Melibatkan asosiasi industri (HIMKI) yang membahas target ekspor dan hambatan tarif perdagangan internasional produk mebel."
+  },
+  "f3a197f451aa6b217114a907f7dec8369d5f978d1ed084c8f66830abf7641ed3": {
+    "id": 78,
+    "label": "HILIR",
+    "alasan": "Membahas penguatan daya saing fasilitas produksi industri kerajinan dan mebel di Jepara bersama asosiasi HIMKI."
+  },
+  "0e72c5df0ed3384486e04c76ab55fe868802de02738a1c19c793e3ea900a56a1": {
+    "id": 79,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel bersifat edukasi umum atau promosi jasa pengujian laboratorium tanpa adanya respons dari Kemenperin maupun asosiasi industri terkait."
+  },
+  "a03d2423849e247c389e63b2c098f59dd79b8e7c604eb205224cd7a1bd5dc8be": {
+    "id": 81,
+    "label": "HILIR",
+    "alasan": "Terkait regulasi pemeriksaan kepatuhan cukai yang berdampak langsung pada operasional pabrik hasil tembakau di Indonesia."
+  },
+  "44b4f20cf27e4dcf42882f1717c10c0da254cbd6da90463c301b005c25079d81": {
+    "id": 85,
+    "label": "HILIR",
+    "alasan": "Membahas evaluasi kerusakan dan pemulihan fasilitas produksi pada pabrik pengolahan teh milik PTPN I."
+  },
+  "b9750d9833e9f298467ccf2a2dc1fc9de355d0e91fd6d5e7ec5e976ed97e786e": {
+    "id": 86,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan profil UMKM perorangan dan promosi pendampingan bank, bukan merupakan skala industri manufaktur agro."
+  },
+  "eeb948c33e8fc5266d3cfefb0e0c774140f37bfcd40f74440c05ecb121a814f2": {
+    "id": 90,
+    "label": "HILIR",
+    "alasan": "Membahas program B50 yang berkaitan erat dengan kapasitas produksi industri pengolahan FAME dan hilirisasi sawit."
+  },
+  "516153579812be034eff1ae768a77932c38ffdbebbae0faedc594626ede8ae5f": {
+    "id": 94,
+    "label": "HILIR",
+    "alasan": "Membahas kebijakan kuota ekspor produk turunan sawit (CPO/CPKO) dalam kerangka perjanjian perdagangan internasional IEU-CEPA."
+  },
+  "b8eccca38d687994fdb8766403fa3a3f848c96fee5ab422ce110c7169c2ec907": {
+    "id": 95,
+    "label": "HILIR",
+    "alasan": "Berisi pernyataan resmi asosiasi industri (GAPKI) mengenai pemanfaatan kapasitas produksi industri FAME untuk program B50."
+  },
+  "55ceb00157da958d415de4e6fd6c6a04dd67605030986ab682414f6d2dad9b8b": {
+    "id": 96,
+    "label": "BUKAN_HILIR",
+    "alasan": "Fokus pada fluktuasi harga komoditas mentah di bursa luar negeri dan faktor cuaca, bukan pada pengolahan industri manufaktur dalam negeri."
+  },
+  "66c95d185cf13486cb81b7271f2d5428e10e54c06c0363b946a1a2de9eea0572": {
+    "id": 97,
+    "label": "BUKAN_HILIR",
+    "alasan": "Hanya membahas pergerakan harga kontrak berjangka CPO di Bursa Malaysia akibat aksi ambil untung pasar modal."
+  },
+  "ada4d7a5d2ed1ee9cafb68aeaf98318ea4a1ef36e51fd68413d288daad9e8532": {
+    "id": 98,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel hanya berisi daftar harga komoditas dari perspektif asosiasi petani (APKASINDO) yang lebih relevan untuk pemantauan harga di tingkat hulu/petani."
+  },
+  "ca2f398b0bc174043cd7b12abfe2a388bd11995d26cd5a6c48622a94c641a421": {
+    "id": 100,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita ini murni mengenai proyeksi pasar dan bursa komoditas di Malaysia tanpa adanya dampak atau respons dari industri maupun pemerintah Indonesia."
+  },
+  "e928d4b006181c6620378435a0a2b4c0966be1c0d45c14448ef92380c56ab8f2": {
+    "id": 101,
+    "label": "HILIR",
+    "alasan": "Membahas operasional pabrik pengolahan sawit dalam mengolah limbah menjadi energi biogas sebagai bagian dari keberlanjutan industri manufaktur."
+  },
+  "4109dcd81145b0ae374c4916c10d39def4581f528fca41aff3b6dda1e0162b65": {
+    "id": 102,
+    "label": "HILIR",
+    "alasan": "Kebijakan pemerintah mengenai tarif pungutan ekspor produk olahan sawit yang berdampak langsung pada daya saing industri manufaktur agro di pasar global."
+  },
+  "352159ff0651223482d6ad280b69927186cb68006f3e25160640ebc41df052ba": {
+    "id": 103,
+    "label": "HILIR",
+    "alasan": "Regulasi mengenai pembebasan pungutan ekspor untuk produk CPO dan turunannya yang merupakan hasil pengolahan industri hilir."
+  },
+  "c01456c7f121f82d39440acdaeb651a17142d142a89ca139c82e829f268020bf": {
+    "id": 104,
+    "label": "HILIR",
+    "alasan": "Membahas kebijakan fiskal ekspor produk sawit dan program hilirisasi biosolar yang melibatkan koordinasi antar lembaga pemerintah."
+  },
+  "b55380b1d6334002f3a1b7cac1d218b13440ea145479112fb78a19c1ff3075ae": {
+    "id": 107,
+    "label": "HILIR",
+    "alasan": "Informasi teknis mengenai spesifikasi dan perawatan komponen mesin produksi pada unit pabrik pengolahan kelapa sawit."
+  },
+  "896b095f4952bbece773ffa517e5ae77824cce9e5e725e8b51768a386342c06a": {
+    "id": 109,
+    "label": "HILIR",
+    "alasan": "Fokus pada efisiensi mesin press yang merupakan peralatan utama dalam proses manufaktur di pabrik pengolahan sawit."
+  },
+  "a0418246d62541b187aa60eba48b0677fcd33fc8e6926aa8b8368c1d86c03317": {
+    "id": 110,
+    "label": "HILIR",
+    "alasan": "Membahas manajemen rantai pasok suku cadang mesin untuk mendukung stabilitas operasional pabrik pengolahan agro."
+  },
+  "e8895ffd0834f15b81fca0c37fe086bd2907e0f1d5d0f829312ceb3dc7b9f9f3": {
+    "id": 111,
+    "label": "HILIR",
+    "alasan": "Regulasi pemerintah berupa revisi PMK yang mengatur tata niaga ekspor produk industri sawit ke Uni Eropa."
+  },
+  "88893e02f3ac6ee270dc2ac7bb4f1dbf827c844084c38e7a6f17526250653fef": {
+    "id": 112,
+    "label": "HILIR",
+    "alasan": "Spesifikasi teknis alat digester yang merupakan komponen krusial dalam lini produksi manufaktur pabrik kelapa sawit."
+  },
+  "d26d91a8a38a590aa0dae0e5ee4805e006483733fcd861cc2ca9c8496fe2a52a": {
+    "id": 113,
+    "label": "HILIR",
+    "alasan": "Implementasi perjanjian dagang internasional (IEU-CEPA) yang memengaruhi akses pasar dan biaya ekspor produk industri olahan sawit."
+  },
+  "bc829757d8b5df86b66a58cf08d9efda94ff8c5c9c080be4f4b706076576fe52": {
+    "id": 116,
+    "label": "HILIR",
+    "alasan": "Riset teknologi deteksi cemaran pada minyak sawit yang didukung oleh Kemenperin dan asosiasi industri minyak nabati (GIMNI)."
+  },
+  "82f8f12d4f1263ccc53d5de44569ffcb69a2d2c2a88257fa142fff379ccefc59": {
+    "id": 118,
+    "label": "HILIR",
+    "alasan": "Laporan data kinerja produksi dan ekspor produk olahan pabrik (CPO dan PKO) dalam skala industri nasional."
+  },
+  "7accc55e7013493cbdedce5e363a0ce22513bb2435df654d4abbc15dd4c076fd": {
+    "id": 120,
+    "label": "HILIR",
+    "alasan": "Kebijakan biaya layanan ekspor yang ditanggapi secara resmi oleh asosiasi industri (GAPKI) terkait dampaknya terhadap operasional bisnis."
+  },
+  "0884d5d4d03a9a87a12801c8fecf2b56bd8aced670c7d62480e89faa5d2c591b": {
+    "id": 121,
+    "label": "HILIR",
+    "alasan": "Membahas kebijakan strategis pemerintah terkait implementasi biodiesel B50 yang merupakan produk hilirisasi industri agro."
+  },
+  "37ba894268ff064ae0fdfe2ddc9e22b74a777e171fadca1c4dd90b9220bb88d8": {
+    "id": 124,
+    "label": "HILIR",
+    "alasan": "Melibatkan koordinasi antara Kementerian Perdagangan dan asosiasi industri (GAPKI) terkait kebijakan industri kelapa sawit nasional."
+  },
+  "6dcb1d9c0488d8ca97576c8319444d1c4b6c42d348a63583c1d20c6483bc7340": {
+    "id": 125,
+    "label": "HILIR",
+    "alasan": "Membahas ekspansi korporasi melalui pendirian entitas anak usaha yang bergerak di bidang industri pengolahan kelapa."
+  },
+  "219556200ed547fd4a210bbf04ee4de2542de87ec31ce2a6b8ae3923cd5ddb5a": {
+    "id": 126,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel hanya berisi opini atau ajakan organisasi profesi (PWI) terkait narasi media, bukan membahas operasional atau kebijakan industri manufaktur secara spesifik."
+  },
+  "f770bf3e3cb88a1bbf9d6d8bd8bd814b340c55545f064ff8be536a3b4193d285": {
+    "id": 128,
+    "label": "HILIR",
+    "alasan": "Membahas rencana pembangunan 10 pabrik pengolahan sagu yang merupakan proyek hilirisasi industri agro."
+  },
+  "9b696514a3b43b20f507245caf7b1f5f8685f640246b2385d94d2c52d04dacb1": {
+    "id": 129,
+    "label": "HILIR",
+    "alasan": "Membahas rencana pembangunan 10 pabrik pengolahan sagu sebagai upaya pengembangan industri manufaktur berbasis komoditas lokal."
+  },
+  "1eeb20bf4cf93416ad962f5753329e5308b4edacf2ac8c5d3f2d4fbde31395be": {
+    "id": 130,
+    "label": "HILIR",
+    "alasan": "Membahas peninjauan langsung oleh pemerintah terhadap operasional industri dan produksi pabrik sagu."
+  },
+  "6b66d436e7d1dd43564b23c029a4f3d42f1f72fc5bf7c3e0ab8cd72d5e77cd08": {
+    "id": 132,
+    "label": "HILIR",
+    "alasan": "Membahas evaluasi operasional pabrik pengolahan sagu yang mangkrak dan percepatan pembangunan industri baru."
+  },
+  "fd306fdcebef82439e883f54f4653c444aebefa15cc889f870b895f51d91596e": {
+    "id": 133,
+    "label": "HILIR",
+    "alasan": "Membahas keterlibatan masyarakat dalam kepemilikan dan pengoperasian industri pengolahan sagu."
+  },
+  "cf5a4d2c42cff349c1a50576f4fcc12b455633aacc100772894f0cf18d939a98": {
+    "id": 134,
+    "label": "HILIR",
+    "alasan": "Membahas sinergi pemerintah dengan asosiasi industri (HIMKI) untuk meningkatkan daya saing industri mebel dan kerajinan."
+  },
+  "45edb3cb5df9463081f6245f387f3b3ac8d32c8671d7d148954ee3beae860d9f": {
+    "id": 135,
+    "label": "HILIR",
+    "alasan": "Membahas penguatan ekosistem industri mebel dan kerajinan melalui sinergi pemerintah dan asosiasi (HIMKI) untuk tujuan ekspor."
+  },
+  "3a220f163a7952f84bea47a523cfb6e115052407b1cc65aad033b78e3dbf9415": {
+    "id": 136,
+    "label": "HILIR",
+    "alasan": "Membahas penguatan industri mebel dan kerajinan melalui kolaborasi pemerintah dan asosiasi (HIMKI) untuk meningkatkan daya saing manufaktur."
+  },
+  "abb9320fbe1854282b52b5eb6372fa32b2471acedd59c223ef0795fea113a6fb": {
+    "id": 2,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan pabrik pengolahan sagu sebagai bagian dari kebijakan hilirisasi industri agro."
+  },
+  "857343e5a31f3e0e24db2d00b1f3375285ea3859804a2049b0f6fa6dcac09c79": {
+    "id": 3,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pembangunan pabrik pengolahan sagu untuk meningkatkan nilai tambah komoditas."
+  },
+  "b24ad90771709cb4e54ef5b50f83ea70ffa4fbdc9ca283567e2fbfc2056131fc": {
+    "id": 4,
+    "label": "HILIR",
+    "alasan": "Artikel secara spesifik membahas pembangunan 10 pabrik pengolahan sagu sebagai kebijakan industri pemerintah."
+  },
+  "fad6916825e854c49b0bd1a4239e3ccb47b0fa1d6950719199426f23d71c9a52": {
+    "id": 5,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pembangunan pabrik pengolahan sagu untuk meningkatkan nilai tambah industri."
+  },
+  "d05acc50ab8e6c201cb4a6bec03ae1c6169ec8f8edc77bea8c7033b105b034cd": {
+    "id": 6,
+    "label": "HILIR",
+    "alasan": "Artikel secara eksplisit menyebutkan agenda hilirisasi komoditas melalui pembangunan pabrik pengolahan."
+  },
+  "f051268ddb691665db56280d7e5f15361a7a7093a68040d3daebda3d2f472665": {
+    "id": 11,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kebijakan impor bahan baku industri (tapioka) yang berdampak langsung pada operasional industri manufaktur dalam negeri."
+  },
+  "09b38f791e8e7bb16a3c25dc118e116a0ba39ca2368a9f17d44ddb58308e52ed": {
+    "id": 12,
+    "label": "HILIR",
+    "alasan": "Artikel membahas dampak kelangkaan bahan baku terhadap industri hilir (perajin kerupuk/bakso) dan respons kebijakan pemerintah."
+  },
+  "0cf184243b5e6d62a95c1ab7437315fb1570eb601a6659aa014af637d8cbd3df": {
+    "id": 15,
+    "label": "HILIR",
+    "alasan": "Artikel membahas keterlibatan swasta dalam pengembangan industri pengolahan sagu."
+  },
+  "0a7201bdf1724f56ac79c0c22b4c318ac2d6bb46a8e0c7d37f814086b2b657b2": {
+    "id": 17,
+    "label": "HILIR",
+    "alasan": "Artikel membahas evaluasi terhadap fasilitas pabrik pengolahan yang sudah ada, yang merupakan bagian dari aset industri."
+  },
+  "4522ea223297ece21d2ea84c3e82d83d2ca38ea263b6289724630e8c8141894d": {
+    "id": 18,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pendanaan APBN untuk pembangunan industri pengolahan sagu."
+  },
+  "aba3d4ea269b4383aac273367f942bf6712b17e6092783efa0711de9ff3b9574": {
+    "id": 20,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pembangunan pabrik sebagai langkah strategis hilirisasi industri agro di Papua."
+  },
+  "c56ea47c73542715e2fb86ec3ef35b600319050d722568316c406259f9181206": {
+    "id": 21,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pembangunan kluster industri sagu sebagai bagian dari kebijakan ekonomi pemerintah."
+  },
+  "ac3a6840f87fe90caea834164e7eafb6f1d6b6df773bac201eaf8e5d29a16f25": {
+    "id": 22,
+    "label": "HILIR",
+    "alasan": "Artikel membahas peninjauan fasilitas produksi dan pembangunan pabrik pengolahan sagu."
+  },
+  "f433aa6627cd163323bcacb1d6ad279987538ddcf35522af9c6a299d4c9c74e2": {
+    "id": 23,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan pabrik industri sagu untuk mengolah potensi komoditas lokal."
+  },
+  "738a48ae208f51d7299b6ed7b161d6bd040a47653d7f1b7647e0b664b0daaf69": {
+    "id": 24,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rapat persiapan konsep kluster industri sagu yang merupakan ranah kebijakan industri manufaktur."
+  },
+  "4127a8b4e298ef9d2606745ef31ca2ed197ec267145362593cee6a3cb7d080ac": {
+    "id": 25,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan industri pengolahan sagu (manufaktur) yang didukung kebijakan pemerintah."
+  },
+  "76f56aa692ef0d454c4cf67a7eae70c8918559bda2f8434e549bb2d9a74e81e8": {
+    "id": 26,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pendanaan untuk industrialisasi pangan lokal melalui pembangunan pabrik pengolahan sagu."
+  },
+  "f367f8423bdc8b87933a3ddfbfa04cf5ecc8222d2351f7495a12a802a3044b4c": {
+    "id": 27,
+    "label": "HILIR",
+    "alasan": "Artikel membahas proyek pembangunan 10 pabrik pengolahan sagu sebagai bagian dari kebijakan industrialisasi."
+  },
+  "a995409895b3391d1d7266388bbcd37aa80e96e6cefafb8bc2c3940492061558": {
+    "id": 31,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pemerintah membangun 10 pabrik industri pengolahan sagu di Papua."
+  },
+  "b5ac029008c269ee403d19c0663ba2db6e2144657f0ab4fefeeee0d128f5ac85": {
+    "id": 32,
+    "label": "HILIR",
+    "alasan": "Artikel membahas studi kelayakan kluster industri sagu dan pendirian pabrik pengolahan sebagai bagian dari kebijakan ekonomi."
+  },
+  "ae88b75246a160291b54ac35e7111491a096f83937a7a98b131b0717a7f0248a": {
+    "id": 33,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan 10 pabrik industri pengolahan sagu sebagai tindak lanjut perintah Presiden."
+  },
+  "a00cd3eeb3a44ae07cc15bdb1c712b8c59fedb1a4b8453f7a3408113522dce48": {
+    "id": 34,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan 10 pabrik pengolahan sagu yang didanai APBN."
+  },
+  "54c3c0ef2326b68009d63182cbbe9a1ce4c745518da61b229e14cd30cbe43c25": {
+    "id": 35,
+    "label": "HILIR",
+    "alasan": "Artikel membahas peluang investasi swasta dalam pembangunan 10 pabrik pengolahan sagu."
+  },
+  "3fa5de683c6367ed4a711db593036347d1d171cc8fdc82213e7307f3e862bd14": {
+    "id": 37,
+    "label": "HILIR",
+    "alasan": "Artikel membahas evaluasi pabrik pengolahan sagu yang mangkrak sebagai bagian dari rencana pembangunan industri baru."
+  },
+  "6de391580dea9859c2912c5afd12bd9d4fef19adda6026724a331d6e9101ec9c": {
+    "id": 38,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rapat percepatan pembangunan 10 pabrik pengolahan sagu untuk hilirisasi komoditas lokal."
+  },
+  "224f8f76f8ca71d051aec4b791c7d30ce3eb7a9c77f2d1e3754a437484013e5f": {
+    "id": 40,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan 10 pabrik industri pengolahan sagu untuk mengolah hasil pertanian."
+  },
+  "d6365deb88833b79342265501a89cabe6f92489b43cff295336f0bac8801816f": {
+    "id": 41,
+    "label": "HILIR",
+    "alasan": "Artikel membahas studi kelayakan kluster industri sagu dan pembangunan 10 pabrik pengolahan."
+  },
+  "67312c6be5b8363328ec7e57844a1af4938d7b5c95bbe70a060286a1cc2bdf2c": {
+    "id": 42,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pemerintah membangun 10 pabrik industri pengolahan sagu di Papua."
+  },
+  "72472b3c33a3d10b6694e70cb0944bd7901390bde978cb2ffa76f79f09556a5a": {
+    "id": 43,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan 10 pabrik industri pengolahan sagu sebagai bagian dari program ekonomi."
+  },
+  "d04319782a00c470e4f8c6b047e3f8d7076ac8511b0810bdfd62b1971950407a": {
+    "id": 47,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kunjungan kerja pemerintah untuk meninjau potensi pengembangan industri pengolahan sagu."
+  },
+  "1580a25ace3180c8245da2da07c1378573cf3e9c7bf8767d84b3bace70c37c51": {
+    "id": 49,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan 10 pabrik industri pengolahan sagu sebagai kebijakan strategis pemerintah."
+  },
+  "ea4efba5c7c8cd4921872734dce9cecf2ed154eba34a40271beda5c61cd5da35": {
+    "id": 50,
+    "label": "HILIR",
+    "alasan": "Artikel berfokus pada pembangunan industri pengolahan sagu untuk mengoptimalkan komoditas lokal."
+  },
+  "1739e63da39e952bf17515c92f611ed4d97934f6455e2f64c66751b947637ce8": {
+    "id": 51,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pembangunan pabrik pengolahan sagu sebagai bagian dari pengembangan industri."
+  },
+  "dd07fcc40b70692b12b0b99a88d3ca5e1b693605cb7305278ec49d6a2a0a4277": {
+    "id": 53,
+    "label": "HILIR",
+    "alasan": "Artikel secara spesifik menyebutkan pengembangan lahan sagu menjadi industri pengolahan."
+  },
+  "22e3e6a538fd785c205a4025196e7d851d9103e4e1c6f2a3863192b3184028d6": {
+    "id": 56,
+    "label": "HILIR",
+    "alasan": "Artikel membahas persiapan pengolahan sagu skala besar untuk ketahanan pangan nasional."
+  },
+  "a4d73fb5c6219ed793337b1f53eca619cfff5d8520ce99809b3b93dcf581e2de": {
+    "id": 57,
+    "label": "HILIR",
+    "alasan": "Artikel membahas peninjauan langsung terhadap fasilitas produksi dan industri sagu."
+  },
+  "4d593b705d64e8146a78deab847037d9044a7597834ca9982019df905e9c3d79": {
+    "id": 59,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pendanaan pembangunan pabrik pengolahan sagu melalui APBN dan keterlibatan swasta."
+  },
+  "b5aa3af3caf0f473b2a951ad64bf66f9fa67acee329d884b41ddc5153e9823c3": {
+    "id": 60,
+    "label": "HILIR",
+    "alasan": "Artikel membahas evaluasi pabrik pengolahan sagu yang mangkrak sebagai bagian dari klaster industri."
+  },
+  "de959cfb69086707c6de105c3dabe4c80f728288797bb6f8e4380bbc529bdb37": {
+    "id": 61,
+    "label": "HILIR",
+    "alasan": "Artikel membahas peninjauan langsung terhadap produksi dan fasilitas industri sagu."
+  },
+  "969d109954f502541915b182ec14690f64d63cc1b7f60a1afeb6eb6e954bd8a7": {
+    "id": 62,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan 10 pabrik pengolahan sagu sebagai langkah strategis."
+  },
+  "e4cacab2b1130b00dfac5bb2e61fa8e7db7254c862b3b5ccdec291967f67ff9c": {
+    "id": 63,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan 10 pabrik industri sagu baru."
+  },
+  "b0052963c8a452364869db1a0256274730a6274bb4857bb6f6307251f92778fb": {
+    "id": 64,
+    "label": "HILIR",
+    "alasan": "Artikel membahas studi kelayakan klaster industri sagu dan pembangunan 10 pabrik."
+  },
+  "71eb7b658f1d730d1a0634c178d86204bba18f7a4642ed00233a027d7eadebf9": {
+    "id": 65,
+    "label": "HILIR",
+    "alasan": "Artikel membahas dukungan pemerintah dan swasta dalam pembangunan ekonomi melalui klaster industri."
+  },
+  "06fa8722fca3c40a490f07efef9dedc670413acb31d746c6c6db4605595d8c96": {
+    "id": 66,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pembangunan 10 pabrik industri sagu sesuai arahan Presiden."
+  },
+  "43f98bb800b14cffc6e5b9b122a7f16a4aa7bf6adef59ecd96618b1f3686e854": {
+    "id": 68,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pembangunan 10 pabrik pengolahan sagu untuk pengembangan industri."
+  },
+  "799def1cf5bf6d77eaf04e121bc52d5636be12813e1cd8561293f1ea71697cdd": {
+    "id": 71,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel berfokus pada peninjauan produksi sagu di tingkat hulu/budidaya dan pembangunan infrastruktur pascakericuhan, bukan pada operasional industri manufaktur pengolahan."
+  },
+  "7c98a12345c2fd396dadb979375a0d9070403cc12578b73f60b4468e1824f15c": {
+    "id": 72,
+    "label": "HILIR",
+    "alasan": "Membahas persiapan konsep dan studi kelayakan kluster industri sagu yang merupakan bagian dari pengembangan hilirisasi industri agro."
+  },
+  "b4712f8dacf8b23903f61683afe532ddd54b7cdc41a1f271a43fa0daab9e7e89": {
+    "id": 73,
+    "label": "HILIR",
+    "alasan": "Pembangunan 10 pabrik sagu di Papua merupakan langkah konkret hilirisasi industri pengolahan agro."
+  },
+  "c1f60a912ceb14151b511994bd13c5e537e94980b496b4c5a16f271bb6b1e82e": {
+    "id": 77,
+    "label": "HILIR",
+    "alasan": "Artikel membahas target ekspor dan strategi industri mebel yang melibatkan asosiasi industri (HIMKI) sebagai representasi manufaktur."
+  },
+  "59d1a8d19393b6f528e57e3d93d955d2a16ee6e71e321f6dc3acefe0b6fca5bd": {
+    "id": 78,
+    "label": "HILIR",
+    "alasan": "Kunjungan ke fasilitas produksi industri kerajinan dan sinergi dengan asosiasi (HIMKI) menunjukkan keterkaitan langsung dengan sektor manufaktur."
+  },
+  "fa6346d9125a7bf924e61d94bfbddb1958bc661803b39a36e9fc4e04939b6b50": {
+    "id": 81,
+    "label": "HILIR",
+    "alasan": "Regulasi DJBC terkait kepatuhan cukai pabrik hasil tembakau berdampak langsung pada operasional industri manufaktur."
+  },
+  "2f9addafce89f45115491d88237f82c259011be9493f18b1b6ba1ba17357709e": {
+    "id": 85,
+    "label": "HILIR",
+    "alasan": "Evaluasi fasilitas pabrik teh pascakebakaran oleh PTPN I berkaitan langsung dengan keberlangsungan operasional industri pengolahan."
+  },
+  "7345963cd40e653e96e2e71dd3bd8bcede42a5ac0c92ab06fcb8a5f787a53d00": {
+    "id": 90,
+    "label": "HILIR",
+    "alasan": "Program B50 berdampak langsung pada kebutuhan industri pengolahan FAME (Fatty Acid Methyl Ester) di dalam negeri."
+  },
+  "75122a70c8ae834e1f46397a222622aad4806427689a198a9532f59dfdec5d5e": {
+    "id": 94,
+    "label": "HILIR",
+    "alasan": "Kebijakan pungutan ekspor produk turunan CPO/CPKO berkaitan langsung dengan daya saing industri hilir sawit Indonesia."
+  },
+  "f6f9924af0c28465a9137cf77573bf7b42924b7cb7aee9e9b64f82f22c58b8aa": {
+    "id": 95,
+    "label": "HILIR",
+    "alasan": "Laporan GAPKI mengenai kebutuhan FAME untuk program B50 merupakan isu strategis bagi industri pengolahan sawit."
+  },
+  "551f285f3ba742e13b47abdaae5b7a37a1abe85a232e7db8d0ec4ba6b981bf37": {
+    "id": 101,
+    "label": "HILIR",
+    "alasan": "Pemanfaatan limbah hasil pengolahan kelapa sawit menjadi energi di pabrik merupakan bagian dari efisiensi operasional industri manufaktur."
+  },
+  "07c55ecdd26383f53539ab2da245157aceea18b60d2339521f679948b62bc1d7": {
+    "id": 102,
+    "label": "HILIR",
+    "alasan": "Kebijakan ekspor produk sawit dan implementasi sistem ISPO berdampak langsung pada industri pengolahan sawit nasional."
+  },
+  "cf2e7624c8f7b2abfc732226d85fc4b3912bbf911ed46b787a9af721b76f6cc9": {
+    "id": 103,
+    "label": "HILIR",
+    "alasan": "Kebijakan tarif ekspor produk turunan CPO/CPKO merupakan instrumen penting bagi industri hilir sawit."
+  },
+  "13c701559591be2a5e899db430efe6f4ac4212063bddda07d166b2fed14d6f7b": {
+    "id": 104,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel lebih banyak membahas subsidi BBM untuk kapal perikanan, bukan mengenai operasional atau kebijakan industri manufaktur agro."
+  },
+  "55593c595bb6217b87e76c0f85c54bc488ae32c7752516bfb49e5644d38078df": {
+    "id": 107,
+    "label": "HILIR",
+    "alasan": "Artikel membahas teknis komponen mesin (worm screw) yang digunakan dalam operasional pabrik kelapa sawit."
+  },
+  "c008e1642cebd4d3c20c104f1150e6a4fab780de1daa0bfcbcd1e391368e9e35": {
+    "id": 109,
+    "label": "HILIR",
+    "alasan": "Artikel membahas teknis operasional mesin pengolahan (screw press) di pabrik kelapa sawit yang merupakan bagian dari proses manufaktur hilir."
+  },
+  "8dc8278ed3c5620992cbe1ec897d58c44db889ab0e7c09fc45ac52c0f7e2b032": {
+    "id": 110,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pengadaan suku cadang teknis untuk operasional pabrik kelapa sawit yang mendukung keberlangsungan industri manufaktur."
+  },
+  "0baf80d554789fed1fffcc7d63942529d151a3142cdc9a264d9b190a9231ccc3": {
+    "id": 111,
+    "label": "HILIR",
+    "alasan": "Kebijakan fiskal terkait ekspor produk olahan sawit berdampak langsung pada daya saing industri manufaktur sawit nasional."
+  },
+  "2e54373724fc12ed888e2368c0760e06bb19d46c6f3ebbae2e819bf5afd03f05": {
+    "id": 112,
+    "label": "HILIR",
+    "alasan": "Artikel membahas spesifikasi teknis komponen mesin pengolah (digester) yang digunakan dalam lini produksi pabrik sawit."
+  },
+  "1937922027e428abf6fd7dea71c066757c67ed16f7f5ad2deada1517d679d312": {
+    "id": 113,
+    "label": "HILIR",
+    "alasan": "Kebijakan tarif ekspor produk sawit merupakan instrumen ekonomi yang berdampak langsung pada operasional industri hilir."
+  },
+  "7de85058800984b2898e8fa6b080160920a85faea3813ed5ab246c9f3606f0aa": {
+    "id": 116,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel ini merupakan laporan riset laboratorium/akademis (pengembangan sensor) tanpa adanya implementasi atau respons dari industri manufaktur skala pabrik."
+  },
+  "ec57ab03fdd6cacf390ffffa8bce61664b84b0a06d7996a8970890dba15c55ff": {
+    "id": 118,
+    "label": "HILIR",
+    "alasan": "Data produksi CPO dan PKO merupakan indikator utama kinerja industri pengolahan sawit nasional."
+  },
+  "201e25cdbd8d3a43aa5f8c873367a36a976d4a1a43089e218f8a011a14110304": {
+    "id": 120,
+    "label": "HILIR",
+    "alasan": "Artikel membahas dampak kebijakan biaya ekspor terhadap industri dan asosiasi (GAPKI) yang merepresentasikan pelaku usaha manufaktur."
+  },
+  "4033d9e4a8b85b93369b9451a4b3832d3200f992986117e2fbb1bed37772af5e": {
+    "id": 121,
+    "label": "HILIR",
+    "alasan": "Implementasi biodiesel B50 adalah kebijakan strategis pemerintah yang melibatkan industri pengolahan sawit menjadi bahan bakar nabati."
+  },
+  "569be0d75dbb38cbb6cc031c6502d2990a30d9f7d0f97a68edc15ccbb6421d22": {
+    "id": 124,
+    "label": "HILIR",
+    "alasan": "Pertemuan antara Mendag dan asosiasi industri (GAPKI) membahas kebijakan pasokan dan perdagangan industri sawit nasional."
+  },
+  "90b549c0565168a32a2c1e1dba40032266ee3906021bcf956845d99a5a7b5bd5": {
+    "id": 125,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel hanya membahas aksi korporasi (pendirian anak usaha) tanpa detail operasional industri atau manufaktur yang spesifik."
+  },
+  "60ac93ea4610e8f4895e76c4e1487e6201ee02220a9a774655e7c9dcfbb04555": {
+    "id": 128,
+    "label": "HILIR",
+    "alasan": "Pembangunan pabrik pengolahan sagu merupakan upaya industrialisasi komoditas agro di tingkat manufaktur."
+  },
+  "e90dc4dc8bccab57b0d47cd88dcba203aeeaee63386a29dcb0303b5083d4608e": {
+    "id": 129,
+    "label": "HILIR",
+    "alasan": "Rencana pembangunan pabrik pengolahan sagu merupakan bagian dari pengembangan kluster industri manufaktur agro."
+  },
+  "520cd1265f00b7083d9d483a9e59d9785e508242495af23134f01032409821f8": {
+    "id": 130,
+    "label": "HILIR",
+    "alasan": "Peninjauan langsung oleh pemerintah terhadap industri dan proses produksi sagu menunjukkan fokus pada operasional manufaktur."
+  },
+  "afc22dfa2e52ce8c8bbc1550260efae24b275f9ef3cf04853b8a60d4351ad13c": {
+    "id": 132,
+    "label": "HILIR",
+    "alasan": "Evaluasi terhadap pabrik pengolahan sagu yang mangkrak berkaitan langsung dengan operasional fasilitas industri manufaktur."
+  },
+  "4666440078680e931707b92c5042b00a7481ae57c8dfcfac55883a9b8504f205": {
+    "id": 133,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pembangunan 10 pabrik pengolahan sagu dan keterlibatan masyarakat dalam operasional industri manufaktur."
+  },
+  "ce4108b9194440e8d92f50613931c231f59e8399e35b78469588898ad4ac3628": {
+    "id": 134,
+    "label": "HILIR",
+    "alasan": "Artikel melibatkan asosiasi industri (HIMKI) dalam upaya peningkatan daya saing industri mebel dan kerajinan yang merupakan sektor manufaktur agro."
+  },
+  "1e093d11c0de1d07852407636f3fadbe9db31597184924ddb199067ba8ba909f": {
+    "id": 135,
+    "label": "HILIR",
+    "alasan": "Artikel membahas penguatan ekosistem industri mebel dan kerajinan serta upaya optimalisasi potensi ekspor produk furnitur."
+  },
+  "1df583eaebfbd5fd6432861fb20337c37270b2a62f9ced20e1c744edc8cae4de": {
+    "id": 136,
+    "label": "HILIR",
+    "alasan": "Artikel membahas sinergi asosiasi industri (HIMKI) dalam penguatan industri mebel untuk meningkatkan daya saing dan ekspor."
+  },
+  "695db518520d3daec7b73cbbc1e378dec316d0aa0428e823772b40b37919e8e1": {
+    "id": 2,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan pabrik pengolahan sagu sebagai bagian dari kebijakan hilirisasi industri agro."
+  },
+  "44407b65d9190c739661dd13a9fbfc78e01a9f2dccc8a648bbf23bd6cd4de956": {
+    "id": 3,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pembangunan pabrik pengolahan sagu untuk meningkatkan nilai tambah komoditas."
+  },
+  "e64ac8495f0eedab7c2f3a396531857557f739c4cc1cb6d9781d11d7fec8dda5": {
+    "id": 4,
+    "label": "HILIR",
+    "alasan": "Artikel secara spesifik membahas pembangunan 10 pabrik pengolahan sagu sebagai kebijakan industri pemerintah."
+  },
+  "777356eef046e4b43e4c44c2de01b16fa724c5e98e49d190f9c078f8f6041861": {
+    "id": 5,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pembangunan pabrik pengolahan sagu untuk meningkatkan nilai tambah industri."
+  },
+  "9b645ce8a2a44762b1e9d7e34d6256c3a6f709745c9f953a611ef95e03fcb0d5": {
+    "id": 6,
+    "label": "HILIR",
+    "alasan": "Artikel secara eksplisit menyebutkan agenda hilirisasi komoditas melalui pembangunan pabrik pengolahan."
+  },
+  "39b2320fa38d8b3e1539f4c6fc1448d6f42194491ffb9f72444cbd1c8bb98846": {
+    "id": 11,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kebijakan impor bahan baku industri (tapioka) yang berdampak langsung pada operasional industri manufaktur dalam negeri."
+  },
+  "c341b78ca72939f194efe89320fe0d6519559423d990860aee1fa9e78f51339d": {
+    "id": 12,
+    "label": "HILIR",
+    "alasan": "Artikel membahas dampak kelangkaan bahan baku terhadap industri hilir (perajin kerupuk/bakso) dan respons kebijakan pemerintah."
+  },
+  "adc98cd86c10ee9517a4190ea497f2590611707681952f397017e116fec52413": {
+    "id": 15,
+    "label": "HILIR",
+    "alasan": "Artikel membahas keterlibatan swasta dalam pengembangan industri pengolahan sagu."
+  },
+  "b8f24e6d744519dafe5e5db1d751dd7e1f74df3381af51a4a47090b504fce0f7": {
+    "id": 17,
+    "label": "HILIR",
+    "alasan": "Artikel membahas evaluasi terhadap fasilitas pabrik pengolahan yang sudah ada, yang merupakan bagian dari aset industri."
+  },
+  "872df61b40cd05399accec32f0a4b20024da463e3846db884fef6333820699b6": {
+    "id": 18,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pendanaan APBN untuk pembangunan industri pengolahan sagu."
+  },
+  "cb5fc4015f2024adb4416acd1dd3487c96b547e8f96243808aecf41971475c85": {
+    "id": 20,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pembangunan pabrik sebagai langkah strategis hilirisasi industri agro di Papua."
+  },
+  "88160dd714e50c9965e40af3ec516b9041f7004658350608c0525cd92d65c0b3": {
+    "id": 21,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pembangunan kluster industri sagu sebagai bagian dari kebijakan ekonomi pemerintah."
+  },
+  "0edb621746d1f212c22fa618b99a7203517770dc3564347664a23c4fb2302c3e": {
+    "id": 22,
+    "label": "HILIR",
+    "alasan": "Artikel membahas peninjauan fasilitas produksi dan pembangunan pabrik pengolahan sagu."
+  },
+  "ab5ea1808ed717dee4f99155f39f4cd51a6571ca7cdeca5cd3d5aec361a6b994": {
+    "id": 23,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan pabrik industri sagu untuk mengolah potensi komoditas lokal."
+  },
+  "d7f90b696024eca3855f5bd9e8a0da15ffdccc7548489ace5d523fefd43b913a": {
+    "id": 24,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rapat persiapan konsep kluster industri sagu yang merupakan ranah kebijakan industri manufaktur."
+  },
+  "2f87eda7dad1cff4518819e784f20eda7b48672701e6081cf3acb72c547d91e5": {
+    "id": 25,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan industri pengolahan sagu (manufaktur) yang didukung kebijakan pemerintah."
+  },
+  "7b0b7258018296995e9b99cb6bb1baeb069376d0dee3f677cf0f9d14f712e6cb": {
+    "id": 26,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pendanaan untuk industrialisasi pangan lokal melalui pembangunan pabrik pengolahan sagu."
+  },
+  "a66eacecf61495c088239dace1007382e887e7627d381497e3ac8f39f107a671": {
+    "id": 27,
+    "label": "HILIR",
+    "alasan": "Artikel membahas proyek pembangunan 10 pabrik pengolahan sagu sebagai bagian dari kebijakan industrialisasi."
+  },
+  "5d5184637acc16f3829958ebafe47481765060e4b9f157c562cf067b73ee749a": {
+    "id": 31,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pemerintah membangun 10 pabrik industri pengolahan sagu di Papua."
+  },
+  "580424f3b6b94922a56c4e84e977f8323390d83cb9e88a2479e88c31bc320e4a": {
+    "id": 32,
+    "label": "HILIR",
+    "alasan": "Artikel membahas studi kelayakan kluster industri sagu dan pendirian pabrik pengolahan sebagai bagian dari kebijakan ekonomi."
+  },
+  "530439692d36a2263e3931b2d8df0d35237f1ef83d64e488d8bbc81e6b391964": {
+    "id": 33,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan 10 pabrik industri pengolahan sagu sebagai tindak lanjut perintah Presiden."
+  },
+  "7986a36c74cd6b741ac094b4d4e0b96649b3a8face41263ff79f964985d32154": {
+    "id": 34,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan 10 pabrik pengolahan sagu yang didanai APBN."
+  },
+  "c557945506127a00c1422c2700dbc8da28253e8eb2df71fde097b09d8042a7d7": {
+    "id": 35,
+    "label": "HILIR",
+    "alasan": "Artikel membahas peluang investasi swasta dalam pembangunan 10 pabrik pengolahan sagu."
+  },
+  "e89eed1e89dbe95208f7d799571c4602d1009e0348df3fdda27705e737e3a151": {
+    "id": 37,
+    "label": "HILIR",
+    "alasan": "Artikel membahas evaluasi pabrik pengolahan sagu yang mangkrak sebagai bagian dari rencana pembangunan industri baru."
+  },
+  "ef59f89328c0077aaed77ce72978c04c497299e5d339bd21dfebed0f50482a3a": {
+    "id": 38,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rapat percepatan pembangunan 10 pabrik pengolahan sagu untuk hilirisasi komoditas lokal."
+  },
+  "a3f853dc6332389381131a6611e9b0753818abb7fdf7890e5e0733cc5353ae1d": {
+    "id": 40,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan 10 pabrik industri pengolahan sagu untuk mengolah hasil pertanian."
+  },
+  "c716ac44de69084e28389d5d0bff0b8c27e3b28f0be6695372ab1f0d312211c7": {
+    "id": 41,
+    "label": "HILIR",
+    "alasan": "Artikel membahas studi kelayakan kluster industri sagu dan pembangunan 10 pabrik pengolahan."
+  },
+  "95af7f2040089c188a7412cce036ea8e4215fa20c17ccabcba5962fb274f265e": {
+    "id": 42,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pemerintah membangun 10 pabrik industri pengolahan sagu di Papua."
+  },
+  "7776500d3c11f383a59a0b0df5d677e616bfca3c8ccf464ff6328c0b3afc27e7": {
+    "id": 43,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan 10 pabrik industri pengolahan sagu sebagai bagian dari program ekonomi."
+  },
+  "f5e95e54d73ab4afaeda4e00b18d2e708260651cf63658b30830002d001efb42": {
+    "id": 47,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kunjungan kerja pemerintah untuk meninjau potensi pengembangan industri pengolahan sagu."
+  },
+  "b48e519e1852cf67edd8e4427a68166cd9f72967f335a905a0b21c311cd02508": {
+    "id": 49,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan 10 pabrik industri pengolahan sagu sebagai kebijakan strategis pemerintah."
+  },
+  "4cf369d05273fec9fe2d043efc2063cfb7c32d5e63dec90a7c2fee8f2a9c51a0": {
+    "id": 50,
+    "label": "HILIR",
+    "alasan": "Artikel berfokus pada pembangunan industri pengolahan sagu untuk mengoptimalkan komoditas lokal."
+  },
+  "68bcdb9664da56c5129b4a8680cacd3eb3a82e9d8330aa198e82b9ced4d68123": {
+    "id": 51,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pembangunan pabrik pengolahan sagu sebagai bagian dari pengembangan industri."
+  },
+  "2464721c2d3d31486e134768942884979b02745a630eca05e8be9c8ecf361610": {
+    "id": 53,
+    "label": "HILIR",
+    "alasan": "Artikel secara spesifik menyebutkan pengembangan lahan sagu menjadi industri pengolahan."
+  },
+  "13f569c6183d9e26ba05e6a6d444e31592f44b00e9eeb432ac4c8a308494ac92": {
+    "id": 56,
+    "label": "HILIR",
+    "alasan": "Artikel membahas persiapan pengolahan sagu skala besar untuk ketahanan pangan nasional."
+  },
+  "61c493a1e69bc1c220d879c11dc2f2865edff950cbec2d26463ab70a99e1e567": {
+    "id": 57,
+    "label": "HILIR",
+    "alasan": "Artikel membahas peninjauan langsung terhadap fasilitas produksi dan industri sagu."
+  },
+  "5f35787bfe233df28908c6f39f11c31a57043852b1dda0b4348b457d9ef077f2": {
+    "id": 59,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pendanaan pembangunan pabrik pengolahan sagu melalui APBN dan keterlibatan swasta."
+  },
+  "208d3799d1557ddf3ac26928fbb763132ac0fd9ab5dc9f820274a37f2dfd8a5f": {
+    "id": 60,
+    "label": "HILIR",
+    "alasan": "Artikel membahas evaluasi pabrik pengolahan sagu yang mangkrak sebagai bagian dari klaster industri."
+  },
+  "b0b0c40c1b7483fc7ce43e3caa1e3233c33a8dca18c97ca67339586c33b9b71b": {
+    "id": 61,
+    "label": "HILIR",
+    "alasan": "Artikel membahas peninjauan langsung terhadap produksi dan fasilitas industri sagu."
+  },
+  "7eacffedc9c94ab346e45705f308c3847dbb04c4690667a42deef805967ac1af": {
+    "id": 62,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan 10 pabrik pengolahan sagu sebagai langkah strategis."
+  },
+  "900e8b661ac4211b912b70d4707c3ec019e2db8878425360ee0d39564842527f": {
+    "id": 63,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan 10 pabrik industri sagu baru."
+  },
+  "fa281cd9d21fea34fb996cdf51d8d6e851ddc9ae9da01650e7bfc14c5cc95e58": {
+    "id": 64,
+    "label": "HILIR",
+    "alasan": "Artikel membahas studi kelayakan klaster industri sagu dan pembangunan 10 pabrik."
+  },
+  "cb80335e08965150cd79784a18949099c7ae354a5897a82329e5254fac1c82a5": {
+    "id": 65,
+    "label": "HILIR",
+    "alasan": "Artikel membahas dukungan pemerintah dan swasta dalam pembangunan ekonomi melalui klaster industri."
+  },
+  "f33d8e16673fc5df3c3a9995b0d3cd21f2e608ab9a5197cc0e1b2279df96df95": {
+    "id": 66,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pembangunan 10 pabrik industri sagu sesuai arahan Presiden."
+  },
+  "481c587d269289cc15dc56648cea95e547a4f6e1bd2c2c1d401398d663f8bb7c": {
+    "id": 68,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pembangunan 10 pabrik pengolahan sagu untuk pengembangan industri."
+  },
+  "5a69275dba731c500bc590c2a514d13c1f5e3b7f0645b54c05cda100a7ad499f": {
+    "id": 72,
+    "label": "HILIR",
+    "alasan": "Membahas pengembangan kluster industri pengolahan sagu yang merupakan kebijakan strategis pemerintah untuk hilirisasi agro."
+  },
+  "a8d0154cd21a6ac10d45d75154f92e3b6fc9d5435b1f39b1902654ff20e97558": {
+    "id": 73,
+    "label": "HILIR",
+    "alasan": "Pembangunan pabrik pengolahan sagu secara langsung mendukung peningkatan kapasitas industri manufaktur agro di daerah."
+  },
+  "628e260d302fe3107616a33af93c573ba13ca5ca6a23e50ba4fe3906c34e3985": {
+    "id": 77,
+    "label": "HILIR",
+    "alasan": "Artikel membahas target ekspor industri mebel dan kerajinan yang melibatkan asosiasi industri (HIMKI) sebagai representasi manufaktur."
+  },
+  "87b3d5b11a9620f7ae70d15ab933ca160d030f2d4006dc5758939c634a378e0f": {
+    "id": 78,
+    "label": "HILIR",
+    "alasan": "Sinergi antara pemerintah dan asosiasi industri (HIMKI) untuk meningkatkan daya saing fasilitas produksi industri mebel."
+  },
+  "973c8dfec9e559c243bdfa1097f9ab0051758b23d3cec644bd78e57373d6c3a2": {
+    "id": 81,
+    "label": "HILIR",
+    "alasan": "Regulasi teknis terkait kepatuhan operasional pabrik hasil tembakau yang merupakan sektor industri agro manufaktur."
+  },
+  "2b3e803f14b7a277ea71cc1e0054bcd17e3494982170612a241b2dc048176e3e": {
+    "id": 85,
+    "label": "HILIR",
+    "alasan": "Evaluasi fasilitas produksi pabrik teh pascakebakaran berkaitan langsung dengan keberlangsungan operasional industri manufaktur."
+  },
+  "dec1b489969afafa9763313b5b7c742a9ddcfb27f90ed5e066d03498ce7128ab": {
+    "id": 90,
+    "label": "HILIR",
+    "alasan": "Program B50 berdampak langsung pada kebutuhan industri pengolahan FAME (hilirisasi sawit) di dalam negeri."
+  },
+  "926b72230a1e21c8d36b252992d2d690729863163cb74085523bab6d25d82ebc": {
+    "id": 94,
+    "label": "HILIR",
+    "alasan": "Kebijakan ekspor produk turunan CPO (hilir) melalui skema IEU-CEPA berdampak langsung pada industri pengolahan sawit nasional."
+  },
+  "d8c9e1f499696c9daa3d5c270fe45e99cba10a4f33e18135aebf6641126ed937": {
+    "id": 95,
+    "label": "HILIR",
+    "alasan": "Laporan asosiasi industri (GAPKI) mengenai kebutuhan pasokan CPO untuk industri biodiesel dalam negeri."
+  },
+  "d88ac09b10accc1fd95ae8ad5ed22fb3314de0043b48e8748153ef44c79f83f0": {
+    "id": 101,
+    "label": "HILIR",
+    "alasan": "Penerapan teknologi pengolahan limbah menjadi energi di pabrik pengolahan kelapa sawit merupakan bagian dari operasional industri."
+  },
+  "c1ca14b6bbe141f8c802a8f4916a92fdd52235c9fd24738bd7c6e42236cb1b7c": {
+    "id": 102,
+    "label": "HILIR",
+    "alasan": "Kebijakan pemerintah terkait ekspor produk turunan sawit dan program biodiesel berdampak langsung pada industri hilir agro."
+  },
+  "f2b25bfeacbb528a04ebbdec6870ed43d5bffc96a9c260eaae821865d4fcfa30": {
+    "id": 103,
+    "label": "HILIR",
+    "alasan": "Persetujuan tarif ekspor produk turunan CPO ke Eropa secara langsung memengaruhi daya saing industri pengolahan sawit nasional."
+  },
+  "9d21b94daa29f56c8cd6e30178d5b9b8623ea9202880f5f3b31f66d7df00000a": {
+    "id": 107,
+    "label": "HILIR",
+    "alasan": "Membahas komponen teknis mesin pengolahan (screw press) yang digunakan secara spesifik di pabrik kelapa sawit."
+  },
+  "098300c7c148917e6196feee679d8c4ab9da645eedcf3b612853eca460d83bbe": {
+    "id": 109,
+    "label": "HILIR",
+    "alasan": "Membahas efisiensi mesin produksi (screw press) yang krusial bagi operasional pabrik pengolahan kelapa sawit."
+  },
+  "d650c29a7945b2496c6e555fb1cb9550d7224de58e245c7e362ffdc1af2b25e5": {
+    "id": 110,
+    "label": "HILIR",
+    "alasan": "Membahas rantai pasok suku cadang untuk mendukung stabilitas operasional pabrik kelapa sawit."
+  },
+  "940b400aec6599c18ddb5567e98f94f4ba062a149b9624263a4acde223b6a05c": {
+    "id": 111,
+    "label": "HILIR",
+    "alasan": "Kebijakan ekspor produk olahan sawit merupakan instrumen hilirisasi yang berdampak langsung pada industri manufaktur agro."
+  },
+  "ecb091db8c6c05102cb56c4dd0f8a72d3f90e063fcd6a06f36dfff8554e09ae6": {
+    "id": 112,
+    "label": "HILIR",
+    "alasan": "Artikel membahas spesifikasi teknis peralatan pabrik pengolahan sawit yang merupakan bagian dari operasional industri manufaktur."
+  },
+  "12eebb932eb8f493111ea043f376f15ba7126e770c9fe240fd6621b42a1d358d": {
+    "id": 113,
+    "label": "HILIR",
+    "alasan": "Kebijakan tarif ekspor produk sawit berkaitan langsung dengan daya saing industri pengolahan sawit dalam negeri."
+  },
+  "28b9283a36e78a73faa36fccfed79c4c462b5b9d29b5a0ba81ae893b68778b4e": {
+    "id": 118,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel hanya melaporkan data produksi CPO/PKO dan kinerja ekspor tanpa membahas aktivitas pabrik atau kebijakan hilirisasi industri."
+  },
+  "233a5378af7dfe99d509e5d8f3545f220dbdf0a9fa9d9fa603dbb51f253d7046": {
+    "id": 120,
+    "label": "BUKAN_HILIR",
+    "alasan": "Fokus utama artikel adalah dampak biaya ekspor terhadap harga TBS di tingkat petani, yang merupakan ranah hulu/perkebunan."
+  },
+  "719afb08f438b673bc78cc788e071afb5c7df7d58e709ed5e72a34d9a817d637": {
+    "id": 121,
+    "label": "HILIR",
+    "alasan": "Implementasi biodiesel B50 adalah kebijakan strategis pemerintah untuk hilirisasi industri agro melalui pemanfaatan CPO di sektor energi."
+  },
+  "aeb19fd775733093c6ca044c036d171c8ab58425a97daf770593ea9ddad10d3e": {
+    "id": 124,
+    "label": "HILIR",
+    "alasan": "Pertemuan pemerintah dengan asosiasi industri (GAPKI) mengenai pasokan sawit domestik berdampak langsung pada keberlangsungan industri pengolahan."
+  },
+  "b4143b07e355870669c844098d7e1e0bf9ac5701fe020ea77eb22e434add86eb": {
+    "id": 128,
+    "label": "HILIR",
+    "alasan": "Pembangunan pabrik pengolahan sagu merupakan upaya konkret pemerintah dalam membangun kluster industri manufaktur agro."
+  },
+  "913ed1b52b0eec56660f076066f784c26e43dcfb403110fd30da267d65a6be56": {
+    "id": 129,
+    "label": "HILIR",
+    "alasan": "Rencana pembangunan 10 pabrik pengolahan sagu merupakan agenda hilirisasi komoditas lokal menjadi produk industri."
+  },
+  "7b59d61386f44390e94d4147b8d47fef64d90b7fe95bd2c28eaff2351067d2eb": {
+    "id": 130,
+    "label": "HILIR",
+    "alasan": "Peninjauan langsung oleh pemerintah terhadap industri dan proses produksi sagu menunjukkan fokus pada operasional pabrik."
+  },
+  "360cdb9fa0343569182a01142022a3102f2f0d77aa514b833f78fc11594765a4": {
+    "id": 132,
+    "label": "HILIR",
+    "alasan": "Evaluasi terhadap pabrik pengolahan sagu yang mangkrak berkaitan langsung dengan operasional industri manufaktur agro."
+  },
+  "6125464c5dafc2793657772be23e3fdc3b7a254b388626e1974fed8cbc9915c2": {
+    "id": 133,
+    "label": "HILIR",
+    "alasan": "Pembahasan mengenai kepemilikan dan pengoperasian industri sagu oleh warga lokal berkaitan dengan pengembangan ekosistem industri manufaktur."
+  },
+  "fb1658bec74c72e487f12a3b9f76a1f3576bb239dec79236ec476e661c789893": {
+    "id": 134,
+    "label": "HILIR",
+    "alasan": "Sinergi dengan HIMKI (asosiasi industri) untuk meningkatkan daya saing industri mebel dan kerajinan merupakan bagian dari pembinaan industri manufaktur."
+  },
+  "3a18d9615868cb37cfc3399cfa5282dc759fb72186462c7e55d435b728b459a0": {
+    "id": 135,
+    "label": "HILIR",
+    "alasan": "Penguatan ekosistem industri mebel Jepara bersama asosiasi industri (HIMKI) berdampak langsung pada sektor manufaktur furnitur."
+  },
+  "a45c82af1197e5256a9c8ef8305a6426e8606d7a4e062b133edfeb45b5c717eb": {
+    "id": 136,
+    "label": "HILIR",
+    "alasan": "Sinergi pemerintah dengan HIMKI untuk penguatan industri mebel merupakan bagian dari pengembangan industri manufaktur nasional."
+  },
+  "9dfac123ef80b05a3587fab38ac65ba6696996a0cc3450ec556a0788934b829e": {
+    "id": 2,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan pabrik pengolahan sagu sebagai bagian dari kebijakan hilirisasi industri agro."
+  },
+  "8c8d5903aeb7c1ed9a269a3a8b9067174609785b7f037064bfd8e4996444423d": {
+    "id": 3,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pembangunan pabrik pengolahan sagu untuk meningkatkan nilai tambah komoditas."
+  },
+  "c7211967b0e52ed7b26da2021d5f3565f79f056d2a8c97921956f6fde9d9cf8c": {
+    "id": 4,
+    "label": "HILIR",
+    "alasan": "Artikel secara spesifik membahas pembangunan 10 pabrik pengolahan sagu sebagai kebijakan industri pemerintah."
+  },
+  "d8927e296398a863d4f7565aa3517c1fd9292615e8f8dbb3b490c8c46e6e9566": {
+    "id": 5,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pembangunan pabrik pengolahan sagu untuk meningkatkan nilai tambah industri."
+  },
+  "e0ea309c6afad82bcbe4d47b8b37fb5a095d64e3a4b9cbff91bf8e6317252a0c": {
+    "id": 6,
+    "label": "HILIR",
+    "alasan": "Artikel secara eksplisit menyebutkan agenda hilirisasi komoditas melalui pembangunan pabrik pengolahan."
+  },
+  "ad93e0d34924e32b20b65860a2563313c61e20c210f8b3c68c264a54680780b5": {
+    "id": 11,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kebijakan impor bahan baku industri (tapioka) yang berdampak langsung pada operasional industri manufaktur dalam negeri."
+  },
+  "2f55eb0cfc205bf029b6f560786af35ac76bcfebfa7bb14bdbcc8741a7ba7db3": {
+    "id": 12,
+    "label": "HILIR",
+    "alasan": "Artikel membahas dampak kelangkaan bahan baku terhadap industri hilir (perajin kerupuk/bakso) dan respons kebijakan pemerintah."
+  },
+  "5c0ea93e28bdc12a5f9f7910ad362af2f519ab5260fa8b21b6199cd3c7347799": {
+    "id": 15,
+    "label": "HILIR",
+    "alasan": "Artikel membahas keterlibatan swasta dalam pengembangan industri pengolahan sagu."
+  },
+  "788aaa93b24c391b5cb177d744521f1a9345d8f252bec4dbf91b41b0307192d5": {
+    "id": 17,
+    "label": "HILIR",
+    "alasan": "Artikel membahas evaluasi terhadap fasilitas pabrik pengolahan yang sudah ada, yang merupakan bagian dari aset industri."
+  },
+  "5d50da8fd5c1ef03fed689e2ec11bd3a1e17c610ee6d1f34fde64320400bf11b": {
+    "id": 18,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pendanaan APBN untuk pembangunan industri pengolahan sagu."
+  },
+  "a7aaa9180c9f571854d14fb299fce679a584ae20801da5842a04232b1400ea3e": {
+    "id": 20,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pembangunan pabrik sebagai langkah strategis hilirisasi industri agro di Papua."
+  },
+  "aaa0c581963fe1ab556e4a63b3e74d56af678b3480b74fcc43c744c015c5c571": {
+    "id": 21,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pembangunan kluster industri sagu sebagai bagian dari kebijakan ekonomi pemerintah."
+  },
+  "6d9d9314187cbf68d7197561a5416aa308cd2d2ff8b58f334115a659512daa29": {
+    "id": 22,
+    "label": "HILIR",
+    "alasan": "Artikel membahas peninjauan fasilitas produksi dan pembangunan pabrik pengolahan sagu."
+  },
+  "710dc161ac7503a7fa55d063c894d8eb9111a3cd4122c177b0e3fb7b135b30e5": {
+    "id": 23,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan pabrik industri sagu untuk mengolah potensi komoditas lokal."
+  },
+  "b90a7b6ba1b34fddcbc7a7667db3b5ef4b85744a9ccbb2180322cb1b6c537480": {
+    "id": 24,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rapat persiapan konsep kluster industri sagu yang merupakan ranah kebijakan industri manufaktur."
+  },
+  "f348483e44f6f36588615b4dba06b4f3895e43ca4fe3022277c74734f55d0df7": {
+    "id": 25,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan industri pengolahan sagu (manufaktur) yang didukung kebijakan pemerintah."
+  },
+  "3747694d80e1c0cdd83be0ba0e02113b10b7480ba2912922a2fca14732b518a0": {
+    "id": 26,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pendanaan untuk industrialisasi pangan lokal melalui pembangunan pabrik pengolahan sagu."
+  },
+  "507562b819a86a60a014ce2305a652b7795b3af4747edbf028f4a01ea1011487": {
+    "id": 27,
+    "label": "HILIR",
+    "alasan": "Artikel membahas proyek pembangunan 10 pabrik pengolahan sagu sebagai bagian dari kebijakan industrialisasi."
+  },
+  "eea8d70fd82545a657850c453e4db59a9e5f3973ae29209b892e627a58c08535": {
+    "id": 31,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pemerintah membangun 10 pabrik industri pengolahan sagu di Papua."
+  },
+  "8d9b784a814855bc59a7305293211562040aea7148897fcd761e7f8e3e467650": {
+    "id": 32,
+    "label": "HILIR",
+    "alasan": "Artikel membahas studi kelayakan kluster industri sagu dan pendirian pabrik pengolahan sebagai bagian dari kebijakan ekonomi."
+  },
+  "af9231a7c613b6763db4a87eff7855e081f70b706a8a11d32668a3d3937f1113": {
+    "id": 33,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan 10 pabrik industri pengolahan sagu sebagai tindak lanjut perintah Presiden."
+  },
+  "b9eea7632be9e078c7f1c0e5cf939e7dbfa8b85fc28c88e07122addb35b6a48b": {
+    "id": 34,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan 10 pabrik pengolahan sagu yang didanai APBN."
+  },
+  "d6e790e1473ca44da6f4c674ded79993d108a29cf14433c9700c90ea7dbd9eb2": {
+    "id": 35,
+    "label": "HILIR",
+    "alasan": "Artikel membahas peluang investasi swasta dalam pembangunan 10 pabrik pengolahan sagu."
+  },
+  "9e143fed8174dc8c15cabe873eaa495f84db348aaef64834f674751f6c1874f6": {
+    "id": 37,
+    "label": "HILIR",
+    "alasan": "Artikel membahas evaluasi pabrik pengolahan sagu yang mangkrak sebagai bagian dari rencana pembangunan industri baru."
+  },
+  "1a8d45eb27b33f964f6e746e84cd7903d7bacbd4b474bc2e71621473274e3234": {
+    "id": 38,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rapat percepatan pembangunan 10 pabrik pengolahan sagu untuk hilirisasi komoditas lokal."
+  },
+  "ed0f78baf543aaf9fa5a45449935340f74f50a875808054480dfc2ca633eca0d": {
+    "id": 40,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan 10 pabrik industri pengolahan sagu untuk mengolah hasil pertanian."
+  },
+  "1f9b796d1ded535142e3ed9e0e9b807d07cb81d755cb5f6348ff870ebf1ead0b": {
+    "id": 41,
+    "label": "HILIR",
+    "alasan": "Artikel membahas studi kelayakan kluster industri sagu dan pembangunan 10 pabrik pengolahan."
+  },
+  "997df42f894289141d4fcc71567179b2365c07a4d25974f869ecc2cb2f80be12": {
+    "id": 42,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pemerintah membangun 10 pabrik industri pengolahan sagu di Papua."
+  },
+  "651c028b9d06bdd2aad72ec05f7a68ba21a95207bda6d79243023cc9f40badc4": {
+    "id": 43,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan 10 pabrik industri pengolahan sagu sebagai bagian dari program ekonomi."
+  },
+  "8068e2a082617002f57a8ad41cc64536216923969e4d731fa7c4c9dfae43c571": {
+    "id": 47,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kunjungan kerja pemerintah untuk meninjau potensi pengembangan industri pengolahan sagu."
+  },
+  "e5d5f832d9e5fc4214230e705cb3588b31df76f9ff6d2e3c02f02248c8d743e9": {
+    "id": 49,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan 10 pabrik industri pengolahan sagu sebagai kebijakan strategis pemerintah."
+  },
+  "9b1e899a0893b02bf6c196e7f4527466dd724e8a6e1a373ab60f143e2f1dd8af": {
+    "id": 50,
+    "label": "HILIR",
+    "alasan": "Artikel berfokus pada pembangunan industri pengolahan sagu untuk mengoptimalkan komoditas lokal."
+  },
+  "88a00db173d7001925ddd2c088f35191b87fef9e1c7eff756e3bb86739cdafc4": {
+    "id": 51,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pembangunan pabrik pengolahan sagu sebagai bagian dari pengembangan industri."
+  },
+  "83e2146fb0de5b888b015f44f1365bc43fadaf06be0651413071b4ac931c5130": {
+    "id": 53,
+    "label": "HILIR",
+    "alasan": "Artikel secara spesifik menyebutkan pengembangan lahan sagu menjadi industri pengolahan."
+  },
+  "918b7bcb7cccfda7d45de19678d86e0bb4c6490c18712b92237261a990a967e2": {
+    "id": 56,
+    "label": "HILIR",
+    "alasan": "Artikel membahas persiapan pengolahan sagu skala besar untuk ketahanan pangan nasional."
+  },
+  "37b6d29699abc3742a37d52766544793873de8156c517ab044cb67e59b06e18c": {
+    "id": 57,
+    "label": "HILIR",
+    "alasan": "Artikel membahas peninjauan langsung terhadap fasilitas produksi dan industri sagu."
+  },
+  "004f22ad9ffd6bd0b9ce00320a189f0e0968c0fd97e112633e98c1da13ce5262": {
+    "id": 59,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pendanaan pembangunan pabrik pengolahan sagu melalui APBN dan keterlibatan swasta."
+  },
+  "4fb66d0fd7017b0659994869ed250a37fc59b9e625d41fd28488d4e93ffe43c0": {
+    "id": 60,
+    "label": "HILIR",
+    "alasan": "Artikel membahas evaluasi pabrik pengolahan sagu yang mangkrak sebagai bagian dari klaster industri."
+  },
+  "f3893e2c3b86d82dc7ea93ce1ad93345aac34dc6cccd00e65d9bdc4bdbe68891": {
+    "id": 61,
+    "label": "HILIR",
+    "alasan": "Artikel membahas peninjauan langsung terhadap produksi dan fasilitas industri sagu."
+  },
+  "fffcb4308dbaac383a9bb85431c7e12beb456e203da439e388dec1abb99c54bc": {
+    "id": 62,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan 10 pabrik pengolahan sagu sebagai langkah strategis."
+  },
+  "6d4a75154e2678f30cefd3b147fc4f45040d1bf98cb4ce30f62853d7fb3b8eda": {
+    "id": 63,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan 10 pabrik industri sagu baru."
+  },
+  "c3727aa15869bde7637e01f2ab6e5a8812eae475f4cbd35448139d3c687ce075": {
+    "id": 64,
+    "label": "HILIR",
+    "alasan": "Artikel membahas studi kelayakan klaster industri sagu dan pembangunan 10 pabrik."
+  },
+  "85300b8fa859a1a658cfd8662ad8718cb984768a611d17d0295700f860d5d8e1": {
+    "id": 65,
+    "label": "HILIR",
+    "alasan": "Artikel membahas dukungan pemerintah dan swasta dalam pembangunan ekonomi melalui klaster industri."
+  },
+  "ed94c4ef999ed7a6a1fc733cbe8e6ad6583a782af9e20c2e00b5c9e051984d74": {
+    "id": 66,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pembangunan 10 pabrik industri sagu sesuai arahan Presiden."
+  },
+  "84ce388c3c1ab9c79d9befaf0c5251c65d4d098e5c9c54a26ed5d77d57cc33b9": {
+    "id": 68,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pembangunan 10 pabrik pengolahan sagu untuk pengembangan industri."
+  },
+  "725c5cc36460e6c6c9136098955961a75026a8baf0f723819876267c9d51b3e5": {
+    "id": 72,
+    "label": "HILIR",
+    "alasan": "Membahas pengembangan kluster industri pengolahan sagu yang merupakan kebijakan strategis pemerintah untuk hilirisasi agro."
+  },
+  "4a66191c36b9c722056cf28c43a57928f24fdbc85e887c4b91c9dbd51e143026": {
+    "id": 73,
+    "label": "HILIR",
+    "alasan": "Pembangunan pabrik pengolahan sagu secara langsung mendukung peningkatan kapasitas industri manufaktur agro di daerah."
+  },
+  "035dbf7e495ef1d0ba1b751eca280bb124a4e60ceaac69f3b7ff8cb584d402de": {
+    "id": 77,
+    "label": "HILIR",
+    "alasan": "Artikel membahas target ekspor industri mebel dan kerajinan yang melibatkan asosiasi industri (HIMKI) sebagai representasi manufaktur."
+  },
+  "7c6a3251571ea63dab6e4800ae5dffd2fbc43e7e92189dcd1fe28394df739fe3": {
+    "id": 78,
+    "label": "HILIR",
+    "alasan": "Sinergi antara pemerintah dan asosiasi industri (HIMKI) untuk meningkatkan daya saing fasilitas produksi industri mebel."
+  },
+  "2ad07d200d2917ae5931e49f46512d93e827700bc3ad3db8999f0fd9791944d6": {
+    "id": 81,
+    "label": "HILIR",
+    "alasan": "Regulasi teknis terkait kepatuhan operasional pabrik hasil tembakau yang merupakan sektor industri agro manufaktur."
+  },
+  "302986fbc38f073c25957b3d0e5836e8b1b8c90011a7adb26c782a53d80276b5": {
+    "id": 85,
+    "label": "HILIR",
+    "alasan": "Evaluasi fasilitas produksi pabrik teh pascakebakaran berkaitan langsung dengan keberlangsungan operasional industri manufaktur."
+  },
+  "0afd6588ba693c288779c445249c733d2f5faa368b964cc8993d8948dbc5e303": {
+    "id": 90,
+    "label": "HILIR",
+    "alasan": "Program B50 berdampak langsung pada kebutuhan industri pengolahan FAME (hilirisasi sawit) di dalam negeri."
+  },
+  "83b8aa309c5d385a35b02f92c19f3d9d1b04c756398f861caa7004d10ff82775": {
+    "id": 94,
+    "label": "HILIR",
+    "alasan": "Kebijakan ekspor produk turunan CPO (hilir) melalui skema IEU-CEPA berdampak langsung pada industri pengolahan sawit nasional."
+  },
+  "7773184fdf5a673150bdfba17aa79989ed20d64cfafbaa9811faa1a71103f81d": {
+    "id": 95,
+    "label": "HILIR",
+    "alasan": "Laporan asosiasi industri (GAPKI) mengenai kebutuhan pasokan CPO untuk industri biodiesel dalam negeri."
+  },
+  "6f6f1cce810cf7496f8e6577f5dd09bc99fedecda2d1ca8a31742f22af424f8d": {
+    "id": 101,
+    "label": "HILIR",
+    "alasan": "Penerapan teknologi pengolahan limbah menjadi energi di pabrik pengolahan kelapa sawit merupakan bagian dari operasional industri."
+  },
+  "281e19506201d8013d5f2e5dd87b73fcee632e4bc9df9015f925aa7fafbed78d": {
+    "id": 102,
+    "label": "HILIR",
+    "alasan": "Kebijakan pemerintah terkait ekspor produk turunan sawit dan program biodiesel berdampak langsung pada industri hilir agro."
+  },
+  "d48488d06705991c4e063561cc5f12eb79b6116f4a50135fe1c1437935da328d": {
+    "id": 103,
+    "label": "HILIR",
+    "alasan": "Persetujuan tarif ekspor produk turunan CPO ke Eropa secara langsung memengaruhi daya saing industri pengolahan sawit nasional."
+  },
+  "5789e18baefb3e3db18801b795bd4730a975b640888019525e8abed3cab420af": {
+    "id": 107,
+    "label": "HILIR",
+    "alasan": "Membahas komponen teknis mesin pengolahan (screw press) yang digunakan secara spesifik di pabrik kelapa sawit."
+  },
+  "8992a32bed3f6af4e425fa1dff25af5b58c78273695bdc80aaed5d9087bb885a": {
+    "id": 109,
+    "label": "HILIR",
+    "alasan": "Membahas efisiensi mesin produksi (screw press) yang krusial bagi operasional pabrik pengolahan kelapa sawit."
+  },
+  "1144dd94ed16a86c080a7332aeb1428c837f65423e7b8102085f2617e5b2c708": {
+    "id": 110,
+    "label": "HILIR",
+    "alasan": "Membahas rantai pasok suku cadang untuk mendukung stabilitas operasional pabrik kelapa sawit."
+  },
+  "aaf2c9d8f1e5a8351dcbf132b7c05469eaf1d6333de698b3c1b0945438e4711c": {
+    "id": 111,
+    "label": "HILIR",
+    "alasan": "Kebijakan ekspor produk olahan sawit merupakan instrumen hilirisasi yang berdampak langsung pada industri manufaktur kelapa sawit nasional."
+  },
+  "18effdf938176df959a08598b0cc80aa185d70482411729a57c8b2d251d76ae4": {
+    "id": 112,
+    "label": "HILIR",
+    "alasan": "Artikel membahas spesifikasi teknis peralatan operasional untuk pabrik pengolahan sawit."
+  },
+  "5b1a3810c16ef294248d10b89da2df7148918281350e73750e225196b0c8877c": {
+    "id": 113,
+    "label": "HILIR",
+    "alasan": "Kebijakan pungutan ekspor produk sawit berkaitan langsung dengan daya saing industri pengolahan sawit di pasar internasional."
+  },
+  "af065557e3afdb8e6b3c5d85a57a75785348225dcf5b1c92e63c9ce15ec9fc65": {
+    "id": 121,
+    "label": "HILIR",
+    "alasan": "Implementasi biodiesel B50 adalah kebijakan strategis pemerintah dalam hilirisasi industri agro (sawit) menjadi energi."
+  },
+  "8e9cfed107f8aed75f5c82e9063e64590f9cc184caa594edafd95565ee6e5605": {
+    "id": 124,
+    "label": "HILIR",
+    "alasan": "Koordinasi pemerintah dengan asosiasi industri (GAPKI) mengenai pasokan bahan baku untuk industri dalam negeri adalah ranah hilirisasi."
+  },
+  "94e09241c93c06637a0d27b0140e8cc1a0fb13ec9749e86f60d8a71ce2d55d02": {
+    "id": 128,
+    "label": "HILIR",
+    "alasan": "Pembangunan pabrik pengolahan sagu merupakan upaya konkret pemerintah dalam membangun industri manufaktur berbasis komoditas lokal."
+  },
+  "9c72679cf280ac34d6c4f435a9d9aa5bd7d3bb8197f82b0b2c4d0f915f953d87": {
+    "id": 129,
+    "label": "HILIR",
+    "alasan": "Rencana pembangunan 10 pabrik pengolahan sagu merupakan langkah nyata pengembangan industri manufaktur agro."
+  },
+  "2733dc6dd1059ba36965b5d6514eb4af28eb6b9f79d2ed39d61d014d8c7bd712": {
+    "id": 130,
+    "label": "HILIR",
+    "alasan": "Peninjauan langsung oleh pejabat negara terhadap fasilitas industri dan proses produksi sagu menunjukkan fokus pada operasional manufaktur."
+  },
+  "8caf4deb6007cdecbe3fb43611d3c7cd64d677e126b88175ad974f2f5e28166b": {
+    "id": 132,
+    "label": "HILIR",
+    "alasan": "Evaluasi terhadap pabrik pengolahan sagu yang mangkrak merupakan bagian dari pengawasan operasional industri manufaktur."
+  },
+  "ef217630774fc6906ed139b7abee6dd4ebaa8c060a29b574ff8e40542740df26": {
+    "id": 133,
+    "label": "HILIR",
+    "alasan": "Pembahasan mengenai kepemilikan dan pengoperasian pabrik sagu oleh warga lokal berkaitan dengan ekosistem industri manufaktur."
+  },
+  "e7a6ef51b090ad38d9d2c804e37eec557286975afc94aa966c45c00ad490a554": {
+    "id": 134,
+    "label": "HILIR",
+    "alasan": "Sinergi dengan asosiasi industri (HIMKI) untuk meningkatkan daya saing industri mebel merupakan bagian dari pengembangan industri manufaktur."
+  },
+  "7665276a47e36e58b3e2af35d12bb25675e21d111702a862f4462dba4d965973": {
+    "id": 135,
+    "label": "HILIR",
+    "alasan": "Penguatan ekosistem industri mebel dan kerajinan melalui kolaborasi dengan asosiasi industri (HIMKI) adalah ranah industri manufaktur."
+  },
+  "972ae54bdb1e2e5459ecc03e787574e5a3c2caeccb3052bc526d09fe627a1b7e": {
+    "id": 136,
+    "label": "HILIR",
+    "alasan": "Penguatan industri mebel melalui sinergi dengan asosiasi industri (HIMKI) untuk tujuan ekspor adalah bagian dari pengembangan industri manufaktur."
   }
 }
