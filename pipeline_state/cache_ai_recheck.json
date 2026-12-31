@@ -52723,5 +52723,1590 @@
     "id": 103,
     "label": "HILIR",
     "alasan": "Artikel mengulas proyeksi investasi baru dan tantangan pembiayaan bagi perusahaan industri kelapa sawit nasional."
+  },
+  "96e580df3670a51164acd81d0cafe748aaa9f61c2a10fe64898791eb106edb52": {
+    "id": 1,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita ini membahas makroekonomi dan konsumsi masyarakat secara umum oleh BPS, bukan fokus khusus pada industri manufaktur agro."
+  },
+  "f2089a59312730ee55309a56db5b5114bad94ae8bcfae8221c18bae635a73e94": {
+    "id": 2,
+    "label": "HILIR",
+    "alasan": "Fokus pada pembangunan pabrik dan hilirisasi industri sagu di Papua."
+  },
+  "cfdcae878c9b280787f882c8d277a520bc48656bbb7d9bde4bdbbfa1e93ed0eb": {
+    "id": 3,
+    "label": "HILIR",
+    "alasan": "Berkaitan langsung dengan bantuan mesin pengolah sabut kelapa untuk kelompok usaha hilir."
+  },
+  "d2a2960977027edabcbc5f95a1cb298991f9458cfca18f24f3825bd7a59f3e83": {
+    "id": 4,
+    "label": "HILIR",
+    "alasan": "Membahas aturan baru tata kelola ekspor komoditas agro strategis seperti kelapa sawit."
+  },
+  "c46eccc20e13b9c0ef8250a8b65a1fd5b357b94ed1cbee189012f6adc07af4df": {
+    "id": 5,
+    "label": "HILIR",
+    "alasan": "Membahas kebijakan pasokan bahan baku industri (tepung tapioka) dan koordinasi dengan asosiasi industri."
+  },
+  "1bf370f7310165cc7025c9d8ff6a3b3d1e53706885b7f77790b63ed01d6a1754": {
+    "id": 6,
+    "label": "HILIR",
+    "alasan": "Membahas dampak harga bahan baku terhadap operasional pabrik pengolahan/kerupuk dan kebijakan neraca komoditas."
+  },
+  "5c1661b1a980312f4bbafe00728c701f17e7b5df4b381d3285820e1d04314752": {
+    "id": 7,
+    "label": "HILIR",
+    "alasan": "Membahas kebijakan impor tepung tapioka berdasarkan masukan asosiasi industri."
+  },
+  "0d3a76a13164d6b7eb3d762c83a4b683b73d5acb95fbe94f948494936c36a2ee": {
+    "id": 8,
+    "label": "HILIR",
+    "alasan": "Membahas kebijakan neraca komoditas terkait pasokan bahan baku untuk kebutuhan industri."
+  },
+  "08c534f9af65bb6f486b0f17d111ae7fe34b1a24108049a4723542f8d32dea12": {
+    "id": 9,
+    "label": "HILIR",
+    "alasan": "Membahas kebijakan neraca komoditas 2027 terkait pasokan bahan baku industri."
+  },
+  "b84ef549465f9b2416012e8066a45f61d4108973bfb5c58c05cad61291a62225": {
+    "id": 10,
+    "label": "HILIR",
+    "alasan": "Membahas kebijakan neraca komoditas pemerintah terkait pasokan bahan baku industri."
+  },
+  "8a3be74004cd7b24bce61f4979f5c697d1e8c8d94ea2b0ebce9ecb7f56d2289d": {
+    "id": 11,
+    "label": "HILIR",
+    "alasan": "Memuat direktori inventarisasi barang dan jasa produksi dalam negeri (TKDN) Kemenperin."
+  },
+  "ff73b3d5d66101bd262c88c7479e9fbfc18e911629712e626644a0d1ca586cd0": {
+    "id": 12,
+    "label": "HILIR",
+    "alasan": "Memuat tanggapan asosiasi petani terkait pasokan dan dinamika industri pengolahan tapioka."
+  },
+  "db2f80f4dfc1c0606971d315199dabff5b2a371d7b292e63495b05105d1eac5a": {
+    "id": 13,
+    "label": "HILIR",
+    "alasan": "Membahas dampak harga bahan baku terhadap sektor industri dan kebijakan neraca komoditas."
+  },
+  "211b85f368ccf46add1f9d54aa8a841f65bcd62c412a700f65568b17dc6bf287": {
+    "id": 14,
+    "label": "HILIR",
+    "alasan": "Membahas lonjakan harga bahan baku industri tepung tapioka dan proyeksi pemerintah."
+  },
+  "6cfff95c9b93910caeee2932be697b1fd5783d3166110d75bd7014d4a22322da": {
+    "id": 15,
+    "label": "HILIR",
+    "alasan": "Fokus pada program hilirisasi sagu melalui pembangunan pabrik pengolahan di Papua."
+  },
+  "9212abe7773e7724e2dc2e1592af3d5adf0e4f294d354840eb9eb9400815b8cc": {
+    "id": 16,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita ini lebih berfokus pada penyediaan bahan baku hulu (sagu) dan kebijakan energi nasional (DEN/ESDM) daripada industri pengolahan hilir agro."
+  },
+  "4335424893b439e7f5b7ce0ed7832ebb459fa65a1aba3a6d8317a0315641ec78": {
+    "id": 17,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita ini membahas kajian penyediaan bahan baku hulu (sagu) untuk energi, bukan fokus pada industri manufaktur agro di bawah Ditjen IA."
+  },
+  "2f5e15d4280b9e9a28b8876fd4b60a97993418b35d6972ff88007e91b582be8c": {
+    "id": 18,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berfokus pada pemantauan lahan sagu di tingkat hulu dan keterlibatan masyarakat lokal dalam pengolahan awal."
+  },
+  "14156934335d5802faaf543102e5b0a16c2c56fd6bae857e1083c610c2ee2203": {
+    "id": 19,
+    "label": "HILIR",
+    "alasan": "Memuat investasi pembangunan fasilitas rumah produksi pengolahan rumput laut menjadi produk turunan (biosolusi/pupuk organik)."
+  },
+  "d64ff7b3af14bd212dca9c684637dc412190f54d5749f0e44c345fc754f5d185": {
+    "id": 20,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan berita tentang aktivitas budidaya rumput laut di tingkat petani tambak (hulu)."
+  },
+  "d45988a28833fbbd6be641bdcef88aaa1835b6fb02298433ed9648aca7b17112": {
+    "id": 21,
+    "label": "HILIR",
+    "alasan": "Membahas pembahasan penentuan lokasi untuk pengembangan industri rumput laut di wilayah terkait."
+  },
+  "f262b57031dfeae9e09fa4617e0ca10eb8ccd8bdcb7f37678bbebfced7936765": {
+    "id": 22,
+    "label": "HILIR",
+    "alasan": "Memuat data kinerja ekspor produk unggulan daerah yang mencakup produk olahan manufaktur secara agregat."
+  },
+  "8dbd9b3577030b6af45fb1ad70b99331c7e96c4a2128b852d248cefd4af527f6": {
+    "id": 24,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan arsip laporan tugas akhir/praktikum mahasiswa (unpublished experiment) dari politeknik, bukan berita media monitoring."
+  },
+  "0fad246c0f293fb85dcb44d40746cbca70c6bf1cba7e1ff01051e8b5ebbec466": {
+    "id": 25,
+    "label": "HILIR",
+    "alasan": "Berisi data resmi Kemenperin mengenai kinerja investasi dan kondisi pelaku usaha industri kertas dan barang dari kertas."
+  },
+  "a9648b4903034ec75ebb991ee1609978f455a44e8f57f8e4e9fc5479934f4905": {
+    "id": 26,
+    "label": "HILIR",
+    "alasan": "Membahas data Kemenperin terkait penurunan investasi dan sikap pengusaha pabrik kertas yang menahan ekspansi."
+  },
+  "47825ca244f029d7f6dd1a549f8d58b32f643ee106da3407d121072bd54b4924": {
+    "id": 27,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berupa artikel promosi/teknis perangkat lunak pemeliharaan (software maintenance) pabrik, bukan berita kebijakan atau ekonomi industri."
+  },
+  "8c26c1339438d2fc212614f480fc1619ac42e1b2fda35d20e31aee24f87edae7": {
+    "id": 28,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berfokus pada kerangka kerja perbaikan lingkungan dan sosial (remedy framework) korporasi kehutanan hulu."
+  },
+  "0fc41d18cc84adc6282c3cf82051ebc1151cd99b3f732f85fe3d33e54c94d7f4": {
+    "id": 29,
+    "label": "HILIR",
+    "alasan": "Memuat target ekspor dan strategi asosiasi industri mebel dan kerajinan (HIMKI) dalam menghadapi persaingan manufaktur global."
+  },
+  "a2bd2bfa61742f745bf165044980c8ddf687542a7de92a58788cbbe232a434a7": {
+    "id": 30,
+    "label": "HILIR",
+    "alasan": "Memuat laporan kinerja dan ketahanan industri mebel dan kerajinan nasional sepanjang tahun oleh asosiasi (HIMKI)."
+  },
+  "4c7c4b553c2515f3c5ac3c818b3bb05cd7fbbd422e45c8012678eeef86eedea3": {
+    "id": 31,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan dokumen regulasi/peraturan hukum administratif (PMK) terkait Dana Bagi Hasil Cukai, bukan berita aktual sektor hilir."
+  },
+  "df7a16d5873622885dddb71dacd5c5dd6cb164209ebfe475677f6d2d84da6bd4": {
+    "id": 32,
+    "label": "HILIR",
+    "alasan": "Berita mengenai pengalihan koordinasi dana perkebunan dan BPDP untuk mempercepat hilirisasi komoditas perkebunan."
+  },
+  "73ed0747ed0065deac42af0332e464c2eadb22793c69e3605a6ea00ecbf926af": {
+    "id": 33,
+    "label": "HILIR",
+    "alasan": "Perubahan koordinasi Badan Pengelola Dana Perkebunan (BPDP) di bawah Kemenko Pangan yang berkaitan dengan kebijakan hilirisasi."
+  },
+  "479e6d56700e4fe6d181534c70de11882781e44d61d7a3863c449f9fd85c6b82": {
+    "id": 34,
+    "label": "HILIR",
+    "alasan": "Kebijakan pengalihan koordinasi BPDP untuk mendukung pengembangan perkebunan dan hilirisasi industri."
+  },
+  "28d28e56a7add4aee306c49085a5e61b0be87ca47e8165362019fa531e70381f": {
+    "id": 35,
+    "label": "HILIR",
+    "alasan": "Pernyataan resmi pemerintah terkait peralihan koordinasi BPDP guna memperkuat sektor perkebunan dan industri olahan."
+  },
+  "1de2d2132d7ca235e83a9bf3507207fa1a49021faff96954354e63d42c142670": {
+    "id": 36,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita hulu pertanian mengenai penyaluran bibit kakao oleh Dinas Pertanian kepada petani."
+  },
+  "066b92efe8c887a6155b6b70cd69c1dd8e0c4a3846102694fa685482ebf2c7bf": {
+    "id": 37,
+    "label": "HILIR",
+    "alasan": "Kebijakan cukai minuman berpemanis dalam kemasan (MBDK) yang berdampak langsung pada industri manufaktur mamin."
+  },
+  "23f8c31a4a15309be5ba296b1a6bc88c602be8930d0a2d69574a8d5a34e048fc": {
+    "id": 38,
+    "label": "HILIR",
+    "alasan": "Strategi industri Air Minum Dalam Kemasan (AMDK) PT Sariguna Primatirta Tbk dalam menghadapi biaya bahan baku."
+  },
+  "9166ae31f69ab5a8f8c0252025d18ee16ddc7bd3059c3c7642ffbaad33ef026b": {
+    "id": 39,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel umum atau edukasi mengenai alasan orang suka minum kopi dan sejarah perkebunan."
+  },
+  "4a6a78a6e1a6587ca1a1b5076a50e8b1abb2cc3f01063315f924ca6b55503ddb": {
+    "id": 40,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita kinerja kebun perkebunan di sektor hulu (PTPN/GPP)."
+  },
+  "b912d9700aa456d2afe74528bf49de1d1362d54f01fd980c0eaa2c0b3639cb54": {
+    "id": 41,
+    "label": "BUKAN_HILIR",
+    "alasan": "Keluhan petani di tingkat hulu terkait harga pupuk dan perawatan kebun kopi."
+  },
+  "29955e2823a72506fcae7efe29f519869dc5dab8f06d3166dbb0021640feab8a": {
+    "id": 42,
+    "label": "BUKAN_HILIR",
+    "alasan": "Panduan teknis roasting kopi yang bersifat edukasi/tutorial dan bukan berita industri manufaktur."
+  },
+  "5a99fb5aaadcec171fa0970581b153582f6c7ae8ff36485182aa427e01daaf59": {
+    "id": 43,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel kekayaan intelektual kuliner tradisional dan kreator konten yang tidak berkaitan dengan industri agro."
+  },
+  "017c3a5d0ca5ab6d30eea90048ad4ecbd873cc5dc81ef60164299e56b246faee": {
+    "id": 44,
+    "label": "HILIR",
+    "alasan": "Berita ekspor produk olahan sawit (CPO dan PKO) yang mendapat fasilitas tarif 0% ke Uni Eropa."
+  },
+  "bc95fc55cae4a2de22e9e43779613aebc1afa1f4ec5d0dfc7943d0e4f519a420": {
+    "id": 45,
+    "label": "HILIR",
+    "alasan": "Implementasi IEU-CEPA yang memberikan kuota dan pembebasan tarif ekspor untuk CPO dan PKO."
+  },
+  "156cea0984dfee2b1248c4e75cb744af59b6bc258438b6caddb6ef6a2923bbd8": {
+    "id": 46,
+    "label": "HILIR",
+    "alasan": "Peluang besar ekspor CPO dan palm kernel oil Indonesia ke Eropa melalui perjanjian IEU-CEPA dengan tarif 0%."
+  },
+  "abf3a83ed096bec2754510b70aaa862eb9585c929634c257b724c4f58c7d11a7": {
+    "id": 47,
+    "label": "HILIR",
+    "alasan": "Membahas kebijakan ekspor CPO dan produk olahan sawit dengan tarif 0 persen melalui IEU-CEPA yang berdampak langsung pada industri hilir."
+  },
+  "0d9320508730c31122c62a3171bc05d7b18e6bd6cc5f37a2194a02df90568e80": {
+    "id": 48,
+    "label": "HILIR",
+    "alasan": "Memuat data nilai ekspor komoditas CPO sebagai bagian dari kontribusi ekspor daerah yang relevan dengan sektor agro."
+  },
+  "34476d28409a1746da9cb8f0e2a3a2ae961d2fed040f13215316273bdcd2c346": {
+    "id": 49,
+    "label": "BUKAN_HILIR",
+    "alasan": "Fokus berita adalah perubahan struktur kelembagaan dan koordinasi dana perkebunan/sawit tingkat makro pemerintahan (hulu/kebijakan umum)."
+  },
+  "3d3654aef5c9562a7b1241c4d94b610f373e31c6254da1799a9a5363f8ea57b5": {
+    "id": 50,
+    "label": "BUKAN_HILIR",
+    "alasan": "Membahas pengalihan koordinasi Badan Pengelola Dana Perkebunan (BPDP) ke Kemenko Pangan yang bersifat administratif pemerintahan."
+  },
+  "e450d055562e79a6b0374ef8746334e3fa41b2f924a9f1450c5fa9dc594e76ec": {
+    "id": 51,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berfokus pada target pengalihan pengelolaan dana sawit untuk swasembada pangan dan perkebunan rakyat (ranah hulu/kebijakan makro)."
+  },
+  "306ae37f70e9f6d32146669127d9c6ab4b3a15ff6c6626ae467fc7170f20b091": {
+    "id": 52,
+    "label": "HILIR",
+    "alasan": "Membahas kewajiban penyampaian dokumen ekspor sawit melalui portal NADI bagi eksportir yang berdampak langsung pada aktivitas industri pengolahan."
+  },
+  "3ea3f1c745a9bccd0e18e167a0db2271bab5e59ce55f36ef1c424d98964f59d6": {
+    "id": 53,
+    "label": "BUKAN_HILIR",
+    "alasan": "Fokus pada kemitraan PTPN IV dengan petani kelapa sawit dan penguatan koperasi di tingkat desa (ranah hulu/perkebunan)."
+  },
+  "9f26c8ccb905cb46c699cceffd179af9af0ad005659be9a6aab7be7a479cdb17": {
+    "id": 54,
+    "label": "HILIR",
+    "alasan": "Membahas pertumbuhan ekonomi daerah yang ditopang oleh industri pengolahan dan hilirisasi."
+  },
+  "9477be5b7337018d3508447e25bb855cefc66e94bb77c9f61a75bfb27b4ea8e7": {
+    "id": 55,
+    "label": "BUKAN_HILIR",
+    "alasan": "Membahas perpindahan koordinasi kelembagaan Badan Pengelola Dana Perkebunan (BPDP) ke Kemenko Pangan."
+  },
+  "dcf7510269b7e89be96800aebcb2afed20096dc1d1f4efb444bf3b9d5b7e9f77": {
+    "id": 56,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berfokus pada perpindahan koordinasi BPDP di bawah Perpres No. 125 Tahun 2026 untuk swasembada pangan."
+  },
+  "7bbf4dbd68b48e44a644a88331ebc2eb9e88705ef8bec9a13280eba963e49231": {
+    "id": 57,
+    "label": "HILIR",
+    "alasan": "Membahas penerapan mekanisme ekspor satu pintu untuk komoditas kelapa sawit guna mencegah underinvoicing yang berdampak pada industri."
+  },
+  "936efe0c9e6e102b03fbeefb3e65bbf9a456f508027b79a0a110e3af0702585c": {
+    "id": 58,
+    "label": "BUKAN_HILIR",
+    "alasan": "Membahas pengalihan pengelolaan dana perkebunan/sawit ke Kemenko Pangan dari sudut pandang koordinasi makro."
+  },
+  "52eb890335a9e0792b8f5d5495a75b8b22d2672dc9488aa895147142d7d0dd48": {
+    "id": 59,
+    "label": "BUKAN_HILIR",
+    "alasan": "Fokus pada penerbitan Perpres baru terkait pengelolaan dana perkebunan dan sawit untuk perkebunan rakyat."
+  },
+  "aa798bbde389f6f490cd3cb0b4a533dc6121319b4fbc66afd48229e2568f7e1a": {
+    "id": 60,
+    "label": "HILIR",
+    "alasan": "Meskipun membahas pengalihan BPDP, berita ini secara eksplisit menyebutkan tujuannya untuk membidik percepatan hilirisasi sektor sawit."
+  },
+  "aa3982394a6c7604186b268aa719d0951c716d9fdc7fa0d03b28206befa54148": {
+    "id": 61,
+    "label": "BUKAN_HILIR",
+    "alasan": "Merupakan ringkasan atau tag berita pendek mengenai hilirisasi sawit yang bercampur dengan topik olahraga (Persib)."
+  },
+  "a11830c33a2df7943ef5900e3124a8c29ad5d367cbed889d0dee1915fb48d57e": {
+    "id": 62,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita ini membahas hulu pertanian dan perkebunan terkait peningkatan produktivitas kebun oleh Kementan."
+  },
+  "fc0c14c4409f3c4e7c258ba96afbf40c4de452bd998efd39807011f1b2edd24c": {
+    "id": 63,
+    "label": "HILIR",
+    "alasan": "Fokus pada penggunaan minyak sawit bersertifikasi sebagai bahan baku produk olahan makanan (roti)."
+  },
+  "602d23f2783d4e9a192d1cf7bbbbe5860a83703d58a0e2dbda30b09f1344ad75": {
+    "id": 64,
+    "label": "BUKAN_HILIR",
+    "alasan": "Membahas program peremajaan kelapa sawit rakyat (replanting) di tingkat hulu perkebunan."
+  },
+  "5a03565038a5342c5f64ffa481d8d90b704da3e0d249aeff239bdbee54f5d82e": {
+    "id": 65,
+    "label": "HILIR",
+    "alasan": "Membahas harga komoditas minyak sawit olahan/CPO serta kebijakan mandat biodiesel B50."
+  },
+  "dbacd90db3ed3a6da45b6ba68938a9267ba506f48c581bc68d6a8ef94553db2a": {
+    "id": 66,
+    "label": "HILIR",
+    "alasan": "Membahas ekspor produk olahan sawit nasional ke Uni Eropa melalui perjanjian perdagangan IEU-CEPA."
+  },
+  "4b240566d9d4d569b2469766acbd3fe4c4591351d2a158e5f718f1f420151d64": {
+    "id": 67,
+    "label": "HILIR",
+    "alasan": "Membahas kuota ekspor minyak sawit dan aturan pelaksanaan perdagangan internasional untuk industri."
+  },
+  "c5977d5e0fd9461bc6632c333ddd19c869e44d714904f7c6b4baf0e9da2ab19d": {
+    "id": 68,
+    "label": "HILIR",
+    "alasan": "Membahas pergerakan harga niaga hadapan minyak sawit mentah (MSM) di bursa derivatif."
+  },
+  "e0c96bf5b7dd8f0d183a220885f0b7eb29f6b3e74aad7285cb4a42dce241e080": {
+    "id": 69,
+    "label": "HILIR",
+    "alasan": "Membahas kebijakan ekspor sawit Indonesia ke Uni Eropa dengan bea masuk 0% yang berdampak pada industri."
+  },
+  "66d5097a259acb02e72abb8414aa7b11d2dfaa1020c54c2c566b7228b83738d2": {
+    "id": 70,
+    "label": "HILIR",
+    "alasan": "Mencakup kebijakan hilirisasi energi nasional melalui penerapan mandatori biodiesel B50."
+  },
+  "f7d9efaaed45e1890cc09bb1786180f20d06f1ff366e4fe48c0a9ae1b22495c5": {
+    "id": 71,
+    "label": "HILIR",
+    "alasan": "Membahas program transisi energi nasional termasuk penerapan biodiesel B50."
+  },
+  "da1d86377ac2eb2d4847e6c58978626cc64b2e27a652c152387616e5f1afc126": {
+    "id": 72,
+    "label": "HILIR",
+    "alasan": "Memuat pernyataan resmi pemerintah mengenai program hilirisasi dan biodiesel B50."
+  },
+  "bbdaadb6da3480abd33a5ac7edcf3a7b833e59adf164dc015b4b24b42ae606fa": {
+    "id": 73,
+    "label": "HILIR",
+    "alasan": "Secara langsung membahas kinerja dan optimisme sektor industri manufaktur berdasarkan rilis resmi Kemenperin."
+  },
+  "12843bbbb842676df1d26ed1b0f0bbcf7ce817a7c33525ea8992e8d61c82e228": {
+    "id": 74,
+    "label": "HILIR",
+    "alasan": "Membahas kinerja resmi sektor industri manufaktur nasional dan Indeks Kepercayaan Industri (IKI) dari Kemenperin."
+  },
+  "555a77b142aff1403de0ba6bf18e62a7fcf33f901079704b1cbfc9e757cf2209": {
+    "id": 75,
+    "label": "HILIR",
+    "alasan": "Membahas strategi dan target pengembangan sektor industri manufaktur terhadap PDB nasional."
+  },
+  "222b92b65da5b0082c2158f9aac6faf3af8f7697b1e2cf63e8b04773d35e622b": {
+    "id": 77,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita berfokus pada produksi hulu perkebunan kelapa sawit dan strategi asosiasi perkebunan, bukan pabrik pengolahan hilir."
+  },
+  "772842a2c82c3ff67dda66b9368242da9bccc57ba86a09b57e92a73c2e7b4b7e": {
+    "id": 78,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita arsip dan kompilasi umum mengenai ekonomi makro serta pernyataan ekonom yang tidak secara spesifik fokus pada hilir industri agro."
+  },
+  "d6515cea79baf8d8f04706fc573974ffde4f82442ee5c12592c4afc18a307f52": {
+    "id": 79,
+    "label": "HILIR",
+    "alasan": "Berita resmi dari Kemenperin mengenai Indeks Kepercayaan Industri (IKI) manufaktur nasional."
+  },
+  "71e2d1a6498bc44ab36dc75cc64e706463ef46d65fd8a1b32452cdd30b2f153b": {
+    "id": 80,
+    "label": "HILIR",
+    "alasan": "Berita membahas realisasi investasi dan kinerja sektor industri kertas dan pencetakan berdasarkan data Kemenperin."
+  },
+  "b401fefeebe3c774a6c8c8a1e6bf00dbbcfdc4257055868f21448375494ec8c3": {
+    "id": 81,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita membahas data statistik realisasi investasi kabupaten secara umum lintas sektor, bukan khusus industri agro."
+  },
+  "2910f73bb8a2816eb31c64dca61cdc52b60a5c9c79571fad5689304221b633d4": {
+    "id": 82,
+    "label": "HILIR",
+    "alasan": "Berita membahas penurunan investasi serta kendala pasokan bahan baku pada sektor industri kertas dan percetakan."
+  },
+  "e320f0c4cd185695ab6fc1645626b445e77f8eed21fa56424e482dcb5c7d8509": {
+    "id": 84,
+    "label": "HILIR",
+    "alasan": "Berita mencatat data resmi Kemenperin terkait penurunan investasi dan ekspansi pada sektor industri kertas dan pencetakan."
+  },
+  "32e21c9bb1e18ae4c8651ed837b8cc0719ab7093adb0d4ce277a89e855f6f4de": {
+    "id": 85,
+    "label": "HILIR",
+    "alasan": "Berita membahas strategi dan target ekspor industri mebel dan kerajinan nasional oleh asosiasi HIMKI."
+  },
+  "f0824fefde45f63066ea72dccf0edcbbd0363686fa4b6551e1003ac9c4cd014e": {
+    "id": 86,
+    "label": "HILIR",
+    "alasan": "Berita membahas target ekspor dan kinerja industri mebel dan kerajinan nasional oleh HIMKI."
+  },
+  "2cd48eca23ea6ef9eec848d58be73c90e5d3f8796a1c6892cc3f5162303ad09c": {
+    "id": 87,
+    "label": "HILIR",
+    "alasan": "Berita membahas strategi peningkatan produktivitas dan target ekspor industri mebel dan kerajinan oleh HIMKI."
+  },
+  "33f22fd20b954056252e6d7b4b839e3ce24f9d006258e3710af5439938525229": {
+    "id": 88,
+    "label": "HILIR",
+    "alasan": "Berita memuat target ekspor dan transformasi manufaktur industri mebel oleh asosiasi HIMKI."
+  },
+  "cff1524fa22ea25f49dee20cb4959bae33895fdd55e67af92e0d08a82210d705": {
+    "id": 89,
+    "label": "HILIR",
+    "alasan": "Berita membahas strategi peningkatan ekspor produk hilir mebel dan kerajinan oleh asosiasi HIMKI."
+  },
+  "2b46f2154a8b2cb63ce67185fe3ebced225243c8acb3d7227f0c8eada4270e79": {
+    "id": 90,
+    "label": "HILIR",
+    "alasan": "Berita membahas target pasar internasional dan ekspor industri mebel dan kerajinan oleh HIMKI."
+  },
+  "307ca8b8c60e25c0676cef045be42bcca09df324a2c35cf7e3efa10372583b5a": {
+    "id": 91,
+    "label": "HILIR",
+    "alasan": "Berita mencatat pertumbuhan nilai ekspor industri hilir mebel dan kerajinan nasional oleh HIMKI."
+  },
+  "d36b691cef0d39bbf92c977ae3b418c11a29bf8cf14cb3a04759ee86790a32ff": {
+    "id": 92,
+    "label": "HILIR",
+    "alasan": "Berita membahas perkembangan positif dan nilai ekspor industri pengolahan mebel furnitur kayu di Jepara."
+  },
+  "5f36a294c0fa8c543b3f9c96705a225b9ff8fb259642bee3b7a4faac1183fa13": {
+    "id": 93,
+    "label": "HILIR",
+    "alasan": "Berita mengenai pencapaian tertinggi PMI manufaktur nasional yang berdampak langsung pada sektor industri pengolahan."
+  },
+  "d3867fddeb04335d0e82a935db0af0188db5e8de773143ea688420ab76d1e51b": {
+    "id": 94,
+    "label": "HILIR",
+    "alasan": "Kebijakan implementasi biodiesel B50 berkaitan erat dengan hilirisasi minyak sawit dan industri pengolahan agro."
+  },
+  "7f15da51ab6a52f1b6925d0b05b46befa6530353f39c8f1ab60a2169abfaf556": {
+    "id": 2,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan pabrik pengolahan industri sagu skala besar yang merupakan bagian dari program hilirisasi industri agro."
+  },
+  "f1a6322b2ecfa66afcc3d49cfec1f421962baf06d5ef38493a07d9d45fbb4b19": {
+    "id": 3,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pemberian bantuan mesin pengolah sabut kelapa untuk kelompok usaha guna meningkatkan nilai tambah produk olahan."
+  },
+  "354185753ed385711944b28e85d6abcdd954c6d0f9399c9b63ad38812a4b0a04": {
+    "id": 4,
+    "label": "HILIR",
+    "alasan": "Artikel membahas aturan tata kelola ekspor komoditas kelapa sawit olahan satu pintu yang berdampak langsung pada operasional industri manufaktur dalam negeri."
+  },
+  "ebdb470f847011e905911a52623b8ee22409fb9c6a602f7c8c36e5b05c718cdb": {
+    "id": 5,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kebijakan impor tepung tapioka yang melibatkan koordinasi dengan asosiasi industri makanan dan minuman serta berdampak pada sektor pengolahan."
+  },
+  "d175be7f3711b1f9e249b40d03aea4c0bf8da98dc19006f91c32d7281a2c0cf5": {
+    "id": 6,
+    "label": "HILIR",
+    "alasan": "Artikel secara langsung membahas dampak mahalnya harga tepung tapioka terhadap berhentinya produksi di sentra industri pengolahan seperti produsen kerupuk."
+  },
+  "cc7e3622d6af775105d432de9b10e2f9626557de6a905b4fad7e53a8290f18fd": {
+    "id": 7,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kebijakan pasokan bahan baku tepung tapioka yang melibatkan asosiasi industri pengguna bahan baku tersebut."
+  },
+  "4ca94038faff76629e4b151da005ffd7c8b8af1243175dbf8dfbd7415f09b414": {
+    "id": 8,
+    "label": "HILIR",
+    "alasan": "Artikel membahas penetapan neraca komoditas pemerintah terkait larangan impor tepung tapioka demi mengamankan pasokan bahan baku industri dalam negeri."
+  },
+  "593f20f67dc4cd8774cd3eae7c628ecee4b91f46f2128ba048d30ceb7b51b022": {
+    "id": 9,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kebijakan neraca komoditas tahun 2027 yang menghentikan impor tepung tapioka untuk melindungi pemenuhan kebutuhan pabrik pengolahan domestik."
+  },
+  "40c692a90e6724b58edc6cbbfdfa599afee20678c229be0c75128d8dcb0afc72": {
+    "id": 10,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kebijakan peniadaan impor tepung tapioka dan singkong dalam neraca komoditas guna mendukung keberlanjutan industri pengolahan dalam negeri."
+  },
+  "dccf89c403dc3ac4bb0c65066005f7da6a9efe8650583d14169e7e3fdac1b408": {
+    "id": 11,
+    "label": "HILIR",
+    "alasan": "Artikel memuat direktori inventarisasi barang dan jasa produksi dalam negeri yang mencakup data perusahaan manufaktur bersertifikasi TKDN."
+  },
+  "0bc40365262d4ca69bf1bd9748d41142ab757c358e89583b9b35b16175264de2": {
+    "id": 12,
+    "label": "HILIR",
+    "alasan": "Artikel memuat respons dan sudut pandang asosiasi pelaku industri tapioka serta petani terhadap dinamika harga bahan baku."
+  },
+  "809b7113ccf692013eff92d7c2ae1aa9ddf275d0f71314f251b39a64e195549b": {
+    "id": 13,
+    "label": "HILIR",
+    "alasan": "Artikel mengulas dampak langsung mahalnya harga tepung tapioka yang mencekik kelangsungan operasional sektor industri dan UMKM pengolahan."
+  },
+  "19f4919a5730a85107264f6b736d1f37259658b419620c086423ea11a231f90d": {
+    "id": 14,
+    "label": "HILIR",
+    "alasan": "Artikel membahas lonjakan harga tepung tapioka yang berdampak langsung pada biaya produksi sektor industri hilir makanan."
+  },
+  "fb50bc85af225cb03e914a77351bf92ed50f99f37ba38885e8aa3c47f421ce70": {
+    "id": 15,
+    "label": "HILIR",
+    "alasan": "Artikel membahas program hilirisasi komoditas sagu melalui pembangunan pabrik pengolahan bahan setengah jadi di Papua."
+  },
+  "9241938c35208f1d7408d000756e16d0c34080967f111497f0ce4f3dd06beaee": {
+    "id": 19,
+    "label": "HILIR",
+    "alasan": "Artikel membahas investasi pembangunan rumah produksi pengolahan rumput laut menjadi pupuk organik sebagai bentuk hilirisasi sektor agro."
+  },
+  "a358f01fa65180a717bc6660dd83d400dcffa2ed3fb37c5f3a7322af102c18c0": {
+    "id": 21,
+    "label": "HILIR",
+    "alasan": "Artikel membahas persiapan dan lokasi pembangunan industri pengolahan rumput laut di Tarakan."
+  },
+  "0714db8d0e4e91fdadebb3aa4bd914ed243b9f62a7dce47c7906d6dc868e553a": {
+    "id": 22,
+    "label": "HILIR",
+    "alasan": "Berisi data kinerja ekspor produk manufaktur dan olahan unggulan secara keseluruhan di Banyuwangi."
+  },
+  "1c67bc708e160eca1f0a69f59566078c6783e66f42ada393614882210e58c813": {
+    "id": 25,
+    "label": "HILIR",
+    "alasan": "Secara langsung membahas data investasi dan respons pabrik industri kertas oleh Kemenperin."
+  },
+  "568e2f58b67e14df8d9eccd0ea74456113ac0855d51c23c54c66308bfc0c0405": {
+    "id": 26,
+    "label": "HILIR",
+    "alasan": "Membahas penurunan angka investasi pabrik kertas dan strategi ekspansi pelaku industri manufaktur."
+  },
+  "9ce1a685e390873d3d6ff845bca3c15ebab955a921bdcbaa7e89789b1491f7ca": {
+    "id": 29,
+    "label": "HILIR",
+    "alasan": "Melibatkan asosiasi industri mebel HIMKI yang menargetkan ekspor produk manufaktur olahan kayu."
+  },
+  "cfebcf0f11ce7f6b9c725209f8c2c1967dcbe38d523a8c7a5256196ec5e596d7": {
+    "id": 30,
+    "label": "HILIR",
+    "alasan": "Memuat laporan resmi HIMKI mengenai ketahanan sektor manufaktur mebel dan kerajinan nasional."
+  },
+  "090d21163561eb04ec523a180bdd9021b6159ba785f9dc1fdb6f14e87a482bdc": {
+    "id": 32,
+    "label": "BUKAN_HILIR",
+    "alasan": "Fokus berita adalah pengalihan koordinasi dana perkebunan dan hulu pertanian/perkebunan rakyat."
+  },
+  "e08c7a8f72d4e4c5e5187996a8d434f303a613af32cafa90d2a963ac36de127e": {
+    "id": 33,
+    "label": "BUKAN_HILIR",
+    "alasan": "Membahas peralihan kelembagaan Badan Pengelola Dana Perkebunan (BPDP) yang berfokus pada hulu/perkebunan."
+  },
+  "a3a6a481f0d5e248c05c9bd70dfc03dbc693aff1b7a04e002cfb0c908551ea5c": {
+    "id": 34,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berisi kebijakan perpindahan koordinasi BPDP untuk mendukung perkebunan rakyat di sektor hulu."
+  },
+  "4b1ad7ab631177c71634341ce1f0b5c223abde5df19ea1f94b96c2bcde7a673c": {
+    "id": 35,
+    "label": "BUKAN_HILIR",
+    "alasan": "Topik utama adalah regulasi koordinasi BPDP dan penguatan sektor perkebunan rakyat."
+  },
+  "464c402f5580c52c023ad633760a92837fc26b75d7f0fa6b0c34144e32603785": {
+    "id": 37,
+    "label": "HILIR",
+    "alasan": "Membahas kebijakan cukai MBDK yang berdampak langsung pada operasional industri pabrik minuman."
+  },
+  "eb80af49901f46a6719779067883dbf5e183360f4e235925875b94a6dcc66d1a": {
+    "id": 38,
+    "label": "HILIR",
+    "alasan": "Membahas strategi korporasi pabrik AMDK (PT Sariguna Primatirta) dalam menghadapi biaya bahan baku."
+  },
+  "6b6a18cdf0f7a582c33bc01761046f7053dc5682a488f9cc3c76fb8bd21c789a": {
+    "id": 44,
+    "label": "HILIR",
+    "alasan": "Membahas fasilitas tarif 0% ekspor produk olahan sawit (CPO dan PKO) ke pasar Uni Eropa."
+  },
+  "603c85b85d0f74445915b85acac7c6854ea3699782c1e2655e1b879b91076962": {
+    "id": 45,
+    "label": "HILIR",
+    "alasan": "Merinci kuota ekspor CPO dan PKO pabrik sawit Indonesia ke Eropa melalui perjanjian IEU-CEPA."
+  },
+  "6c202187e3a7a581fb6d85369127c41cd07e83925d4a490e7c62a9d20402864b": {
+    "id": 46,
+    "label": "HILIR",
+    "alasan": "Membahas peluang ekspor minyak sawit mentah dan kernel oil Indonesia dengan tarif 0% ke Eropa."
+  },
+  "d4c91f0412d4c07d6b842d314741d4267fdb8ac4d43bbfe88b67d7aecdc7889b": {
+    "id": 47,
+    "label": "HILIR",
+    "alasan": "Membahas ekspor produk\n olahan sawit (CPO dan CPKO) dengan tarif 0 persen melalui IEU-CEPA yang berdampak langsung pada industri hilir nasional."
+  },
+  "a58249eb1b019bdf37f8160be392829f2f4332b2d1459f2a47d9003367393687": {
+    "id": 48,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel ini didominasi oleh komoditas pertambangan batubara serta isu administrasi ekspor daerah, bukan fokus pada industri manufaktur agro."
+  },
+  "6c34d106ca9c3850da00747ad3f27bc2641a75270366aa6b83b52936bfbe89c4": {
+    "id": 52,
+    "label": "HILIR",
+    "alasan": "Mengatur kewajiban verifikasi dokumen ekspor satu pintu bagi industri pengolahan sawit dan paduan besi melalui portal resmi pemerintah."
+  },
+  "9d054fd3d43b3c2739f44b313bf165929046d91caa6d48cace1891cf2f5a6915": {
+    "id": 54,
+    "label": "HILIR",
+    "alasan": "Memuat laporan pertumbuhan ekonomi yang ditopang oleh sektor industri pengolahan dan hilirisasi berbasis potensi lokal."
+  },
+  "5171ac15fe8882bf659daa1b58323025d4feac13a057a6f2904a2330c231682a": {
+    "id": 57,
+    "label": "HILIR",
+    "alasan": "Membahas kebijakan ekspor satu pintu untuk komoditas sawit guna mencegah underinvoicing pada sektor industri pengolahan."
+  },
+  "1b7858e9b5e05993db34acd86b561f4de2cf9b00e463ece6c35978242ad7e928": {
+    "id": 60,
+    "label": "HILIR",
+    "alasan": "Membahas pengalihan lembaga pengelola dana sawit untuk mempercepat program hilirisasi sektor sawit di dalam negeri."
+  },
+  "6267feb1ea3ee005a9e5ca378fbb53f4c3ac99a1ed5bc564192089dcace949bc": {
+    "id": 63,
+    "label": "HILIR",
+    "alasan": "Membahas penggunaan minyak sawit bersertifikasi oleh produsen makanan (pabrik roti) di luar negeri yang relevan dengan pasar hilir."
+  },
+  "a3a8195d28b566d5bd7783b0693203ee476b77e373dfe081bfef3422b9477c60": {
+    "id": 65,
+    "label": "HILIR",
+    "alasan": "Membahas pergerakan harga minyak sawit mentah yang dipengaruhi oleh sentimen ekspor dan kebijakan mandat biodiesel B50."
+  },
+  "4be4a61855fa9032dffb94a58f915824dfeb5468d5fb883ecb8c7501796a59f7": {
+    "id": 66,
+    "label": "HILIR",
+    "alasan": "Membahas fasilitas bea masuk 0% bagi ekspor produk minyak sawit Indonesia ke Uni Eropa yang memperkuat daya saing industri hilir nasional."
+  },
+  "54d6aef1deb25abee921e8220628ddf45971cedb330a36243a4c2157153b44c0": {
+    "id": 67,
+    "label": "HILIR",
+    "alasan": "Membahas aturan pelaksanaan kuota tarif ekspor minyak sawit ke Uni Eropa yang langsung terkait dengan aktivitas eksportir industri."
+  },
+  "501f3d956bf038f6ef2928af404e659e2bcea86800736634658c8246a196dc18": {
+    "id": 68,
+    "label": "BUKAN_HILIR",
+    "alasan": "Berita ini membahas pasar berjangka komoditas sawit di Bursa Malaysia (pasar finansial luar negeri) tanpa keterkaitan langsung dengan pabrik pengolahan di Indonesia."
+  },
+  "6518ec61546445a72f84e15c9b0c991a95a13ad5b89e20f2395c864d86828238": {
+    "id": 69,
+    "label": "HILIR",
+    "alasan": "Membahas pemberlakuan IEU-CEPA dan regulasi EUDR yang berdampak langsung pada kelancaran ekspor produk hilir sawit Indonesia."
+  },
+  "5e65eb394a39eb8e56e7b0d197fe87932b9ac8e564e5faa16e2a1ed054406843": {
+    "id": 70,
+    "label": "HILIR",
+    "alasan": "Membahas program mandatori biodiesel B50 yang merupakan kebijakan hilirisasi produk agro untuk industri energi dalam negeri."
+  },
+  "187afd6b4dd7e42aebf0afd6e82e701bf83f37b88328c97a57a5e8da26a3f8d1": {
+    "id": 71,
+    "label": "HILIR",
+    "alasan": "Membahas penerapan program biodiesel B50 sebagai bagian dari kebijakan strategis hilirisasi energi nasional."
+  },
+  "ae4a7f32f05c58e75f3be8426fc72e01abb4842354c96d220d9d1be93d6d3078": {
+    "id": 72,
+    "label": "HILIR",
+    "alasan": "Membahas kebijakan transisi energi melalui penerapan biodiesel B50 sebagai instrumen hilirisasi komoditas sawit."
+  },
+  "669d13b8118da198569311be2febbb6d4ab1bd701d865986a6e42bcb42392e6c": {
+    "id": 73,
+    "label": "HILIR",
+    "alasan": "Artikel membahas secara langsung kinerja dan optimisme sektor industri manufaktur nasional berdasarkan data resmi Kemenperin (IKI)."
+  },
+  "c23bafcc497c4ef885922830ca6736fcf46cfa40dbb807510bf06fa54af66721": {
+    "id": 74,
+    "label": "HILIR",
+    "alasan": "Artikel memuat data resmi Indeks Kepercayaan Industri (IKI) dari Kementerian Perindustrian yang mencerminkan aktivitas pabrik manufaktur."
+  },
+  "9423535bae38bfe868a6de0e0e20b16bd564b992b664941055b71835f0c4a489": {
+    "id": 75,
+    "label": "HILIR",
+    "alasan": "Artikel membahas strategi pengembangan sektor industri manufaktur secara makro untuk mencapai target kontribusi terhadap PDB."
+  },
+  "256dd4be77f028bc8592276a2ae604ec40809ed475a1c260bab1c6d9d44113a3": {
+    "id": 79,
+    "label": "HILIR",
+    "alasan": "Artikel menyajikan laporan resmi dari Sekjen Kemenperin terkait pergerakan Indeks Kepercayaan Industri (IKI) manufaktur."
+  },
+  "151637ccc7ffe125d1106bc055853a83dde67c9b298a31b9e65a5e3bd884e1a1": {
+    "id": 80,
+    "label": "HILIR",
+    "alasan": "Artikel membahas secara spesifik realisasi investasi pabrik di sektor industri kertas dan pencetakan berdasarkan data Kemenperin."
+  },
+  "c5c470484934f7bc83d8795032f11499af3e321dc657a17ae1dee52a9199b41f": {
+    "id": 82,
+    "label": "HILIR",
+    "alasan": "Artikel memuat data resmi Kemenperin mengenai penurunan investasi pada sektor industri pengolahan kertas dan percetakan."
+  },
+  "8f77cd62525cd207f43a27c26c51b30df8b3ae46e88136d60819b91e29b4f7de": {
+    "id": 84,
+    "label": "HILIR",
+    "alasan": "Artikel menyoroti data Kemenperin terkait kondisi investasi dan ekspansi bisnis pelaku usaha di sektor industri kertas."
+  },
+  "14938a2e464c0f5306fdce74655fd3cfda47bd8f7252e6e5faaf37151505c8ce": {
+    "id": 85,
+    "label": "HILIR",
+    "alasan": "Artikel memuat strategi asosiasi industri mebel (HIMKI) dalam menggenjot ekspor dan modernisasi manufaktur."
+  },
+  "d77976272e4d25fa2e08a4b86432fc0c4dc2887da2aefc595b0d2fc750b0e8cb": {
+    "id": 86,
+    "label": "HILIR",
+    "alasan": "Artikel memuat target ekspor dan evaluasi kinerja manufaktur mebel dari asosiasi industri resmi (HIMKI)."
+  },
+  "fc10438433435d65c2feee086c7cf32bf941d744ec6ccd924c1d5e0fc8b7b3ee": {
+    "id": 87,
+    "label": "HILIR",
+    "alasan": "Artikel membahas langkah transformasi dan target ekspor jangka panjang dari Himpunan Industri Mebel dan Kerajinan Indonesia (HIMKI)."
+  },
+  "d80eab1e631c4cab5cab3e08f0a99ffe92c98a4029eba7939ce2edb2f029d4b2": {
+    "id": 88,
+    "label": "HILIR",
+    "alasan": "Artikel memuat pernyataan resmi Ketua Umum HIMKI terkait ketahanan dan target ekspor industri mebel nasional."
+  },
+  "5261240dba1259d5cec2b4fecc6554f0ab49c9c114549f52a6d279ea7f704a29": {
+    "id": 89,
+    "label": "HILIR",
+    "alasan": "Artikel membahas strategi peningkatan ekspor produk olahan mebel nasional yang dikoordinasikan oleh HIMKI."
+  },
+  "ba2b1c1abe92d37e84e15237f914fddccdb5d56b1ba33ceeb0bac0df21da6cdf": {
+    "id": 90,
+    "label": "HILIR",
+    "alasan": "Artikel mengulas target pertumbuhan ekspor industri mebel dan tantangan manufaktur global yang dihadapi asosiasi HIMKI."
+  },
+  "03efc07bf20322f64868cb049d74250bb9698db735b4eb204ae2fa9d7567577c": {
+    "id": 91,
+    "label": "HILIR",
+    "alasan": "Artikel menyajikan data pertumbuhan ekspor riil sektor industri mebel dan kerajinan nasional yang dilaporkan oleh HIMKI."
+  },
+  "30509cb52fab937737d9abc970a62b6d1bb55b8f38e4363cbc92c1a1ff92e27e": {
+    "id": 92,
+    "label": "HILIR",
+    "alasan": "Artikel membahas perkembangan industri pengolahan mebel dan nilai ekspor furnitur kayu secara manufaktur tanpa melanggar kriteria pengecualian."
+  },
+  "cece0e6e596268ccf4a020b9b1a2490523b9953a66835e61b3dd81dc9318d022": {
+    "id": 93,
+    "label": "HILIR",
+    "alasan": "Artikel membahas data makro aktivitas manufaktur nasional secara umum (PMI S&P Global) yang mencakup sektor industri dalam negeri."
+  },
+  "b77e2ea76e45d8b10f8356100f9c5a60acf567726eeadaa03754abe652cb77eb": {
+    "id": 94,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel lebih menitikberatkan pada kebijakan energi nasional, transisi energi, dan sektor ESDM (biodiesel B50 dan PLTS) yang merupakan ranah energi/pertambangan, bukan fokus spesifik industri pengolahan agro Kemenperin."
+  },
+  "ff1957f94cefd7f0690cab70766e469876532fcaa3be88e5278371d841343800": {
+    "id": 2,
+    "label": "HILIR",
+    "alasan": "Meskipun membahas bahan baku di hulu, artikel ini berfokus pada rencana pembangunan pabrik industri pengolahan sagu di Papua."
+  },
+  "acba23d5b29b1efd6132f2adb46c30702fbc55abbd05055a6d5bd40e5971eb92": {
+    "id": 3,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kelompok usaha yang menerima bantuan mesin untuk pengolahan sabut kelapa menjadi produk bernilai tambah."
+  },
+  "1de776af61fc8fab495917cfd9b6a259e247025b355072c510e55578c9e566d5": {
+    "id": 4,
+    "label": "HILIR",
+    "alasan": "Kebijakan tata kelola ekspor satu pintu ini berdampak langsung pada operasional hilir industri kelapa sawit dalam negeri."
+  },
+  "f871fecd27ab50dbc57204bab1bf59e67d7c1618020bd25f5147b7271862c112": {
+    "id": 5,
+    "label": "HILIR",
+    "alasan": "Kebijakan impor bahan baku tepung tapioka berkaitan langsung dengan kelangsungan operasional industri makanan dan pabrik pengolahan."
+  },
+  "cbc40909f6437cda24804aadc77db694b94cdb0aad6fb939160d35fea1445712": {
+    "id": 6,
+    "label": "HILIR",
+    "alasan": "Membahas dampak mahalnya tepung tapioka terhadap penghentian produksi di sentra pengolahan seperti produsen kerupuk."
+  },
+  "cf2466ad56a55d1808c21573b7bde0e7dbcd879ad219dd0cfe0f03f4b1d0bc46": {
+    "id": 7,
+    "label": "HILIR",
+    "alasan": "Keputusan kebijakan impor tepung tapioka melibatkan asosiasi terkait untuk memenuhi kebutuhan sektor industri pengolahan."
+  },
+  "286c65e44b8c3c1cedacf675d2db6287c9aa4384e786b2daa488c8fa97e0561e": {
+    "id": 8,
+    "label": "HILIR",
+    "alasan": "Penghentian impor tepung tapioka dan singkong ditujukan langsung untuk memastikan ketersediaan pasokan bahan baku bagi industri."
+  },
+  "e805cb003fb6b8492959a3d3dc7417257ce4e7484121d02244cb7fc3e85812db": {
+    "id": 9,
+    "label": "HILIR",
+    "alasan": "Kebijakan neraca komoditas tanpa impor tapioka berkaitan langsung dengan pemenuhan kebutuhan bahan baku sektor industri."
+  },
+  "ea04bfd3a4bc0deeb4f0003e5eac55efd31163cc5ac498c0423e7bbd1dbc7d5d": {
+    "id": 10,
+    "label": "HILIR",
+    "alasan": "Fokus berita adalah kebijakan neraca komoditas pemerintah untuk mengamankan pasokan bahan baku industri dalam negeri."
+  },
+  "b54f06e73d8fdcd386e1c771870ea61c92e27ef79676f748b85f3fc1cf43a0aa": {
+    "id": 11,
+    "label": "HILIR",
+    "alasan": "Artikel memuat data resmi inventarisasi produk dalam negeri dan capaian sertifikasi TKDN untuk industri manufaktur."
+  },
+  "c2976e8139980b6b1f2dc1f678bd4e7372841445cef15733dab5804c3af9fbe3": {
+    "id": 12,
+    "label": "HILIR",
+    "alasan": "Kenaikan harga tapioka dan dinamika pasokan langsung melibatkan asosiasi petani dan tanggapan terhadap pelaku industri tapioka."
+  },
+  "380387e7fbccc7e1f1ab09b437b352a3e51b4022e1f8fc4a03614bc3f0695c88": {
+    "id": 13,
+    "label": "HILIR",
+    "alasan": "Kebijakan pembatasan impor berdampak langsung pada industri dan UMKM pengolahan yang tercekik mahalnya harga tapioka."
+  },
+  "ef934ddae1260bc88b13d8407edf88c105deb5fab68fcc20fe86ee7b793ee05c": {
+    "id": 14,
+    "label": "HILIR",
+    "alasan": "Lonjakan harga tepung tapioka berdampak langsung pada operasional pabrik dan industri makanan skala menengah-kecil."
+  },
+  "985e7b8351cf82bf7379ac9d887f560d64bdc032b3f608fbdb9a24e93b816e5f": {
+    "id": 15,
+    "label": "HILIR",
+    "alasan": "Artikel secara spesifik membahas hilirisasi sagu melalui pembangunan pabrik pengolahan bahan setengah jadi di Papua."
+  },
+  "2e9d32d2a7f043935c52380a5f4f4316d34190313d01c945b5c70ff086b697b3": {
+    "id": 19,
+    "label": "HILIR",
+    "alasan": "Berfokus pada proyek hilirisasi penanaman modal asing untuk membangun fasilitas produksi pengolahan rumput laut."
+  },
+  "f2c2efe0d6bdf476f9d8026cbef81aa4399b58b0951db7272c6ba7a7f6f845be": {
+    "id": 21,
+    "label": "HILIR",
+    "alasan": "Artikel membahas fasilitas pembahasan lokasi untuk industri pengolahan rumput laut di Tarakan."
+  },
+  "ff3ffd8c2097fa0a3b7991bfb0767b7d14391dc8829ab42e1001b2e5d0959fa0": {
+    "id": 22,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kinerja ekspor total produk unggulan dan manufaktur olahan dari Banyuwangi."
+  },
+  "0c2118c5d26afd335e0b7b68c0cd2ef8564ae7b08266c16b5e08bacb73123621": {
+    "id": 25,
+    "label": "HILIR",
+    "alasan": "Artikel membahas langsung data investasi dan strategi ekspansi pabrik industri kertas oleh Kemenperin."
+  },
+  "5ef8c3df011b73a7ad160a2d3cf7edd32af7f2e8f8eb76d3693825064cd166fa": {
+    "id": 26,
+    "label": "HILIR",
+    "alasan": "Artikel membahas data resmi Kemenperin mengenai penurunan investasi dan ekspansi pelaku usaha pabrik kertas."
+  },
+  "a5f304ff1d79053aefdae4e5ef6ef401c62be3435437fe70e9c5d00d875db7da": {
+    "id": 29,
+    "label": "HILIR",
+    "alasan": "Artikel membahas target ekspor industri mebel dan kerajinan nasional oleh asosiasi resmi HIMKI."
+  },
+  "db5662ddad0eb362927dc1338d9fc87e83ee050c8a83e383e42cdf16ae15249f": {
+    "id": 30,
+    "label": "HILIR",
+    "alasan": "Artikel membahas ketahanan dan kinerja ekspor industri manufaktur mebel dan kerajinan nasional oleh HIMKI."
+  },
+  "ff90a8c7d5f9449f337b477058e32690c7409e547a8d8ada25a145e09c88c095": {
+    "id": 37,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kebijakan cukai minuman berpemanis dalam kemasan yang berdampak langsung pada industri manufaktur MBDK."
+  },
+  "4e3cda71ea6eab9ab051999e681c72f0e4834153b152b9106d1c741ec7a37374": {
+    "id": 38,
+    "label": "HILIR",
+    "alasan": "Artikel membahas strategi operasional dan penyesuaian harga oleh perusahaan manufaktur air minum dalam kemasan (CLEO)."
+  },
+  "a5721f232aaad2782b211ccc4936dd0a466f01868ef5313e7933da6674832e0a": {
+    "id": 44,
+    "label": "HILIR",
+    "alasan": "Artikel membahas fasilitas tarif 0% untuk ekspor olahan sawit (CPO dan PKO) ke Uni Eropa."
+  },
+  "ae492b0a793bb26b6cff806190b63ec453a36ee79a58aa73e6fc3f85956dc6f0": {
+    "id": 45,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kuota dan implementasi bebas tarif ekspor CPO serta PKO ke Uni Eropa melalui IEU-CEPA."
+  },
+  "32ffb094a0dec524d005e25b507656d07c0d57009ed498b6fc4df664a1363f5e": {
+    "id": 46,
+    "label": "HILIR",
+    "alasan": "Artikel membahas peluang dan fasilitas pembebasan bea masuk ekspor CPO serta palm kernel oil ke Eropa."
+  },
+  "aa3671f0339aedfe8693a123fcc6e3cf94047d8cd7a66fb3135b1e5762fbdff3": {
+    "id": 47,
+    "label": "HILIR",
+    "alasan": "Artikel membahas implementasi perjanjian IEU-CEPA terkait tarif nol persen untuk ekspor CPO dan kernel oil."
+  },
+  "3cf3241a74f49c363350b168f66de6cc376f18a3f09e2ce0ecac229d2829c256": {
+    "id": 52,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kewajiban dokumen ekspor produk kelapa sawit dan industri melalui portal sistem satu pintu nasional."
+  },
+  "5487d6b6a8f2265d87200a9ca0d937669981cff44ba2ef71596ba646bb182e35": {
+    "id": 54,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pertumbuhan ekonomi daerah yang ditopang oleh hilirisasi industri pengolahan termasuk sawit."
+  },
+  "d080e6c4df7c90aea58f9650b462f313b1d35c5d0479f7a5a1d418467e9f117c": {
+    "id": 57,
+    "label": "HILIR",
+    "alasan": "Artikel membahas penerapan mekanisme ekspor satu pintu untuk komoditas kelapa sawit guna mencegah underinvoicing."
+  },
+  "22fda29c1d5fefc6cd2c2e8010b239ec6af58fd9d49ddd8b7ff934ebb69b7b40": {
+    "id": 60,
+    "label": "HILIR",
+    "alasan": "Berfokus pada kebijakan percepatan hilirisasi sektor sawit melalui pengalihan dana BPDP."
+  },
+  "4262448e9859304979138cbd8f7ca2ef4c8dbed0f5b4bcb41a1d22631c002bd0": {
+    "id": 63,
+    "label": "HILIR",
+    "alasan": "Membahas penggunaan minyak sawit bersertifikasi oleh produsen makanan (pabrik roti) di Jepang."
+  },
+  "b74035b92f0e403d6e65bd880595aa386e7939b81229d4af0e9532b5b593eafe": {
+    "id": 65,
+    "label": "HILIR",
+    "alasan": "Membahas harga kontrak minyak sawit serta kebijakan mandat B50 yang berdampak langsung pada industri."
+  },
+  "8d77901fb5eb0fa0d70eb1f747a853b5a85bf6d549c3caa67606f8f91fa6f2c1": {
+    "id": 66,
+    "label": "HILIR",
+    "alasan": "Membahas implementasi IEU-CEPA untuk ekspor produk olahan minyak sawit Indonesia dengan bea masuk 0%."
+  },
+  "2c3e20d776ce84dc7f8f28fba918654626b016fcb3a45fd95fed8b3a70c7299e": {
+    "id": 67,
+    "label": "HILIR",
+    "alasan": "Membahas mekanisme kuota tarif ekspor minyak sawit ke Uni Eropa bagi para eksportir/industri."
+  },
+  "589fc9399a46ce5bfc537b13cd6a1435d9d868a57cf8273e45307b6564d68451": {
+    "id": 69,
+    "label": "HILIR",
+    "alasan": "Membahas dampak perjanjian IEU-CEPA terhadap ekspor produk minyak sawit Indonesia ke pasar Uni Eropa."
+  },
+  "2280029516c3b254aa328c051e23662f949d6e7d3608cd6c02cf3ec5b9d44b96": {
+    "id": 70,
+    "label": "HILIR",
+    "alasan": "Membahas program biodiesel B50 sebagai bagian dari kebijakan hilirisasi energi nasional."
+  },
+  "c9477333d542c8944f21ace33be00f37f74a2fb2c6ac2680345c6530b290a377": {
+    "id": 71,
+    "label": "HILIR",
+    "alasan": "Membahas penerapan program biodiesel B50 dalam transisi energi nasional."
+  },
+  "87097e253972f89d2eeb46fccc68d2a00c8a8a243a3b787dc0a44a216e3294cb": {
+    "id": 72,
+    "label": "HILIR",
+    "alasan": "Membahas penerapan kebijakan biodiesel B50 untuk kedaulatan dan kemandirian energi."
+  },
+  "022def585ff8d51ae3677b799ead1cdea35c4e30872ac308d47ab378de3b6672": {
+    "id": 73,
+    "label": "HILIR",
+    "alasan": "Secara langsung melaporkan rilis Indeks Kepercayaan Industri (IKI) dan optimisme sektor manufaktur oleh Kemenperin."
+  },
+  "a805839d4e9b1cdfa1fdd8bb7cf0fb922932691c63fe0ea4248b0544ba8e87ff": {
+    "id": 74,
+    "label": "HILIR",
+    "alasan": "Melaporkan data resmi Kemenperin terkait capaian Indeks Kepercayaan Industri (IKI) manufaktur nasional."
+  },
+  "565323c6189af999089e130edef257c5128da0e7bb8185d9157152641ad30c64": {
+    "id": 75,
+    "label": "HILIR",
+    "alasan": "Membahas strategi pengembangan dan target kontribusi industri manufaktur terhadap PDB nasional."
+  },
+  "a89fb77265372c6673bf6333b544754fc11da12ffa15bd18fc34c7e79af36cbb": {
+    "id": 79,
+    "label": "HILIR",
+    "alasan": "Melaporkan data resmi Kemenperin mengenai laju Indeks Kepercayaan Industri (IKI) sektor manufaktur."
+  },
+  "06dc22e93e92d0d3774c964f63f9a25c9179674cef1ee0c9e63df5d824702c72": {
+    "id": 80,
+    "label": "HILIR",
+    "alasan": "Membahas data resmi Kemenperin terkait penurunan realisasi investasi pada sektor industri kertas."
+  },
+  "f0622c624779817ad8875880437c9909ba467a73f27793aca59f9914c397f815": {
+    "id": 82,
+    "label": "HILIR",
+    "alasan": "Artikel membahas investasi industri kertas dan percetakan serta mencatat data resmi dari Kementerian Perindustrian."
+  },
+  "8dc9979011adfcf8e504dd8afb824bbfd70e44b232c70b13ed1dc1e9288fc02e": {
+    "id": 84,
+    "label": "HILIR",
+    "alasan": "Artikel membahas penurunan investasi sektor industri kertas dan pencetakan berdasarkan data resmi Kemenperin."
+  },
+  "f11364664ee1985a761f2a203694289266138ec0683a268b87957d42e8243194": {
+    "id": 85,
+    "label": "HILIR",
+    "alasan": "Artikel membahas target ekspor dan modernisasi manufaktur oleh Himpunan Industri Mebel dan Kerajinan Indonesia (HIMKI)."
+  },
+  "efd7d67d1e4e934cf7afc11da5846f7d97ef6cf17613d9fb90e481a03866f6c0": {
+    "id": 86,
+    "label": "HILIR",
+    "alasan": "Artikel memuat strategi ekspor dan target jangka panjang industri mebel nasional oleh asosiasi HIMKI."
+  },
+  "3efa1449db445fd0dc3108785fdfca370a155608100e9bc7d4c6bf34fcc449d9": {
+    "id": 87,
+    "label": "HILIR",
+    "alasan": "Artikel memuat pernyataan Ketua Umum HIMKI terkait transformasi dan peningkatan produktivitas industri mebel."
+  },
+  "ebbf82dfc4f7d0ac8298f638acd3b62b87732058f9fbda9d0f2cf80b5360df8f": {
+    "id": 88,
+    "label": "HILIR",
+    "alasan": "Artikel membahas target ekspor dan ketahanan industri mebel nasional melalui asosiasi resmi HIMKI."
+  },
+  "00138a22dd9b48f4713e9df6067b13d9b138827d90ff6069dc59b50a60c94262": {
+    "id": 89,
+    "label": "HILIR",
+    "alasan": "Artikel membahas strategi perluasan pasar internasional dan target ekspor oleh asosiasi industri mebel HIMKI."
+  },
+  "8f26c5488fb7c0c8e848b93eb056c44db01d2bbedc0eab1ffc111b4e6001848e": {
+    "id": 90,
+    "label": "HILIR",
+    "alasan": "Artikel membahas target pertumbuhan ekspor mebel dan kerajinan nasional yang disusun oleh HIMKI."
+  },
+  "2b0c16b1f82ab3f9ec250968571360a8b66393f0bce604b9cd9832cb4c33db2c": {
+    "id": 91,
+    "label": "HILIR",
+    "alasan": "Artikel memuat data resmi pertumbuhan ekspor mebel dan kerajinan yang dirilis oleh asosiasi industri HIMKI."
+  },
+  "b65c9eae336b95a056e04ff61358bbbd93d3be03af44c3619bed7fb754b0e82f": {
+    "id": 92,
+    "label": "HILIR",
+    "alasan": "Artikel membahas perkembangan positif dan nilai ekspor sentra manufaktur mebel kayu Jepara."
+  },
+  "813851fffd549b96cba63c4af5c6403df88a3d8d69618e6ceadcfcac61db212f": {
+    "id": 93,
+    "label": "HILIR",
+    "alasan": "Artikel membahas data makro aktivitas manufaktur Indonesia (PMI S&P Global) yang berdampak langsung pada sektor industri."
+  },
+  "e6049774cb96e706f92b5b6ad3ae02886720ef24658b9bdef10cc98192eeb895": {
+    "id": 2,
+    "label": "HILIR",
+    "alasan": "Meskipun membahas bahan baku di hulu, fokus utamanya adalah rencana pembangunan pabrik pengolahan industri sagu secara massal."
+  },
+  "f56134b9df56eac92e6ca51b5935d33bad7af56d35d4962ab6a2a1aa62480a45": {
+    "id": 3,
+    "label": "HILIR",
+    "alasan": "Artikel membahas bantuan mesin pengolah sabut kelapa yang berkaitan langsung dengan aktivitas produksi industri pengolahan skala kecil/menengah."
+  },
+  "58fa3b0c31408cc230b8beabf37092f3c6380180b96fb9aeba0e71047e17c51b": {
+    "id": 4,
+    "label": "HILIR",
+    "alasan": "Kebijakan tata kelola ekspor satu pintu berdampak langsung pada operasional ekspor komoditas industri pengolahan kelapa sawit."
+  },
+  "813feffce8e34392362b5b7289367f634437a3c0fd73fe06fd6db32d3eb264cd": {
+    "id": 5,
+    "label": "HILIR",
+    "alasan": "Meskipun membahas bahan baku, konteksnya adalah kebijakan impor yang berdampak langsung pada operasional industri pengolahan dalam negeri."
+  },
+  "450280285df9ea3421625f323bc64c2e7cd063b7a14c7ccdf8ebccee9d23160d": {
+    "id": 6,
+    "label": "HILIR",
+    "alasan": "Artikel secara spesifik membahas dampak harga bahan baku terhadap berhentinya produksi di sentra pengolahan seperti produsen kerupuk."
+  },
+  "418773df9b116fb26d619be8c69c171ec4eb96746a30d42f16f6758a2f8d9c7c": {
+    "id": 7,
+    "label": "HILIR",
+    "alasan": "Kebijakan dan koordinasi terkait impor bahan baku melibatkan asosiasi industri pengolahan yang berkaitan langsung dengan manufaktur."
+  },
+  "94f65b7759c8587f552051d511042268f1c8ed96084b77d53b8ae2c61b767bbf": {
+    "id": 8,
+    "label": "HILIR",
+    "alasan": "Pengaturan neraca komoditas impor ditujukan untuk menjamin ketersediaan pasokan bahan baku bagi kebutuhan industri pengolahan."
+  },
+  "4b290e69e04be39e972478c1529070b2a92c2f5659a589852d74f2da9f602b83": {
+    "id": 9,
+    "label": "HILIR",
+    "alasan": "Kebijakan pembatasan impor berkaitan langsung dengan pemenuhan kebutuhan bahan baku sektor industri manufaktur dalam negeri."
+  },
+  "b076f6fab5063b8e181f29084e00ee202f135deef4c08b1093d1d0d0273a6511": {
+    "id": 10,
+    "label": "HILIR",
+    "alasan": "Kebijakan neraca komoditas tanpa impor ditetapkan untuk mengamankan pasokan bagi sektor industri pengolahan nasional."
+  },
+  "c4badf6c22b819f1f1d2f245074ecf4a74360bbc37db682c68ce04be6cddd9c9": {
+    "id": 11,
+    "label": "HILIR",
+    "alasan": "Daftar inventarisasi barang dan jasa produksi dalam negeri serta verifikasi TKDN mencerminkan langsung sektor industri manufaktur."
+  },
+  "0debdde9754d8ba1a99bba6c826552136032550f55f9b43ada6dd01af974d849": {
+    "id": 12,
+    "label": "HILIR",
+    "alasan": "Artikel membahas dinamika antara petani dan pelaku industri tapioka dalam menyikapi kebijakan pasokan bahan baku."
+  },
+  "40e7d3677bba5ad9a1243428a962c07667decedfe5f79a8e6093e4103837e705": {
+    "id": 13,
+    "label": "HILIR",
+    "alasan": "Kenaikan harga bahan baku berdampak langsung dan mencekik sektor industri serta UMKM pengolahan hilir."
+  },
+  "2ba60cee32dae8e5cbd48e8b07213f7e66b2a8d7059bdaaf906dc61dc3e1f8a9": {
+    "id": 14,
+    "label": "HILIR",
+    "alasan": "Lonjakan harga bahan baku berdampak langsung pada biaya produksi industri pengolahan hilir seperti produsen makanan."
+  },
+  "f6d0d143a1176deb35647e05655232b5d9b9f1f210328f83fe27b753013a0f82": {
+    "id": 15,
+    "label": "HILIR",
+    "alasan": "Artikel secara eksplisit membahas hilirisasi komoditas sagu melalui pembangunan pabrik pengolahan industri."
+  },
+  "ac93c24e81c75c5160f135fda6c7bdbd82d30b56d44dd84b64137a977ca1cecb": {
+    "id": 19,
+    "label": "HILIR",
+    "alasan": "Artikel membahas proyek hilirisasi nyata berupa pembangunan rumah produksi/fasilitas pengolahan rumput laut oleh investor."
+  },
+  "14def918134ca42dd246025d6a451eb32be861dc5f112ea42a96c92c6913d1b9": {
+    "id": 21,
+    "label": "BUKAN_HILIR",
+    "alasan": "Artikel ini hanya membahas pembahasan alternatif lokasi industri rumput laut di tingkat daerah (pemerintah lokal) tanpa membahas operasional pabrik manufaktur secara nyata."
+  },
+  "1e35f6c1a46676e1d310885bd066403337f5509170f82061e6f3bac077a99198": {
+    "id": 22,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kinerja ekspor produk unggulan manufaktur daerah secara keseluruhan yang berdampak langsung pada perdagangan industri dalam negeri."
+  },
+  "93eead3de6da1d30f27825ddcf7da54a5b06195c18f1bd68f690639f0ea42966": {
+    "id": 25,
+    "label": "HILIR",
+    "alasan": "Artikel secara spesifik membahas data resmi Kemenperin mengenai investasi industri kertas dan barang dari kertas serta respons pelaku usaha."
+  },
+  "6beb3b3492344943f554a82314a6a720d8ec657dfe32c042d3d0d74e9ce47b72": {
+    "id": 26,
+    "label": "HILIR",
+    "alasan": "Artikel membahas langsung data resmi Kementerian Perindustrian terkait penurunan investasi dan ekspansi pada sektor pabrik kertas dan pencetakan."
+  },
+  "50b1bc7f97ff6a73a1033237fa6cb9df407393d48fef3e27477cd1d5207d0995": {
+    "id": 29,
+    "label": "HILIR",
+    "alasan": "Artikel memuat target dan strategi resmi dari asosiasi industri mebel dan kerajinan nasional (HIMKI) terkait ekspor manufaktur."
+  },
+  "3cf63e40e79421cfaf9098b7d8608098600b833b326e77b240e6df677a5c76a3": {
+    "id": 30,
+    "label": "HILIR",
+    "alasan": "Artikel memuat pernyataan resmi dari asosiasi industri HIMKI mengenai ketahanan sektor industri kerajinan dan mebel nasional."
+  },
+  "a6b40f54cf21edd88e1c35a9732d309c317c20b4ee47f005d31627be95028a17": {
+    "id": 37,
+    "label": "HILIR",
+    "alasan": "Artikel membahas regulasi cukai minuman berpemanis dalam kemasan (MBDK) yang berdampak langsung pada sektor industri makanan dan minuman."
+  },
+  "b264ee90830a40976c415937c29982c8a0cb8bb7d45c3a5385642a08d42b6d67": {
+    "id": 38,
+    "label": "HILIR",
+    "alasan": "Artikel membahas strategi operasional perusahaan pabrik air minum dalam kemasan (CLEO) dalam menghadapi fluktuasi biaya bahan baku."
+  },
+  "bc5230607aae433559bef9461a93f6051f67b186b167176834051009050a8e3b": {
+    "id": 44,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kebijakan fasilitas tarif ekspor 0% untuk produk olahan sawit (CPO dan PKO) ke Uni Eropa yang berdampak langsung pada industri hilir."
+  },
+  "7e9cbce1f5ecf31aec1f98a28aceda7121ae07f97876dbfedbecf5493c46e31b": {
+    "id": 45,
+    "label": "HILIR",
+    "alasan": "Artikel membahas implementasi perjanjian dagang IEU-CEPA yang memberikan fasilitas bebas tarif ekspor bagi industri pengolahan minyak sawit."
+  },
+  "7bdd0d6041ba68571b7500001c866ff849c3bd73b1f861ae8487bfbf34af633b": {
+    "id": 46,
+    "label": "HILIR",
+    "alasan": "Artikel memuat pernyataan Menteri Perdagangan mengenai pemanfaatan perjanjian dagang untuk ekspor olahan sawit (CPO dan PKO) dengan tarif 0%."
+  },
+  "f73bcb720e329f7e382a44be9a5e0bf3387ade1579442de6afe8725af8370266": {
+    "id": 47,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pemberlakuan tarif 0 persen untuk ekspor minyak sawit mentah dan inti sawit melalui implementasi IEU-CEPA."
+  },
+  "b86cf1f993baae205c86105608ea26bec4edec421570af9029fa5a1d56573458": {
+    "id": 52,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kewajiban penyampaian dokumen ekspor bagi industri kelapa sawit melalui portal resmi pemerintah."
+  },
+  "69e4b81bc23904ae59fe535e1a2dce781bea69499d1123b6f08a47225a3d2477": {
+    "id": 54,
+    "label": "HILIR",
+    "alasan": "Artikel memuat laporan BPS mengenai pertumbuhan ekonomi daerah yang ditopang oleh hilirisasi industri pengolahan dan sawit."
+  },
+  "4c88a5650419df20b65f9b0acb5c8592df73108b3c3bb36fcbd4d449000ec6d9": {
+    "id": 57,
+    "label": "HILIR",
+    "alasan": "Artikel membahas penerapan mekanisme ekspor satu pintu untuk komoditas kelapa sawit guna mencegah praktik pelaporan nilai ekspor."
+  },
+  "3b78007e1d94475073f0347420c2616bf8f209d7134483d677736a9906dba43d": {
+    "id": 60,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pengalihan dana sawit untuk percepatan hilirisasi sektor sawit."
+  },
+  "45cb72385dfc2308771599e753834a44096eee95be0b5dc5cf97c6262f05498e": {
+    "id": 63,
+    "label": "HILIR",
+    "alasan": "Artikel membahas penggunaan minyak sawit bersertifikasi oleh produsen makanan/roti."
+  },
+  "37601c056891c5cb4d1b2131b6ea47b0a62aa1a93f0d4004f514f4f4373414b8": {
+    "id": 65,
+    "label": "HILIR",
+    "alasan": "Artikel membahas harga minyak sawit dan mandat biodiesel B50 yang berdampak langsung pada industri pengolahan."
+  },
+  "8de73ff4e6d640480fce666dac98ff860e67a750b55890dce70c48843f1733a2": {
+    "id": 66,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kesepakatan IEU-CEPA yang memberikan bea masuk 0% bagi ekspor produk minyak sawit olahan Indonesia."
+  },
+  "11dbd769eba4fd62c0335789f4ba02a61c3e3bddf45639630c4f3db531bb497e": {
+    "id": 67,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kuota ekspor minyak sawit ke Uni Eropa berdasarkan kebijakan Kementerian Perdagangan."
+  },
+  "36b6fd5b751ec6394bc334093455ffc40fbdd33715cc4228ff399b97aee57351": {
+    "id": 69,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pemberlakuan bea masuk 0% untuk ekspor minyak sawit ke Uni Eropa melalui IEU-CEPA."
+  },
+  "fd317231d5a32b11189099a8ae0678aed36a30efd97c8d68db0337ca7ba4e637": {
+    "id": 70,
+    "label": "HILIR",
+    "alasan": "Artikel membahas implementasi program biodiesel B50 sebagai bagian dari transisi energi nasional."
+  },
+  "4afba746dd041aeabe35a1269b87268b343e851ebd962f172a349f6d4fd73e3c": {
+    "id": 71,
+    "label": "HILIR",
+    "alasan": "Artikel membahas penerapan biodiesel B50 yang berkaitan langsung dengan pemanfaatan hasil industri agro."
+  },
+  "f53a1259cd9a3229f2b891d798715c99ed88d0351f55847c730e3088eb1eb4df": {
+    "id": 72,
+    "label": "HILIR",
+    "alasan": "Artikel membahas program biodiesel B50 sebagai bagian dari hilirisasi dan transisi energi."
+  },
+  "ec9f0884ff60c951cc0172e43477c4a481658b4ab171227fe591f19545438239": {
+    "id": 73,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kinerja dan optimisme sektor manufaktur nasional berdasarkan rilis resmi Kemenperin."
+  },
+  "0de8e1479928fa40445f81d30b6fa47d39544ed968dccd7ad22a8bc46dafc6d7": {
+    "id": 74,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pencatatan Indeks Kepercayaan Industri (IKI) manufaktur nasional oleh Kemenperin."
+  },
+  "0af6fdd901295e2391e5025d70dcd971377455cb190b73888a39660196a8d774": {
+    "id": 75,
+    "label": "HILIR",
+    "alasan": "Artikel membahas target dan kontribusi sektor industri manufaktur terhadap PDB nasional."
+  },
+  "f9f55ac2bcd6110283f09f81c8e70f83d20957594c4f2cc001d73f226552b7b0": {
+    "id": 79,
+    "label": "HILIR",
+    "alasan": "Artikel membahas laporan resmi Kemenperin terkait Indeks Kepercayaan Industri (IKI) manufaktur."
+  },
+  "51ab6f68a0e84ea22e0b4c5aee1faf9f149a0cb62741608560e08a8dd748adcd": {
+    "id": 80,
+    "label": "HILIR",
+    "alasan": "Artikel membahas data resmi Kemenperin mengenai realisasi investasi pada sektor industri kertas dan pencetakan."
+  },
+  "235987e034f0f67d03140346feafbe08499f91bed803bff3c77453b133a71710": {
+    "id": 82,
+    "label": "HILIR",
+    "alasan": "Artikel membahas penurunan realisasi investasi industri kertas dan percetakan berdasarkan data Kemenperin."
+  },
+  "6099cf251e01c513c2f2bc92d0a1a4a335afad3474d27cc83b750cb03f749772": {
+    "id": 84,
+    "label": "HILIR",
+    "alasan": "Artikel membahas investasi dan kinerja sektor industri pengolahan kertas berdasarkan data resmi Kemenperin."
+  },
+  "3f0fac9e9c1af0fa3f7df08336f5c162506d3d1ed6a912a405ef30674843239d": {
+    "id": 85,
+    "label": "HILIR",
+    "alasan": "Artikel membahas target ekspor dan strategi manufaktur industri mebel oleh asosiasi resmi HIMKI."
+  },
+  "81364aaf56431e384d22c04e41e12814c57be53c43ee2a7e4611c7de222c6dcc": {
+    "id": 86,
+    "label": "HILIR",
+    "alasan": "Artikel mengulas target ekspor dan strategi pengembangan industri mebel nasional oleh asosiasi HIMKI."
+  },
+  "e8b4b1cc16cc7f71d88ef4822525e5f9bb04e1af97dca46cddafdc9e4ed5e424": {
+    "id": 87,
+    "label": "HILIR",
+    "alasan": "Artikel memuat strategi transformasi manufaktur dan target ekspor industri mebel oleh Ketua Umum HIMKI."
+  },
+  "7ecc7fc5de6e0b88100696902d12ebd2dd100a9270026a513b8382abbbd3971c": {
+    "id": 88,
+    "label": "HILIR",
+    "alasan": "Artikel menyoroti target ekspor dan penguatan daya saing industri mebel nasional melalui asosiasi HIMKI."
+  },
+  "339df96c147322d9a6f4c18a43a0965f8bd27c04768c0d45b4496a165ba0d724": {
+    "id": 89,
+    "label": "HILIR",
+    "alasan": "Artikel membahas strategi peningkatan ekspor produk olahan mebel nasional oleh asosiasi industri HIMKI."
+  },
+  "5927c4c337c9f0fdf1164ea60a5b01cb94a21169c14b256ffba26d92cea8e369": {
+    "id": 90,
+    "label": "HILIR",
+    "alasan": "Artikel membahas target ekspor global dan tantangan manufaktur industri mebel oleh asosiasi HIMKI."
+  },
+  "b2dfc8adb0c974111714c7f34f698b33c0a483d066fbdc6cc3e6f8ffe85e1930": {
+    "id": 91,
+    "label": "HILIR",
+    "alasan": "Artikel melaporkan data pertumbuhan ekspor industri mebel dan kerajinan nasional berdasarkan catatan HIMKI."
+  },
+  "2c5110e6afdf970b42d60518e59f6321bd0e24fa094a22d467154605b5a2079a": {
+    "id": 92,
+    "label": "HILIR",
+    "alasan": "Artikel mengulas perkembangan positif dan nilai ekspor sentra industri pengolahan mebel kayu di Jepara."
+  },
+  "c0f0303622eaedacc83f9adfe573e8516e87ffb819d5b66c816b3bc939acdbf5": {
+    "id": 93,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pencapaian level tertinggi PMI manufaktur Indonesia yang mencerminkan aktivitas industri nasional."
+  },
+  "9f89e8d519265f3bb37ab4cbee919b3551067b7914c2d125bbc126e617b8851f": {
+    "id": 2,
+    "label": "HILIR",
+    "alasan": "Artikel membahas rencana pembangunan 10 pabrik pengolahan industri sagu di Papua oleh pemerintah."
+  },
+  "23aea13ecb310dbb70bedeee7a962c4c3420be08a8bc7e8f9ccdd10fe4d54af3": {
+    "id": 3,
+    "label": "HILIR",
+    "alasan": "Berfokus pada kelompok usaha yang mengoperasikan mesin pengolah sabut kelapa menjadi produk jadi/setengah jadi."
+  },
+  "ddca4913026d3ea29a7816e1ff8eec9cff408a4d53ca7e42cca4ad5c3d62e3c6": {
+    "id": 4,
+    "label": "HILIR",
+    "alasan": "Membahas aturan baru tata kelola ekspor komoditas strategis industri sawit secara nasional."
+  },
+  "81a50f7b5fdfb0cc7bbee06b7556f5cd97357973f9cce98b7a97ea9606b3bea9": {
+    "id": 5,
+    "label": "HILIR",
+    "alasan": "Membahas kebijakan impor bahan baku tepung tapioka yang berdampak langsung pada operasional industri pengolahan."
+  },
+  "563bbf2f1a0805f33c63b2aa87ced7efd22ca1e2ff03d01e4c9703d28e7a8a59": {
+    "id": 6,
+    "label": "HILIR",
+    "alasan": "Secara eksplisit membahas dampak harga tepung tapioka terhadap berhentinya produksi pabrik kerupuk."
+  },
+  "a4f53d646ecf60b91fa2c2b3b056aa9249b3d06dcb939a52453651ab0ae5dfa3": {
+    "id": 7,
+    "label": "HILIR",
+    "alasan": "Membahas kebijakan pasokan bahan baku tepung tapioka yang melibatkan koordinasi dengan asosiasi industri."
+  },
+  "6b9c7910f78f3486b9b6b4089fad79e4cdc95830a99feb96943e8e41c7bf366c": {
+    "id": 8,
+    "label": "HILIR",
+    "alasan": "Membahas penghentian impor tepung tapioka dalam neraca komoditas untuk memenuhi kebutuhan industri dalam negeri."
+  },
+  "384e9d016e25ebf1e27196708d1a9c36c113087343c3f37bdd3b78216f9f7282": {
+    "id": 9,
+    "label": "HILIR",
+    "alasan": "Membahas kebijakan neraca komoditas terkait pasokan tepung tapioka untuk kebutuhan sektor industri."
+  },
+  "ec1a4c5e94c3854ca83cad1662372361eb0d1cdfbe15f3d60e59c48956c75492": {
+    "id": 10,
+    "label": "HILIR",
+    "alasan": "Membahas ketiadaan alokasi impor tepung tapioka demi mendorong pemenuhan bahan baku industri manufaktur."
+  },
+  "e03bb50acc34dce50e1cba011860c4aff550411840229b69e1be5736b37dbf3e": {
+    "id": 11,
+    "label": "HILIR",
+    "alasan": "Memuat daftar inventarisasi produk dalam negeri dan verifikasi TKDN perusahaan industri manufaktur."
+  },
+  "435c3fe883d97d5b366a077e7f9436d23b094847dfe8146117f3c5c065d9cab0": {
+    "id": 12,
+    "label": "HILIR",
+    "alasan": "Melibatkan tanggapan asosiasi perkumpulan petani terhadap dinamika pasokan pelaku industri tapioka."
+  },
+  "592647714c15d5762f6d40d7c1fa89d637ba04a691b89808fb19cf4746904376": {
+    "id": 13,
+    "label": "HILIR",
+    "alasan": "Membahas dampak kenaikan harga tapioka yang mencekik sektor industri dan UMKM pengolahan."
+  },
+  "6e25ad75a31ef2675cd9bb68e4df1a25b4de2e7a4826fd7fcf6bd66614a0eae8": {
+    "id": 14,
+    "label": "HILIR",
+    "alasan": "Membahas lonjakan harga tepung tapioka yang memengaruhi kelangsungan operasional industri hilir."
+  },
+  "f255363e02ef2124ffaeeeea7efcc48985e1910564510c64a9896612746e77da": {
+    "id": 15,
+    "label": "HILIR",
+    "alasan": "Fokus pada program hilirisasi komoditas melalui pembangunan pabrik pengolahan sagu di Papua."
+  },
+  "9f3836dfb5c4af12d9e03585364bf0719aea1894339f4689e043acdaeb92f70d": {
+    "id": 19,
+    "label": "HILIR",
+    "alasan": "Membahas investasi pembangunan fasilitas rumah produksi/pengolahan rumput laut menjadi produk pupuk organik."
+  },
+  "ce45c64762f78ec46bed8dfecc3be52538367630ee36a0f85f0c0d2f8662bfed": {
+    "id": 22,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kinerja ekspor produk olahan unggulan secara keseluruhan di tingkat wilayah yang berdampak pada industri manufaktur."
+  },
+  "bca9a7ab30658044148aa1b4dd9c72d169436dd0b66ccee8abf1609590846012": {
+    "id": 25,
+    "label": "HILIR",
+    "alasan": "Artikel secara spesifik membahas data resmi Kemenperin terkait investasi dan ekspansi industri kertas dan barang dari kertas."
+  },
+  "d5a5db363437c756302750cbae9b6f244bb1025e6f7778eca09896eeacbf6c55": {
+    "id": 26,
+    "label": "HILIR",
+    "alasan": "Artikel memuat data resmi Kemenperin mengenai penurunan investasi dan ekspansi pada sektor pabrik kertas dan pencetakan."
+  },
+  "9ed479a493e127b211b8fe57c01d29986e4421288778b1209a33f35e8a5f3a8e": {
+    "id": 29,
+    "label": "HILIR",
+    "alasan": "Artikel membahas target ekspor dan strategi manufaktur dari asosiasi industri mebel resmi (HIMKI)."
+  },
+  "6a6b08e367c65398aa97667c068a8703d52fb3052573bf987e716b273b6eb530": {
+    "id": 30,
+    "label": "HILIR",
+    "alasan": "Artikel memuat pernyataan resmi HIMKI terkait ketahanan dan kinerja ekspor industri kerajinan dan mebel nasional."
+  },
+  "d6aff13ff2d642622caef99b06f0f32cc5d7cf3149742fd6e47913f7eee342e1": {
+    "id": 37,
+    "label": "HILIR",
+    "alasan": "Artikel membahas regulasi cukai MBDK (Minuman Berpemanis dalam Kemasan) yang langsung berdampak pada industri pengolahan makanan dan minuman."
+  },
+  "674f3dfc4cda73fe673e8a25302950613ffa6790111f06f8e72b9643b653a284": {
+    "id": 38,
+    "label": "HILIR",
+    "alasan": "Artikel membahas strategi operasional dan penyesuaian harga dari korporasi industri manufaktur AMDK (CLEO) menghadapi fluktuasi biaya."
+  },
+  "ea1b7660e57a4d2abc364ff9eedbbf1fc64fbcbf622055f097a7ada67d414675": {
+    "id": 44,
+    "label": "HILIR",
+    "alasan": "Artikel membahas fasilitas tarif ekspor 0% untuk produk olahan sawit (CPO dan PKO) ke Uni Eropa yang berdampak langsung pada industri hilir."
+  },
+  "cdd5c67538b6c9da4d2947ebcc923099adba4634e498252e2213803bc5a4fa99": {
+    "id": 45,
+    "label": "HILIR",
+    "alasan": "Artikel memuat pernyataan Menteri Perdagangan mengenai kuota dan pembebasan tarif ekspor CPO dan PKO melalui IEU-CEPA."
+  },
+  "cbc1f9cfc235c1e055fc2489d0f037e284cd80925743895cb1339b0c981c2adc": {
+    "id": 46,
+    "label": "HILIR",
+    "alasan": "Artikel membahas peluang ekspor komoditas CPO dan CPKO Indonesia ke Eropa dengan tarif 0% berdasarkan perjanjian perdagangan."
+  },
+  "ab5326ba664899affcf7fa68418e4d8411e478d91e23bb926f0de6c2f3d5b233": {
+    "id": 47,
+    "label": "HILIR",
+    "alasan": "Artikel membahas implementasi perjanjian IEU-CEPA yang memberikan fasilitas tarif 0 persen untuk ekspor CPO dan kernel oil."
+  },
+  "8a21d510e53c0306f9badb776c98dbc814d409d6229bf85db1cd37114c0f7821": {
+    "id": 52,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kewajiban dokumen ekspor satu pintu melalui portal NADI untuk komoditas industri termasuk kelapa sawit."
+  },
+  "16c74ff6a1cd5c7cd20f9da7ee20c9322f94538f3bc5797fd7e7d8d2d234160f": {
+    "id": 54,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pertumbuhan ekonomi daerah yang ditopang oleh hilirisasi industri pengolahan dan sektor agro."
+  },
+  "6a6e117485f6f88da259dd8354c7f684133c6eed99d940dfcbfc2eae5720ad30": {
+    "id": 57,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kebijakan mekanisme ekspor satu pintu untuk mencegah underinvoicing pada komoditas ekspor utama seperti kelapa sawit."
+  },
+  "6e99e052161aa84e4ec8fc608620e15bc0b19fd732e96d4666a5c12b5d04ee81": {
+    "id": 60,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pengalihan kelembagaan dana perkebunan untuk mempercepat hilirisasi sektor sawit dan industri pengolahan."
+  },
+  "c5063081ad49e9ab5187de95955fc73928b96457ca20a1ed7db5e45d045c7ee0": {
+    "id": 63,
+    "label": "HILIR",
+    "alasan": "Artikel membahas penggunaan minyak sawit bersertifikasi oleh produsen makanan (pabrik hilir) di Jepang."
+  },
+  "22a71f0d097269fc589c12485258d7a7fa05d8e84e67f630d8979c2f194cf761": {
+    "id": 65,
+    "label": "HILIR",
+    "alasan": "Artikel membahas harga komoditas minyak sawit dan kebijakan mandat B50 yang berdampak langsung pada industri pengolahan dalam negeri."
+  },
+  "779bcfc81a6001482dbc064263df91df6bfa1737efa1576c18907621b18ad154": {
+    "id": 66,
+    "label": "HILIR",
+    "alasan": "Artikel membahas dampak perjanjian perdagangan IEU-CEPA terhadap ekspor produk olahan minyak sawit nasional ke Uni Eropa."
+  },
+  "49ef5ee587f550ffdfebd23e7157007ef798d3ebad15b78f4bedc35766e6bee0": {
+    "id": 67,
+    "label": "HILIR",
+    "alasan": "Artikel membahas mekanisme kuota ekspor minyak sawit melalui IEU-CEPA bagi industri hilir."
+  },
+  "ee55f6f24cc78702d955f41e3b33c93cedd6bcfebca39f05aadc5d2235119bb1": {
+    "id": 69,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pemberlakuan bea masuk 0% bagi produk sawit Indonesia ke Uni Eropa yang langsung berkaitan dengan industri pengolahan dan ekspor."
+  },
+  "4b97b574cfbe966394242324e350d95b669dab23e4a7373005f68939c9710f77": {
+    "id": 70,
+    "label": "HILIR",
+    "alasan": "Artikel memuat program hilirisasi dan energi biodiesel B50 di bawah koordinasi Kementerian."
+  },
+  "98ab08fb2ad7d3616565d09a3050b565e67c120d6316fe2c646a9b41118f84a9": {
+    "id": 71,
+    "label": "HILIR",
+    "alasan": "Artikel membahas penerapan biodiesel B50 sebagai bagian dari transisi energi nasional yang berdampak pada industri hilir sawit."
+  },
+  "21d72921d44641716a3dc37e72f29040da3c8a6ee6702b09c60a5a6ad6e7a110": {
+    "id": 72,
+    "label": "HILIR",
+    "alasan": "Artikel mencakup pernyataan Menko Bidang Hilirisasi terkait program biodiesel B50."
+  },
+  "8f5d8f94053950f3b2cc63affbc6a059abe7c29e92030ebead64019f65c9f68c": {
+    "id": 73,
+    "label": "HILIR",
+    "alasan": "Artikel secara langsung membahas rilis Indeks Kepercayaan Industri (IKI) oleh Kemenperin untuk sektor manufaktur."
+  },
+  "b8a5b072683f3d505f0e695d8ba29e11bbc4b95974ff9ae333f5ab51d330f31e": {
+    "id": 74,
+    "label": "HILIR",
+    "alasan": "Artikel melaporkan kinerja dan pencatatan Indeks Kepercayaan Industri (IKI) manufaktur nasional oleh Kemenperin."
+  },
+  "3bdf453e1e1540f54a9e18f961c38683897156231b5804c42cd55381fb1acaaf": {
+    "id": 75,
+    "label": "HILIR",
+    "alasan": "Artikel membahas target kontribusi dan strategi pengembangan sektor industri manufaktur terhadap PDB."
+  },
+  "1d4b4d26521562cfecbb31adfaf0750df64d3e0b5395978dfb61c286508a1f85": {
+    "id": 79,
+    "label": "HILIR",
+    "alasan": "Artikel memuat laporan resmi Kemenperin mengenai laju Indeks Kepercayaan Industri (IKI) manufaktur."
+  },
+  "73ea8c075ab54e6807150139bfe691dbeb0cbbcf5d36c71718ace6ae002e4d97": {
+    "id": 80,
+    "label": "HILIR",
+    "alasan": "Artikel mengulas data resmi Kemenperin terkait penurunan realisasi investasi pada sektor industri kertas dan pencetakan."
+  },
+  "d9711198236b3a5f728fc204345162d7a811577acea88bf4c24b1c84d238a8dd": {
+    "id": 82,
+    "label": "HILIR",
+    "alasan": "Artikel membahas data investasi sektor industri kertas dan percetakan berdasarkan laporan resmi Kemenperin."
+  },
+  "0ef95b848e952e3601d641fbf32a72240171ac8576b6bb725ae7b19dddeb0de1": {
+    "id": 84,
+    "label": "HILIR",
+    "alasan": "Artikel merinci data penurunan nilai investasi pada industri kertas dan pencetakan dari Kemenperin."
+  },
+  "f126ece2ea1dd9ed70b5866a015c757543972f7a673ea63d3f67cb1d3f01b5b7": {
+    "id": 85,
+    "label": "HILIR",
+    "alasan": "Artikel membahas strategi ekspor, modernisasi manufaktur, dan target asosiasi industri mebel HIMKI."
+  },
+  "b1431076ec2e8411c4f2a146a9fe21692f856c26d2e138308ca1a71476afaba9": {
+    "id": 86,
+    "label": "HILIR",
+    "alasan": "Artikel membahas target ekspor dan penguatan daya saing industri mebel nasional oleh asosiasi HIMKI."
+  },
+  "7b2ea7ac4b3cc40948412115d27005b673a9d4484202f3004f1fe7e53b5f500f": {
+    "id": 87,
+    "label": "HILIR",
+    "alasan": "Artikel memuat strategi transformasi, peningkatan produktivitas, dan modernisasi manufaktur mebel oleh HIMKI."
+  },
+  "2629596c58a3b371dfcc5fd13cb3917609e3afb7bee7fdd91639a443b78d70a6": {
+    "id": 88,
+    "label": "HILIR",
+    "alasan": "Artikel membahas target ekspor, transformasi manufaktur, dan kinerja industri mebel nasional oleh HIMKI."
+  },
+  "3cbe51c8a0ac05644610d189cc32188647a7325d2619ae46aa13e2bd1e8b862d": {
+    "id": 89,
+    "label": "HILIR",
+    "alasan": "Artikel mencakup target pertumbuhan ekspor dan strategi penguatan industri mebel nasional oleh HIMKI."
+  },
+  "15e12d2b67ef5eda5132ca0338606dff3cfd3c875e3ebf4b3579d464360809a8": {
+    "id": 90,
+    "label": "HILIR",
+    "alasan": "Artikel membahas target ekspor dan tantangan persaingan manufaktur global untuk industri mebel oleh HIMKI."
+  },
+  "a2b69a5e05ad25ec54605d8872724646b338e5c5d9ac8e26d91acf0bb046743b": {
+    "id": 91,
+    "label": "HILIR",
+    "alasan": "Artikel menyajikan data pertumbuhan ekspor dan ketahanan sektor industri mebel nasional dari asosiasi HIMKI."
+  },
+  "91ccd9a4106d0f1b04529abadf78e3e1b9865bee4b16f3453968cc651907b7b7": {
+    "id": 92,
+    "label": "HILIR",
+    "alasan": "Artikel membahas kinerja ekspor furnitur kayu dan perkembangan sentra industri manufaktur mebel di Jepara."
+  },
+  "8393d9226a77d55cedd452c3c7497a1d80343afd09e34e877717643525fa2082": {
+    "id": 93,
+    "label": "HILIR",
+    "alasan": "Artikel membahas pencapaian level tertinggi Purchasing Managers' Index (PMI) aktivitas manufaktur nasional."
   }
 }
